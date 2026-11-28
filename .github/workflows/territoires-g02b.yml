@@ -1,0 +1,47 @@
+name: Territoires — G02b couverture commune 2015
+on:
+  pull_request:
+    paths:
+      - 'recette/territoires/reconstruire_fonds_2015_g02b.py'
+      - '.github/workflows/territoires-g02b.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  g02b:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -m pip install --disable-pip-version-check 'shapely==2.1.2' 'py7zr==1.0.0' 'geopandas==1.1.2' 'pyproj==3.7.2'
+      - name: Télécharger et vérifier le GEOFLA original
+        run: |
+          set -euo pipefail
+          curl -fSL --retry 3 --connect-timeout 20 --max-time 180 'https://data.geopf.fr/telechargement/download/GEOFLA/GEOFLA_2-0_DEPARTEMENT_SHP_LAMB93_FXX_2015-03-04/GEOFLA_2-0_DEPARTEMENT_SHP_LAMB93_FXX_2015-03-04.7z' -o "$RUNNER_TEMP/geofla2015.7z"
+          echo "7831ad942f3c0646d7b9ebf9ba480dcf746d6f69d46834b38e36fa6681c1060e  $RUNNER_TEMP/geofla2015.7z" | sha256sum --check
+          python3 - <<'PY'
+          from pathlib import Path
+          import os,py7zr
+          root=Path(os.environ["RUNNER_TEMP"])
+          with py7zr.SevenZipFile(root/"geofla2015.7z") as a:
+              a.extractall(root/"geofla-extrait")
+          PY
+      - name: Reconstruire et reproduire les trois échelons
+        run: |
+          set -euo pipefail
+          mapfile -t fichiers < <(find "$RUNNER_TEMP/geofla-extrait" -iname departement.shp)
+          test "${#fichiers[@]}" -eq 1
+          for nom in g02b g02b-reproduction; do
+            python3 recette/territoires/reconstruire_fonds_2015_g02b.py --archive "$RUNNER_TEMP/geofla2015.7z" --shp "${fichiers[0]}" --output "$RUNNER_TEMP/$nom"
+          done
+          diff -qr "$RUNNER_TEMP/g02b" "$RUNNER_TEMP/g02b-reproduction"
+          git diff --exit-code -- docs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: territoires-g02b-candidat
+          path: ${{ runner.temp }}/g02b/
+          if-no-files-found: error
+          retention-days: 30
