@@ -37,7 +37,7 @@ def main():
             page.locator("#year").evaluate("(el,y)=>{el.value=String(y);el.dispatchEvent(new Event('change',{bubbles:true}))}",y)
         def capture(name): page.screenshot(path=str(a.captures/(name+".png")),full_page=True)
         page.locator("#territoires-toggle").check();ready(2026,6,6)
-        assert page.locator(".leaflet-territoiresReferencePane-pane canvas").count()==1
+        assert page.locator("#territoires-map-pane canvas").count()==1
         page.locator("#territoires-list button").filter(has_text="CTRA Sud-Est").click()
         assert "ORG-0766" in page.locator("#territoires-detail").inner_text()
         assert "Corse" in page.locator("#territoires-detail").inner_text()
@@ -68,7 +68,7 @@ def main():
         assert page.locator("#territoires-toggle").is_checked()
         page.locator("#territoires-toggle").uncheck()
         assert page.locator("#territoires-panel").is_hidden()
-        assert page.locator(".leaflet-territoiresReferencePane-pane canvas").count()==0
+        assert page.locator("#territoires-map-pane canvas").count()==0
         assert not errors,errors
         print("G05 Chromium OK : transitions, référence, fiches, couche indépendante, recherche administrative")
         browser.close()
