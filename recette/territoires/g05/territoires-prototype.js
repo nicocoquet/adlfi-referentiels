@@ -27,10 +27,10 @@ function attach(map,L,options){
  pane.id='territoires-map-pane';
  pane.style.zIndex='450'; // trait scientifique au-dessus des limites administratives
  pane.style.pointerEvents='none';
- const renderer=L.canvas({pane:'territoiresReferencePane',padding:0.3});
+ let renderer=null;
  let layer=null,source=null,sequence=0,selected=null,drawnByKey=new Map(),rowsByKey=new Map();
  const cache=new Map();
- function clear(){if(layer){map.removeLayer(layer);layer=null;}if(map.hasLayer(renderer))map.removeLayer(renderer);drawnByKey=new Map();rowsByKey=new Map();}
+ function clear(){if(layer){map.removeLayer(layer);layer=null;}if(renderer&&map.hasLayer(renderer))map.removeLayer(renderer);renderer=null;drawnByKey=new Map();rowsByKey=new Map();}
  function featureStyle(r){const active=selected===r.v.key;return {color:r.color,fillColor:r.color,weight:active?4.5:3.1,opacity:active?1:.95,fillOpacity:active?.30:.12,dashArray:r.isReference?'8,5':null};}
  function highlight(){for(const [k,l] of drawnByKey){l.setStyle(featureStyle(rowsByKey.get(k)));if(k===selected)l.bringToFront();}panel.dataset.selected=selected||'';}
  function fetchJSON(url){
@@ -86,11 +86,11 @@ function attach(map,L,options){
        const f=features.get(r.v.key);if(!f)throw Error('Géométrie absente '+r.v.key);
        return f;
      });
-     if(displayed.length)layer=L.geoJSON({type:'FeatureCollection',features:displayed},{
+     if(displayed.length){renderer=L.canvas({pane:'territoiresReferencePane',padding:0.3});layer=L.geoJSON({type:'FeatureCollection',features:displayed},{
        pane:'territoiresReferencePane',renderer,interactive:false,
        style:f=>featureStyle(byKey.get(String(f.id??f.properties.version_key))),
        onEachFeature:(f,l)=>drawnByKey.set(String(f.id??f.properties.version_key),l)
-     }).addTo(map);
+     }).addTo(map);}
      for(const r of rows){
        const btn=document.createElement('button');btn.type='button';btn.className='territoires-row';btn.dataset.version=r.v.key;
        const sw=document.createElement('span');sw.className='territoires-swatch';sw.style.color=r.color;sw.classList.toggle('is-reference',r.isReference);sw.classList.toggle('is-hidden',!r.visible);sw.setAttribute('aria-hidden','true');
