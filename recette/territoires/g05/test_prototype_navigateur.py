@@ -1,0 +1,75 @@
+#!/usr/bin/env python3
+"""Recette Chromium du prototype intégré, avec cartes réelles et état administratif conservé."""
+import argparse, contextlib, functools, http.server, threading
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+
+@contextlib.contextmanager
+def serve(root):
+    handler=functools.partial(http.server.SimpleHTTPRequestHandler,directory=str(root))
+    with http.server.ThreadingHTTPServer(("127.0.0.1",0),handler) as server:
+        thread=threading.Thread(target=server.serve_forever,daemon=True);thread.start()
+        try: yield f"http://127.0.0.1:{server.server_port}"
+        finally: server.shutdown();thread.join(timeout=5)
+
+def main():
+    parser=argparse.ArgumentParser()
+    parser.add_argument("--site",type=Path,required=True)
+    parser.add_argument("--captures",type=Path,required=True)
+    a=parser.parse_args();a.captures.mkdir(parents=True,exist_ok=True)
+    with serve(a.site) as base,sync_playwright() as pw:
+        browser=pw.chromium.launch(headless=True,args=["--no-sandbox"])
+        page=browser.new_page(viewport={"width":1400,"height":900})
+        errors=[];requests=[]
+        page.on("pageerror",lambda e: errors.append(str(e)))
+        page.on("request",lambda r: requests.append(r.url))
+        # Pas de dépendance à la disponibilité des tuiles ; le moteur Leaflet reste réel.
+        page.route("https://tile.openstreetmap.org/**",lambda r:r.abort())
+        page.goto(base+"/lieux/",wait_until="domcontentloaded",timeout=60000)
+        page.wait_for_function("document.querySelector('#map-status').textContent.includes('18 contours régionaux')",timeout=60000)
+        assert not page.locator("#territoires-toggle").is_checked()
+        assert page.locator("#territoires-panel").is_hidden()
+        assert not any("/data/territoires-prototype/" in r for r in requests)
+        def ready(y,n,drawn):
+            page.wait_for_function("""([y,n,d])=>{const p=document.querySelector('#territoires-panel');return p.dataset.state==='ready'&&p.dataset.year===String(y)&&p.dataset.active===String(n)&&p.dataset.drawn===String(d)}""",arg=[y,n,drawn],timeout=30000)
+            assert page.locator("#territoires-list button").count()==n
+        def year(y):
+            page.locator("#year").evaluate("(el,y)=>{el.value=String(y);el.dispatchEvent(new Event('change',{bubbles:true}))}",y)
+        def capture(name): page.screenshot(path=str(a.captures/(name+".png")),full_page=True)
+        page.locator("#territoires-toggle").check();ready(2026,6,6)
+        assert page.locator(".leaflet-territoiresReferencePane-pane canvas").count()==1
+        page.locator("#territoires-list button").filter(has_text="CTRA Sud-Est").click()
+        assert "ORG-0766" in page.locator("#territoires-detail").inner_text()
+        assert "Corse" in page.locator("#territoires-detail").inner_text()
+        capture("g05-ctra-2026")
+        for y,n in [(1994,0),(1995,6),(2007,6),(2008,7),(2014,7),(2015,7),(2017,7),(2018,6),(2026,6)]:
+            year(y);ready(y,n,n)
+            if y==2017:
+                assert "Transition" in page.locator("#territoires-status").inner_text()
+                capture("g05-transition-2017")
+        year(2015);ready(2015,7,7)
+        page.locator("#reference").uncheck();ready(2015,7,6)
+        year(2017);ready(2017,7,0)
+        page.locator("#reference").check();ready(2017,7,7)
+        page.locator("#territoires-list button").filter(has_text="CIRA Outre-mer").click()
+        assert "Saint-Martin" in page.locator("#territoires-detail").inner_text()
+        year(2008);ready(2008,7,7)
+        page.locator("#territoires-list button").filter(has_text="CIRA Outre-mer").click()
+        assert "Saint-Martin" not in page.locator("#territoires-detail").inner_text()
+        year(2026);ready(2026,6,6)
+        page.locator("#level-tool").evaluate("el=>el.open=true")
+        page.locator("#level").select_option("departement")
+        page.wait_for_function("document.querySelector('#map-status').textContent.includes('101 contours départementaux')",timeout=30000)
+        ready(2026,6,6)
+        page.locator("#search-tool").evaluate("el=>el.open=true")
+        page.locator("#search").fill("Bretagne")
+        page.locator("#results button").filter(has_text="Région · COG 2026 · 53").first.click()
+        page.wait_for_function("document.querySelector('#detail').textContent.includes('Bretagne')",timeout=30000)
+        assert page.locator("#territoires-toggle").is_checked()
+        page.locator("#territoires-toggle").uncheck()
+        assert page.locator("#territoires-panel").is_hidden()
+        assert page.locator(".leaflet-territoiresReferencePane-pane canvas").count()==0
+        assert not errors,errors
+        print("G05 Chromium OK : transitions, référence, fiches, couche indépendante, recherche administrative")
+        browser.close()
+if __name__=="__main__":main()
