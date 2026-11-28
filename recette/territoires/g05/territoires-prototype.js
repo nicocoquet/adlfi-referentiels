@@ -24,6 +24,7 @@ function attach(map,L,options){
  const control=$('territoires-toggle'), panel=$('territoires-panel'), list=$('territoires-list'), status=$('territoires-status'),detail=$('territoires-detail');
  if(!control||!panel||!list||!status||!detail||!map)return;
  const pane=map.createPane('territoiresReferencePane');
+ pane.id='territoires-map-pane';
  pane.style.zIndex='350'; // en dessous du pane administratif Leaflet (400)
  pane.style.pointerEvents='none';
  const renderer=L.canvas({pane:'territoiresReferencePane',padding:0.3});
