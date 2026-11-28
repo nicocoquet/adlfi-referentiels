@@ -1,0 +1,30 @@
+name: Territoires — diagnostic des fonds Lieux 2015
+on:
+  pull_request:
+    paths:
+      - 'recette/territoires/diagnostiquer_g02_fonds_2015.py'
+      - '.github/workflows/territoires-g02-diagnostic.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  diagnostic:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -m pip install --disable-pip-version-check 'shapely==2.1.2' 'pyproj==3.7.2'
+      - name: Comparer les recouvrements et unions
+        run: |
+          set -euo pipefail
+          python3 recette/territoires/diagnostiquer_g02_fonds_2015.py --output "$RUNNER_TEMP/diagnostic"
+          git diff --exit-code -- docs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: territoires-g02-diagnostic
+          path: ${{ runner.temp }}/diagnostic/
+          if-no-files-found: error
+          retention-days: 30

@@ -605,6 +605,34 @@
         "uuid_insee_ingrandes_resolue": false,
         "geometries_modifiees": 0,
         "retroprojections_historiques": 0
+      },
+      "ressorts_archeologiques": {
+        "status": "publication documentaire et cartographique de reference",
+        "data": "data/territoires/registre.json",
+        "data_schema": "adlfi.lieux.ressorts.v1",
+        "autorites_liees": 13,
+        "versions": 14,
+        "commissions": {
+          "CIRA": 7,
+          "CTRA": 6
+        },
+        "annees_selection": [
+          1943,
+          2026
+        ],
+        "convention_date": "1er janvier",
+        "millesimes_geometriques": [
+          2015,
+          2026
+        ],
+        "geometries": [
+          "data/territoires/cira-metropole-reference-2015.geojson",
+          "data/territoires/ctra-metropole-reference-2026.geojson",
+          "data/territoires/commissions-outre-mer-reference-2026.geojson"
+        ],
+        "historical_boundary_certified": false,
+        "source_organismes": "1.65",
+        "reserve": "transition 2017 ; contours de référence distincts des fonds administratifs annuels ; pas de compétence opérationnelle inférée"
       }
     },
     "personnes": {
@@ -635,7 +663,16 @@
     "organismes": {
       "status": "prototype",
       "data": "data/organismes.json",
-      "data_schema": "0.3.0"
+      "data_schema": "0.3.0",
+      "version_maitre": "1.65",
+      "source_sha256": "51fd60b9f0daaf4f93568007ac8c6a8da20b74e1b0e27820683c2238e02989bd",
+      "autorites": 951,
+      "organismes": 751,
+      "services": 200,
+      "autorites_visibles": 698,
+      "autorites_exclues": 253,
+      "relations": 601,
+      "ressorts_lies": 13
     },
     "natures-operations": {
       "status": "preparation",

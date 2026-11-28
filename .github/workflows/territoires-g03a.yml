@@ -1,0 +1,35 @@
+name: Territoires — recette G03a composants ultramarins
+on:
+  pull_request:
+    paths:
+      - 'recette/territoires/generer_g03a_outre_mer.py'
+      - 'recette/territoires/lot01-ressorts-candidates-v01.json'
+      - 'docs/data/lieux-historique/regions-2026.geojson'
+      - 'docs/data/lieux-outremer/contours-communes-spm-2026.geojson'
+      - '.github/workflows/territoires-g03a.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  g03a:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -m pip install --disable-pip-version-check 'shapely==2.1.2'
+      - name: Générer et reproduire les composants disponibles
+        run: |
+          set -euo pipefail
+          python3 recette/territoires/generer_g03a_outre_mer.py --output "$RUNNER_TEMP/g03a"
+          python3 recette/territoires/generer_g03a_outre_mer.py --output "$RUNNER_TEMP/g03a-reproduction"
+          diff -qr "$RUNNER_TEMP/g03a" "$RUNNER_TEMP/g03a-reproduction"
+          git diff --exit-code -- docs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: territoires-g03a-candidat
+          path: ${{ runner.temp }}/g03a/
+          if-no-files-found: error
+          retention-days: 30

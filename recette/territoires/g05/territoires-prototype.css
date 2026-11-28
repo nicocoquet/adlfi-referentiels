@@ -1,0 +1,37 @@
+/* G05 v2 — surcouche scientifique, sans modifier les règles Lieux. */
+#territoires-map-pane,#territoires-map-pane canvas{pointer-events:none!important}
+.territoires-prototype{padding:.75rem 1rem;border-top:1px solid #d5dfe2;font-size:.86rem;color:#173448;background:#fff}
+.territoires-toggle-label{display:flex;align-items:flex-start;gap:.55rem;font-weight:650;cursor:pointer}
+.territoires-toggle-label input{accent-color:#346e7c;margin-top:.25rem;flex:none}
+.territoires-toggle-label small{font-weight:400;color:#607985;margin-left:.4rem;font-size:.8em}
+.territoires-prototype [hidden]{display:none!important}
+#territoires-status{margin:.65rem 0 .45rem;line-height:1.55;color:#456071}
+.territoires-key{display:flex;gap:.5rem 1rem;flex-wrap:wrap;font-size:.76rem;color:#526b78;margin:.4rem 0 .75rem}
+.territoires-key span{display:inline-flex;gap:.4rem;align-items:center}
+.territoires-key i{display:inline-block;width:1.6rem;border-top:3px solid #536b78}
+.territoires-key i.dashed{border-top-style:dashed}
+#territoires-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:.45rem}
+.territoires-row{display:flex;align-items:center;text-align:left;gap:.55rem;background:#fff;border:1px solid #ccd9de;border-radius:6px;padding:.5rem .55rem;cursor:pointer;color:#163b49;min-width:0;min-height:44px}
+.territoires-row:hover,.territoires-row:focus-visible{background:#f1f8fa;border-color:#7daab6}
+.territoires-row[aria-pressed=true]{box-shadow:inset 0 0 0 1px #163b49;border-color:#163b49;background:#edf5f7}
+.territoires-swatch{flex:none;display:inline-block;width:1.4rem;height:1.05rem;border:2.5px solid currentColor;border-radius:2px;background:color-mix(in srgb,currentColor 15%,transparent)}
+.territoires-swatch.is-reference{border-style:dashed}
+.territoires-swatch.is-hidden{opacity:.35;background:none}
+.territoires-row-text{min-width:0;display:grid;gap:.2rem}
+.territoires-row-text strong{font-size:.82rem;font-weight:650;overflow-wrap:anywhere}
+.territoires-row-text small{color:#59717d;font-size:.73rem}
+#territoires-detail:not(:empty){border:1px solid #dce5e8;border-radius:6px;margin-top:.7rem;padding:.75rem .85rem;background:#fafcfc}
+.territoires-detail-head{display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap}
+#territoires-detail h3{margin:0;font-size:1.05rem;color:#173448}
+#territoires-detail h4{margin:.65rem 0 .25rem;font-size:.84rem}
+.territoires-actions{display:flex;gap:.35rem;flex-wrap:wrap}
+.territoires-actions button{background:#fff;border:1px solid #c5d6dd;border-radius:5px;color:#234e63;font-size:.78rem;padding:.35rem .55rem}
+.territoires-actions button:hover{background:#edf5f7}
+#territoires-detail p{margin:.4rem 0;line-height:1.5}
+.territoires-meta{color:#59717d;font-size:.78rem}
+#territoires-detail ul{columns:2;column-gap:1.5rem;margin:.25rem 0 .65rem;padding-left:1.15rem;line-height:1.5}
+#territoires-detail li{break-inside:avoid}
+.territoires-note{border-left:3px solid #83a8b6;padding:.25rem .55rem;background:#f0f6f8}
+.territoires-sources{border-top:1px solid #dce5e8;padding-top:.45rem;margin-top:.65rem;font-size:.8rem}
+.territoires-sources summary{cursor:pointer;font-weight:600}
+@media(max-width:600px){.territoires-prototype{padding:.65rem .7rem}.territoires-toggle-label small{display:block;margin-left:0}#territoires-list{grid-template-columns:repeat(2,minmax(0,1fr))}#territoires-detail ul{columns:1}}

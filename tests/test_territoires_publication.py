@@ -1,0 +1,106 @@
+"""G06 : parité scientifique entre les sources de recette et les fichiers publics."""
+import hashlib
+import json
+import subprocess
+import unittest
+from pathlib import Path
+from recette.territoires.g06.assembler_navigation import validate_catalogue, build_links
+
+ROOT=Path(__file__).resolve().parents[1]
+DOCS=ROOT/"docs"
+R=ROOT/"recette/territoires"
+PUB=DOCS/"data/territoires"
+BASE="38cd0c2967943eab31d3401e3777df2237f79aca"
+
+def read(p): return json.loads(p.read_bytes())
+def git_original(rel): return subprocess.check_output(["git","show",BASE+":"+rel],cwd=ROOT)
+
+class TerritoiresPublication(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.reg=read(R/"lot01-ressorts-candidates-v01.json")
+        cls.qual=read(R/"qualification-geometrique-g04-v01.json")
+        cls.public=read(PUB/"registre.json")
+        cls.report=read(R/"rapport-g04-audit-compatibilite.json")
+
+    def test_catalogue_projection_exacte(self):
+        actual=DOCS/"data/organismes.json"
+        self.assertEqual(actual.read_bytes(),(R/"organismes_165_CANDIDAT.json").read_bytes())
+        validate_catalogue(actual)
+
+    def test_registre_et_liens(self):
+        p=self.public
+        self.assertEqual(p["schema"],"adlfi.lieux.ressorts.v1")
+        self.assertEqual(len(p["territories"]),13)
+        self.assertEqual(len(p["versions"]),14)
+        old={t["key"]:t for t in self.reg["territories"]}
+        for t in p["territories"]:
+            self.assertEqual(t["authority_id"],old[t["key"]]["authority_id_candidate"])
+            self.assertNotIn("authority_id_candidate",t)
+        self.assertEqual(p["annual_states"],self.qual["annual_states"])
+        self.assertEqual(p["bindings"],self.qual["bindings"])
+        self.assertEqual(p["sources"],self.reg["sources"])
+        self.assertEqual(p["non_regulatory_evidence"],self.reg["non_regulatory_evidence"])
+        self.assertEqual(p["documentary_reservations"],self.reg["open_questions"])
+        versions={v["key"]:v for v in self.reg["versions"]}
+        bindings={b["version_key"]:b for b in self.qual["bindings"]}
+        for v in p["versions"]:
+            o=versions[v["key"]]
+            self.assertEqual(v["members"],o["members"])
+            self.assertEqual(v["sources"],o["sources"])
+            self.assertEqual(v["status"],"composition_reglementaire_attestee")
+            self.assertEqual(v["geometry"],bindings[v["key"]])
+            for k in ("from","to_exclusive"):
+                self.assertEqual(v["interval"][k],o["interval"][k])
+        links=build_links(self.reg,self.qual)
+        self.assertEqual(set(p["catalogue_links"]),set(links))
+        self.assertEqual(sum(map(len,links.values())),14)
+        self.assertEqual(len(links["ORG-0763"]),2)
+
+    def test_geometries_strictement_identiques(self):
+        hashes=dict(self.report["backup"]["geometry_files"])
+        seen=set()
+        for product in self.qual["products"]:
+            rel=product["key"]+"/"+product["file"]
+            raw=(R/"produits-g04"/rel).read_bytes()
+            self.assertEqual(hashlib.sha256(raw).hexdigest(),hashes[rel])
+            old=json.loads(raw);new=read(PUB/product["file"])
+            self.assertEqual(new["type"],"FeatureCollection")
+            self.assertEqual(new["provenance"]["schema"],"adlfi.lieux.ressorts.geometries.v1")
+            self.assertEqual(new["provenance"]["status"],"contours_cartographiques_de_reference")
+            self.assertEqual(new["provenance"]["source_recette"]["sha256"],hashes[rel])
+            old_features={f["properties"]["version_key"]:f for f in old["features"]}
+            new_features={f["properties"]["version_key"]:f for f in new["features"]}
+            self.assertEqual(set(old_features),set(new_features))
+            self.assertEqual(set(new_features),set(product["versions"]))
+            self.assertFalse(seen.intersection(new_features))
+            seen.update(new_features)
+            for k,f in new_features.items():
+                self.assertEqual(f["geometry"],old_features[k]["geometry"])
+                expected=dict(old_features[k]["properties"])
+                expected["authority_id"]=expected.pop("authority_id_candidate")
+                expected["geometry_edition"]=product["edition"]
+                self.assertEqual(f["properties"],expected)
+        self.assertEqual(len(seen),14)
+
+    def test_manifest_et_non_regression_autres_modules(self):
+        before=json.loads(git_original("docs/data/manifest.json"))
+        after=read(DOCS/"data/manifest.json")
+        self.assertEqual(set(after["modules"]),set(before["modules"]))
+        for k in ("personnes","natures-operations"):
+            self.assertEqual(after["modules"][k],before["modules"][k])
+        lieux=dict(after["modules"]["lieux"]);entry=lieux.pop("ressorts_archeologiques")
+        self.assertEqual(lieux,before["modules"]["lieux"])
+        self.assertEqual((entry["autorites_liees"],entry["versions"]),(13,14))
+        self.assertTrue(all((DOCS/x).is_file() for x in [entry["data"],*entry["geometries"]]))
+        org=after["modules"]["organismes"]
+        self.assertEqual((org["autorites"],org["autorites_visibles"],org["relations"]),(951,698,601))
+        self.assertEqual(org["source_sha256"],read(DOCS/"data/organismes.json")["provenance"]["source_sha256"])
+        for year in range(2015,2027):
+            for level in ("regions","departements"):
+                rel=f"docs/data/lieux-historique/{level}-{year}.geojson"
+                self.assertEqual((ROOT/rel).read_bytes(),git_original(rel))
+        for rel in ("docs/data/personnes.json","docs/data/personnes-articles.json"):
+            self.assertEqual((ROOT/rel).read_bytes(),git_original(rel))
+
+if __name__=="__main__":unittest.main()

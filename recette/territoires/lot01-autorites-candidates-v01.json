@@ -1,0 +1,809 @@
+{
+  "schema": "adlfi.recette.territoires.autorites_candidates.v0.1",
+  "status": "NON_VALIDE_NON_PUBLIABLE",
+  "base_commit": "38cd0c2967943eab31d3401e3777df2237f79aca",
+  "issue": 232,
+  "notes": [
+    "Clés locales de recette ; identifiants ORG-0757 à ORG-0772 candidats dans le maître 1.64c, non publiés.",
+    "Noms normalisés candidats, pas des citations diplomatiques.",
+    "Dates à l’année et événements juridiques séparés ; absence de date précise ne signifie pas absence de preuve.",
+    "Codes COG communaux candidats, non contrôlés dans Lieux ; ne pas créer d'autorité géographique en doublon.",
+    "Type instance_consultative et qualification ORG acceptés par l’éditeur ; interregional utilisé comme périmètre de compétence, non échelon institutionnel des commissions.",
+    "La séparation CIRA/CTRA en autorités distinctes est une décision éditoriale candidate, non un fait juridique déduit du seul renommage."
+  ],
+  "sources": {
+    "D1994": {
+      "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000183141",
+      "locator": "art. 1, 2, 13, 17, 23 et annexe vérifiée sur fac-similé",
+      "evidence": {
+        "kind": "fac_simile_annexe",
+        "document": "Décret 94-423 du 27 mai 1994, JORF du 29 mai 1994",
+        "title": "Compétence géographique et siège des commissions interrégionales de la recherche archéologique mentionnées à l'article 17",
+        "received": "2026-11-28",
+        "sha256": "e9187f426cb5f730186161442846cbfc385dbdc20f35dfd65ed8e65fddfd8f66",
+        "availability": "capture fournie par l’éditeur, non déposée dans le dépôt",
+        "rows": [
+          {
+            "key": "cira-centre-est",
+            "seat": "Lyon",
+            "regions": [
+              "Auvergne",
+              "Rhône-Alpes"
+            ]
+          },
+          {
+            "key": "cira-centre-nord",
+            "seat": "Orléans",
+            "regions": [
+              "Centre",
+              "Ile-de-France",
+              "Nord - Pas-de-Calais",
+              "Picardie"
+            ]
+          },
+          {
+            "key": "cira-ouest",
+            "seat": "Rennes",
+            "regions": [
+              "Bretagne",
+              "Basse-Normandie",
+              "Haute-Normandie",
+              "Pays de la Loire"
+            ]
+          },
+          {
+            "key": "cira-est",
+            "seat": "Dijon",
+            "regions": [
+              "Alsace",
+              "Bourgogne",
+              "Champagne-Ardenne",
+              "Franche-Comté",
+              "Lorraine"
+            ]
+          },
+          {
+            "key": "cira-sud-est",
+            "seat": "Marseille",
+            "regions": [
+              "Corse",
+              "Languedoc-Roussillon",
+              "Provence-Alpes-Côte d'Azur"
+            ]
+          },
+          {
+            "key": "cira-sud-ouest",
+            "seat": "Bordeaux",
+            "regions": [
+              "Aquitaine",
+              "Limousin",
+              "Midi-Pyrénées",
+              "Poitou-Charentes"
+            ]
+          }
+        ]
+      }
+    },
+    "D2007": {
+      "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000246624",
+      "locator": "annexe, siège et ressort ; dénomination Commission de l’outre-mer"
+    },
+    "D2011": {
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000024232917",
+      "locator": "annexe 6 R.545-16, siège et ressort"
+    },
+    "D2017": {
+      "url": "https://www.legifrance.gouv.fr/loda/id/LEGITEXT000034021371",
+      "locator": "réorganisation réglementaire"
+    },
+    "A2017": {
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034023351",
+      "locator": "annexe 6 R.545-16, ressorts depuis 11 février 2017"
+    },
+    "MC2026": {
+      "url": "https://www.culture.gouv.fr/thematiques/archeologie/acteurs-formations/les-instances-scientifiques-de-l-archeologie/les-commissions-territoriales-de-la-recherche-archeologique",
+      "locator": "organisation et sièges, mise à jour 3 septembre 2026"
+    },
+    "D2004": {
+      "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000784249/2026-06-14",
+      "locator": "attributions CIRA exercées par commission spécialisée dans les DOM"
+    },
+    "G1964": {
+      "url": "https://www.persee.fr/doc/galia_0016-4119_1964_num_22_2_2215",
+      "locator": "décret 64-357 du 23 avril 1964"
+    },
+    "G1978": {
+      "url": "https://www.persee.fr/doc/galia_0016-4119_1978_num_36_2_1654",
+      "locator": "décret 78-1063 du 7 novembre 1978"
+    },
+    "N1985": {
+      "url": "https://www.persee.fr/doc/nda_0242-7702_1985_num_20_1_1478",
+      "locator": "réforme de 1985"
+    },
+    "MC_CNRA": {
+      "url": "https://www.culture.gouv.fr/regions/dac-martinique/disciplines-et-secteurs/archeologie/l-archeologie-en-france/acteurs-de-l-archeologie/le-cnra",
+      "locator": "succession CSRA/CNRA"
+    },
+    "CP": {
+      "url": "https://www.legifrance.gouv.fr/codes/id/LEGISCTA000024241687",
+      "locator": "CNRA et commissions, dispositions réglementaires"
+    },
+    "D2014": {
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000028595812",
+      "locator": "art. 5, extension du ressort sans changement de dénomination dans l’annexe"
+    },
+    "B2017": {
+      "url": "https://www.culture.gouv.fr/content/download/308824/pdf_file/CTRA-Bilan%20sur%20la%20mise%20en%20place%20et%20rapports%20d%27activit%C3%A9%202017.pdf?inLanguage=fre-FR&version=3",
+      "locator": "p. 6 et 126, instruction précédente; divergences internes signalées"
+    }
+  },
+  "authorities": [
+    {
+      "authority_id": null,
+      "proposed_kind": "ORG",
+      "proposed_type": "instance_consultative",
+      "sector": "public",
+      "country_iso2": "FR",
+      "status": "candidat_non_valide",
+      "key": "cira-centre-nord",
+      "preferred_label": "Commission interrégionale de la recherche archéologique Centre-Nord",
+      "acronym": "CIRA Centre-Nord",
+      "active": false,
+      "level": "interregional",
+      "creation_year": 1994,
+      "cessation_year": 2017,
+      "activity_dates_status": "année candidate ; distinction création juridique / installation / cessation à instruire",
+      "seat": {
+        "label": "Orléans",
+        "cog_code_candidate": "45234",
+        "source": "D2011",
+        "attested_at": "2011-05-27",
+        "continuity_unverified": true,
+        "attestations": [
+          {
+            "source": "D1994",
+            "year": 1994
+          },
+          {
+            "source": "D2007",
+            "year": 2007
+          },
+          {
+            "source": "D2011",
+            "year": 2011
+          }
+        ]
+      },
+      "historical_names": [],
+      "function": "évaluation scientifique de la recherche archéologique",
+      "sources": [
+        "D1994",
+        "D2011",
+        "D2017",
+        "D2007"
+      ],
+      "authority_id_candidate": "ORG-0757"
+    },
+    {
+      "authority_id": null,
+      "proposed_kind": "ORG",
+      "proposed_type": "instance_consultative",
+      "sector": "public",
+      "country_iso2": "FR",
+      "status": "candidat_non_valide",
+      "key": "cira-est",
+      "preferred_label": "Commission interrégionale de la recherche archéologique Est",
+      "acronym": "CIRA Est",
+      "active": false,
+      "level": "interregional",
+      "creation_year": 1994,
+      "cessation_year": 2017,
+      "activity_dates_status": "année candidate ; distinction création juridique / installation / cessation à instruire",
+      "seat": {
+        "label": "Dijon",
+        "cog_code_candidate": "21231",
+        "source": "D2011",
+        "attested_at": "2011-05-27",
+        "continuity_unverified": true,
+        "attestations": [
+          {
+            "source": "D1994",
+            "year": 1994
+          },
+          {
+            "source": "D2007",
+            "year": 2007
+          },
+          {
+            "source": "D2011",
+            "year": 2011
+          }
+        ]
+      },
+      "historical_names": [],
+      "function": "évaluation scientifique de la recherche archéologique",
+      "sources": [
+        "D1994",
+        "D2011",
+        "D2017",
+        "D2007"
+      ],
+      "authority_id_candidate": "ORG-0758"
+    },
+    {
+      "authority_id": null,
+      "proposed_kind": "ORG",
+      "proposed_type": "instance_consultative",
+      "sector": "public",
+      "country_iso2": "FR",
+      "status": "candidat_non_valide",
+      "key": "cira-centre-est",
+      "preferred_label": "Commission interrégionale de la recherche archéologique Centre-Est",
+      "acronym": "CIRA Centre-Est",
+      "active": false,
+      "level": "interregional",
+      "creation_year": 1994,
+      "cessation_year": 2017,
+      "activity_dates_status": "année candidate ; distinction création juridique / installation / cessation à instruire",
+      "seat": {
+        "label": "Lyon",
+        "cog_code_candidate": "69123",
+        "source": "D2011",
+        "attested_at": "2011-05-27",
+        "continuity_unverified": true,
+        "attestations": [
+          {
+            "source": "D1994",
+            "year": 1994
+          },
+          {
+            "source": "D2007",
+            "year": 2007
+          },
+          {
+            "source": "D2011",
+            "year": 2011
+          }
+        ]
+      },
+      "historical_names": [],
+      "function": "évaluation scientifique de la recherche archéologique",
+      "sources": [
+        "D1994",
+        "D2011",
+        "D2017",
+        "D2007"
+      ],
+      "authority_id_candidate": "ORG-0759"
+    },
+    {
+      "authority_id": null,
+      "proposed_kind": "ORG",
+      "proposed_type": "instance_consultative",
+      "sector": "public",
+      "country_iso2": "FR",
+      "status": "candidat_non_valide",
+      "key": "cira-sud-est",
+      "preferred_label": "Commission interrégionale de la recherche archéologique Sud-Est",
+      "acronym": "CIRA Sud-Est",
+      "active": false,
+      "level": "interregional",
+      "creation_year": 1994,
+      "cessation_year": 2017,
+      "activity_dates_status": "année candidate ; distinction création juridique / installation / cessation à instruire",
+      "seat": {
+        "label": "Marseille",
+        "cog_code_candidate": "13055",
+        "source": "D2011",
+        "attested_at": "2011-05-27",
+        "continuity_unverified": true,
+        "attestations": [
+          {
+            "source": "D1994",
+            "year": 1994
+          },
+          {
+            "source": "D2007",
+            "year": 2007
+          },
+          {
+            "source": "D2011",
+            "year": 2011
+          }
+        ]
+      },
+      "historical_names": [],
+      "function": "évaluation scientifique de la recherche archéologique",
+      "sources": [
+        "D1994",
+        "D2011",
+        "D2017",
+        "D2007"
+      ],
+      "authority_id_candidate": "ORG-0760"
+    },
+    {
+      "authority_id": null,
+      "proposed_kind": "ORG",
+      "proposed_type": "instance_consultative",
+      "sector": "public",
+      "country_iso2": "FR",
+      "status": "candidat_non_valide",
+      "key": "cira-sud-ouest",
+      "preferred_label": "Commission interrégionale de la recherche archéologique Sud-Ouest",
+      "acronym": "CIRA Sud-Ouest",
+      "active": false,
+      "level": "interregional",
+      "creation_year": 1994,
+      "cessation_year": 2017,
+      "activity_dates_status": "année candidate ; distinction création juridique / installation / cessation à instruire",
+      "seat": {
+        "label": "Bordeaux",
+        "cog_code_candidate": "33063",
+        "source": "D2011",
+        "attested_at": "2011-05-27",
+        "continuity_unverified": true,
+        "attestations": [
+          {
+            "source": "D1994",
+            "year": 1994
+          },
+          {
+            "source": "D2007",
+            "year": 2007
+          },
+          {
+            "source": "D2011",
+            "year": 2011
+          }
+        ]
+      },
+      "historical_names": [],
+      "function": "évaluation scientifique de la recherche archéologique",
+      "sources": [
+        "D1994",
+        "D2011",
+        "D2017",
+        "D2007"
+      ],
+      "authority_id_candidate": "ORG-0761"
+    },
+    {
+      "authority_id": null,
+      "proposed_kind": "ORG",
+      "proposed_type": "instance_consultative",
+      "sector": "public",
+      "country_iso2": "FR",
+      "status": "candidat_non_valide",
+      "key": "cira-ouest",
+      "preferred_label": "Commission interrégionale de la recherche archéologique Ouest",
+      "acronym": "CIRA Ouest",
+      "active": false,
+      "level": "interregional",
+      "creation_year": 1994,
+      "cessation_year": 2017,
+      "activity_dates_status": "année candidate ; distinction création juridique / installation / cessation à instruire",
+      "seat": {
+        "label": "Rennes",
+        "cog_code_candidate": "35238",
+        "source": "D2011",
+        "attested_at": "2011-05-27",
+        "continuity_unverified": true,
+        "attestations": [
+          {
+            "source": "D1994",
+            "year": 1994
+          },
+          {
+            "source": "D2007",
+            "year": 2007
+          },
+          {
+            "source": "D2011",
+            "year": 2011
+          }
+        ]
+      },
+      "historical_names": [],
+      "function": "évaluation scientifique de la recherche archéologique",
+      "sources": [
+        "D1994",
+        "D2011",
+        "D2017",
+        "D2007"
+      ],
+      "authority_id_candidate": "ORG-0762"
+    },
+    {
+      "authority_id": null,
+      "proposed_kind": "ORG",
+      "proposed_type": "instance_consultative",
+      "sector": "public",
+      "country_iso2": "FR",
+      "status": "candidat_non_valide",
+      "key": "cira-outre-mer",
+      "preferred_label": "Commission interrégionale de la recherche archéologique de l’outre-mer",
+      "acronym": "CIRA Outre-mer",
+      "active": false,
+      "level": "interregional",
+      "creation_year": 2007,
+      "cessation_year": 2017,
+      "activity_dates_status": "année candidate ; distinction création juridique / installation / cessation à instruire",
+      "seat": {
+        "label": "Fort-de-France",
+        "cog_code_candidate": "97209",
+        "source": "D2011",
+        "attested_at": "2011-05-27",
+        "continuity_unverified": true,
+        "attestations": [
+          {
+            "source": "D2007",
+            "year": 2007
+          },
+          {
+            "source": "D2014",
+            "year": 2014
+          }
+        ]
+      },
+      "historical_names": [
+        {
+          "label": "CIRA des départements d’outre-mer",
+          "type": "variante_denomination",
+          "start_year": null,
+          "end_year": null,
+          "status": "forme d’usage attestée, sans période officielle démontrée",
+          "source": "B2017",
+          "historique_id_candidate": "HIS-0144"
+        }
+      ],
+      "function": "évaluation scientifique de la recherche archéologique",
+      "sources": [
+        "D2007",
+        "D2011",
+        "D2017",
+        "D2014",
+        "B2017"
+      ],
+      "authority_id_candidate": "ORG-0763"
+    },
+    {
+      "authority_id": null,
+      "proposed_kind": "ORG",
+      "proposed_type": "instance_consultative",
+      "sector": "public",
+      "country_iso2": "FR",
+      "status": "candidat_non_valide",
+      "key": "ctra-centre-nord",
+      "preferred_label": "Commission territoriale de la recherche archéologique Centre-Nord",
+      "acronym": "CTRA Centre-Nord",
+      "active": true,
+      "level": "interregional",
+      "creation_year": 2017,
+      "cessation_year": null,
+      "activity_dates_status": "année candidate ; dénomination législative 2016, ressort réglementaire 2017, installation à distinguer",
+      "seat": {
+        "label": "Orléans",
+        "cog_code_candidate": "45234",
+        "source": "MC2026",
+        "attested_at": "2026-09-03",
+        "continuity_unverified": true
+      },
+      "historical_names": [],
+      "function": "évaluation scientifique des opérations archéologiques et de leurs résultats",
+      "sources": [
+        "D2017",
+        "A2017",
+        "MC2026"
+      ],
+      "authority_id_candidate": "ORG-0764"
+    },
+    {
+      "authority_id": null,
+      "proposed_kind": "ORG",
+      "proposed_type": "instance_consultative",
+      "sector": "public",
+      "country_iso2": "FR",
+      "status": "candidat_non_valide",
+      "key": "ctra-est",
+      "preferred_label": "Commission territoriale de la recherche archéologique Est",
+      "acronym": "CTRA Est",
+      "active": true,
+      "level": "interregional",
+      "creation_year": 2017,
+      "cessation_year": null,
+      "activity_dates_status": "année candidate ; dénomination législative 2016, ressort réglementaire 2017, installation à distinguer",
+      "seat": {
+        "label": "Dijon",
+        "cog_code_candidate": "21231",
+        "source": "MC2026",
+        "attested_at": "2026-09-03",
+        "continuity_unverified": true
+      },
+      "historical_names": [],
+      "function": "évaluation scientifique des opérations archéologiques et de leurs résultats",
+      "sources": [
+        "D2017",
+        "A2017",
+        "MC2026"
+      ],
+      "authority_id_candidate": "ORG-0765"
+    },
+    {
+      "authority_id": null,
+      "proposed_kind": "ORG",
+      "proposed_type": "instance_consultative",
+      "sector": "public",
+      "country_iso2": "FR",
+      "status": "candidat_non_valide",
+      "key": "ctra-sud-est",
+      "preferred_label": "Commission territoriale de la recherche archéologique Sud-Est",
+      "acronym": "CTRA Sud-Est",
+      "active": true,
+      "level": "interregional",
+      "creation_year": 2017,
+      "cessation_year": null,
+      "activity_dates_status": "année candidate ; dénomination législative 2016, ressort réglementaire 2017, installation à distinguer",
+      "seat": {
+        "label": "Aix-en-Provence",
+        "cog_code_candidate": "13001",
+        "source": "MC2026",
+        "attested_at": "2026-09-03",
+        "continuity_unverified": true
+      },
+      "historical_names": [],
+      "function": "évaluation scientifique des opérations archéologiques et de leurs résultats",
+      "sources": [
+        "D2017",
+        "A2017",
+        "MC2026"
+      ],
+      "authority_id_candidate": "ORG-0766"
+    },
+    {
+      "authority_id": null,
+      "proposed_kind": "ORG",
+      "proposed_type": "instance_consultative",
+      "sector": "public",
+      "country_iso2": "FR",
+      "status": "candidat_non_valide",
+      "key": "ctra-sud-ouest",
+      "preferred_label": "Commission territoriale de la recherche archéologique Sud-Ouest",
+      "acronym": "CTRA Sud-Ouest",
+      "active": true,
+      "level": "interregional",
+      "creation_year": 2017,
+      "cessation_year": null,
+      "activity_dates_status": "année candidate ; dénomination législative 2016, ressort réglementaire 2017, installation à distinguer",
+      "seat": {
+        "label": "Bordeaux",
+        "cog_code_candidate": "33063",
+        "source": "MC2026",
+        "attested_at": "2026-09-03",
+        "continuity_unverified": true
+      },
+      "historical_names": [],
+      "function": "évaluation scientifique des opérations archéologiques et de leurs résultats",
+      "sources": [
+        "D2017",
+        "A2017",
+        "MC2026"
+      ],
+      "authority_id_candidate": "ORG-0767"
+    },
+    {
+      "authority_id": null,
+      "proposed_kind": "ORG",
+      "proposed_type": "instance_consultative",
+      "sector": "public",
+      "country_iso2": "FR",
+      "status": "candidat_non_valide",
+      "key": "ctra-ouest",
+      "preferred_label": "Commission territoriale de la recherche archéologique Ouest",
+      "acronym": "CTRA Ouest",
+      "active": true,
+      "level": "interregional",
+      "creation_year": 2017,
+      "cessation_year": null,
+      "activity_dates_status": "année candidate ; dénomination législative 2016, ressort réglementaire 2017, installation à distinguer",
+      "seat": {
+        "label": "Rennes",
+        "cog_code_candidate": "35238",
+        "source": "MC2026",
+        "attested_at": "2026-09-03",
+        "continuity_unverified": true
+      },
+      "historical_names": [],
+      "function": "évaluation scientifique des opérations archéologiques et de leurs résultats",
+      "sources": [
+        "D2017",
+        "A2017",
+        "MC2026"
+      ],
+      "authority_id_candidate": "ORG-0768"
+    },
+    {
+      "authority_id": null,
+      "proposed_kind": "ORG",
+      "proposed_type": "instance_consultative",
+      "sector": "public",
+      "country_iso2": "FR",
+      "status": "candidat_non_valide",
+      "key": "ctra-outre-mer",
+      "preferred_label": "Commission territoriale de la recherche archéologique de l’outre-mer",
+      "acronym": "CTRA Outre-mer",
+      "active": true,
+      "level": "interregional",
+      "creation_year": 2017,
+      "cessation_year": null,
+      "activity_dates_status": "année candidate ; dénomination législative 2016, ressort réglementaire 2017, installation à distinguer",
+      "seat": {
+        "label": "Fort-de-France",
+        "cog_code_candidate": "97209",
+        "source": "MC2026",
+        "attested_at": "2026-09-03",
+        "continuity_unverified": true
+      },
+      "historical_names": [],
+      "function": "évaluation scientifique des opérations archéologiques et de leurs résultats",
+      "sources": [
+        "D2017",
+        "A2017",
+        "MC2026"
+      ],
+      "authority_id_candidate": "ORG-0769"
+    },
+    {
+      "authority_id": null,
+      "proposed_kind": "ORG",
+      "proposed_type": "instance_consultative",
+      "sector": "public",
+      "country_iso2": "FR",
+      "status": "candidat_non_valide",
+      "key": "csra",
+      "preferred_label": "Conseil supérieur de la recherche archéologique",
+      "acronym": "CSRA",
+      "active": false,
+      "level": "national",
+      "creation_year": 1964,
+      "cessation_year": null,
+      "activity_dates_status": "remplacement prévu en 1994 ; date d’installation CNRA à vérifier (art. 23)",
+      "seat": null,
+      "historical_names": [],
+      "function": "conseil scientifique national en archéologie",
+      "sources": [
+        "G1964",
+        "G1978",
+        "N1985",
+        "D1994",
+        "MC_CNRA"
+      ],
+      "authority_id_candidate": "ORG-0770"
+    },
+    {
+      "authority_id": null,
+      "proposed_kind": "ORG",
+      "proposed_type": "instance_consultative",
+      "sector": "public",
+      "country_iso2": "FR",
+      "status": "candidat_non_valide",
+      "key": "cnra",
+      "preferred_label": "Conseil national de la recherche archéologique",
+      "acronym": "CNRA",
+      "active": true,
+      "level": "national",
+      "creation_year": 1994,
+      "cessation_year": null,
+      "activity_dates_status": "institution juridique en 1994 ; date d’installation à instruire",
+      "seat": null,
+      "historical_names": [],
+      "function": "conseil scientifique national en archéologie",
+      "sources": [
+        "D1994",
+        "D2007",
+        "D2017",
+        "CP",
+        "MC_CNRA"
+      ],
+      "authority_id_candidate": "ORG-0771"
+    },
+    {
+      "authority_id": null,
+      "proposed_kind": "ORG",
+      "proposed_type": "instance_consultative",
+      "sector": "public",
+      "country_iso2": "FR",
+      "status": "candidat_non_valide",
+      "key": "cnra-commission-outre-mer",
+      "preferred_label": "Commission pour l’archéologie d’outre-mer",
+      "acronym": null,
+      "active": false,
+      "level": null,
+      "creation_year": 1994,
+      "cessation_year": 2007,
+      "activity_dates_status": "art. 13 du décret 1994 ; abrogation au plus tard 30 septembre 2007",
+      "seat": null,
+      "historical_names": [],
+      "function": "exercice de compétences scientifiques par délégation du CNRA",
+      "sources": [
+        "D1994",
+        "D2004",
+        "D2007"
+      ],
+      "authority_id_candidate": "ORG-0772"
+    }
+  ],
+  "relations_candidates": [
+    {
+      "from": "csra",
+      "to": "cnra",
+      "type": "succession_institutionnelle",
+      "status": "attestée dans D1994 et MC_CNRA ; date exacte ouverte"
+    },
+    {
+      "from": "cnra-commission-outre-mer",
+      "to": "cnra",
+      "type": "composante_consultative",
+      "status": "art. 13 D1994 ; type à arbitrer"
+    },
+    {
+      "from": "cnra-commission-outre-mer",
+      "to": "cira-outre-mer",
+      "type": "relais_fonctionnel",
+      "status": "partiel ; ne pas présumer transfert intégral des compétences CNRA"
+    },
+    {
+      "from": "cira-centre-nord",
+      "to": "ctra-centre-nord",
+      "type": "continuite_fonctionnelle",
+      "status": "identité/succession à arbitrer ; non publiée"
+    },
+    {
+      "from": "cira-est",
+      "to": "ctra-est",
+      "type": "continuite_fonctionnelle",
+      "status": "identité/succession à arbitrer ; non publiée"
+    },
+    {
+      "from": "cira-sud-est",
+      "to": "ctra-sud-est",
+      "type": "continuite_fonctionnelle",
+      "status": "identité/succession à arbitrer ; non publiée"
+    },
+    {
+      "from": "cira-sud-ouest",
+      "to": "ctra-sud-ouest",
+      "type": "continuite_fonctionnelle",
+      "status": "identité/succession à arbitrer ; non publiée"
+    },
+    {
+      "from": "cira-ouest",
+      "to": "ctra-ouest",
+      "type": "continuite_fonctionnelle",
+      "status": "identité/succession à arbitrer ; non publiée"
+    },
+    {
+      "from": "cira-outre-mer",
+      "to": "ctra-outre-mer",
+      "type": "continuite_fonctionnelle",
+      "status": "identité/succession à arbitrer ; non publiée"
+    },
+    {
+      "from": "cira-centre-est",
+      "to": "ctra-sud-est",
+      "type": "redistribution_territoriale",
+      "status": "ne vaut pas fusion juridique"
+    },
+    {
+      "from": "cira-sud-est",
+      "to": "ctra-sud-ouest",
+      "type": "redistribution_territoriale_partielle",
+      "status": "Languedoc-Roussillon ; relation de ressort, non de filiation institutionnelle"
+    }
+  ],
+  "blockers": [
+    "siège Sud-Est : date précise du changement non établie",
+    "transition CIRA/CTRA 2016-2017 et installation effective",
+    "contrôle des codes COG des sièges et projection 1.64c"
+  ]
+}

@@ -511,6 +511,7 @@ async function start(){
   // lorsque la disposition CSS est stabilisée après l'initialisation.
   requestAnimationFrame(()=>state.map?.invalidateSize({animate:false}));
   state.map.attributionControl.addAttribution('Surcouches : IGN GEOFLA / Insee COG / référentiel AdlFI');
+  window.AdlfiTerritoires.attach(state.map,L,{root:ROOT+'territoires/',year,reference:()=>$('reference').checked});
   frame();
  }else{state.noMap=true;$('map-status').textContent='Leaflet indisponible : la recherche et les fiches restent accessibles.'}
  $('zoom').addEventListener('change',()=>{zoneChoisieLibelle=null;refreshToolLabels();$('zoom-tool').open=false;frame();updateUrl()});

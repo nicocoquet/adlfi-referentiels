@@ -10,8 +10,8 @@ from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[1]
 PUBLIC=ROOT/'docs/data/organismes.json'
-MASTER='AdlFI_referentiel_1-63_lot02_quatorze_activites_CANDIDAT.xlsx'
-MASTER_SHA='2e268a62f160df289ce3b85e078ea01deb888e005408beaebc37811cc9c50ad6'
+MASTER='AdlFI_referentiel_1-65_territoires_lot01_CANDIDAT_NON_VALIDE.xlsx'
+MASTER_SHA='51fd60b9f0daaf4f93568007ac8c6a8da20b74e1b0e27820683c2238e02989bd'
 
 
 class OrganismesPublication920Tests(unittest.TestCase):
@@ -26,15 +26,15 @@ class OrganismesPublication920Tests(unittest.TestCase):
         self.assertEqual(d['schema_version'],'0.3.0')
         self.assertEqual(d['provenance']['source_filename'],MASTER)
         self.assertEqual(d['provenance']['source_sha256'],MASTER_SHA)
-        self.assertEqual(len(self.entities),935)
-        self.assertEqual(len(self.relations),600)
-        self.assertEqual(d['totals']['organismes'],735)
+        self.assertEqual(len(self.entities),951)
+        self.assertEqual(len(self.relations),601)
+        self.assertEqual(d['totals']['organismes'],751)
         self.assertEqual(d['totals']['services'],200)
-        self.assertEqual(d['totals']['catalog_included'],683)
-        self.assertEqual(d['totals']['catalog_excluded'],252)
-        self.assertEqual(sum(a['presentation']['visible'] for a in self.entities.values()),683)
+        self.assertEqual(d['totals']['catalog_included'],698)
+        self.assertEqual(d['totals']['catalog_excluded'],253)
+        self.assertEqual(sum(a['presentation']['visible'] for a in self.entities.values()),698)
         self.assertEqual(Counter(a['kind'] for a in self.entities.values()),
-                         Counter({'ORG':735,'SER':200}))
+                         Counter({'ORG':751,'SER':200}))
 
     def test_references_and_source_types(self):
         for rid, rel in self.relations.items():
@@ -49,7 +49,7 @@ class OrganismesPublication920Tests(unittest.TestCase):
                 self.assertTrue(rid.startswith('RSE-'),rid)
                 self.assertEqual(source,'SER',rid)
                 self.assertIn(target,('SER','ORG'),rid)
-        self.assertEqual(sum(r.startswith('REL-') for r in self.relations),342)
+        self.assertEqual(sum(r.startswith('REL-') for r in self.relations),343)
         self.assertEqual(sum(r.startswith('RSE-') for r in self.relations),258)
 
     def test_traces_fusion_and_imbé(self):

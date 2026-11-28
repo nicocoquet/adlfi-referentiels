@@ -345,7 +345,8 @@ class LieuxUITests(unittest.TestCase):
                 "../assets/lieux-nc-contours.js",
                 "../assets/lieux-pf-contours.js",
                 "../assets/lieux-communes-vue.js?v=20261120-v1",
-                "../assets/lieux-multiechelon.js?v=20261120-recherche-millesime1",
+                "../assets/territoires.js?v=20261128-165",
+                "../assets/lieux-multiechelon.js?v=20261128-territoires165",
             ],
         )
         for path in (
@@ -361,12 +362,14 @@ class LieuxUITests(unittest.TestCase):
             "docs/assets/lieux-wallis-futuna-historique.js",
             "docs/assets/lieux-polynesie-historique.js",
             "docs/assets/lieux-polynesie-associees.js",
+            "docs/assets/territoires.js", "docs/assets/territoires.css",
             "docs/assets/lieux-multiechelon.css",
             "docs/assets/lieux.css",
         ):
             self.assertTrue((ROOT / path).is_file(), path)
         for stylesheet in (
             "../assets/site.css", "../assets/lieux.css",
+            "../assets/territoires.css?v=20261128-165",
             "../assets/lieux-multiechelon.css",
             "https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css",
         ):

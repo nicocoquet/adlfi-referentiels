@@ -1,3 +1,4 @@
+from scripts.recette_instantanes_organismes import charger_instantane
 from scripts.recette_historique_organismes_158 import sans_a05f
 """Recette et non-régressions du lot AFAN–CNRS–Inrap."""
 import copy,json,unittest
@@ -9,7 +10,7 @@ ROOT=Path(__file__).resolve().parents[1]
 class Publication153Tests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        current=json.loads((ROOT/'docs/data/organismes.json').read_text(encoding='utf-8'))
+        current=charger_instantane("1.63")
         # Le contrat 1.53 doit rester testé sur son état historique, distinct du lot 1.54.
         cls.data=sans_a05f(current)
         cls.data['provenance']['source_filename']='AdlFI_referentiel_1-53_A05_AFAN_CNRS_INRAP_CANDIDAT.xlsx'

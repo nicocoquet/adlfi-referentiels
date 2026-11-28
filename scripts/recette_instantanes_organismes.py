@@ -12,6 +12,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 SNAPSHOTS = {
+    "1.63": (
+        "38cd0c2967943eab31d3401e3777df2237f79aca",
+        "AdlFI_referentiel_1-63_lot02_quatorze_activites_CANDIDAT.xlsx",
+        "2e268a62f160df289ce3b85e078ea01deb888e005408beaebc37811cc9c50ad6",
+    ),
     "1.55": (
         "dc108f6da0f7d72e9da921a5c40ff6a81420af67",
         "AdlFI_referentiel_1-55_A05C_GAVS_PRETECH_INRAP_CANDIDAT.xlsx",

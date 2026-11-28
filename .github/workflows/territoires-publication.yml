@@ -1,0 +1,66 @@
+name: Territoires — recette de publication 1.65
+on:
+  pull_request:
+    paths:
+      - 'docs/data/territoires/**'
+      - 'docs/data/organismes.json'
+      - 'docs/data/manifest.json'
+      - 'docs/assets/territoires.*'
+      - 'docs/assets/lieux-multiechelon.js'
+      - 'docs/assets/organismes.js'
+      - 'docs/lieux/index.html'
+      - 'docs/organismes/index.html'
+      - 'recette/territoires/**'
+      - 'tests/test_territoires_publication.py'
+      - '.github/workflows/territoires-publication.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  publication:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Vérifier les fichiers publics et les coordonnées sources
+        run: |
+          python3 -m unittest discover -s tests -p test_territoires_publication.py -v
+          node --check docs/assets/territoires.js
+          node --check docs/assets/organismes.js
+          node --check docs/assets/lieux-multiechelon.js
+          node - <<'JS'
+          const assert=require('node:assert/strict');
+          const r=require('./docs/data/territoires/registre.json');
+          const c=require('./docs/assets/territoires.js');
+          for(let y=1943;y<=2026;y++){
+            const expected=y<=1994?0:y<=2007?6:y<=2017?7:6;
+            const rows=c.selection(r,y,true);
+            assert.equal(rows.length,expected);
+            assert.equal(new Set(rows.map(x=>x.t.authority_id)).size,expected);
+            assert.equal(c.selection(r,y,false).filter(x=>x.visible).length,y===2015||y===2026?6:0);
+          }
+          console.log('Publication : 84 états et sélecteur de référence OK');
+          JS
+      - run: |
+          python3 -m pip install --disable-pip-version-check 'shapely==2.1.2' 'playwright==1.58.0'
+          python3 -m playwright install chromium
+      - name: Vérifier le rendu réel de docs et les 14 allers-retours
+        run: |
+          python3 recette/territoires/g05/test_prototype_navigateur.py --site docs --captures "$RUNNER_TEMP/captures-publication/carte"
+          python3 recette/territoires/g06/test_navigation.py --site docs --captures "$RUNNER_TEMP/captures-publication/navigation"
+          git diff --exit-code -- docs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: territoires-publication-captures
+          path: ${{ runner.temp }}/captures-publication/
+          if-no-files-found: ignore
+          retention-days: 30

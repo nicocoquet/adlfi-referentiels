@@ -42,6 +42,8 @@ SOURCES = {
         'fb475d0270ca74757c7d34dc97978897dccdf5b12cc10c2ec8aa3f35a65e8b98',
     'AdlFI_referentiel_1-62_lot01_huit_associations_CANDIDAT.xlsx':
         '430cef30bd9aa2cd0a70e2b6c384f9cbc91cc7aca4e8d70b53de7a666645cc52',
+    'AdlFI_referentiel_1-65_territoires_lot01_CANDIDAT_NON_VALIDE.xlsx':
+        '51fd60b9f0daaf4f93568007ac8c6a8da20b74e1b0e27820683c2238e02989bd',
     'AdlFI_referentiel_1-63_lot02_quatorze_activites_CANDIDAT.xlsx':
         '2e268a62f160df289ce3b85e078ea01deb888e005408beaebc37811cc9c50ad6',
 }
@@ -85,7 +87,7 @@ class TestReferentielOrganismes(unittest.TestCase):
         self.assertEqual(self.d['totals']['service_sector_unresolved_ids'], [])
         self.assertEqual(self.d['totals']['service_sector_resolution'], {'prive': 3, 'public': 197})
         visible = [a for a in self.authorities.values() if a['presentation']['visible']]
-        self.assertEqual(sum(a['classification']['sector'] == 'public' for a in visible), 452)
+        self.assertEqual(sum(a['classification']['sector'] == 'public' for a in visible), 467)
         self.assertEqual(sum(a['classification']['sector'] == 'prive' for a in visible), 231)
         self.assertEqual(sum(a['classification']['sector'] is None for a in visible), 0)
         scp = self.authorities['ORG-0292']
@@ -120,7 +122,7 @@ class TestReferentielOrganismes(unittest.TestCase):
         # Le logo historique ORG-0093 a été ajouté au lot de publication
         # 1.49 ; son absence était propre à l'instantané 1.47.
         is_149 = self.d['provenance']['source_filename'].startswith(
-            ('AdlFI_referentiel_1-49_', 'AdlFI_referentiel_1-50_', 'AdlFI_referentiel_1-51_', 'AdlFI_referentiel_1-52_', 'AdlFI_referentiel_1-53_', 'AdlFI_referentiel_1-54_', 'AdlFI_referentiel_1-55_', 'AdlFI_referentiel_1-56_', 'AdlFI_referentiel_1-57_', 'AdlFI_referentiel_1-58_', 'AdlFI_referentiel_1-59_', 'AdlFI_referentiel_1-60_', 'AdlFI_referentiel_1-61_', 'AdlFI_referentiel_1-62_', 'AdlFI_referentiel_1-63_'))
+            ('AdlFI_referentiel_1-49_', 'AdlFI_referentiel_1-50_', 'AdlFI_referentiel_1-51_', 'AdlFI_referentiel_1-52_', 'AdlFI_referentiel_1-53_', 'AdlFI_referentiel_1-54_', 'AdlFI_referentiel_1-55_', 'AdlFI_referentiel_1-56_', 'AdlFI_referentiel_1-57_', 'AdlFI_referentiel_1-58_', 'AdlFI_referentiel_1-59_', 'AdlFI_referentiel_1-60_', 'AdlFI_referentiel_1-61_', 'AdlFI_referentiel_1-62_', 'AdlFI_referentiel_1-63_', 'AdlFI_referentiel_1-65_'))
         self.assertEqual(
             old['presentation']['media']['logo'],
             'assets/organismes/ORG-0093.jpg' if is_149 else None)
@@ -307,9 +309,9 @@ class TestReferentielOrganismes(unittest.TestCase):
         self.assertEqual(self.authorities['SER-0151']['names']['history'][0]['start'],
                          '1991')
         self.assertEqual(self.authorities['SER-0083']['names']['history'], [])
-        self.assertEqual(self.d['totals']['organismes'], 735)
+        self.assertEqual(self.d['totals']['organismes'], 751)
         self.assertEqual(self.d['totals']['services'], 200)
-        self.assertEqual(len(self.d['relations']), 600)
+        self.assertEqual(len(self.d['relations']), 601)
         rels = {rel['id']: rel for rel in self.d['relations']}
         for key, src, dst, role in [
             ('REL-0288','ORG-0478','ORG-0023','tutelle'),
@@ -338,7 +340,7 @@ class TestReferentielOrganismes(unittest.TestCase):
         }
         relations = {(r['source'], r['target'], r['type'], r['validation'])
                      for r in self.d['relations']}
-        self.assertEqual(self.d['totals']['authorities'], 935)
+        self.assertEqual(self.d['totals']['authorities'], 951)
         for service, tutelle in expected.items():
             self.assertIn(service, self.authorities)
             self.assertIn(tutelle, self.authorities)

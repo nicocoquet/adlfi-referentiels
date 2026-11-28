@@ -1,0 +1,1258 @@
+{
+  "schema": "adlfi.lieux.ressorts.v1",
+  "status": "ressorts_reglementaires_documentes",
+  "master": "1.65",
+  "date_convention": "situation au 1er janvier, intervalles début inclusif / fin exclusive",
+  "territories": [
+    {
+      "key": "cira-centre-nord",
+      "authority_key": "cira-centre-nord",
+      "family": "CIRA",
+      "label": "CIRA Centre-Nord",
+      "authority_id": "ORG-0757"
+    },
+    {
+      "key": "cira-est",
+      "authority_key": "cira-est",
+      "family": "CIRA",
+      "label": "CIRA Est",
+      "authority_id": "ORG-0758"
+    },
+    {
+      "key": "cira-centre-est",
+      "authority_key": "cira-centre-est",
+      "family": "CIRA",
+      "label": "CIRA Centre-Est",
+      "authority_id": "ORG-0759"
+    },
+    {
+      "key": "cira-sud-est",
+      "authority_key": "cira-sud-est",
+      "family": "CIRA",
+      "label": "CIRA Sud-Est",
+      "authority_id": "ORG-0760"
+    },
+    {
+      "key": "cira-sud-ouest",
+      "authority_key": "cira-sud-ouest",
+      "family": "CIRA",
+      "label": "CIRA Sud-Ouest",
+      "authority_id": "ORG-0761"
+    },
+    {
+      "key": "cira-ouest",
+      "authority_key": "cira-ouest",
+      "family": "CIRA",
+      "label": "CIRA Ouest",
+      "authority_id": "ORG-0762"
+    },
+    {
+      "key": "cira-outre-mer",
+      "authority_key": "cira-outre-mer",
+      "family": "CIRA",
+      "label": "CIRA Outre-mer",
+      "authority_id": "ORG-0763"
+    },
+    {
+      "key": "ctra-centre-nord",
+      "authority_key": "ctra-centre-nord",
+      "family": "CTRA",
+      "label": "CTRA Centre-Nord",
+      "authority_id": "ORG-0764"
+    },
+    {
+      "key": "ctra-est",
+      "authority_key": "ctra-est",
+      "family": "CTRA",
+      "label": "CTRA Est",
+      "authority_id": "ORG-0765"
+    },
+    {
+      "key": "ctra-sud-est",
+      "authority_key": "ctra-sud-est",
+      "family": "CTRA",
+      "label": "CTRA Sud-Est",
+      "authority_id": "ORG-0766"
+    },
+    {
+      "key": "ctra-sud-ouest",
+      "authority_key": "ctra-sud-ouest",
+      "family": "CTRA",
+      "label": "CTRA Sud-Ouest",
+      "authority_id": "ORG-0767"
+    },
+    {
+      "key": "ctra-ouest",
+      "authority_key": "ctra-ouest",
+      "family": "CTRA",
+      "label": "CTRA Ouest",
+      "authority_id": "ORG-0768"
+    },
+    {
+      "key": "ctra-outre-mer",
+      "authority_key": "ctra-outre-mer",
+      "family": "CTRA",
+      "label": "CTRA Outre-mer",
+      "authority_id": "ORG-0769"
+    }
+  ],
+  "versions": [
+    {
+      "key": "cira-centre-nord-v1",
+      "territory_key": "cira-centre-nord",
+      "interval": {
+        "from": "1994-05-29",
+        "to_exclusive": "2017-02-11",
+        "meaning": "chronologie documentaire du découpage, pas de l'installation"
+      },
+      "members": [
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "11",
+          "reference_year": 2015,
+          "label": "Île-de-France"
+        },
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "22",
+          "reference_year": 2015,
+          "label": "Picardie"
+        },
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "24",
+          "reference_year": 2015,
+          "label": "Centre"
+        },
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "31",
+          "reference_year": 2015,
+          "label": "Nord-Pas-de-Calais"
+        }
+      ],
+      "sources": [
+        "D1994",
+        "D2007",
+        "D2014",
+        "B2017",
+        "D2015"
+      ],
+      "status": "composition_reglementaire_attestee",
+      "notes": [
+        "Références COG 2015 : ne prouvent pas les limites anciennes.",
+        "En 2016–début 2017 les anciennes régions servent de composants historiques; ne pas les résoudre par code COG courant.",
+        "Composition initiale de 1994 vérifiée sur le fac-similé de l’annexe transmis par l’éditeur ; date de mise en fonctionnement non déduite."
+      ],
+      "geometry": {
+        "version_key": "cira-centre-nord-v1",
+        "product_key": "g02b",
+        "reference_date": "2015-01-01",
+        "geometry_edition": "2015-03-04",
+        "geometry_status": "contour_cartographique_de_reference",
+        "historical_boundary_certified": false
+      }
+    },
+    {
+      "key": "cira-est-v1",
+      "territory_key": "cira-est",
+      "interval": {
+        "from": "1994-05-29",
+        "to_exclusive": "2017-02-11",
+        "meaning": "chronologie documentaire du découpage, pas de l'installation"
+      },
+      "members": [
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "21",
+          "reference_year": 2015,
+          "label": "Champagne-Ardenne"
+        },
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "26",
+          "reference_year": 2015,
+          "label": "Bourgogne"
+        },
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "41",
+          "reference_year": 2015,
+          "label": "Lorraine"
+        },
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "42",
+          "reference_year": 2015,
+          "label": "Alsace"
+        },
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "43",
+          "reference_year": 2015,
+          "label": "Franche-Comté"
+        }
+      ],
+      "sources": [
+        "D1994",
+        "D2007",
+        "D2014",
+        "B2017",
+        "D2015"
+      ],
+      "status": "composition_reglementaire_attestee",
+      "notes": [
+        "Références COG 2015 : ne prouvent pas les limites anciennes.",
+        "En 2016–début 2017 les anciennes régions servent de composants historiques; ne pas les résoudre par code COG courant.",
+        "Composition initiale de 1994 vérifiée sur le fac-similé de l’annexe transmis par l’éditeur ; date de mise en fonctionnement non déduite."
+      ],
+      "geometry": {
+        "version_key": "cira-est-v1",
+        "product_key": "g02b",
+        "reference_date": "2015-01-01",
+        "geometry_edition": "2015-03-04",
+        "geometry_status": "contour_cartographique_de_reference",
+        "historical_boundary_certified": false
+      }
+    },
+    {
+      "key": "cira-centre-est-v1",
+      "territory_key": "cira-centre-est",
+      "interval": {
+        "from": "1994-05-29",
+        "to_exclusive": "2017-02-11",
+        "meaning": "chronologie documentaire du découpage, pas de l'installation"
+      },
+      "members": [
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "82",
+          "reference_year": 2015,
+          "label": "Rhône-Alpes"
+        },
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "83",
+          "reference_year": 2015,
+          "label": "Auvergne"
+        }
+      ],
+      "sources": [
+        "D1994",
+        "D2007",
+        "D2014",
+        "B2017",
+        "D2015"
+      ],
+      "status": "composition_reglementaire_attestee",
+      "notes": [
+        "Références COG 2015 : ne prouvent pas les limites anciennes.",
+        "En 2016–début 2017 les anciennes régions servent de composants historiques; ne pas les résoudre par code COG courant.",
+        "Composition initiale de 1994 vérifiée sur le fac-similé de l’annexe transmis par l’éditeur ; date de mise en fonctionnement non déduite."
+      ],
+      "geometry": {
+        "version_key": "cira-centre-est-v1",
+        "product_key": "g02b",
+        "reference_date": "2015-01-01",
+        "geometry_edition": "2015-03-04",
+        "geometry_status": "contour_cartographique_de_reference",
+        "historical_boundary_certified": false
+      }
+    },
+    {
+      "key": "cira-sud-est-v1",
+      "territory_key": "cira-sud-est",
+      "interval": {
+        "from": "1994-05-29",
+        "to_exclusive": "2017-02-11",
+        "meaning": "chronologie documentaire du découpage, pas de l'installation"
+      },
+      "members": [
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "91",
+          "reference_year": 2015,
+          "label": "Languedoc-Roussillon"
+        },
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "93",
+          "reference_year": 2015,
+          "label": "Provence-Alpes-Côte d'Azur"
+        },
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "94",
+          "reference_year": 2015,
+          "label": "Corse"
+        }
+      ],
+      "sources": [
+        "D1994",
+        "D2007",
+        "D2014",
+        "B2017",
+        "D2015"
+      ],
+      "status": "composition_reglementaire_attestee",
+      "notes": [
+        "Références COG 2015 : ne prouvent pas les limites anciennes.",
+        "En 2016–début 2017 les anciennes régions servent de composants historiques; ne pas les résoudre par code COG courant.",
+        "Composition initiale de 1994 vérifiée sur le fac-similé de l’annexe transmis par l’éditeur ; date de mise en fonctionnement non déduite."
+      ],
+      "geometry": {
+        "version_key": "cira-sud-est-v1",
+        "product_key": "g02b",
+        "reference_date": "2015-01-01",
+        "geometry_edition": "2015-03-04",
+        "geometry_status": "contour_cartographique_de_reference",
+        "historical_boundary_certified": false
+      }
+    },
+    {
+      "key": "cira-sud-ouest-v1",
+      "territory_key": "cira-sud-ouest",
+      "interval": {
+        "from": "1994-05-29",
+        "to_exclusive": "2017-02-11",
+        "meaning": "chronologie documentaire du découpage, pas de l'installation"
+      },
+      "members": [
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "54",
+          "reference_year": 2015,
+          "label": "Poitou-Charentes"
+        },
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "72",
+          "reference_year": 2015,
+          "label": "Aquitaine"
+        },
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "73",
+          "reference_year": 2015,
+          "label": "Midi-Pyrénées"
+        },
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "74",
+          "reference_year": 2015,
+          "label": "Limousin"
+        }
+      ],
+      "sources": [
+        "D1994",
+        "D2007",
+        "D2014",
+        "B2017",
+        "D2015"
+      ],
+      "status": "composition_reglementaire_attestee",
+      "notes": [
+        "Références COG 2015 : ne prouvent pas les limites anciennes.",
+        "En 2016–début 2017 les anciennes régions servent de composants historiques; ne pas les résoudre par code COG courant.",
+        "Composition initiale de 1994 vérifiée sur le fac-similé de l’annexe transmis par l’éditeur ; date de mise en fonctionnement non déduite."
+      ],
+      "geometry": {
+        "version_key": "cira-sud-ouest-v1",
+        "product_key": "g02b",
+        "reference_date": "2015-01-01",
+        "geometry_edition": "2015-03-04",
+        "geometry_status": "contour_cartographique_de_reference",
+        "historical_boundary_certified": false
+      }
+    },
+    {
+      "key": "cira-ouest-v1",
+      "territory_key": "cira-ouest",
+      "interval": {
+        "from": "1994-05-29",
+        "to_exclusive": "2017-02-11",
+        "meaning": "chronologie documentaire du découpage, pas de l'installation"
+      },
+      "members": [
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "23",
+          "reference_year": 2015,
+          "label": "Haute-Normandie"
+        },
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "25",
+          "reference_year": 2015,
+          "label": "Basse-Normandie"
+        },
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "52",
+          "reference_year": 2015,
+          "label": "Pays de la Loire"
+        },
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "53",
+          "reference_year": 2015,
+          "label": "Bretagne"
+        }
+      ],
+      "sources": [
+        "D1994",
+        "D2007",
+        "D2014",
+        "B2017",
+        "D2015"
+      ],
+      "status": "composition_reglementaire_attestee",
+      "notes": [
+        "Références COG 2015 : ne prouvent pas les limites anciennes.",
+        "En 2016–début 2017 les anciennes régions servent de composants historiques; ne pas les résoudre par code COG courant.",
+        "Composition initiale de 1994 vérifiée sur le fac-similé de l’annexe transmis par l’éditeur ; date de mise en fonctionnement non déduite."
+      ],
+      "geometry": {
+        "version_key": "cira-ouest-v1",
+        "product_key": "g02b",
+        "reference_date": "2015-01-01",
+        "geometry_edition": "2015-03-04",
+        "geometry_status": "contour_cartographique_de_reference",
+        "historical_boundary_certified": false
+      }
+    },
+    {
+      "key": "cira-outre-mer-v1",
+      "territory_key": "cira-outre-mer",
+      "interval": {
+        "from": "2007-05-12",
+        "to_exclusive": "2014-02-14",
+        "meaning": "version réglementaire publiée, installation effective non déduite"
+      },
+      "members": [
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "01",
+          "reference_year": 2026,
+          "label": "Guadeloupe"
+        },
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "02",
+          "reference_year": 2026,
+          "label": "Martinique"
+        },
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "03",
+          "reference_year": 2026,
+          "label": "Guyane"
+        },
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "04",
+          "reference_year": 2026,
+          "label": "La Réunion"
+        }
+      ],
+      "sources": [
+        "D2007"
+      ],
+      "status": "composition_reglementaire_attestee",
+      "notes": [
+        "Guadeloupe : ne pas inclure rétroactivement les collectivités 977/978 séparées en février 2007.",
+        "Les références 2026 ne prouvent pas les limites historiques."
+      ],
+      "geometry": {
+        "version_key": "cira-outre-mer-v1",
+        "product_key": "g03b",
+        "reference_date": "2026-01-01",
+        "geometry_edition": "2026-05-04",
+        "geometry_status": "contour_cartographique_de_reference",
+        "historical_boundary_certified": false
+      }
+    },
+    {
+      "key": "cira-outre-mer-v2",
+      "territory_key": "cira-outre-mer",
+      "interval": {
+        "from": "2014-02-14",
+        "to_exclusive": "2017-02-11",
+        "meaning": "validité de l'annexe"
+      },
+      "members": [
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "01",
+          "reference_year": 2026,
+          "label": "Guadeloupe"
+        },
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "02",
+          "reference_year": 2026,
+          "label": "Martinique"
+        },
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "03",
+          "reference_year": 2026,
+          "label": "Guyane"
+        },
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "04",
+          "reference_year": 2026,
+          "label": "La Réunion"
+        },
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "06",
+          "reference_year": 2026,
+          "label": "Mayotte"
+        },
+        {
+          "scheme": "COG",
+          "level": "collectivite_outre_mer",
+          "code": "975",
+          "reference_year": 2026,
+          "label": "Saint-Pierre-et-Miquelon",
+          "index_key": "COMER:TERRITOIRE:975"
+        },
+        {
+          "scheme": "COG",
+          "level": "collectivite_outre_mer",
+          "code": "977",
+          "reference_year": 2026,
+          "label": "Saint-Barthélemy",
+          "index_key": "COMER:TERRITOIRE:977"
+        },
+        {
+          "scheme": "COG",
+          "level": "collectivite_outre_mer",
+          "code": "978",
+          "reference_year": 2026,
+          "label": "Saint-Martin",
+          "index_key": "COMER:TERRITOIRE:978"
+        }
+      ],
+      "sources": [
+        "D2014"
+      ],
+      "status": "composition_reglementaire_attestee",
+      "notes": [],
+      "geometry": {
+        "version_key": "cira-outre-mer-v2",
+        "product_key": "g03b",
+        "reference_date": "2026-01-01",
+        "geometry_edition": "2026-05-04",
+        "geometry_status": "contour_cartographique_de_reference",
+        "historical_boundary_certified": false
+      }
+    },
+    {
+      "key": "ctra-centre-nord-v1",
+      "territory_key": "ctra-centre-nord",
+      "interval": {
+        "from": "2017-02-11",
+        "to_exclusive": null,
+        "meaning": "validité réglementaire du ressort"
+      },
+      "members": [
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "11",
+          "reference_year": 2026,
+          "label": "Île-de-France"
+        },
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "24",
+          "reference_year": 2026,
+          "label": "Centre-Val de Loire"
+        },
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "32",
+          "reference_year": 2026,
+          "label": "Hauts-de-France"
+        }
+      ],
+      "sources": [
+        "A2017"
+      ],
+      "status": "composition_reglementaire_attestee",
+      "notes": [],
+      "geometry": {
+        "version_key": "ctra-centre-nord-v1",
+        "product_key": "g01",
+        "reference_date": "2026-01-01",
+        "geometry_edition": "2026-05-04",
+        "geometry_status": "contour_cartographique_de_reference",
+        "historical_boundary_certified": false
+      }
+    },
+    {
+      "key": "ctra-est-v1",
+      "territory_key": "ctra-est",
+      "interval": {
+        "from": "2017-02-11",
+        "to_exclusive": null,
+        "meaning": "validité réglementaire du ressort"
+      },
+      "members": [
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "27",
+          "reference_year": 2026,
+          "label": "Bourgogne-Franche-Comté"
+        },
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "44",
+          "reference_year": 2026,
+          "label": "Grand Est"
+        }
+      ],
+      "sources": [
+        "A2017"
+      ],
+      "status": "composition_reglementaire_attestee",
+      "notes": [],
+      "geometry": {
+        "version_key": "ctra-est-v1",
+        "product_key": "g01",
+        "reference_date": "2026-01-01",
+        "geometry_edition": "2026-05-04",
+        "geometry_status": "contour_cartographique_de_reference",
+        "historical_boundary_certified": false
+      }
+    },
+    {
+      "key": "ctra-sud-est-v1",
+      "territory_key": "ctra-sud-est",
+      "interval": {
+        "from": "2017-02-11",
+        "to_exclusive": null,
+        "meaning": "validité réglementaire du ressort"
+      },
+      "members": [
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "84",
+          "reference_year": 2026,
+          "label": "Auvergne-Rhône-Alpes"
+        },
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "93",
+          "reference_year": 2026,
+          "label": "Provence-Alpes-Côte d'Azur"
+        },
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "94",
+          "reference_year": 2026,
+          "label": "Corse"
+        }
+      ],
+      "sources": [
+        "A2017"
+      ],
+      "status": "composition_reglementaire_attestee",
+      "notes": [],
+      "geometry": {
+        "version_key": "ctra-sud-est-v1",
+        "product_key": "g01",
+        "reference_date": "2026-01-01",
+        "geometry_edition": "2026-05-04",
+        "geometry_status": "contour_cartographique_de_reference",
+        "historical_boundary_certified": false
+      }
+    },
+    {
+      "key": "ctra-sud-ouest-v1",
+      "territory_key": "ctra-sud-ouest",
+      "interval": {
+        "from": "2017-02-11",
+        "to_exclusive": null,
+        "meaning": "validité réglementaire du ressort"
+      },
+      "members": [
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "75",
+          "reference_year": 2026,
+          "label": "Nouvelle-Aquitaine"
+        },
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "76",
+          "reference_year": 2026,
+          "label": "Occitanie"
+        }
+      ],
+      "sources": [
+        "A2017"
+      ],
+      "status": "composition_reglementaire_attestee",
+      "notes": [],
+      "geometry": {
+        "version_key": "ctra-sud-ouest-v1",
+        "product_key": "g01",
+        "reference_date": "2026-01-01",
+        "geometry_edition": "2026-05-04",
+        "geometry_status": "contour_cartographique_de_reference",
+        "historical_boundary_certified": false
+      }
+    },
+    {
+      "key": "ctra-ouest-v1",
+      "territory_key": "ctra-ouest",
+      "interval": {
+        "from": "2017-02-11",
+        "to_exclusive": null,
+        "meaning": "validité réglementaire du ressort"
+      },
+      "members": [
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "28",
+          "reference_year": 2026,
+          "label": "Normandie"
+        },
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "52",
+          "reference_year": 2026,
+          "label": "Pays de la Loire"
+        },
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "53",
+          "reference_year": 2026,
+          "label": "Bretagne"
+        }
+      ],
+      "sources": [
+        "A2017"
+      ],
+      "status": "composition_reglementaire_attestee",
+      "notes": [],
+      "geometry": {
+        "version_key": "ctra-ouest-v1",
+        "product_key": "g01",
+        "reference_date": "2026-01-01",
+        "geometry_edition": "2026-05-04",
+        "geometry_status": "contour_cartographique_de_reference",
+        "historical_boundary_certified": false
+      }
+    },
+    {
+      "key": "ctra-outre-mer-v1",
+      "territory_key": "ctra-outre-mer",
+      "interval": {
+        "from": "2017-02-11",
+        "to_exclusive": null,
+        "meaning": "validité réglementaire du ressort"
+      },
+      "members": [
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "01",
+          "reference_year": 2026,
+          "label": "Guadeloupe"
+        },
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "02",
+          "reference_year": 2026,
+          "label": "Martinique"
+        },
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "03",
+          "reference_year": 2026,
+          "label": "Guyane"
+        },
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "04",
+          "reference_year": 2026,
+          "label": "La Réunion"
+        },
+        {
+          "scheme": "COG",
+          "level": "region",
+          "code": "06",
+          "reference_year": 2026,
+          "label": "Mayotte"
+        },
+        {
+          "scheme": "COG",
+          "level": "collectivite_outre_mer",
+          "code": "975",
+          "reference_year": 2026,
+          "label": "Saint-Pierre-et-Miquelon",
+          "index_key": "COMER:TERRITOIRE:975"
+        },
+        {
+          "scheme": "COG",
+          "level": "collectivite_outre_mer",
+          "code": "977",
+          "reference_year": 2026,
+          "label": "Saint-Barthélemy",
+          "index_key": "COMER:TERRITOIRE:977"
+        },
+        {
+          "scheme": "COG",
+          "level": "collectivite_outre_mer",
+          "code": "978",
+          "reference_year": 2026,
+          "label": "Saint-Martin",
+          "index_key": "COMER:TERRITOIRE:978"
+        }
+      ],
+      "sources": [
+        "A2017"
+      ],
+      "status": "composition_reglementaire_attestee",
+      "notes": [],
+      "geometry": {
+        "version_key": "ctra-outre-mer-v1",
+        "product_key": "g03b",
+        "reference_date": "2026-01-01",
+        "geometry_edition": "2026-05-04",
+        "geometry_status": "contour_cartographique_de_reference",
+        "historical_boundary_certified": false
+      }
+    }
+  ],
+  "sources": {
+    "D1994": {
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000183141",
+      "locator": "art. 13,17,18,21,23 ; tableau annexé vérifié sur capture du fac-similé",
+      "evidence": {
+        "kind": "fac_simile_annexe",
+        "document": "Décret 94-423 du 27 mai 1994, JORF du 29 mai 1994",
+        "title": "Compétence géographique et siège des commissions interrégionales de la recherche archéologique mentionnées à l'article 17",
+        "received": "2026-11-28",
+        "sha256": "e9187f426cb5f730186161442846cbfc385dbdc20f35dfd65ed8e65fddfd8f66",
+        "availability": "capture fournie par l’éditeur, non déposée dans le dépôt",
+        "rows": [
+          {
+            "key": "cira-centre-est",
+            "seat": "Lyon",
+            "regions": [
+              "Auvergne",
+              "Rhône-Alpes"
+            ]
+          },
+          {
+            "key": "cira-centre-nord",
+            "seat": "Orléans",
+            "regions": [
+              "Centre",
+              "Ile-de-France",
+              "Nord - Pas-de-Calais",
+              "Picardie"
+            ]
+          },
+          {
+            "key": "cira-ouest",
+            "seat": "Rennes",
+            "regions": [
+              "Bretagne",
+              "Basse-Normandie",
+              "Haute-Normandie",
+              "Pays de la Loire"
+            ]
+          },
+          {
+            "key": "cira-est",
+            "seat": "Dijon",
+            "regions": [
+              "Alsace",
+              "Bourgogne",
+              "Champagne-Ardenne",
+              "Franche-Comté",
+              "Lorraine"
+            ]
+          },
+          {
+            "key": "cira-sud-est",
+            "seat": "Marseille",
+            "regions": [
+              "Corse",
+              "Languedoc-Roussillon",
+              "Provence-Alpes-Côte d'Azur"
+            ]
+          },
+          {
+            "key": "cira-sud-ouest",
+            "seat": "Bordeaux",
+            "regions": [
+              "Aquitaine",
+              "Limousin",
+              "Midi-Pyrénées",
+              "Poitou-Charentes"
+            ]
+          }
+        ]
+      }
+    },
+    "D1994B": {
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000732073",
+      "locator": "contexte administratif, non preuve de composition"
+    },
+    "D2007": {
+      "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000246624",
+      "locator": "annexe et art. 28 ; version du 12 mai 2007"
+    },
+    "D2014": {
+      "url": "https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000028595857",
+      "locator": "art. 5, nouvelle annexe"
+    },
+    "A2017": {
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034023351/2026-10-10",
+      "locator": "annexe 6, depuis 11 février 2017"
+    },
+    "D2015": {
+      "url": "https://www.legifrance.gouv.fr/eli/decret/2015/12/17/INTA1526531D/jo/texte",
+      "locator": "art. 17, transition; échéance initiale 31 décembre 2016"
+    },
+    "B2017": {
+      "url": "https://www.culture.gouv.fr/content/download/308824/pdf_file/CTRA-Bilan%20sur%20la%20mise%20en%20place%20et%20rapports%20d%27activit%C3%A9%202017.pdf?inLanguage=fre-FR&version=3",
+      "locator": "p. 6 et 126, instruction précédente; divergences internes signalées"
+    },
+    "L2016": {
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032857725/2016-07-09",
+      "locator": "L.545-2, dénomination législative"
+    }
+  },
+  "products": [
+    {
+      "key": "g02b",
+      "file": "cira-metropole-reference-2015.geojson",
+      "reference_date": "2015-01-01",
+      "edition": "2015-03-04",
+      "versions": [
+        "cira-centre-nord-v1",
+        "cira-est-v1",
+        "cira-centre-est-v1",
+        "cira-sud-est-v1",
+        "cira-sud-ouest-v1",
+        "cira-ouest-v1"
+      ]
+    },
+    {
+      "key": "g01",
+      "file": "ctra-metropole-reference-2026.geojson",
+      "reference_date": "2026-01-01",
+      "edition": "2026-05-04",
+      "versions": [
+        "ctra-centre-nord-v1",
+        "ctra-est-v1",
+        "ctra-sud-est-v1",
+        "ctra-sud-ouest-v1",
+        "ctra-ouest-v1"
+      ]
+    },
+    {
+      "key": "g03b",
+      "file": "commissions-outre-mer-reference-2026.geojson",
+      "reference_date": "2026-01-01",
+      "edition": "2026-05-04",
+      "versions": [
+        "cira-outre-mer-v1",
+        "cira-outre-mer-v2",
+        "ctra-outre-mer-v1"
+      ]
+    }
+  ],
+  "bindings": [
+    {
+      "version_key": "cira-centre-nord-v1",
+      "product_key": "g02b",
+      "reference_date": "2015-01-01",
+      "geometry_edition": "2015-03-04",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false
+    },
+    {
+      "version_key": "cira-est-v1",
+      "product_key": "g02b",
+      "reference_date": "2015-01-01",
+      "geometry_edition": "2015-03-04",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false
+    },
+    {
+      "version_key": "cira-centre-est-v1",
+      "product_key": "g02b",
+      "reference_date": "2015-01-01",
+      "geometry_edition": "2015-03-04",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false
+    },
+    {
+      "version_key": "cira-sud-est-v1",
+      "product_key": "g02b",
+      "reference_date": "2015-01-01",
+      "geometry_edition": "2015-03-04",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false
+    },
+    {
+      "version_key": "cira-sud-ouest-v1",
+      "product_key": "g02b",
+      "reference_date": "2015-01-01",
+      "geometry_edition": "2015-03-04",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false
+    },
+    {
+      "version_key": "cira-ouest-v1",
+      "product_key": "g02b",
+      "reference_date": "2015-01-01",
+      "geometry_edition": "2015-03-04",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false
+    },
+    {
+      "version_key": "ctra-centre-nord-v1",
+      "product_key": "g01",
+      "reference_date": "2026-01-01",
+      "geometry_edition": "2026-05-04",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false
+    },
+    {
+      "version_key": "ctra-est-v1",
+      "product_key": "g01",
+      "reference_date": "2026-01-01",
+      "geometry_edition": "2026-05-04",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false
+    },
+    {
+      "version_key": "ctra-sud-est-v1",
+      "product_key": "g01",
+      "reference_date": "2026-01-01",
+      "geometry_edition": "2026-05-04",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false
+    },
+    {
+      "version_key": "ctra-sud-ouest-v1",
+      "product_key": "g01",
+      "reference_date": "2026-01-01",
+      "geometry_edition": "2026-05-04",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false
+    },
+    {
+      "version_key": "ctra-ouest-v1",
+      "product_key": "g01",
+      "reference_date": "2026-01-01",
+      "geometry_edition": "2026-05-04",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false
+    },
+    {
+      "version_key": "cira-outre-mer-v1",
+      "product_key": "g03b",
+      "reference_date": "2026-01-01",
+      "geometry_edition": "2026-05-04",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false
+    },
+    {
+      "version_key": "cira-outre-mer-v2",
+      "product_key": "g03b",
+      "reference_date": "2026-01-01",
+      "geometry_edition": "2026-05-04",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false
+    },
+    {
+      "version_key": "ctra-outre-mer-v1",
+      "product_key": "g03b",
+      "reference_date": "2026-01-01",
+      "geometry_edition": "2026-05-04",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false
+    }
+  ],
+  "annual_states": [
+    {
+      "key": "avant-cira",
+      "first_year": 1943,
+      "last_year": 1994,
+      "versions": [],
+      "note": "absence de CIRA au 1er janvier, pas absence de compétence scientifique"
+    },
+    {
+      "key": "cira-six",
+      "first_year": 1995,
+      "last_year": 2007,
+      "versions": [
+        "cira-centre-nord-v1",
+        "cira-est-v1",
+        "cira-centre-est-v1",
+        "cira-sud-est-v1",
+        "cira-sud-ouest-v1",
+        "cira-ouest-v1"
+      ]
+    },
+    {
+      "key": "cira-sept",
+      "first_year": 2008,
+      "last_year": 2014,
+      "versions": [
+        "cira-centre-nord-v1",
+        "cira-est-v1",
+        "cira-centre-est-v1",
+        "cira-sud-est-v1",
+        "cira-sud-ouest-v1",
+        "cira-ouest-v1",
+        "cira-outre-mer-v1"
+      ]
+    },
+    {
+      "key": "cira-sept-etendue",
+      "first_year": 2015,
+      "last_year": 2017,
+      "versions": [
+        "cira-centre-nord-v1",
+        "cira-est-v1",
+        "cira-centre-est-v1",
+        "cira-sud-est-v1",
+        "cira-sud-ouest-v1",
+        "cira-ouest-v1",
+        "cira-outre-mer-v2"
+      ],
+      "note": "2017 : anciens ressorts dans l'annexe au 1er janvier; dénomination législative CTRA depuis juillet 2016, mandats effectifs à instruire"
+    },
+    {
+      "key": "ctra-six",
+      "first_year": 2018,
+      "last_year": 2026,
+      "versions": [
+        "ctra-centre-nord-v1",
+        "ctra-est-v1",
+        "ctra-sud-est-v1",
+        "ctra-sud-ouest-v1",
+        "ctra-ouest-v1",
+        "ctra-outre-mer-v1"
+      ]
+    }
+  ],
+  "catalogue_links": [
+    "ORG-0757",
+    "ORG-0758",
+    "ORG-0759",
+    "ORG-0760",
+    "ORG-0761",
+    "ORG-0762",
+    "ORG-0763",
+    "ORG-0764",
+    "ORG-0765",
+    "ORG-0766",
+    "ORG-0767",
+    "ORG-0768",
+    "ORG-0769"
+  ],
+  "non_regulatory_evidence": [
+    {
+      "source": "B2017",
+      "assertions": [
+        {
+          "territories": [
+            "977",
+            "978"
+          ],
+          "year": 2007
+        },
+        {
+          "territories": [
+            "06"
+          ],
+          "year": 2011
+        },
+        {
+          "territories": [
+            "975"
+          ],
+          "year": 2014
+        }
+      ],
+      "status": "pratique institutionnelle rapportée, non intégrée à la composition réglementaire",
+      "note": "divergence avec le résumé du même rapport ; codes actuels comme repères, pas comme identités historiques"
+    }
+  ],
+  "documentary_reservations": [
+    "Date exacte de l'installation des CIRA et régime des mandats début 2017.",
+    "Les ressorts antérieurs à 2015 nécessitent des géométries de référence explicitement signalées ; aucune géométrie historique produite.",
+    "Les codes COG millésimés sont des références aux index existants et non des identifiants pérennes de nouvelles autorités."
+  ],
+  "display_policy": {
+    "default_layer_enabled": false,
+    "non_matching_reference": "explicit_reference_warning",
+    "geometry_not_regulatory_date": true,
+    "annual_geometry_policy": "fixed_reference_first_release; annual fonds must be qualified before substitution",
+    "transition_2017": "Ancien découpage annexé au 1er janvier ; dénomination législative CTRA depuis juillet 2016, régime des mandats non résolu.",
+    "outre_mer": "Ressort réglementaire explicite, distinct des pratiques rapportées ; limites de référence 2026.",
+    "pre_1995": "Aucune CIRA/CTRA ; ne signifie pas absence d’instance d’évaluation.",
+    "no_implicit_org_publication": true
+  },
+  "source_registry_blob": "76fd4ec932d711c526729d74a4c55a99c87b379a"
+}

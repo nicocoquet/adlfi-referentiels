@@ -1,0 +1,244 @@
+{
+  "schema": "adlfi.recette.territoires.qualification_geometrique.v0.1",
+  "status": "CANDIDAT_NON_PUBLIABLE",
+  "registry_blob": "76fd4ec932d711c526729d74a4c55a99c87b379a",
+  "master": "1.64c",
+  "date_convention": "situation au 1er janvier, intervalles début inclusif / fin exclusive",
+  "products": [
+    {
+      "key": "g02b",
+      "file": "cira-metropole-reference-2015.geojson",
+      "reference_date": "2015-01-01",
+      "edition": "2015-03-04",
+      "run": 46189555910,
+      "artifact": 15280768908,
+      "commit": "774e9a795b81807f80fd73b2d8689eb341a5a4f9",
+      "versions": [
+        "cira-centre-nord-v1",
+        "cira-est-v1",
+        "cira-centre-est-v1",
+        "cira-sud-est-v1",
+        "cira-sud-ouest-v1",
+        "cira-ouest-v1"
+      ]
+    },
+    {
+      "key": "g01",
+      "file": "ctra-metropole-reference-2026.geojson",
+      "reference_date": "2026-01-01",
+      "edition": "2026-05-04",
+      "run": 46188374070,
+      "artifact": 15280372081,
+      "commit": "c71be82c42158b3a87e72f73368ebafafc14f417",
+      "versions": [
+        "ctra-centre-nord-v1",
+        "ctra-est-v1",
+        "ctra-sud-est-v1",
+        "ctra-sud-ouest-v1",
+        "ctra-ouest-v1"
+      ]
+    },
+    {
+      "key": "g03b",
+      "file": "commissions-outre-mer-reference-2026.geojson",
+      "reference_date": "2026-01-01",
+      "edition": "2026-05-04",
+      "run": 46189630554,
+      "artifact": 15280647985,
+      "commit": "6c0d5766fb6dc3166bffd633b5acff792f8a96c2",
+      "versions": [
+        "cira-outre-mer-v1",
+        "cira-outre-mer-v2",
+        "ctra-outre-mer-v1"
+      ]
+    }
+  ],
+  "bindings": [
+    {
+      "version_key": "cira-centre-nord-v1",
+      "product_key": "g02b",
+      "reference_date": "2015-01-01",
+      "geometry_edition": "2015-03-04",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false
+    },
+    {
+      "version_key": "cira-est-v1",
+      "product_key": "g02b",
+      "reference_date": "2015-01-01",
+      "geometry_edition": "2015-03-04",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false
+    },
+    {
+      "version_key": "cira-centre-est-v1",
+      "product_key": "g02b",
+      "reference_date": "2015-01-01",
+      "geometry_edition": "2015-03-04",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false
+    },
+    {
+      "version_key": "cira-sud-est-v1",
+      "product_key": "g02b",
+      "reference_date": "2015-01-01",
+      "geometry_edition": "2015-03-04",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false
+    },
+    {
+      "version_key": "cira-sud-ouest-v1",
+      "product_key": "g02b",
+      "reference_date": "2015-01-01",
+      "geometry_edition": "2015-03-04",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false
+    },
+    {
+      "version_key": "cira-ouest-v1",
+      "product_key": "g02b",
+      "reference_date": "2015-01-01",
+      "geometry_edition": "2015-03-04",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false
+    },
+    {
+      "version_key": "ctra-centre-nord-v1",
+      "product_key": "g01",
+      "reference_date": "2026-01-01",
+      "geometry_edition": "2026-05-04",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false
+    },
+    {
+      "version_key": "ctra-est-v1",
+      "product_key": "g01",
+      "reference_date": "2026-01-01",
+      "geometry_edition": "2026-05-04",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false
+    },
+    {
+      "version_key": "ctra-sud-est-v1",
+      "product_key": "g01",
+      "reference_date": "2026-01-01",
+      "geometry_edition": "2026-05-04",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false
+    },
+    {
+      "version_key": "ctra-sud-ouest-v1",
+      "product_key": "g01",
+      "reference_date": "2026-01-01",
+      "geometry_edition": "2026-05-04",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false
+    },
+    {
+      "version_key": "ctra-ouest-v1",
+      "product_key": "g01",
+      "reference_date": "2026-01-01",
+      "geometry_edition": "2026-05-04",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false
+    },
+    {
+      "version_key": "cira-outre-mer-v1",
+      "product_key": "g03b",
+      "reference_date": "2026-01-01",
+      "geometry_edition": "2026-05-04",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false
+    },
+    {
+      "version_key": "cira-outre-mer-v2",
+      "product_key": "g03b",
+      "reference_date": "2026-01-01",
+      "geometry_edition": "2026-05-04",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false
+    },
+    {
+      "version_key": "ctra-outre-mer-v1",
+      "product_key": "g03b",
+      "reference_date": "2026-01-01",
+      "geometry_edition": "2026-05-04",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false
+    }
+  ],
+  "display_policy": {
+    "default_layer_enabled": false,
+    "non_matching_reference": "explicit_reference_warning",
+    "geometry_not_regulatory_date": true,
+    "annual_geometry_policy": "fixed_reference_first_release; annual fonds must be qualified before substitution",
+    "transition_2017": "Ancien découpage annexé au 1er janvier ; dénomination législative CTRA depuis juillet 2016, régime des mandats non résolu.",
+    "outre_mer": "Ressort réglementaire explicite, distinct des pratiques rapportées ; limites de référence 2026.",
+    "pre_1995": "Aucune CIRA/CTRA ; ne signifie pas absence d’instance d’évaluation.",
+    "no_implicit_org_publication": true
+  },
+  "annual_states": [
+    {
+      "key": "avant-cira",
+      "first_year": 1943,
+      "last_year": 1994,
+      "versions": [],
+      "note": "absence de CIRA au 1er janvier, pas absence de compétence scientifique"
+    },
+    {
+      "key": "cira-six",
+      "first_year": 1995,
+      "last_year": 2007,
+      "versions": [
+        "cira-centre-nord-v1",
+        "cira-est-v1",
+        "cira-centre-est-v1",
+        "cira-sud-est-v1",
+        "cira-sud-ouest-v1",
+        "cira-ouest-v1"
+      ]
+    },
+    {
+      "key": "cira-sept",
+      "first_year": 2008,
+      "last_year": 2014,
+      "versions": [
+        "cira-centre-nord-v1",
+        "cira-est-v1",
+        "cira-centre-est-v1",
+        "cira-sud-est-v1",
+        "cira-sud-ouest-v1",
+        "cira-ouest-v1",
+        "cira-outre-mer-v1"
+      ]
+    },
+    {
+      "key": "cira-sept-etendue",
+      "first_year": 2015,
+      "last_year": 2017,
+      "versions": [
+        "cira-centre-nord-v1",
+        "cira-est-v1",
+        "cira-centre-est-v1",
+        "cira-sud-est-v1",
+        "cira-sud-ouest-v1",
+        "cira-ouest-v1",
+        "cira-outre-mer-v2"
+      ],
+      "note": "2017 : anciens ressorts dans l'annexe au 1er janvier; dénomination législative CTRA depuis juillet 2016, mandats effectifs à instruire"
+    },
+    {
+      "key": "ctra-six",
+      "first_year": 2018,
+      "last_year": 2026,
+      "versions": [
+        "ctra-centre-nord-v1",
+        "ctra-est-v1",
+        "ctra-sud-est-v1",
+        "ctra-sud-ouest-v1",
+        "ctra-ouest-v1",
+        "ctra-outre-mer-v1"
+      ]
+    }
+  ]
+}

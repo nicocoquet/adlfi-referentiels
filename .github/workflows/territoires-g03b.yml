@@ -1,0 +1,38 @@
+name: Territoires — G03b collectivités antillaises
+on:
+  pull_request:
+    paths:
+      - 'recette/territoires/generer_g03b_outre_mer.py'
+      - '.github/workflows/territoires-g03b.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  g03b:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -m pip install --disable-pip-version-check 'shapely==2.1.2'
+      - name: Récupérer l'archive Etalab de référence et vérifier son empreinte
+        run: |
+          set -euo pipefail
+          curl -fSL --retry 3 --connect-timeout 20 --max-time 180 'https://etalab-datasets.geo.data.gouv.fr/contours-administratifs/2026/geojson/communes-100m.geojson.gz' -o "$RUNNER_TEMP/communes-100m.geojson.gz"
+          echo "4530cbf87a3af387c2da95935376f74b93eabd0a7595eacc5b7e0ed94a0b3778  $RUNNER_TEMP/communes-100m.geojson.gz" | sha256sum --check
+      - name: Vérifier les deux contours et produire les trois ressorts complets
+        run: |
+          set -euo pipefail
+          for nom in g03b g03b-reproduction; do
+            python3 recette/territoires/generer_g03b_outre_mer.py --archive "$RUNNER_TEMP/communes-100m.geojson.gz" --output "$RUNNER_TEMP/$nom"
+          done
+          diff -qr "$RUNNER_TEMP/g03b" "$RUNNER_TEMP/g03b-reproduction"
+          git diff --exit-code -- docs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: territoires-g03b-candidat
+          path: ${{ runner.temp }}/g03b/
+          if-no-files-found: error
+          retention-days: 30
