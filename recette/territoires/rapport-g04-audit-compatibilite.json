@@ -1,0 +1,281 @@
+{
+  "schema": "adlfi.recette.territoires.g04.rapport.v1",
+  "status": "RECETTE_NON_PUBLIABLE",
+  "base_commit": "6c0d5766fb6dc3166bffd633b5acff792f8a96c2",
+  "annual_audit": {
+    "run": 46189918273,
+    "artifact": 15281257431,
+    "years": [
+      {
+        "year": 2015,
+        "dep_invalid": 0,
+        "reg_invalid": 0,
+        "dep_pairs_positive": 228,
+        "reg_pairs_positive": 43,
+        "dep_pairs_above_tol": 228,
+        "reg_pairs_above_tol": 43,
+        "dep_coverage_edges_valid": false,
+        "reg_coverage_edges_valid": false,
+        "membership_issues": 0,
+        "max_union_difference_deg2": 0.0008443075747294007
+      },
+      {
+        "year": 2016,
+        "dep_invalid": 0,
+        "reg_invalid": 0,
+        "dep_pairs_positive": 229,
+        "reg_pairs_positive": 23,
+        "dep_pairs_above_tol": 229,
+        "reg_pairs_above_tol": 23,
+        "dep_coverage_edges_valid": false,
+        "reg_coverage_edges_valid": false,
+        "membership_issues": 0,
+        "max_union_difference_deg2": 0.0012044381048683713
+      },
+      {
+        "year": 2017,
+        "dep_invalid": 0,
+        "reg_invalid": 0,
+        "dep_pairs_positive": 226,
+        "reg_pairs_positive": 23,
+        "dep_pairs_above_tol": 226,
+        "reg_pairs_above_tol": 23,
+        "dep_coverage_edges_valid": false,
+        "reg_coverage_edges_valid": false,
+        "membership_issues": 0,
+        "max_union_difference_deg2": 0.0007393938839787664
+      },
+      {
+        "year": 2018,
+        "dep_invalid": 0,
+        "reg_invalid": 0,
+        "dep_pairs_positive": 0,
+        "reg_pairs_positive": 0,
+        "dep_pairs_above_tol": 0,
+        "reg_pairs_above_tol": 0,
+        "dep_coverage_edges_valid": true,
+        "reg_coverage_edges_valid": true,
+        "membership_issues": 0,
+        "max_union_difference_deg2": 0
+      },
+      {
+        "year": 2019,
+        "dep_invalid": 0,
+        "reg_invalid": 0,
+        "dep_pairs_positive": 0,
+        "reg_pairs_positive": 0,
+        "dep_pairs_above_tol": 0,
+        "reg_pairs_above_tol": 0,
+        "dep_coverage_edges_valid": true,
+        "reg_coverage_edges_valid": true,
+        "membership_issues": 0,
+        "max_union_difference_deg2": 0
+      },
+      {
+        "year": 2020,
+        "dep_invalid": 0,
+        "reg_invalid": 0,
+        "dep_pairs_positive": 231,
+        "reg_pairs_positive": 23,
+        "dep_pairs_above_tol": 231,
+        "reg_pairs_above_tol": 23,
+        "dep_coverage_edges_valid": false,
+        "reg_coverage_edges_valid": false,
+        "membership_issues": 0,
+        "max_union_difference_deg2": 0.0006941843402052667
+      },
+      {
+        "year": 2021,
+        "dep_invalid": 0,
+        "reg_invalid": 0,
+        "dep_pairs_positive": 0,
+        "reg_pairs_positive": 0,
+        "dep_pairs_above_tol": 0,
+        "reg_pairs_above_tol": 0,
+        "dep_coverage_edges_valid": true,
+        "reg_coverage_edges_valid": true,
+        "membership_issues": 0,
+        "max_union_difference_deg2": 0
+      },
+      {
+        "year": 2022,
+        "dep_invalid": 0,
+        "reg_invalid": 0,
+        "dep_pairs_positive": 0,
+        "reg_pairs_positive": 0,
+        "dep_pairs_above_tol": 0,
+        "reg_pairs_above_tol": 0,
+        "dep_coverage_edges_valid": true,
+        "reg_coverage_edges_valid": true,
+        "membership_issues": 0,
+        "max_union_difference_deg2": 0
+      },
+      {
+        "year": 2023,
+        "dep_invalid": 0,
+        "reg_invalid": 0,
+        "dep_pairs_positive": 0,
+        "reg_pairs_positive": 0,
+        "dep_pairs_above_tol": 0,
+        "reg_pairs_above_tol": 0,
+        "dep_coverage_edges_valid": true,
+        "reg_coverage_edges_valid": true,
+        "membership_issues": 0,
+        "max_union_difference_deg2": 0
+      },
+      {
+        "year": 2024,
+        "dep_invalid": 0,
+        "reg_invalid": 0,
+        "dep_pairs_positive": 0,
+        "reg_pairs_positive": 0,
+        "dep_pairs_above_tol": 0,
+        "reg_pairs_above_tol": 0,
+        "dep_coverage_edges_valid": true,
+        "reg_coverage_edges_valid": true,
+        "membership_issues": 0,
+        "max_union_difference_deg2": 0
+      },
+      {
+        "year": 2025,
+        "dep_invalid": 0,
+        "reg_invalid": 0,
+        "dep_pairs_positive": 0,
+        "reg_pairs_positive": 0,
+        "dep_pairs_above_tol": 0,
+        "reg_pairs_above_tol": 0,
+        "dep_coverage_edges_valid": true,
+        "reg_coverage_edges_valid": true,
+        "membership_issues": 0,
+        "max_union_difference_deg2": 0
+      },
+      {
+        "year": 2026,
+        "dep_invalid": 0,
+        "reg_invalid": 0,
+        "dep_pairs_positive": 0,
+        "reg_pairs_positive": 0,
+        "dep_pairs_above_tol": 0,
+        "reg_pairs_above_tol": 0,
+        "dep_coverage_edges_valid": true,
+        "reg_coverage_edges_valid": true,
+        "membership_issues": 0,
+        "max_union_difference_deg2": 0
+      }
+    ],
+    "needs_reconstruction": [
+      2015,
+      2016,
+      2017,
+      2020
+    ]
+  },
+  "compatibility": {
+    "run": 46190006640,
+    "artifact": 15280889492,
+    "report": {
+      "status": "DIAGNOSTIC_NON_PUBLIABLE",
+      "old_bytes": {
+        "departements": 988854,
+        "regions": 519477
+      },
+      "limit_per_file": 1050000,
+      "variants": [
+        {
+          "digits": null,
+          "department_valid": true,
+          "coverage_edges_valid": true,
+          "departements": {
+            "bytes": 3478710,
+            "sha256": "39dcc0a0d1e06555093e6bfe8c68afed1d32c7a3e229efe008faaaf1130625a9"
+          },
+          "regions": {
+            "bytes": 1866186,
+            "sha256": "2981fe7719b97fd83bf6c284aea97a345d330c5a944d58c8bb783f7fe4de747d"
+          },
+          "status": "DEPASSEMENT_BUDGET",
+          "max_rounding_difference_deg2": 0
+        },
+        {
+          "digits": 7,
+          "department_valid": true,
+          "coverage_edges_valid": true,
+          "departements": {
+            "bytes": 2066660,
+            "sha256": "ab1ca838ebea4de05cd1c2e94c1f543ada0b36b69953904bfadf184af92f8ebc"
+          },
+          "regions": {
+            "bytes": 1106598,
+            "sha256": "842739f5e857d3f0358f29e5352cd796c59c2d8a1aef14391f6815d217f6c5e2"
+          },
+          "status": "DEPASSEMENT_BUDGET",
+          "max_rounding_difference_deg2": 2.727621829635621e-7
+        },
+        {
+          "digits": 6,
+          "department_valid": true,
+          "coverage_edges_valid": true,
+          "departements": {
+            "bytes": 1890042,
+            "sha256": "793a964184c1e40383d96dd93832a6d055aba4cb17b68ba9c3df4b32280c756b"
+          },
+          "regions": {
+            "bytes": 1011139,
+            "sha256": "a270885c4c8c0ed992091b9231ed544500ba3235b86f2052f832972be79b123e"
+          },
+          "status": "DEPASSEMENT_BUDGET",
+          "max_rounding_difference_deg2": 0.000002807066130061823
+        },
+        {
+          "digits": 5,
+          "department_valid": true,
+          "coverage_edges_valid": true,
+          "departements": {
+            "bytes": 1712860,
+            "sha256": "6ba5957b70d2e37e1f883462d658f8849370241815f85dbd9773f9f3bfd66d0b"
+          },
+          "regions": {
+            "bytes": 915437,
+            "sha256": "74270de0d264ea4b2b488de0c8b1be700ae8fb6a155b41404f470ab822f7e26c"
+          },
+          "status": "DEPASSEMENT_BUDGET",
+          "max_rounding_difference_deg2": 0.00002697869311995237
+        }
+      ]
+    },
+    "conclusion": "Conservation des propriétés et topologie vérifiées ; aucun format testé ne respecte les deux budgets existants. Évaluer une modification explicite du budget par recette navigateur ; si arrondi choisi, dériver également les ressorts du même fond."
+  },
+  "backup": {
+    "filename": "AdlFI_Territoires_G04_archive_recette_NON_PUBLIABLE.zip",
+    "sha256": "60ecfe00aac7f71d5f1263e2f107644c2a666f86aee1eb4e8e8a9a1a4d49eb77",
+    "bytes": 3143957,
+    "storage": "archive remise à l’éditeur, non déposée dans GitHub",
+    "geometry_files": [
+      [
+        "g01/ctra-metropole-reference-2026.geojson",
+        "d2cacfcacdb2c2eadb58b67e111e5b5ef61ca39039b708afe03a2321260ffb5d"
+      ],
+      [
+        "g02b/cira-metropole-reference-2015.geojson",
+        "1a69e659b077be815f7b81503e4468313ccd70cc379082f60614a333a9a82d0f"
+      ],
+      [
+        "g02b/departements-2015-candidat.geojson",
+        "64723ac4f73855dde820aa9f3eaf5c822c599735eff19acc4578b3aa80b3ea0d"
+      ],
+      [
+        "g02b/regions-2015-candidat.geojson",
+        "6ae96221e0542e754f6d5c4fe6ccae3d872a8b4bc092985b715038ad079dc81c"
+      ],
+      [
+        "g03b/commissions-outre-mer-reference-2026.geojson",
+        "4d6b8e9c00098bc5e56b4362ef2ecc1687a4c1d1e51770233fe39291670c9b08"
+      ],
+      [
+        "g03b/contours-collectivites-antilles-2026-candidat.geojson",
+        "45c496211c3f363ba3bd9e939c76fd346588e3751694db55145a046fe4d29127"
+      ]
+    ],
+    "independent_checks": "14 versions, 13 ORG, 118 fonds 2015, 2 COM ; géométries valides ; recouvrements nuls entre entités simultanées ; union 2015 concordante aux trois échelons"
+  }
+}
