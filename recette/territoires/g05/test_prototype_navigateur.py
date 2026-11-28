@@ -29,7 +29,7 @@ def main():
         page.wait_for_function("document.querySelector('#map-status').textContent.includes('18 contours régionaux')",timeout=60000)
         assert not page.locator("#territoires-toggle").is_checked()
         assert page.locator("#territoires-panel").is_hidden()
-        assert not any("/data/territoires-prototype/" in r for r in requests)
+        assert not any("/data/territoires" in r for r in requests)
         def ready(y,n,drawn):
             page.wait_for_function("""([y,n,d])=>{const p=document.querySelector('#territoires-panel');return p.dataset.state==='ready'&&p.dataset.year===String(y)&&p.dataset.active===String(n)&&p.dataset.drawn===String(d)}""",arg=[y,n,drawn],timeout=30000)
             assert page.locator("#territoires-list button").count()==n

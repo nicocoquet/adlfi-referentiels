@@ -8,6 +8,7 @@
   const countryNames = new Intl.DisplayNames(['fr'],{type:'region'});
   const country = v => {try {return v ? countryNames.of(v) : 'Non renseigné';}catch {return v||'Non renseigné';}};
   const labels = {
+    instance_consultative:'Instance consultative',
     LAB:'Laboratoire', MSH:'MSH', ASS:'Association', PRIV:'Entreprise privée', COL:'Collectivité',
     UNIV:'Université', MC:'Ministère de la Culture', Inrap:'Inrap', MUS:'Musée', MSH:'Maison des sciences humaines',
     scop_sarl:'SCOP SARL', association_loi_1901:'Association loi de 1901',
@@ -495,6 +496,16 @@
   const link=(href,label)=>{let u=safeUrl(href);return u?`<a target="_blank" rel="noopener noreferrer" href="${esc(u)}">${esc(label)}</a>`:null};
   function relationLabel(rel){const peer=recordById.get(rel.target)||recordById.get(rel.source);return peer?.names.preferred||rel.target;}
   function updateHash(fragment){if(location.protocol==='http:'||location.protocol==='https:')history.replaceState(null,'',location.pathname+fragment);}
+  const territoireLinks={"ORG-0757":[{"version":"cira-centre-nord-v1","year":2015,"reference":2015,"zoom":"metropole"}],"ORG-0758":[{"version":"cira-est-v1","year":2015,"reference":2015,"zoom":"metropole"}],"ORG-0759":[{"version":"cira-centre-est-v1","year":2015,"reference":2015,"zoom":"metropole"}],"ORG-0760":[{"version":"cira-sud-est-v1","year":2015,"reference":2015,"zoom":"metropole"}],"ORG-0761":[{"version":"cira-sud-ouest-v1","year":2015,"reference":2015,"zoom":"metropole"}],"ORG-0762":[{"version":"cira-ouest-v1","year":2015,"reference":2015,"zoom":"metropole"}],"ORG-0763":[{"version":"cira-outre-mer-v1","year":2008,"reference":2026,"zoom":"antilles"},{"version":"cira-outre-mer-v2","year":2015,"reference":2026,"zoom":"antilles"}],"ORG-0764":[{"version":"ctra-centre-nord-v1","year":2026,"reference":2026,"zoom":"metropole"}],"ORG-0765":[{"version":"ctra-est-v1","year":2026,"reference":2026,"zoom":"metropole"}],"ORG-0766":[{"version":"ctra-sud-est-v1","year":2026,"reference":2026,"zoom":"metropole"}],"ORG-0767":[{"version":"ctra-sud-ouest-v1","year":2026,"reference":2026,"zoom":"metropole"}],"ORG-0768":[{"version":"ctra-ouest-v1","year":2026,"reference":2026,"zoom":"metropole"}],"ORG-0769":[{"version":"ctra-outre-mer-v1","year":2026,"reference":2026,"zoom":"antilles"}]};
+
+  function territoireBlock(r){
+    const entries=territoireLinks[r.id];
+    if(!r.presentation.visible||!r.validation.established||!entries)return '';
+    return '<section class="detail-block"><h3>Ressorts de la recherche archéologique</h3><ul class="subtle-list">'+entries.map(e=>{
+      const q=new URLSearchParams({annee:String(e.year),niveau:'region',zoom:e.zoom,ressort:r.id});
+      return '<li><a class="organismes-ressort-link" href="../lieux/?'+esc(q.toString())+'">Consulter le ressort au 1er janvier '+esc(e.year)+'</a> <small>(contours de référence '+esc(e.reference)+')</small></li>';
+    }).join('')+'</ul><p class="detail-desc">Compétence réglementaire, distincte des mandats et des opérations archéologiques. Le millésime des contours est indiqué dans Lieux. Les dates institutionnelles sont des jalons documentaires, non des dates d’installation ou de cessation effective des mandats.</p></section>';
+  }
   function details(id,shouldUpdateHash=true){
     id=resolveIdentityAlias(id);
     const r=recordById.get(id);if(!r)return;
@@ -555,6 +566,7 @@
       ${contextNotice}${validationNotice}</div>
       ${headerLogo}</div></div><div class="detail-body">
     <section class="detail-block"><h3>Identité et classification</h3><dl class="detail-dl">${row('Sigle',esc(sigle))}${row('Autres acronymes',extras?esc(extras):null)}${row('Validation documentaire',esc(r.validation?.status==='a_verifier'?'À vérifier':r.validation?.established===true?'Validée':'Non précisée dans cette extraction'))}${row('Catégorie BSR',esc(r.classification.bsr||'Non renseignée'))}${row('Secteur',esc(natural(r.classification.sector)))}${row('Échelon institutionnel',r.classification.level_origin?.method==='not_applicable'?'Non applicable':esc(natural(r.classification.level)))}${r.classification.territorial_competence?row('Périmètre de compétence',esc(natural(r.classification.territorial_competence))):''}${row('Type détaillé',esc(natural(r.classification.type)))}</dl></section>
+    ${territoireBlock(r)}
     <section class="detail-block"><h3>Période d'existence</h3><dl class="detail-dl">${row('Statut',esc(flagLabel(r.activity.active)))}${row('Début',esc(r.activity.start||'Non documenté'))}${row('Fin',esc(r.activity.end||'Non documentée'))}</dl></section>
     <section class="detail-block"><h3>Localisation déclarée</h3><dl class="detail-dl">${row('Pays institutionnel',esc(country(r.geography.institutional_country_iso2)))}${row('Ville(s) d’implantation',esc(r.geography.cities_label||'Non renseignée(s)'))}</dl><p class="detail-desc" style="margin-top:9px">Les villes ne constituent pas une géolocalisation vérifiée. Les établissements multi-sites ne sont pas ramenés à un point unique.</p></section>
     <section class="detail-block"><h3>Identifiants et site web</h3><dl class="detail-dl">${row('ROR',r.identifiers.ror?link(r.identifiers.ror,r.identifiers.ror)||esc(r.identifiers.ror):'Non renseigné')}${row('RNSR',rnsr||'Non renseigné')}${row('Unité de recherche',esc(r.identifiers.lab||'Non renseigné'))}${row('IdRef',esc(r.identifiers.idref||'Non renseigné'))}${row('Wikidata',esc(r.identifiers.wikidata||'Non renseigné'))}${row('Site officiel',r.website?link(r.website,'Consulter le site officiel'):'Non renseigné')}</dl></section>

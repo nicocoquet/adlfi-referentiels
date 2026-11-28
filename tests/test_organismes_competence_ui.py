@@ -2,6 +2,7 @@
 import json
 from pathlib import Path
 import unittest
+from scripts.recette_instantanes_organismes import charger_instantane
 
 ROOT=Path(__file__).resolve().parents[1]
 
@@ -9,7 +10,7 @@ ROOT=Path(__file__).resolve().parents[1]
 class OrganismesCompetenceUI(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.d=json.loads((ROOT/'docs/data/organismes.json').read_text(encoding='utf-8'))
+        cls.d=charger_instantane('1.63')
         cls.org={r['id']:r for r in cls.d['authorities']}
         cls.js=(ROOT/'docs/assets/organismes.js').read_text(encoding='utf-8')
         cls.readme=(ROOT/'README.md').read_text(encoding='utf-8')

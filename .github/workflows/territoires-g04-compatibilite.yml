@@ -7,7 +7,6 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
-  actions: read
 jobs:
   compatibilite:
     runs-on: ubuntu-24.04
@@ -18,16 +17,10 @@ jobs:
         with:
           python-version: '3.12'
       - run: python3 -m pip install --disable-pip-version-check 'shapely==2.1.2'
-      - uses: actions/download-artifact@v4
-        with:
-          name: territoires-g02b-candidat
-          run-id: 46189555910
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/g02b
       - name: Vérifier la compatibilité des propriétés et les budgets de poids
         run: |
           set -euo pipefail
-          python3 recette/territoires/preparer_compatibilite_g04.py --input "$RUNNER_TEMP/g02b" --output "$RUNNER_TEMP/g04-compatibilite"
+          python3 recette/territoires/preparer_compatibilite_g04.py --input recette/territoires/produits-g04/g02b --output "$RUNNER_TEMP/g04-compatibilite"
           git diff --exit-code -- docs
       - uses: actions/upload-artifact@v4
         with:

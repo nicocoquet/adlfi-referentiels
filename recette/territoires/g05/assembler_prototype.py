@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Assembler un prototype G05 dans une copie de docs, jamais dans docs."""
-import argparse, hashlib, json, shutil
+import argparse, hashlib, json, shutil, subprocess
 from pathlib import Path
 from shapely.geometry import shape
 
@@ -49,6 +49,10 @@ def main():
     require(len({t["authority_id_candidate"] for t in reg["territories"]})==13,"13 autorités")
     # Les artefacts sont copiés à l'octet et la projection documentaire est minimale.
     shutil.copytree(ROOT/"docs",out)
+    # Rejouer le prototype contre les gabarits historiques, même après publication.
+    for rel in ("lieux/index.html","assets/lieux-multiechelon.js","organismes/index.html","assets/organismes.js"):
+        raw=subprocess.check_output(["git","-C",str(ROOT),"show","38cd0c2967943eab31d3401e3777df2237f79aca:docs/"+rel])
+        (out/rel).write_bytes(raw)
     dst=out/"data/territoires-prototype"
     dst.mkdir()
     for name,raw in files.items(): (dst/name).write_bytes(raw)

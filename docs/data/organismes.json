@@ -2,17 +2,17 @@
   "schema_version": "0.3.0",
   "dataset": "adlfi-referentiels/organismes",
   "provenance": {
-    "source_filename": "AdlFI_referentiel_1-63_lot02_quatorze_activites_CANDIDAT.xlsx",
-    "source_sha256": "2e268a62f160df289ce3b85e078ea01deb888e005408beaebc37811cc9c50ad6",
+    "source_filename": "AdlFI_referentiel_1-65_territoires_lot01_CANDIDAT_NON_VALIDE.xlsx",
+    "source_sha256": "51fd60b9f0daaf4f93568007ac8c6a8da20b74e1b0e27820683c2238e02989bd",
     "exported_at_utc": "2026-11-22T00:00:00+00:00",
     "caution": "Villes déclarées non géocodées ; seules les relations validées sont présentées comme établies. Les statuts historiques non validés sont signalés comme provisoires. Le secteur des SER est déduit des rattachements validés, sauf attribution directe documentée dans le maître pour des services historiques, sans attribuer ce secteur à une date donnée. L’échelon institutionnel des SER est résolu par les rattachements validés applicables, indépendamment du périmètre de compétence."
   },
   "totals": {
-    "authorities": 935,
-    "organismes": 735,
+    "authorities": 951,
+    "organismes": 751,
     "services": 200,
-    "catalog_included": 683,
-    "catalog_excluded": 252,
+    "catalog_included": 698,
+    "catalog_excluded": 253,
     "service_sector_resolution": {
       "prive": 3,
       "public": 197
@@ -49310,6 +49310,1031 @@
       }
     },
     {
+      "id": "ORG-0757",
+      "kind": "ORG",
+      "validation": {
+        "status": "valide",
+        "established": true
+      },
+      "presentation": {
+        "catalog": "inclure",
+        "visible": true,
+        "media": {
+          "image": null,
+          "logo": null
+        }
+      },
+      "names": {
+        "preferred": "Commission interrégionale de la recherche archéologique Centre-Nord",
+        "acronym": "CIRA Centre-Nord",
+        "other_acronyms": [],
+        "historical_free_text": null,
+        "history": [],
+        "legal_status_history": []
+      },
+      "classification": {
+        "type": "instance_consultative",
+        "bsr": null,
+        "sector": "public",
+        "level": null,
+        "level_origin": null,
+        "territorial_competence": "interregional"
+      },
+      "activity": {
+        "active": false,
+        "start": "1994",
+        "end": "2017",
+        "catalog": "inclure"
+      },
+      "identifiers": {
+        "ror": null,
+        "rnsr": null,
+        "idref": null,
+        "wikidata": null,
+        "lab": null
+      },
+      "geography": {
+        "institutional_country_iso2": "FR",
+        "cities_label": "Orléans",
+        "locations": []
+      },
+      "website": null,
+      "usage": {
+        "affiliations_linked": 0,
+        "affiliations_validated": 0,
+        "source_occurrences_linked": 0
+      },
+      "quality": {
+        "activity_unknown": false,
+        "end_missing": false,
+        "city_unrecorded": false,
+        "country_unrecorded": false,
+        "no_website": true
+      }
+    },
+    {
+      "id": "ORG-0758",
+      "kind": "ORG",
+      "validation": {
+        "status": "valide",
+        "established": true
+      },
+      "presentation": {
+        "catalog": "inclure",
+        "visible": true,
+        "media": {
+          "image": null,
+          "logo": null
+        }
+      },
+      "names": {
+        "preferred": "Commission interrégionale de la recherche archéologique Est",
+        "acronym": "CIRA Est",
+        "other_acronyms": [],
+        "historical_free_text": null,
+        "history": [],
+        "legal_status_history": []
+      },
+      "classification": {
+        "type": "instance_consultative",
+        "bsr": null,
+        "sector": "public",
+        "level": null,
+        "level_origin": null,
+        "territorial_competence": "interregional"
+      },
+      "activity": {
+        "active": false,
+        "start": "1994",
+        "end": "2017",
+        "catalog": "inclure"
+      },
+      "identifiers": {
+        "ror": null,
+        "rnsr": null,
+        "idref": null,
+        "wikidata": null,
+        "lab": null
+      },
+      "geography": {
+        "institutional_country_iso2": "FR",
+        "cities_label": "Dijon",
+        "locations": []
+      },
+      "website": null,
+      "usage": {
+        "affiliations_linked": 0,
+        "affiliations_validated": 0,
+        "source_occurrences_linked": 0
+      },
+      "quality": {
+        "activity_unknown": false,
+        "end_missing": false,
+        "city_unrecorded": false,
+        "country_unrecorded": false,
+        "no_website": true
+      }
+    },
+    {
+      "id": "ORG-0759",
+      "kind": "ORG",
+      "validation": {
+        "status": "valide",
+        "established": true
+      },
+      "presentation": {
+        "catalog": "inclure",
+        "visible": true,
+        "media": {
+          "image": null,
+          "logo": null
+        }
+      },
+      "names": {
+        "preferred": "Commission interrégionale de la recherche archéologique Centre-Est",
+        "acronym": "CIRA Centre-Est",
+        "other_acronyms": [],
+        "historical_free_text": null,
+        "history": [],
+        "legal_status_history": []
+      },
+      "classification": {
+        "type": "instance_consultative",
+        "bsr": null,
+        "sector": "public",
+        "level": null,
+        "level_origin": null,
+        "territorial_competence": "interregional"
+      },
+      "activity": {
+        "active": false,
+        "start": "1994",
+        "end": "2017",
+        "catalog": "inclure"
+      },
+      "identifiers": {
+        "ror": null,
+        "rnsr": null,
+        "idref": null,
+        "wikidata": null,
+        "lab": null
+      },
+      "geography": {
+        "institutional_country_iso2": "FR",
+        "cities_label": "Lyon",
+        "locations": []
+      },
+      "website": null,
+      "usage": {
+        "affiliations_linked": 0,
+        "affiliations_validated": 0,
+        "source_occurrences_linked": 0
+      },
+      "quality": {
+        "activity_unknown": false,
+        "end_missing": false,
+        "city_unrecorded": false,
+        "country_unrecorded": false,
+        "no_website": true
+      }
+    },
+    {
+      "id": "ORG-0760",
+      "kind": "ORG",
+      "validation": {
+        "status": "valide",
+        "established": true
+      },
+      "presentation": {
+        "catalog": "inclure",
+        "visible": true,
+        "media": {
+          "image": null,
+          "logo": null
+        }
+      },
+      "names": {
+        "preferred": "Commission interrégionale de la recherche archéologique Sud-Est",
+        "acronym": "CIRA Sud-Est",
+        "other_acronyms": [],
+        "historical_free_text": null,
+        "history": [],
+        "legal_status_history": []
+      },
+      "classification": {
+        "type": "instance_consultative",
+        "bsr": null,
+        "sector": "public",
+        "level": null,
+        "level_origin": null,
+        "territorial_competence": "interregional"
+      },
+      "activity": {
+        "active": false,
+        "start": "1994",
+        "end": "2017",
+        "catalog": "inclure"
+      },
+      "identifiers": {
+        "ror": null,
+        "rnsr": null,
+        "idref": null,
+        "wikidata": null,
+        "lab": null
+      },
+      "geography": {
+        "institutional_country_iso2": "FR",
+        "cities_label": "Marseille",
+        "locations": []
+      },
+      "website": null,
+      "usage": {
+        "affiliations_linked": 0,
+        "affiliations_validated": 0,
+        "source_occurrences_linked": 0
+      },
+      "quality": {
+        "activity_unknown": false,
+        "end_missing": false,
+        "city_unrecorded": false,
+        "country_unrecorded": false,
+        "no_website": true
+      }
+    },
+    {
+      "id": "ORG-0761",
+      "kind": "ORG",
+      "validation": {
+        "status": "valide",
+        "established": true
+      },
+      "presentation": {
+        "catalog": "inclure",
+        "visible": true,
+        "media": {
+          "image": null,
+          "logo": null
+        }
+      },
+      "names": {
+        "preferred": "Commission interrégionale de la recherche archéologique Sud-Ouest",
+        "acronym": "CIRA Sud-Ouest",
+        "other_acronyms": [],
+        "historical_free_text": null,
+        "history": [],
+        "legal_status_history": []
+      },
+      "classification": {
+        "type": "instance_consultative",
+        "bsr": null,
+        "sector": "public",
+        "level": null,
+        "level_origin": null,
+        "territorial_competence": "interregional"
+      },
+      "activity": {
+        "active": false,
+        "start": "1994",
+        "end": "2017",
+        "catalog": "inclure"
+      },
+      "identifiers": {
+        "ror": null,
+        "rnsr": null,
+        "idref": null,
+        "wikidata": null,
+        "lab": null
+      },
+      "geography": {
+        "institutional_country_iso2": "FR",
+        "cities_label": "Bordeaux",
+        "locations": []
+      },
+      "website": null,
+      "usage": {
+        "affiliations_linked": 0,
+        "affiliations_validated": 0,
+        "source_occurrences_linked": 0
+      },
+      "quality": {
+        "activity_unknown": false,
+        "end_missing": false,
+        "city_unrecorded": false,
+        "country_unrecorded": false,
+        "no_website": true
+      }
+    },
+    {
+      "id": "ORG-0762",
+      "kind": "ORG",
+      "validation": {
+        "status": "valide",
+        "established": true
+      },
+      "presentation": {
+        "catalog": "inclure",
+        "visible": true,
+        "media": {
+          "image": null,
+          "logo": null
+        }
+      },
+      "names": {
+        "preferred": "Commission interrégionale de la recherche archéologique Ouest",
+        "acronym": "CIRA Ouest",
+        "other_acronyms": [],
+        "historical_free_text": null,
+        "history": [],
+        "legal_status_history": []
+      },
+      "classification": {
+        "type": "instance_consultative",
+        "bsr": null,
+        "sector": "public",
+        "level": null,
+        "level_origin": null,
+        "territorial_competence": "interregional"
+      },
+      "activity": {
+        "active": false,
+        "start": "1994",
+        "end": "2017",
+        "catalog": "inclure"
+      },
+      "identifiers": {
+        "ror": null,
+        "rnsr": null,
+        "idref": null,
+        "wikidata": null,
+        "lab": null
+      },
+      "geography": {
+        "institutional_country_iso2": "FR",
+        "cities_label": "Rennes",
+        "locations": []
+      },
+      "website": null,
+      "usage": {
+        "affiliations_linked": 0,
+        "affiliations_validated": 0,
+        "source_occurrences_linked": 0
+      },
+      "quality": {
+        "activity_unknown": false,
+        "end_missing": false,
+        "city_unrecorded": false,
+        "country_unrecorded": false,
+        "no_website": true
+      }
+    },
+    {
+      "id": "ORG-0763",
+      "kind": "ORG",
+      "validation": {
+        "status": "valide",
+        "established": true
+      },
+      "presentation": {
+        "catalog": "inclure",
+        "visible": true,
+        "media": {
+          "image": null,
+          "logo": null
+        }
+      },
+      "names": {
+        "preferred": "Commission interrégionale de la recherche archéologique de l’outre-mer",
+        "acronym": "CIRA Outre-mer",
+        "other_acronyms": [],
+        "historical_free_text": null,
+        "history": [
+          {
+            "id": "HIS-0144",
+            "label": "CIRA des départements d’outre-mer",
+            "type": "variante_denomination",
+            "start": null,
+            "end": null,
+            "validation": "valide",
+            "source": "https://www.culture.gouv.fr/content/download/308824/pdf_file/CTRA-Bilan%20sur%20la%20mise%20en%20place%20et%20rapports%20d%27activit%C3%A9%202017.pdf?inLanguage=fre-FR&version=3 ; https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000246624 ; https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000028595812",
+            "acronym": null
+          }
+        ],
+        "legal_status_history": []
+      },
+      "classification": {
+        "type": "instance_consultative",
+        "bsr": null,
+        "sector": "public",
+        "level": null,
+        "level_origin": null,
+        "territorial_competence": "interregional"
+      },
+      "activity": {
+        "active": false,
+        "start": "2007",
+        "end": "2017",
+        "catalog": "inclure"
+      },
+      "identifiers": {
+        "ror": null,
+        "rnsr": null,
+        "idref": null,
+        "wikidata": null,
+        "lab": null
+      },
+      "geography": {
+        "institutional_country_iso2": "FR",
+        "cities_label": "Fort-de-France",
+        "locations": []
+      },
+      "website": null,
+      "usage": {
+        "affiliations_linked": 0,
+        "affiliations_validated": 0,
+        "source_occurrences_linked": 0
+      },
+      "quality": {
+        "activity_unknown": false,
+        "end_missing": false,
+        "city_unrecorded": false,
+        "country_unrecorded": false,
+        "no_website": true
+      }
+    },
+    {
+      "id": "ORG-0764",
+      "kind": "ORG",
+      "validation": {
+        "status": "valide",
+        "established": true
+      },
+      "presentation": {
+        "catalog": "inclure",
+        "visible": true,
+        "media": {
+          "image": null,
+          "logo": null
+        }
+      },
+      "names": {
+        "preferred": "Commission territoriale de la recherche archéologique Centre-Nord",
+        "acronym": "CTRA Centre-Nord",
+        "other_acronyms": [],
+        "historical_free_text": null,
+        "history": [],
+        "legal_status_history": []
+      },
+      "classification": {
+        "type": "instance_consultative",
+        "bsr": null,
+        "sector": "public",
+        "level": null,
+        "level_origin": null,
+        "territorial_competence": "interregional"
+      },
+      "activity": {
+        "active": true,
+        "start": "2017",
+        "end": null,
+        "catalog": "inclure"
+      },
+      "identifiers": {
+        "ror": null,
+        "rnsr": null,
+        "idref": null,
+        "wikidata": null,
+        "lab": null
+      },
+      "geography": {
+        "institutional_country_iso2": "FR",
+        "cities_label": "Orléans",
+        "locations": []
+      },
+      "website": null,
+      "usage": {
+        "affiliations_linked": 0,
+        "affiliations_validated": 0,
+        "source_occurrences_linked": 0
+      },
+      "quality": {
+        "activity_unknown": false,
+        "end_missing": false,
+        "city_unrecorded": false,
+        "country_unrecorded": false,
+        "no_website": true
+      }
+    },
+    {
+      "id": "ORG-0765",
+      "kind": "ORG",
+      "validation": {
+        "status": "valide",
+        "established": true
+      },
+      "presentation": {
+        "catalog": "inclure",
+        "visible": true,
+        "media": {
+          "image": null,
+          "logo": null
+        }
+      },
+      "names": {
+        "preferred": "Commission territoriale de la recherche archéologique Est",
+        "acronym": "CTRA Est",
+        "other_acronyms": [],
+        "historical_free_text": null,
+        "history": [],
+        "legal_status_history": []
+      },
+      "classification": {
+        "type": "instance_consultative",
+        "bsr": null,
+        "sector": "public",
+        "level": null,
+        "level_origin": null,
+        "territorial_competence": "interregional"
+      },
+      "activity": {
+        "active": true,
+        "start": "2017",
+        "end": null,
+        "catalog": "inclure"
+      },
+      "identifiers": {
+        "ror": null,
+        "rnsr": null,
+        "idref": null,
+        "wikidata": null,
+        "lab": null
+      },
+      "geography": {
+        "institutional_country_iso2": "FR",
+        "cities_label": "Dijon",
+        "locations": []
+      },
+      "website": null,
+      "usage": {
+        "affiliations_linked": 0,
+        "affiliations_validated": 0,
+        "source_occurrences_linked": 0
+      },
+      "quality": {
+        "activity_unknown": false,
+        "end_missing": false,
+        "city_unrecorded": false,
+        "country_unrecorded": false,
+        "no_website": true
+      }
+    },
+    {
+      "id": "ORG-0766",
+      "kind": "ORG",
+      "validation": {
+        "status": "valide",
+        "established": true
+      },
+      "presentation": {
+        "catalog": "inclure",
+        "visible": true,
+        "media": {
+          "image": null,
+          "logo": null
+        }
+      },
+      "names": {
+        "preferred": "Commission territoriale de la recherche archéologique Sud-Est",
+        "acronym": "CTRA Sud-Est",
+        "other_acronyms": [],
+        "historical_free_text": null,
+        "history": [],
+        "legal_status_history": []
+      },
+      "classification": {
+        "type": "instance_consultative",
+        "bsr": null,
+        "sector": "public",
+        "level": null,
+        "level_origin": null,
+        "territorial_competence": "interregional"
+      },
+      "activity": {
+        "active": true,
+        "start": "2017",
+        "end": null,
+        "catalog": "inclure"
+      },
+      "identifiers": {
+        "ror": null,
+        "rnsr": null,
+        "idref": null,
+        "wikidata": null,
+        "lab": null
+      },
+      "geography": {
+        "institutional_country_iso2": "FR",
+        "cities_label": "Aix-en-Provence",
+        "locations": []
+      },
+      "website": null,
+      "usage": {
+        "affiliations_linked": 0,
+        "affiliations_validated": 0,
+        "source_occurrences_linked": 0
+      },
+      "quality": {
+        "activity_unknown": false,
+        "end_missing": false,
+        "city_unrecorded": false,
+        "country_unrecorded": false,
+        "no_website": true
+      }
+    },
+    {
+      "id": "ORG-0767",
+      "kind": "ORG",
+      "validation": {
+        "status": "valide",
+        "established": true
+      },
+      "presentation": {
+        "catalog": "inclure",
+        "visible": true,
+        "media": {
+          "image": null,
+          "logo": null
+        }
+      },
+      "names": {
+        "preferred": "Commission territoriale de la recherche archéologique Sud-Ouest",
+        "acronym": "CTRA Sud-Ouest",
+        "other_acronyms": [],
+        "historical_free_text": null,
+        "history": [],
+        "legal_status_history": []
+      },
+      "classification": {
+        "type": "instance_consultative",
+        "bsr": null,
+        "sector": "public",
+        "level": null,
+        "level_origin": null,
+        "territorial_competence": "interregional"
+      },
+      "activity": {
+        "active": true,
+        "start": "2017",
+        "end": null,
+        "catalog": "inclure"
+      },
+      "identifiers": {
+        "ror": null,
+        "rnsr": null,
+        "idref": null,
+        "wikidata": null,
+        "lab": null
+      },
+      "geography": {
+        "institutional_country_iso2": "FR",
+        "cities_label": "Bordeaux",
+        "locations": []
+      },
+      "website": null,
+      "usage": {
+        "affiliations_linked": 0,
+        "affiliations_validated": 0,
+        "source_occurrences_linked": 0
+      },
+      "quality": {
+        "activity_unknown": false,
+        "end_missing": false,
+        "city_unrecorded": false,
+        "country_unrecorded": false,
+        "no_website": true
+      }
+    },
+    {
+      "id": "ORG-0768",
+      "kind": "ORG",
+      "validation": {
+        "status": "valide",
+        "established": true
+      },
+      "presentation": {
+        "catalog": "inclure",
+        "visible": true,
+        "media": {
+          "image": null,
+          "logo": null
+        }
+      },
+      "names": {
+        "preferred": "Commission territoriale de la recherche archéologique Ouest",
+        "acronym": "CTRA Ouest",
+        "other_acronyms": [],
+        "historical_free_text": null,
+        "history": [],
+        "legal_status_history": []
+      },
+      "classification": {
+        "type": "instance_consultative",
+        "bsr": null,
+        "sector": "public",
+        "level": null,
+        "level_origin": null,
+        "territorial_competence": "interregional"
+      },
+      "activity": {
+        "active": true,
+        "start": "2017",
+        "end": null,
+        "catalog": "inclure"
+      },
+      "identifiers": {
+        "ror": null,
+        "rnsr": null,
+        "idref": null,
+        "wikidata": null,
+        "lab": null
+      },
+      "geography": {
+        "institutional_country_iso2": "FR",
+        "cities_label": "Rennes",
+        "locations": []
+      },
+      "website": null,
+      "usage": {
+        "affiliations_linked": 0,
+        "affiliations_validated": 0,
+        "source_occurrences_linked": 0
+      },
+      "quality": {
+        "activity_unknown": false,
+        "end_missing": false,
+        "city_unrecorded": false,
+        "country_unrecorded": false,
+        "no_website": true
+      }
+    },
+    {
+      "id": "ORG-0769",
+      "kind": "ORG",
+      "validation": {
+        "status": "valide",
+        "established": true
+      },
+      "presentation": {
+        "catalog": "inclure",
+        "visible": true,
+        "media": {
+          "image": null,
+          "logo": null
+        }
+      },
+      "names": {
+        "preferred": "Commission territoriale de la recherche archéologique de l’outre-mer",
+        "acronym": "CTRA Outre-mer",
+        "other_acronyms": [],
+        "historical_free_text": null,
+        "history": [],
+        "legal_status_history": []
+      },
+      "classification": {
+        "type": "instance_consultative",
+        "bsr": null,
+        "sector": "public",
+        "level": null,
+        "level_origin": null,
+        "territorial_competence": "interregional"
+      },
+      "activity": {
+        "active": true,
+        "start": "2017",
+        "end": null,
+        "catalog": "inclure"
+      },
+      "identifiers": {
+        "ror": null,
+        "rnsr": null,
+        "idref": null,
+        "wikidata": null,
+        "lab": null
+      },
+      "geography": {
+        "institutional_country_iso2": "FR",
+        "cities_label": "Fort-de-France",
+        "locations": []
+      },
+      "website": null,
+      "usage": {
+        "affiliations_linked": 0,
+        "affiliations_validated": 0,
+        "source_occurrences_linked": 0
+      },
+      "quality": {
+        "activity_unknown": false,
+        "end_missing": false,
+        "city_unrecorded": false,
+        "country_unrecorded": false,
+        "no_website": true
+      }
+    },
+    {
+      "id": "ORG-0770",
+      "kind": "ORG",
+      "validation": {
+        "status": "valide",
+        "established": true
+      },
+      "presentation": {
+        "catalog": "inclure",
+        "visible": true,
+        "media": {
+          "image": null,
+          "logo": null
+        }
+      },
+      "names": {
+        "preferred": "Conseil supérieur de la recherche archéologique",
+        "acronym": "CSRA",
+        "other_acronyms": [],
+        "historical_free_text": null,
+        "history": [],
+        "legal_status_history": []
+      },
+      "classification": {
+        "type": "instance_consultative",
+        "bsr": null,
+        "sector": "public",
+        "level": "national",
+        "level_origin": {
+          "method": "explicit",
+          "field": "Organismes.echelon_institutionnel"
+        },
+        "territorial_competence": "national"
+      },
+      "activity": {
+        "active": false,
+        "start": "1964",
+        "end": "1995-03-14",
+        "catalog": "inclure"
+      },
+      "identifiers": {
+        "ror": null,
+        "rnsr": null,
+        "idref": null,
+        "wikidata": null,
+        "lab": null
+      },
+      "geography": {
+        "institutional_country_iso2": "FR",
+        "cities_label": null,
+        "locations": []
+      },
+      "website": null,
+      "usage": {
+        "affiliations_linked": 0,
+        "affiliations_validated": 0,
+        "source_occurrences_linked": 0
+      },
+      "quality": {
+        "activity_unknown": false,
+        "end_missing": false,
+        "city_unrecorded": true,
+        "country_unrecorded": false,
+        "no_website": true
+      }
+    },
+    {
+      "id": "ORG-0771",
+      "kind": "ORG",
+      "validation": {
+        "status": "valide",
+        "established": true
+      },
+      "presentation": {
+        "catalog": "inclure",
+        "visible": true,
+        "media": {
+          "image": null,
+          "logo": null
+        }
+      },
+      "names": {
+        "preferred": "Conseil national de la recherche archéologique",
+        "acronym": "CNRA",
+        "other_acronyms": [],
+        "historical_free_text": null,
+        "history": [],
+        "legal_status_history": []
+      },
+      "classification": {
+        "type": "instance_consultative",
+        "bsr": null,
+        "sector": "public",
+        "level": "national",
+        "level_origin": {
+          "method": "explicit",
+          "field": "Organismes.echelon_institutionnel"
+        },
+        "territorial_competence": "national"
+      },
+      "activity": {
+        "active": true,
+        "start": "1994",
+        "end": null,
+        "catalog": "inclure"
+      },
+      "identifiers": {
+        "ror": null,
+        "rnsr": null,
+        "idref": null,
+        "wikidata": null,
+        "lab": null
+      },
+      "geography": {
+        "institutional_country_iso2": "FR",
+        "cities_label": null,
+        "locations": []
+      },
+      "website": null,
+      "usage": {
+        "affiliations_linked": 0,
+        "affiliations_validated": 0,
+        "source_occurrences_linked": 0
+      },
+      "quality": {
+        "activity_unknown": false,
+        "end_missing": false,
+        "city_unrecorded": true,
+        "country_unrecorded": false,
+        "no_website": true
+      }
+    },
+    {
+      "id": "ORG-0772",
+      "kind": "ORG",
+      "validation": {
+        "status": "a_verifier",
+        "established": false
+      },
+      "presentation": {
+        "catalog": "exclure",
+        "visible": false,
+        "media": {
+          "image": null,
+          "logo": null
+        }
+      },
+      "names": {
+        "preferred": "Commission pour l’archéologie d’outre-mer",
+        "acronym": null,
+        "other_acronyms": [],
+        "historical_free_text": null,
+        "history": [],
+        "legal_status_history": []
+      },
+      "classification": {
+        "type": "instance_consultative",
+        "bsr": null,
+        "sector": "public",
+        "level": null,
+        "level_origin": null,
+        "territorial_competence": null
+      },
+      "activity": {
+        "active": false,
+        "start": "1994",
+        "end": "2007",
+        "catalog": "exclure"
+      },
+      "identifiers": {
+        "ror": null,
+        "rnsr": null,
+        "idref": null,
+        "wikidata": null,
+        "lab": null
+      },
+      "geography": {
+        "institutional_country_iso2": "FR",
+        "cities_label": null,
+        "locations": []
+      },
+      "website": null,
+      "usage": {
+        "affiliations_linked": 0,
+        "affiliations_validated": 0,
+        "source_occurrences_linked": 0
+      },
+      "quality": {
+        "activity_unknown": false,
+        "end_missing": false,
+        "city_unrecorded": true,
+        "country_unrecorded": false,
+        "no_website": true
+      }
+    },
+    {
       "id": "SER-0149",
       "kind": "SER",
       "validation": {
@@ -70453,6 +71478,15 @@
       "target": "ORG-0701",
       "type": "affiliation_federale",
       "start": null,
+      "end": null,
+      "validation": "valide"
+    },
+    {
+      "id": "REL-0345",
+      "source": "ORG-0770",
+      "target": "ORG-0771",
+      "type": "succession_institutionnelle",
+      "start": "1995-03-14",
       "end": null,
       "validation": "valide"
     },

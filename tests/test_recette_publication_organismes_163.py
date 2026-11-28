@@ -10,6 +10,7 @@ import json
 import subprocess
 import unittest
 from pathlib import Path
+from scripts.recette_instantanes_organismes import charger_instantane
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE_COMMIT = 'c62987da745cab8289b7874f0f1c757c52d22855'
@@ -82,11 +83,7 @@ class Publication163Tests(unittest.TestCase):
             cwd=ROOT,
         )
         cls.before = json.loads(raw)
-        cls.after = json.loads(
-            (ROOT / "docs/data/organismes.json").read_text(
-                encoding="utf-8"
-            )
-        )
+        cls.after = charger_instantane("1.63")
         cls.old = {
             a["id"]: a for a in cls.before["authorities"]
         }

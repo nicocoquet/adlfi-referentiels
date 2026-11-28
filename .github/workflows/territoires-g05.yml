@@ -9,41 +9,24 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
-  actions: read
 jobs:
   prototype:
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
           python3 -m pip install --disable-pip-version-check 'shapely==2.1.2' 'playwright==1.58.0'
           python3 -m playwright install chromium
-      - uses: actions/download-artifact@v4
-        with:
-          name: territoires-g01-candidat
-          run-id: 46188374070
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/products/g01
-      - uses: actions/download-artifact@v4
-        with:
-          name: territoires-g02b-candidat
-          run-id: 46189555910
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/products/g02b
-      - uses: actions/download-artifact@v4
-        with:
-          name: territoires-g03b-candidat
-          run-id: 46189630554
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/products/g03b
       - name: Assembler un site de recette hors docs et contrôler les 84 années
         run: |
           set -euo pipefail
-          python3 recette/territoires/g05/assembler_prototype.py --products "$RUNNER_TEMP/products" --output "$RUNNER_TEMP/site-g05"
+          python3 recette/territoires/g05/assembler_prototype.py --products recette/territoires/produits-g04 --output "$RUNNER_TEMP/site-g05"
           node --check recette/territoires/g05/territoires-prototype.js
           node --check "$RUNNER_TEMP/site-g05/assets/lieux-multiechelon.js"
           node - <<'JS'

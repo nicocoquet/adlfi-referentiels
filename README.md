@@ -101,6 +101,12 @@ L'explorateur présente les liens de succession entre autorités **distinctes**,
 
 Le maître éditorial reste hors du dépôt. Le JSON de publication est daté et porte le SHA-256 du classeur source.
 
+## Ressorts de la recherche archéologique (CIRA / CTRA)
+
+Le maître 1.65 ajoute seize autorités de type `instance_consultative` : sept CIRA, six CTRA, le CSRA, le CNRA et la commission spécialisée ultramarine du CNRA. Quinze sont visibles ; ORG-0772 reste à instruire, hors catalogue. Le JSON comporte **951 autorités (751 ORG et 200 SER), 698 fiches visibles, 253 hors catalogue et 601 relations**. Les 935 autorités antérieures sont inchangées. REL-0345 documente la succession CSRA–CNRA au 14 mars 1995.
+
+La couche optionnelle de Lieux réunit 13 commissions et 14 versions de ressorts, sélectionnées au 1er janvier par la frise 1943–2026. Les géométries sont des contours de référence 2015 ou 2026 ; elles ne constituent ni des restitutions de limites historiques ni des preuves de compétence sur une opération. Le régime transitoire de 2017 et la distinction entre ressort réglementaire et pratique ultramarine sont documentés dans le registre. La couche et les fiches Organismes sont liées par identifiant stable. Les fonds administratifs 2015, 2016, 2017 et 2020 restent inchangés ; leur correction topologique est un chantier distinct. Les sources et les six produits géométriques de recette sont conservés dans `recette/territoires/`.
+
 ## Secteur institutionnel des services
 
 Le secteur `public`/`prive` des SER est calculé dans le JSON par héritage des relations validées de type `rattachement_service`, y compris le long de chaînes SER → SER → ORG, **sauf lorsqu'une valeur explicite est documentée dans la feuille `Services`**. Les relations non validées ne sont pas prises en compte ; le champ `classification.sector_origin` conserve la provenance des rattachements retenus. Ce classement ne prétend pas attribuer un secteur à une date donnée.
