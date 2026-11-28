@@ -21,7 +21,7 @@ def main():
         page.route("https://tile.openstreetmap.org/**",lambda r:r.abort())
         for ident,entries in sorted(links.items()):
             for entry in entries:
-                page.goto(base+"/organismes/#"+ident,wait_until="domcontentloaded",timeout=60000)
+                page.goto(base+"/organismes/?recette=g06-"+ident+"#"+ident,wait_until="domcontentloaded",timeout=60000)
                 page.locator("#details[open] .organismes-ressort-link").filter(has_text=str(entry["year"])).wait_for(timeout=30000)
                 assert page.locator("#details[open] .organismes-ressort-link").count()==len(entries)
                 page.locator("#details[open] .organismes-ressort-link").filter(has_text=str(entry["year"])).click()
@@ -45,8 +45,9 @@ def main():
         assert "n’est pas attesté" in page.locator("#territoires-status").inner_text()
         assert page.locator("#territoires-detail .territoires-organisme-link").count()==0
         # Aucun lien ajouté aux conseils ni aux autorités anciennes.
-        for ident in ["ORG-0770","ORG-0771","ORG-0772","ORG-0001"]:
-            page.goto(base+"/organismes/#"+ident,wait_until="domcontentloaded")
+        old=next(r["id"] for r in read(a.site/"data/organismes.json")["authorities"] if r["presentation"]["visible"] and r["id"] not in links and r["id"] not in {"ORG-0770","ORG-0771","ORG-0772"})
+        for ident in ["ORG-0770","ORG-0771","ORG-0772",old]:
+            page.goto(base+"/organismes/?recette=g06-"+ident+"#"+ident,wait_until="domcontentloaded")
             page.wait_for_function("document.querySelector('#details')?.open",timeout=30000)
             assert page.locator("#detail-content .organismes-ressort-link").count()==0
         assert not errors,errors
