@@ -1,3 +1,4 @@
+from scripts.recette_instantanes_organismes import charger_instantane
 from scripts.recette_historique_organismes_158 import sans_a05f
 """Recette positive et négative des correspondances du lot A05b."""
 import copy,json,unittest
@@ -8,7 +9,7 @@ ROOT=Path(__file__).resolve().parents[1]
 class Publication154Tests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        current=json.loads((ROOT/'docs/data/organismes.json').read_text(encoding='utf-8'))
+        current=charger_instantane("1.63")
         # Reconstituer la publication 1.54 pour conserver son contrat historique.
         cls.data=sans_a05f(current)
         cls.data['provenance']['source_filename']='AdlFI_referentiel_1-54_A05B_CNRS_INRAP_LABOS_CANDIDAT.xlsx'
