@@ -104,8 +104,15 @@ class TestLot45HeuristPublication(unittest.TestCase):
         x = m["articles_lies"]
         self.assertEqual((x["articles"], x["contributions"], x["autorites_reliees"]),
                          (len(a["articles"]), len(a["contributions"]), a["totals"]["authorities"]))
-        self.assertEqual((x["auteurs"], x["collaborateurs"]), (3454, 439))
-        self.assertEqual(x["par_revue"], {"gallia": 1527, "gallia_prehistoire": 719})
+        roles = Counter(r["role"] for r in a["contributions"])
+        self.assertEqual((x["auteurs"], x["collaborateurs"]),
+                         (roles["auteur"], roles["collaborateur"]))
+        self.assertGreaterEqual(x["auteurs"], 3454)
+        self.assertGreaterEqual(x["collaborateurs"], 439)
+        revues = Counter(article["journal"] for article in a["articles"])
+        self.assertEqual(x["par_revue"], dict(revues))
+        self.assertGreaterEqual(revues["gallia"], 1527)
+        self.assertGreaterEqual(revues["gallia_prehistoire"], 719)
 
 
 if __name__ == "__main__":
