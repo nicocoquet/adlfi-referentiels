@@ -4,21 +4,89 @@
   "base_commit": "38cd0c2967943eab31d3401e3777df2237f79aca",
   "issue": 232,
   "notes": [
-    "Clés locales de recette, aucun identifiant ORG attribué.",
+    "Clés locales de recette ; identifiants ORG-0757 à ORG-0772 candidats dans le maître 1.64c, non publiés.",
     "Noms normalisés candidats, pas des citations diplomatiques.",
     "Dates à l’année et événements juridiques séparés ; absence de date précise ne signifie pas absence de preuve.",
     "Codes COG communaux candidats, non contrôlés dans Lieux ; ne pas créer d'autorité géographique en doublon.",
-    "Les niveaux interregional et instance_consultative nécessitent vérification de compatibilité avec maître/export/UI ; ne pas les injecter tels quels.",
+    "Type instance_consultative et qualification ORG acceptés par l’éditeur ; interregional utilisé comme périmètre de compétence, non échelon institutionnel des commissions.",
     "La séparation CIRA/CTRA en autorités distinctes est une décision éditoriale candidate, non un fait juridique déduit du seul renommage."
   ],
   "sources": {
     "D1994": {
       "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000183141",
-      "locator": "art. 1, 2, 13, 17, 23 et annexe (tableau non transcrit)"
+      "locator": "art. 1, 2, 13, 17, 23 et annexe vérifiée sur fac-similé",
+      "evidence": {
+        "kind": "fac_simile_annexe",
+        "document": "Décret 94-423 du 27 mai 1994, JORF du 29 mai 1994",
+        "title": "Compétence géographique et siège des commissions interrégionales de la recherche archéologique mentionnées à l'article 17",
+        "received": "2026-11-28",
+        "sha256": "e9187f426cb5f730186161442846cbfc385dbdc20f35dfd65ed8e65fddfd8f66",
+        "availability": "capture fournie par l’éditeur, non déposée dans le dépôt",
+        "rows": [
+          {
+            "key": "cira-centre-est",
+            "seat": "Lyon",
+            "regions": [
+              "Auvergne",
+              "Rhône-Alpes"
+            ]
+          },
+          {
+            "key": "cira-centre-nord",
+            "seat": "Orléans",
+            "regions": [
+              "Centre",
+              "Ile-de-France",
+              "Nord - Pas-de-Calais",
+              "Picardie"
+            ]
+          },
+          {
+            "key": "cira-ouest",
+            "seat": "Rennes",
+            "regions": [
+              "Bretagne",
+              "Basse-Normandie",
+              "Haute-Normandie",
+              "Pays de la Loire"
+            ]
+          },
+          {
+            "key": "cira-est",
+            "seat": "Dijon",
+            "regions": [
+              "Alsace",
+              "Bourgogne",
+              "Champagne-Ardenne",
+              "Franche-Comté",
+              "Lorraine"
+            ]
+          },
+          {
+            "key": "cira-sud-est",
+            "seat": "Marseille",
+            "regions": [
+              "Corse",
+              "Languedoc-Roussillon",
+              "Provence-Alpes-Côte d'Azur"
+            ]
+          },
+          {
+            "key": "cira-sud-ouest",
+            "seat": "Bordeaux",
+            "regions": [
+              "Aquitaine",
+              "Limousin",
+              "Midi-Pyrénées",
+              "Poitou-Charentes"
+            ]
+          }
+        ]
+      }
     },
     "D2007": {
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFSCTA000000902350",
-      "locator": "art. 28 et dispositif CIRA"
+      "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000246624",
+      "locator": "annexe, siège et ressort ; dénomination Commission de l’outre-mer"
     },
     "D2011": {
       "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000024232917",
@@ -59,6 +127,14 @@
     "CP": {
       "url": "https://www.legifrance.gouv.fr/codes/id/LEGISCTA000024241687",
       "locator": "CNRA et commissions, dispositions réglementaires"
+    },
+    "D2014": {
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000028595812",
+      "locator": "art. 5, extension du ressort sans changement de dénomination dans l’annexe"
+    },
+    "B2017": {
+      "url": "https://www.culture.gouv.fr/content/download/308824/pdf_file/CTRA-Bilan%20sur%20la%20mise%20en%20place%20et%20rapports%20d%27activit%C3%A9%202017.pdf?inLanguage=fre-FR&version=3",
+      "locator": "p. 6 et 126, instruction précédente; divergences internes signalées"
     }
   },
   "authorities": [
@@ -82,15 +158,31 @@
         "cog_code_candidate": "45234",
         "source": "D2011",
         "attested_at": "2011-05-27",
-        "continuity_unverified": true
+        "continuity_unverified": true,
+        "attestations": [
+          {
+            "source": "D1994",
+            "year": 1994
+          },
+          {
+            "source": "D2007",
+            "year": 2007
+          },
+          {
+            "source": "D2011",
+            "year": 2011
+          }
+        ]
       },
       "historical_names": [],
       "function": "évaluation scientifique de la recherche archéologique",
       "sources": [
         "D1994",
         "D2011",
-        "D2017"
-      ]
+        "D2017",
+        "D2007"
+      ],
+      "authority_id_candidate": "ORG-0757"
     },
     {
       "authority_id": null,
@@ -112,15 +204,31 @@
         "cog_code_candidate": "21231",
         "source": "D2011",
         "attested_at": "2011-05-27",
-        "continuity_unverified": true
+        "continuity_unverified": true,
+        "attestations": [
+          {
+            "source": "D1994",
+            "year": 1994
+          },
+          {
+            "source": "D2007",
+            "year": 2007
+          },
+          {
+            "source": "D2011",
+            "year": 2011
+          }
+        ]
       },
       "historical_names": [],
       "function": "évaluation scientifique de la recherche archéologique",
       "sources": [
         "D1994",
         "D2011",
-        "D2017"
-      ]
+        "D2017",
+        "D2007"
+      ],
+      "authority_id_candidate": "ORG-0758"
     },
     {
       "authority_id": null,
@@ -142,15 +250,31 @@
         "cog_code_candidate": "69123",
         "source": "D2011",
         "attested_at": "2011-05-27",
-        "continuity_unverified": true
+        "continuity_unverified": true,
+        "attestations": [
+          {
+            "source": "D1994",
+            "year": 1994
+          },
+          {
+            "source": "D2007",
+            "year": 2007
+          },
+          {
+            "source": "D2011",
+            "year": 2011
+          }
+        ]
       },
       "historical_names": [],
       "function": "évaluation scientifique de la recherche archéologique",
       "sources": [
         "D1994",
         "D2011",
-        "D2017"
-      ]
+        "D2017",
+        "D2007"
+      ],
+      "authority_id_candidate": "ORG-0759"
     },
     {
       "authority_id": null,
@@ -172,15 +296,31 @@
         "cog_code_candidate": "13055",
         "source": "D2011",
         "attested_at": "2011-05-27",
-        "continuity_unverified": true
+        "continuity_unverified": true,
+        "attestations": [
+          {
+            "source": "D1994",
+            "year": 1994
+          },
+          {
+            "source": "D2007",
+            "year": 2007
+          },
+          {
+            "source": "D2011",
+            "year": 2011
+          }
+        ]
       },
       "historical_names": [],
       "function": "évaluation scientifique de la recherche archéologique",
       "sources": [
         "D1994",
         "D2011",
-        "D2017"
-      ]
+        "D2017",
+        "D2007"
+      ],
+      "authority_id_candidate": "ORG-0760"
     },
     {
       "authority_id": null,
@@ -202,15 +342,31 @@
         "cog_code_candidate": "33063",
         "source": "D2011",
         "attested_at": "2011-05-27",
-        "continuity_unverified": true
+        "continuity_unverified": true,
+        "attestations": [
+          {
+            "source": "D1994",
+            "year": 1994
+          },
+          {
+            "source": "D2007",
+            "year": 2007
+          },
+          {
+            "source": "D2011",
+            "year": 2011
+          }
+        ]
       },
       "historical_names": [],
       "function": "évaluation scientifique de la recherche archéologique",
       "sources": [
         "D1994",
         "D2011",
-        "D2017"
-      ]
+        "D2017",
+        "D2007"
+      ],
+      "authority_id_candidate": "ORG-0761"
     },
     {
       "authority_id": null,
@@ -232,15 +388,31 @@
         "cog_code_candidate": "35238",
         "source": "D2011",
         "attested_at": "2011-05-27",
-        "continuity_unverified": true
+        "continuity_unverified": true,
+        "attestations": [
+          {
+            "source": "D1994",
+            "year": 1994
+          },
+          {
+            "source": "D2007",
+            "year": 2007
+          },
+          {
+            "source": "D2011",
+            "year": 2011
+          }
+        ]
       },
       "historical_names": [],
       "function": "évaluation scientifique de la recherche archéologique",
       "sources": [
         "D1994",
         "D2011",
-        "D2017"
-      ]
+        "D2017",
+        "D2007"
+      ],
+      "authority_id_candidate": "ORG-0762"
     },
     {
       "authority_id": null,
@@ -262,23 +434,38 @@
         "cog_code_candidate": "97209",
         "source": "D2011",
         "attested_at": "2011-05-27",
-        "continuity_unverified": true
+        "continuity_unverified": true,
+        "attestations": [
+          {
+            "source": "D2007",
+            "year": 2007
+          },
+          {
+            "source": "D2014",
+            "year": 2014
+          }
+        ]
       },
       "historical_names": [
         {
-          "label": "Commission interrégionale de la recherche archéologique des départements d’outre-mer",
-          "start_year": 2007,
-          "end_year": 2014,
-          "precision": "année",
-          "status": "à confirmer sur décret et rapport"
+          "label": "CIRA des départements d’outre-mer",
+          "type": "variante_denomination",
+          "start_year": null,
+          "end_year": null,
+          "status": "forme d’usage attestée, sans période officielle démontrée",
+          "source": "B2017",
+          "historique_id_candidate": "HIS-0144"
         }
       ],
       "function": "évaluation scientifique de la recherche archéologique",
       "sources": [
         "D2007",
         "D2011",
-        "D2017"
-      ]
+        "D2017",
+        "D2014",
+        "B2017"
+      ],
+      "authority_id_candidate": "ORG-0763"
     },
     {
       "authority_id": null,
@@ -308,7 +495,8 @@
         "D2017",
         "A2017",
         "MC2026"
-      ]
+      ],
+      "authority_id_candidate": "ORG-0764"
     },
     {
       "authority_id": null,
@@ -338,7 +526,8 @@
         "D2017",
         "A2017",
         "MC2026"
-      ]
+      ],
+      "authority_id_candidate": "ORG-0765"
     },
     {
       "authority_id": null,
@@ -368,7 +557,8 @@
         "D2017",
         "A2017",
         "MC2026"
-      ]
+      ],
+      "authority_id_candidate": "ORG-0766"
     },
     {
       "authority_id": null,
@@ -398,7 +588,8 @@
         "D2017",
         "A2017",
         "MC2026"
-      ]
+      ],
+      "authority_id_candidate": "ORG-0767"
     },
     {
       "authority_id": null,
@@ -428,7 +619,8 @@
         "D2017",
         "A2017",
         "MC2026"
-      ]
+      ],
+      "authority_id_candidate": "ORG-0768"
     },
     {
       "authority_id": null,
@@ -458,7 +650,8 @@
         "D2017",
         "A2017",
         "MC2026"
-      ]
+      ],
+      "authority_id_candidate": "ORG-0769"
     },
     {
       "authority_id": null,
@@ -484,7 +677,8 @@
         "N1985",
         "D1994",
         "MC_CNRA"
-      ]
+      ],
+      "authority_id_candidate": "ORG-0770"
     },
     {
       "authority_id": null,
@@ -510,7 +704,8 @@
         "D2017",
         "CP",
         "MC_CNRA"
-      ]
+      ],
+      "authority_id_candidate": "ORG-0771"
     },
     {
       "authority_id": null,
@@ -534,7 +729,8 @@
         "D1994",
         "D2004",
         "D2007"
-      ]
+      ],
+      "authority_id_candidate": "ORG-0772"
     }
   ],
   "relations_candidates": [
@@ -606,11 +802,8 @@
     }
   ],
   "blockers": [
-    "maître XLSX non contrôlé",
-    "fac-similé annexe 1994 non lu",
     "siège Sud-Est : date précise du changement non établie",
     "transition CIRA/CTRA 2016-2017 et installation effective",
-    "qualification ORG/SER et périmètre interrégional",
-    "contrôle des dénominations historiques outre-mer et COG des sièges"
+    "contrôle des codes COG des sièges et projection 1.64c"
   ]
 }
