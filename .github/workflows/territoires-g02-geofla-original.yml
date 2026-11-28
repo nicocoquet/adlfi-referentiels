@@ -1,0 +1,74 @@
+name: Territoires — diagnostic GEOFLA original 2015
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/territoires-g02-geofla-original.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  geofla-original:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -m pip install --disable-pip-version-check 'shapely==2.1.2' 'py7zr==1.0.0' 'geopandas==1.1.2'
+      - name: Récupérer l'archive IGN déjà identifiée et vérifier son empreinte
+        run: |
+          set -euo pipefail
+          curl -fSL --retry 3 --connect-timeout 20 --max-time 180 'https://data.geopf.fr/telechargement/download/GEOFLA/GEOFLA_2-0_DEPARTEMENT_SHP_LAMB93_FXX_2015-03-04/GEOFLA_2-0_DEPARTEMENT_SHP_LAMB93_FXX_2015-03-04.7z' -o "$RUNNER_TEMP/geofla2015.7z"
+          echo "7831ad942f3c0646d7b9ebf9ba480dcf746d6f69d46834b38e36fa6681c1060e  $RUNNER_TEMP/geofla2015.7z" | sha256sum --check
+      - name: Contrôler les intersections en Lambert-93 avant transformation ou simplification
+        run: |
+          python3 - <<'PY'
+          import hashlib, itertools, json, os
+          from pathlib import Path
+          import geopandas as gpd
+          import py7zr
+          from shapely import union_all
+          root=Path(os.environ["RUNNER_TEMP"])
+          out=root/"geofla-original-diagnostic"
+          out.mkdir()
+          with py7zr.SevenZipFile(root/"geofla2015.7z","r") as archive:
+              names=[x for x in archive.getnames() if Path(x).name.lower()=="departement.shp"]
+              assert len(names)==1,names
+              archive.extractall(path=root/"geofla-extrait")
+          files=[x for x in (root/"geofla-extrait").rglob("*") if x.is_file() and x.name.lower()=="departement.shp"]
+          assert len(files)==1
+          layer=gpd.read_file(files[0])
+          assert layer.crs.to_epsg()==2154 and len(layer)==96
+          assert layer.CODE_DEPT.notna().all() and layer.CODE_REG.notna().all()
+          d={str(row.CODE_DEPT):(str(row.CODE_REG),row.geometry) for row in layer.itertuples()}
+          assert len(d)==96 and all(g.is_valid and not g.is_empty for _,g in d.values())
+          raw=Path("docs/data/lieux-historique/departements-2015.geojson").read_bytes()
+          assert hashlib.sha1(f"blob {len(raw)}\0".encode()+raw).hexdigest()=="8ced8804e11a64f56bdbb6e6306cef5dbd87fb2e"
+          p={f["properties"]["code"]:f["properties"]["code_region_parent"] for f in json.loads(raw)["features"]}
+          assert p=={k:r for k,(r,g) in d.items()}
+          groups={}
+          for k,(r,g) in d.items():
+              groups.setdefault(r,[]).append(g)
+          reg={r:union_all(gs) for r,gs in sorted(groups.items())}
+          assert len(reg)==22 and all(g.is_valid for g in reg.values())
+          def overlaps(gs):
+              out=[]
+              for (a,g),(b,h) in itertools.combinations(sorted(gs.items()),2):
+                  if g.intersects(h):
+                      v=g.intersection(h).area
+                      if v>0: out.append({"a":a,"b":b,"area_m2":v})
+              return out
+          dr=overlaps({k:g for k,(r,g) in d.items()})
+          rr=overlaps(reg)
+          report={"status":"DIAGNOSTIC_NON_PUBLIABLE","archive_sha256":"7831ad942f3c0646d7b9ebf9ba480dcf746d6f69d46834b38e36fa6681c1060e","crs":"EPSG:2154","department_count":96,"region_count":22,"department_overlap_count":len(dr),"region_overlap_count":len(rr),"department_overlaps":dr,"region_overlaps":rr,"method":"source originale, unions sans modification ni simplification; seuil de signalement strictement supérieur à zéro"}
+          (out/"rapport-geofla-original-2015.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n")
+          print(json.dumps(report,ensure_ascii=False))
+          PY
+          git diff --exit-code -- docs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: territoires-geofla-original-2015-diagnostic
+          path: ${{ runner.temp }}/geofla-original-diagnostic/
+          if-no-files-found: error
+          retention-days: 30
