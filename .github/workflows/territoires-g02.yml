@@ -1,0 +1,40 @@
+name: Territoires — recette G02 CIRA métropolitaines
+on:
+  pull_request:
+    paths:
+      - 'recette/territoires/generer_g02_cira_metropole.py'
+      - 'recette/territoires/lot01-ressorts-candidates-v01.json'
+      - 'docs/data/lieux-historique/regions-2015.geojson'
+      - '.github/workflows/territoires-g02.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  g02:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Installer la version Shapely utilisée pour la qualification Lieux
+        run: python3 -m pip install --disable-pip-version-check 'shapely==2.1.2'
+      - name: Générer deux fois, vérifier la reproductibilité et la topologie
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m py_compile recette/territoires/generer_g02_cira_metropole.py
+          python3 recette/territoires/generer_g02_cira_metropole.py --output "$RUNNER_TEMP/g02"
+          python3 recette/territoires/generer_g02_cira_metropole.py --output "$RUNNER_TEMP/g02-reproduction"
+          diff -qr "$RUNNER_TEMP/g02" "$RUNNER_TEMP/g02-reproduction"
+          cat "$RUNNER_TEMP/g02/rapport-g02.json"
+          git diff --exit-code -- docs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: territoires-g02-candidat
+          path: ${{ runner.temp }}/g02/
+          if-no-files-found: error
+          retention-days: 30
