@@ -60,7 +60,7 @@ def main():
     s=html.read_text(encoding="utf-8")
     needle='<div id="map" class="map"'
     require(s.count(needle)==1,"point d'intégration HTML")
-    section='<section class="territoires-prototype" aria-label="Ressorts de la recherche archéologique"><label><input id="territoires-toggle" type="checkbox"> Afficher les ressorts CIRA / CTRA <small>(prototype)</small></label><div id="territoires-panel" hidden><p id="territoires-status" role="status"></p><div id="territoires-list" aria-label="Légende des ressorts"></div><div id="territoires-detail" aria-live="polite"></div></div></section>'
+    section='<section class="territoires-prototype" aria-label="Ressorts de la recherche archéologique"><label class="territoires-toggle-label"><input id="territoires-toggle" type="checkbox" aria-controls="territoires-panel"> <span>Ressorts de la recherche archéologique <small>CIRA / CTRA · prototype</small></span></label><div id="territoires-panel" hidden><p id="territoires-status" role="status"></p><div class="territoires-key" aria-label="Convention graphique"><span><i></i> Millésime sélectionné</span><span><i class="dashed"></i> Repère d’un autre millésime</span></div><div id="territoires-list" aria-label="Légende des ressorts"></div><div id="territoires-detail" aria-live="polite"></div></div></section>'
     # Placer la commande après la carte, avant les contrôles de référence.
     anchor='<label class="reference"><input type="checkbox" id="reference"'
     require(s.count(anchor)==1,"point d'intégration contrôle")
@@ -69,7 +69,7 @@ def main():
     anchor='<script src="../assets/lieux-multiechelon.js?'
     require(s.count(anchor)==1,"script Lieux")
     s=s.replace(anchor,'<script src="../assets/territoires-prototype.js" defer></script>\n  '+anchor)
-    s=s.replace('20261120-recherche-millesime1','g05-prototype-1')
+    s=s.replace('20261120-recherche-millesime1','g05-prototype-2')
     html.write_text(s,encoding="utf-8")
     js=out/"assets/lieux-multiechelon.js"
     s=js.read_text(encoding="utf-8")
@@ -77,6 +77,6 @@ def main():
     require(s.count(anchor)==1,"point d'intégration Leaflet")
     s=s.replace(anchor,"  window.AdlfiTerritoiresPrototype.attach(state.map,L,{root:ROOT+'territoires-prototype/',year,reference:()=>$('reference').checked});\n"+anchor)
     js.write_text(s,encoding="utf-8")
-    (out/"assets/territoires-prototype.css").write_text(".territoires-prototype{padding:.75rem 1rem;border-top:1px solid #d5dfe2;font-size:.9rem}.territoires-prototype label{font-weight:600;display:flex;align-items:center;gap:.45rem}.territoires-prototype small{font-weight:400}.territoires-prototype [hidden]{display:none!important}#territoires-list{display:flex;flex-wrap:wrap;gap:.35rem}.territoires-row{display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid #ccd5da;border-radius:4px;padding:.35rem .5rem;cursor:pointer;color:#163b49}.territoires-row[aria-pressed=true]{border:2px solid #163b49}.territoires-swatch{display:inline-block;width:1em;height:1em;border-radius:2px}#territoires-detail{margin-top:.6rem}#territoires-detail h3{margin:.5rem 0}#territoires-detail p{margin:.3rem 0}#territoires-detail ul{columns:2;padding-left:1.3rem} @media(max-width:600px){#territoires-detail ul{columns:1}}",encoding="utf-8")
+    shutil.copyfile(HERE/"territoires-prototype.css",out/"assets/territoires-prototype.css")
     print("G05 : 14 versions, 13 autorités ; site de recette assemblé hors docs :",out)
 if __name__=="__main__":main()

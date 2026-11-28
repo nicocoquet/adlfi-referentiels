@@ -41,11 +41,25 @@ def main():
         page.locator("#territoires-list button").filter(has_text="CTRA Sud-Est").click()
         assert "ORG-0766" in page.locator("#territoires-detail").inner_text()
         assert "Corse" in page.locator("#territoires-detail").inner_text()
+        assert page.locator("#territoires-panel").get_attribute("data-selected")=="ctra-sud-est-v1"
+        assert page.locator("#territoires-map-pane").evaluate("el=>getComputedStyle(el).pointerEvents")=="none"
+        assert page.locator("#territoires-map-pane canvas").evaluate("el=>getComputedStyle(el).pointerEvents")=="none"
+        assert page.locator("#territoires-detail .territoires-sources").get_attribute("open") is None
+        page.locator("#territoires-detail summary").click()
+        assert page.locator("#territoires-detail a").count()>0
+        page.locator("#territoires-detail summary").click()
         capture("g05-ctra-2026")
+        page.locator("#territoires-detail .territoires-fit").click()
+        capture("g05-ctra-sud-est-cadrage")
+        page.locator("#territoires-detail .territoires-close").click()
+        assert page.locator("#territoires-panel").get_attribute("data-selected")==""
+        assert page.locator("#territoires-detail").inner_text()==""
+        page.locator("#reset").click()
         for y,n in [(1994,0),(1995,6),(2007,6),(2008,7),(2014,7),(2015,7),(2017,7),(2018,6),(2026,6)]:
             year(y);ready(y,n,n)
             if y==2017:
                 assert "Transition" in page.locator("#territoires-status").inner_text()
+                assert page.locator("#territoires-list .is-reference").count()==7
                 capture("g05-transition-2017")
         year(2015);ready(2015,7,7)
         page.locator("#reference").uncheck();ready(2015,7,6)
@@ -53,6 +67,7 @@ def main():
         page.locator("#reference").check();ready(2017,7,7)
         page.locator("#territoires-list button").filter(has_text="CIRA Outre-mer").click()
         assert "Saint-Martin" in page.locator("#territoires-detail").inner_text()
+        assert page.locator("#territoires-detail .territoires-fit").count()==0
         year(2008);ready(2008,7,7)
         page.locator("#territoires-list button").filter(has_text="CIRA Outre-mer").click()
         assert "Saint-Martin" not in page.locator("#territoires-detail").inner_text()
@@ -69,6 +84,10 @@ def main():
         page.locator("#territoires-toggle").uncheck()
         assert page.locator("#territoires-panel").is_hidden()
         assert page.locator("#territoires-map-pane canvas").count()==0
+        page.set_viewport_size({"width":390,"height":844})
+        page.locator("#territoires-toggle").check();ready(2026,6,6)
+        assert page.locator("#territoires-list").evaluate("el=>el.scrollWidth<=el.clientWidth+1")
+        capture("g05-mobile-2026")
         assert not errors,errors
         print("G05 Chromium OK : transitions, référence, fiches, couche indépendante, recherche administrative")
         browser.close()

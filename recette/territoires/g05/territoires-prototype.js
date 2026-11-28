@@ -25,12 +25,14 @@ function attach(map,L,options){
  if(!control||!panel||!list||!status||!detail||!map)return;
  const pane=map.createPane('territoiresReferencePane');
  pane.id='territoires-map-pane';
- pane.style.zIndex='350'; // en dessous du pane administratif Leaflet (400)
+ pane.style.zIndex='450'; // trait scientifique au-dessus des limites administratives
  pane.style.pointerEvents='none';
  const renderer=L.canvas({pane:'territoiresReferencePane',padding:0.3});
- let layer=null,source=null,sequence=0,selected=null;
+ let layer=null,source=null,sequence=0,selected=null,drawnByKey=new Map(),rowsByKey=new Map();
  const cache=new Map();
- function clear(){if(layer){map.removeLayer(layer);layer=null;}if(map.hasLayer(renderer))map.removeLayer(renderer);}
+ function clear(){if(layer){map.removeLayer(layer);layer=null;}if(map.hasLayer(renderer))map.removeLayer(renderer);drawnByKey=new Map();rowsByKey=new Map();}
+ function featureStyle(r){const active=selected===r.v.key;return {color:r.color,fillColor:r.color,weight:active?4.5:3.1,opacity:active?1:.95,fillOpacity:active?.30:.12,dashArray:r.isReference?'8,5':null};}
+ function highlight(){for(const [k,l] of drawnByKey){l.setStyle(featureStyle(rowsByKey.get(k)));if(k===selected)l.bringToFront();}panel.dataset.selected=selected||'';}
  function fetchJSON(url){
    if(!cache.has(url))cache.set(url,fetch(url,{cache:'force-cache'}).then(r=>{if(!r.ok)throw Error('Source indisponible '+url);return r.json();}).catch(e=>{cache.delete(url);throw e;}));
    return cache.get(url);
@@ -38,25 +40,35 @@ function attach(map,L,options){
  function showDetail(row){
    detail.replaceChildren();
    if(!row)return;
-   const h=document.createElement('h3');h.textContent=row.t.label;detail.append(h);
-   const p=document.createElement('p');p.textContent='Identifiant candidat : '+row.t.authority_id_candidate+' · '+row.v.interval.from+' – '+(row.v.interval.to_exclusive||'en cours')+' (fin exclusive).';detail.append(p);
+   const header=document.createElement('div');header.className='territoires-detail-head';
+   const h=document.createElement('h3');h.textContent=row.t.label;header.append(h);
+   const actions=document.createElement('div');actions.className='territoires-actions';
+   if(row.visible&&!row.t.key.endsWith('-outre-mer')&&drawnByKey.has(row.v.key)){
+     const zoom=document.createElement('button');zoom.type='button';zoom.className='territoires-fit';zoom.textContent='Cadrer le ressort';zoom.addEventListener('click',()=>map.fitBounds(drawnByKey.get(row.v.key).getBounds(),{padding:[35,35],maxZoom:9,animate:false}));actions.append(zoom);
+   }
+   const close=document.createElement('button');close.type='button';close.className='territoires-close';close.textContent='Fermer';close.setAttribute('aria-label','Fermer la fiche du ressort');
+   close.addEventListener('click',()=>{const previous=selected;selected=null;highlight();detail.replaceChildren();for(const b of list.querySelectorAll('button')){b.setAttribute('aria-pressed','false');if(b.dataset.version===previous)b.focus();}});actions.append(close);header.append(actions);detail.append(header);
+   const p=document.createElement('p');p.className='territoires-meta';p.textContent='Identifiant candidat : '+row.t.authority_id_candidate+' · '+row.v.interval.from+' – '+(row.v.interval.to_exclusive||'en cours')+' (fin exclusive).';detail.append(p);
+   const subtitle=document.createElement('h4');subtitle.textContent='Composition du ressort';detail.append(subtitle);
    const ul=document.createElement('ul');
    for(const m of row.v.members){const li=document.createElement('li');li.textContent=m.label+' ('+m.code+')';ul.append(li);}
    detail.append(ul);
-   const note=document.createElement('p');note.textContent='Contour de référence : '+row.b.reference_date.slice(0,4)+' (édition '+row.b.geometry_edition+'). Ni limite homologuée ni restitution historique.';detail.append(note);
+   const note=document.createElement('p');note.className='territoires-note';note.textContent='Contour de référence : '+row.b.reference_date.slice(0,4)+' (édition '+row.b.geometry_edition+'). Ni limite homologuée ni restitution historique.';detail.append(note);
    const reserve=document.createElement('p');reserve.textContent='Autorité candidate, non publiée dans Organismes. Ressort réglementaire, non preuve de compétence exercée sur une opération particulière.';detail.append(reserve);
+   const evidence=document.createElement('details');evidence.className='territoires-sources';const summary=document.createElement('summary');summary.textContent='Sources réglementaires et documentaires';evidence.append(summary);
    for(const k of row.v.sources||[]){
      const s=source.sources[k];if(!s||!/^https:\/\//.test(s.url))continue;
      const a=document.createElement('a');a.href=s.url;a.textContent=k+' — '+(s.locator||'Source');a.target='_blank';a.rel='noopener noreferrer';
-     const item=document.createElement('p');item.append(a);detail.append(item);
+     const item=document.createElement('p');item.append(a);evidence.append(item);
    }
+   detail.append(evidence);
  }
  async function refresh(){
    const token=++sequence;
    const year=options.year(), reference=options.reference();
    clear();list.replaceChildren();detail.replaceChildren();
    panel.hidden=!control.checked;
-   if(!control.checked){selected=null;return;}
+   if(!control.checked){selected=null;panel.dataset.selected='';return;}
    panel.dataset.year=String(year);panel.dataset.state='loading';panel.dataset.active='0';panel.dataset.drawn='0';
    status.textContent='Chargement des ressorts candidats…';
    try{
@@ -69,34 +81,38 @@ function attach(map,L,options){
      const fcs=await Promise.all(products.map(k=>fetchJSON(options.root+source.products.find(p=>p.key===k).file)));
      if(token!==sequence)return;
      const features=new Map(fcs.flatMap(fc=>fc.features.map(f=>[String(f.id??f.properties.version_key),f])));
-     const byKey=new Map(drawable.map(r=>[r.v.key,r]));
+     const byKey=new Map(drawable.map(r=>[r.v.key,r]));rowsByKey=byKey;
      const displayed=drawable.map(r=>{
        const f=features.get(r.v.key);if(!f)throw Error('Géométrie absente '+r.v.key);
        return f;
      });
      if(displayed.length)layer=L.geoJSON({type:'FeatureCollection',features:displayed},{
        pane:'territoiresReferencePane',renderer,interactive:false,
-       style:f=>{const r=byKey.get(String(f.id??f.properties.version_key));return {color:r.color,fillColor:r.color,weight:2.5,opacity:.95,fillOpacity:.18,dashArray:r.isReference?'6,5':null};}
+       style:f=>featureStyle(byKey.get(String(f.id??f.properties.version_key))),
+       onEachFeature:(f,l)=>drawnByKey.set(String(f.id??f.properties.version_key),l)
      }).addTo(map);
      for(const r of rows){
        const btn=document.createElement('button');btn.type='button';btn.className='territoires-row';btn.dataset.version=r.v.key;
-       const sw=document.createElement('span');sw.className='territoires-swatch';sw.style.backgroundColor=r.color;sw.setAttribute('aria-hidden','true');
-       const txt=document.createElement('span');txt.textContent=r.t.label+' · '+r.b.reference_date.slice(0,4)+(r.visible?'':' (contour masqué)');
-       btn.append(sw,txt);btn.setAttribute('aria-pressed',String(selected===r.v.key));
-       btn.addEventListener('click',()=>{selected=r.v.key;for(const b of list.querySelectorAll('button'))b.setAttribute('aria-pressed',String(b===btn));showDetail(r);});
+       const sw=document.createElement('span');sw.className='territoires-swatch';sw.style.color=r.color;sw.classList.toggle('is-reference',r.isReference);sw.classList.toggle('is-hidden',!r.visible);sw.setAttribute('aria-hidden','true');
+       const txt=document.createElement('span');txt.className='territoires-row-text';
+       const name=document.createElement('strong');name.textContent=r.t.label;
+       const meta=document.createElement('small');meta.textContent=(r.isReference?'Repère ':'Contour ')+r.b.reference_date.slice(0,4)+(r.visible?'':' · masqué');
+       txt.append(name,meta);btn.append(sw,txt);btn.setAttribute('aria-pressed',String(selected===r.v.key));
+       btn.addEventListener('click',()=>{selected=selected===r.v.key?null:r.v.key;for(const b of list.querySelectorAll('button'))b.setAttribute('aria-pressed',String(b.dataset.version===selected));highlight();showDetail(selected?r:null);});
        list.append(btn);
      }
-     if(selected)showDetail(rows.find(r=>r.v.key===selected));
+     highlight();if(selected)showDetail(rows.find(r=>r.v.key===selected));
      let msg=rows.length?rows.length+' ressorts réglementaires · '+displayed.length+' tracés affichés.':'Aucune CIRA/CTRA instituée au 1er janvier '+year+' ; cela ne signifie pas absence d’instance d’évaluation.';
      if(rows.some(r=>r.isReference))msg+=' Les millésimes des contours sont indiqués séparément ; les repères hors année sont discontinus et peuvent être masqués.';
      if(year===2017)msg+=' Transition : ancien découpage annexé au 1er janvier ; dénomination législative CTRA depuis 2016, mandats effectifs à instruire.';
-     if(year===2015)msg+=' La couche CIRA utilise le fond reconstruit en recette ; le fond administratif actuellement publié reste inchangé.';
+     if(year>=1995&&year<=2017)msg+=' CIRA métropolitaines : fond 2015 reconstruit en recette, distinct des contours administratifs actuellement publiés.';
      status.textContent=msg;panel.dataset.state='ready';panel.dataset.active=String(rows.length);panel.dataset.drawn=String(displayed.length);
    }catch(e){if(token!==sequence)return;clear();list.replaceChildren();detail.replaceChildren();panel.dataset.state='error';status.textContent='Ressorts indisponibles : '+e.message;}
  }
  control.addEventListener('change',refresh);
- $('year').addEventListener('input',refresh);
- $('year').addEventListener('change',refresh);
+ let timer=null;
+ $('year').addEventListener('input',()=>{clearTimeout(timer);++sequence;clear();list.replaceChildren();detail.replaceChildren();if(control.checked){panel.dataset.state='loading';panel.dataset.active='0';panel.dataset.drawn='0';status.textContent='Actualisation des ressorts…';timer=setTimeout(refresh,160);}});
+ $('year').addEventListener('change',()=>{clearTimeout(timer);refresh();});
  $('reference').addEventListener('change',refresh);
  return {refresh};
 }
