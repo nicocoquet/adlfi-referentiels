@@ -1,0 +1,43 @@
+name: Territoires — G06 navigation croisée
+on:
+  pull_request:
+    paths:
+      - 'recette/territoires/produits-g04/**'
+      - 'recette/territoires/organismes_165_CANDIDAT.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  navigation:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Vérifier les produits durables
+        run: |
+          test -d recette/territoires/produits-g04
+          test -f recette/territoires/organismes_165_CANDIDAT.json
+      - run: |
+          python3 -m pip install --disable-pip-version-check 'shapely==2.1.2' 'playwright==1.58.0'
+          python3 -m playwright install chromium
+      - name: Contrôler et assembler le site de recette
+        run: |
+          python3 recette/territoires/g06/assembler_navigation.py --products recette/territoires/produits-g04 --catalogue recette/territoires/organismes_165_CANDIDAT.json --output "$RUNNER_TEMP/site-g06"
+          node --check "$RUNNER_TEMP/site-g06/assets/organismes.js"
+          node --check "$RUNNER_TEMP/site-g06/assets/lieux-multiechelon.js"
+          node --check "$RUNNER_TEMP/site-g06/assets/territoires-prototype.js"
+          git diff --exit-code -- docs
+      - name: Vérifier les 14 allers-retours avec le catalogue réel
+        run: python3 recette/territoires/g06/test_navigation.py --site "$RUNNER_TEMP/site-g06" --captures "$RUNNER_TEMP/captures-g06"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: territoires-g06-captures
+          path: ${{ runner.temp }}/captures-g06/
+          if-no-files-found: ignore
+          retention-days: 30
