@@ -102,7 +102,7 @@ function attach(map,L,options){
        list.append(btn);
      }
      highlight();if(selected)showDetail(rows.find(r=>r.v.key===selected));
-     let msg=rows.length?rows.length+' ressorts réglementaires · '+displayed.length+' tracés affichés.':'Aucune CIRA/CTRA instituée au 1er janvier '+year+' ; cela ne signifie pas absence d’instance d’évaluation.';
+     let msg=rows.length?rows.length+' ressorts réglementaires · '+displayed.length+' tracés activés.':'Aucune CIRA/CTRA instituée au 1er janvier '+year+' ; cela ne signifie pas absence d’instance d’évaluation.';
      if(rows.some(r=>r.isReference))msg+=' Les millésimes des contours sont indiqués séparément ; les repères hors année sont discontinus et peuvent être masqués.';
      if(year===2017)msg+=' Transition : ancien découpage annexé au 1er janvier ; dénomination législative CTRA depuis 2016, mandats effectifs à instruire.';
      if(year>=1995&&year<=2017)msg+=' CIRA métropolitaines : fond 2015 reconstruit en recette, distinct des contours administratifs actuellement publiés.';

@@ -35,7 +35,19 @@ def main():
             assert page.locator("#territoires-list button").count()==n
         def year(y):
             page.locator("#year").evaluate("(el,y)=>{el.value=String(y);el.dispatchEvent(new Event('change',{bubbles:true}))}",y)
-        def capture(name): page.screenshot(path=str(a.captures/(name+".png")),full_page=True)
+        def painted():
+            # La présence d'un canvas n'atteste pas encore son rendu asynchrone.
+            page.wait_for_function("""() => {
+              const c=document.querySelector('#territoires-map-pane canvas');
+              if(!c||!c.width||!c.height)return false;
+              const a=c.getContext('2d').getImageData(0,0,c.width,c.height).data;
+              let count=0;for(let i=3;i<a.length;i+=4){if(a[i]&&++count>100)return true;}
+              return false;
+            }""",timeout=30000)
+        def capture(name):
+            painted()
+            page.evaluate("() => new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))")
+            page.screenshot(path=str(a.captures/(name+".png")),full_page=True)
         page.locator("#territoires-toggle").check();ready(2026,6,6)
         assert page.locator("#territoires-map-pane canvas").count()==1
         page.locator("#territoires-list button").filter(has_text="CTRA Sud-Est").click()
@@ -58,6 +70,7 @@ def main():
         for y,n in [(1994,0),(1995,6),(2007,6),(2008,7),(2014,7),(2015,7),(2017,7),(2018,6),(2026,6)]:
             year(y);ready(y,n,n)
             if y==2017:
+                page.wait_for_function("document.querySelector(\'#map-status\').textContent.includes(\'édition 2017-06-19\')",timeout=30000)
                 assert "Transition" in page.locator("#territoires-status").inner_text()
                 assert page.locator("#territoires-list .is-reference").count()==7
                 capture("g05-transition-2017")
@@ -85,6 +98,8 @@ def main():
         assert page.locator("#territoires-panel").is_hidden()
         assert page.locator("#territoires-map-pane canvas").count()==0
         page.set_viewport_size({"width":390,"height":844})
+        page.goto(base+"/lieux/",wait_until="domcontentloaded",timeout=60000)
+        page.wait_for_function("document.querySelector(\'#map-status\').textContent.includes(\'18 contours régionaux\')",timeout=60000)
         page.locator("#territoires-toggle").check();ready(2026,6,6)
         assert page.locator("#territoires-list").evaluate("el=>el.scrollWidth<=el.clientWidth+1")
         capture("g05-mobile-2026")
