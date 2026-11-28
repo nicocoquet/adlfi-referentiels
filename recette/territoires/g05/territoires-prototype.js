@@ -30,6 +30,16 @@ function attach(map,L,options){
  let renderer=null;
  let layer=null,source=null,sequence=0,selected=null,drawnByKey=new Map(),rowsByKey=new Map();
  const cache=new Map();
+ // Le mode croisé est activé uniquement par l'assemblage G06 après contrôle du catalogue.
+ const crossLinks=options.crossLinks===true;
+ let pending=crossLinks?new URLSearchParams(location.search).get('ressort'):null;
+ function syncLink(row){
+   if(!crossLinks)return;
+   const url=new URL(location.href);
+   if(row)url.searchParams.set('ressort',row.t.authority_id_candidate);
+   else url.searchParams.delete('ressort');
+   history.replaceState(null,'',url);
+ }
  function clear(){if(layer){map.removeLayer(layer);layer=null;}if(renderer&&map.hasLayer(renderer))map.removeLayer(renderer);renderer=null;drawnByKey=new Map();rowsByKey=new Map();}
  function featureStyle(r){const active=selected===r.v.key;return {color:r.color,fillColor:r.color,weight:active?4.5:3.1,opacity:active?1:.95,fillOpacity:active?.30:.12,dashArray:r.isReference?'8,5':null};}
  function highlight(){for(const [k,l] of drawnByKey){l.setStyle(featureStyle(rowsByKey.get(k)));if(k===selected)l.bringToFront();}panel.dataset.selected=selected||'';}
@@ -47,14 +57,17 @@ function attach(map,L,options){
      const zoom=document.createElement('button');zoom.type='button';zoom.className='territoires-fit';zoom.textContent='Cadrer le ressort';zoom.addEventListener('click',()=>map.fitBounds(drawnByKey.get(row.v.key).getBounds(),{padding:[35,35],maxZoom:9,animate:false}));actions.append(zoom);
    }
    const close=document.createElement('button');close.type='button';close.className='territoires-close';close.textContent='Fermer';close.setAttribute('aria-label','Fermer la fiche du ressort');
-   close.addEventListener('click',()=>{const previous=selected;selected=null;highlight();detail.replaceChildren();for(const b of list.querySelectorAll('button')){b.setAttribute('aria-pressed','false');if(b.dataset.version===previous)b.focus();}});actions.append(close);header.append(actions);detail.append(header);
-   const p=document.createElement('p');p.className='territoires-meta';p.textContent='Identifiant candidat : '+row.t.authority_id_candidate+' · '+row.v.interval.from+' – '+(row.v.interval.to_exclusive||'en cours')+' (fin exclusive).';detail.append(p);
+   close.addEventListener('click',()=>{const previous=selected;selected=null;syncLink(null);highlight();detail.replaceChildren();for(const b of list.querySelectorAll('button')){b.setAttribute('aria-pressed','false');if(b.dataset.version===previous)b.focus();}});actions.append(close);header.append(actions);detail.append(header);
+   const p=document.createElement('p');p.className='territoires-meta';p.textContent=(crossLinks?'Identifiant institutionnel : ':'Identifiant candidat : ')+row.t.authority_id_candidate+' · '+row.v.interval.from+' – '+(row.v.interval.to_exclusive||'en cours')+' (fin exclusive).';detail.append(p);
    const subtitle=document.createElement('h4');subtitle.textContent='Composition du ressort';detail.append(subtitle);
    const ul=document.createElement('ul');
    for(const m of row.v.members){const li=document.createElement('li');li.textContent=m.label+' ('+m.code+')';ul.append(li);}
    detail.append(ul);
    const note=document.createElement('p');note.className='territoires-note';note.textContent='Contour de référence : '+row.b.reference_date.slice(0,4)+' (édition '+row.b.geometry_edition+'). Ni limite homologuée ni restitution historique.';detail.append(note);
-   const reserve=document.createElement('p');reserve.textContent='Autorité candidate, non publiée dans Organismes. Ressort réglementaire, non preuve de compétence exercée sur une opération particulière.';detail.append(reserve);
+   const reserve=document.createElement('p');reserve.textContent=(crossLinks?'':'Autorité candidate, non publiée dans Organismes. ')+'Ressort réglementaire, non preuve de compétence exercée sur une opération particulière.';detail.append(reserve);
+   if(crossLinks&&source.catalogue_links?.includes(row.t.authority_id_candidate)){
+     const a=document.createElement('a');a.className='territoires-organisme-link';a.href='../organismes/#'+encodeURIComponent(row.t.authority_id_candidate);a.textContent='Consulter la fiche dans Organismes';detail.append(a);
+   }
    const evidence=document.createElement('details');evidence.className='territoires-sources';const summary=document.createElement('summary');summary.textContent='Sources réglementaires et documentaires';evidence.append(summary);
    for(const k of row.v.sources||[]){
      const s=source.sources[k];if(!s||!/^https:\/\//.test(s.url))continue;
@@ -68,13 +81,18 @@ function attach(map,L,options){
    const year=options.year(), reference=options.reference();
    clear();list.replaceChildren();detail.replaceChildren();
    panel.hidden=!control.checked;
-   if(!control.checked){selected=null;panel.dataset.selected='';return;}
+   if(!control.checked){selected=null;pending=null;syncLink(null);panel.dataset.selected='';return;}
    panel.dataset.year=String(year);panel.dataset.state='loading';panel.dataset.active='0';panel.dataset.drawn='0';
-   status.textContent='Chargement des ressorts candidats…';
+   status.textContent='Chargement des ressorts…';
    try{
      source=await fetchJSON(options.root+'registre.json');
      if(token!==sequence)return;
      const rows=selection(source,year,reference);
+     let inactiveRequest=false;
+     if(pending!==null){
+       const wanted=rows.find(r=>r.t.authority_id_candidate===pending&&source.catalogue_links?.includes(pending));
+       selected=wanted?.v.key||null;inactiveRequest=!wanted;pending=null;
+     }
      if(!rows.some(r=>r.v.key===selected))selected=null;
      const drawable=rows.filter(r=>r.visible);
      const products=[...new Set(drawable.map(r=>r.b.product_key))];
@@ -98,12 +116,13 @@ function attach(map,L,options){
        const name=document.createElement('strong');name.textContent=r.t.label;
        const meta=document.createElement('small');meta.textContent=(r.isReference?'Repère ':'Contour ')+r.b.reference_date.slice(0,4)+(r.visible?'':' · masqué');
        txt.append(name,meta);btn.append(sw,txt);btn.setAttribute('aria-pressed',String(selected===r.v.key));
-       btn.addEventListener('click',()=>{selected=selected===r.v.key?null:r.v.key;for(const b of list.querySelectorAll('button'))b.setAttribute('aria-pressed',String(b.dataset.version===selected));highlight();showDetail(selected?r:null);});
+       btn.addEventListener('click',()=>{selected=selected===r.v.key?null:r.v.key;for(const b of list.querySelectorAll('button'))b.setAttribute('aria-pressed',String(b.dataset.version===selected));syncLink(selected?r:null);highlight();showDetail(selected?r:null);});
        list.append(btn);
      }
-     highlight();if(selected)showDetail(rows.find(r=>r.v.key===selected));
+     const selectedRow=rows.find(r=>r.v.key===selected);syncLink(selectedRow);highlight();if(selectedRow)showDetail(selectedRow);
      let msg=rows.length?rows.length+' ressorts réglementaires · '+displayed.length+' tracés activés.':'Aucune CIRA/CTRA instituée au 1er janvier '+year+' ; cela ne signifie pas absence d’instance d’évaluation.';
      if(rows.some(r=>r.isReference))msg+=' Les millésimes des contours sont indiqués séparément ; les repères hors année sont discontinus et peuvent être masqués.';
+     if(inactiveRequest)msg+=' Le ressort demandé n’est pas attesté pour cette année, ou son identifiant est inconnu.';
      if(year===2017)msg+=' Transition : ancien découpage annexé au 1er janvier ; dénomination législative CTRA depuis 2016, mandats effectifs à instruire.';
      if(year>=1995&&year<=2017)msg+=' CIRA métropolitaines : fond 2015 reconstruit en recette, distinct des contours administratifs actuellement publiés.';
      status.textContent=msg;panel.dataset.state='ready';panel.dataset.active=String(rows.length);panel.dataset.drawn=String(displayed.length);
@@ -114,6 +133,7 @@ function attach(map,L,options){
  $('year').addEventListener('input',()=>{clearTimeout(timer);++sequence;clear();list.replaceChildren();detail.replaceChildren();if(control.checked){panel.dataset.state='loading';panel.dataset.active='0';panel.dataset.drawn='0';status.textContent='Actualisation des ressorts…';timer=setTimeout(refresh,160);}});
  $('year').addEventListener('change',()=>{clearTimeout(timer);refresh();});
  $('reference').addEventListener('change',refresh);
+ if(pending!==null){control.checked=true;refresh();}
  return {refresh};
 }
 return {selection,attach};
