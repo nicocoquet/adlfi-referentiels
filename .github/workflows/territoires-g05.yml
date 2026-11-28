@@ -1,0 +1,72 @@
+name: Territoires — G05 prototype cartographique Lieux
+on:
+  pull_request:
+    paths:
+      - 'recette/territoires/g05/**'
+      - 'recette/territoires/qualification-geometrique-g04-v01.json'
+      - 'recette/territoires/rapport-g04-audit-compatibilite.json'
+      - '.github/workflows/territoires-g05.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  prototype:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python3 -m pip install --disable-pip-version-check 'shapely==2.1.2' 'playwright==1.58.0'
+          python3 -m playwright install chromium
+      - uses: actions/download-artifact@v4
+        with:
+          name: territoires-g01-candidat
+          run-id: 46188374070
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/products/g01
+      - uses: actions/download-artifact@v4
+        with:
+          name: territoires-g02b-candidat
+          run-id: 46189555910
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/products/g02b
+      - uses: actions/download-artifact@v4
+        with:
+          name: territoires-g03b-candidat
+          run-id: 46189630554
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/products/g03b
+      - name: Assembler un site de recette hors docs et contrôler les 84 années
+        run: |
+          set -euo pipefail
+          python3 recette/territoires/g05/assembler_prototype.py --products "$RUNNER_TEMP/products" --output "$RUNNER_TEMP/site-g05"
+          node --check recette/territoires/g05/territoires-prototype.js
+          node --check "$RUNNER_TEMP/site-g05/assets/lieux-multiechelon.js"
+          node - <<'JS'
+          const assert=require('node:assert/strict');
+          const fs=require('node:fs');
+          const core=require('./recette/territoires/g05/territoires-prototype.js');
+          const r=JSON.parse(fs.readFileSync(process.env.RUNNER_TEMP+'/site-g05/data/territoires-prototype/registre.json'));
+          for(let y=1943;y<=2026;y++){
+            const expected=y<=1994?0:y<=2007?6:y<=2017?7:6;
+            const rows=core.selection(r,y,true);
+            assert.equal(rows.length,expected);
+            assert.equal(new Set(rows.map(x=>x.t.authority_id_candidate)).size,expected);
+            assert.equal(core.selection(r,y,false).filter(x=>x.visible).length,y===2015||y===2026?6:0);
+          }
+          console.log('84 états annuels et références : OK');
+          JS
+          git diff --exit-code -- docs
+      - name: Recette Chromium intégrée
+        run: python3 recette/territoires/g05/test_prototype_navigateur.py --site "$RUNNER_TEMP/site-g05" --captures "$RUNNER_TEMP/captures-g05"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: territoires-g05-captures
+          path: ${{ runner.temp }}/captures-g05/
+          if-no-files-found: ignore
+          retention-days: 30
