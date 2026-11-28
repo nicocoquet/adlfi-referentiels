@@ -2,12 +2,12 @@
   "schema_version": "0.1.0",
   "dataset": "adlfi-referentiels/personnes-articles",
   "publication_status": "PUBLIC_PILOT",
-  "scope_note": "Corpus bibliographique pilote non exhaustif de Gallia et Gallia Préhistoire, issu de l'export Heurist du 27 novembre 2026 : 2 208 articles et 3 778 relations (3 354 auteur, 424 collaborateur) associées à 1 423 autorités Personnes. Les rôles proviennent des champs de contribution de chaque article.",
+  "scope_note": "Corpus bibliographique pilote non exhaustif de Gallia et Gallia Préhistoire, issu de l'export Heurist du 27 novembre 2026 : 2 246 articles et 3 893 relations (3 454 auteur, 439 collaborateur) associées à 1 468 autorités Personnes. Les rôles proviennent des champs de contribution de chaque article.",
   "source_sha256": "de44407287e2f85132338119354924458320b2dd90cfd4ac30b8b4ee6c44c051",
   "totals": {
-    "articles": 2208,
-    "contributions": 3778,
-    "authorities": 1423
+    "articles": 2246,
+    "contributions": 3893,
+    "authorities": 1468
   },
   "articles": [
     {
@@ -24297,6 +24297,424 @@
       "last_page": "294",
       "url": "https://journals.openedition.org/galliap/4186",
       "doi": "10.4000/galliap.4186"
+    },
+    {
+      "id": "heurist:1519:73:624",
+      "journal": "gallia",
+      "title": "La pyxide d'Appenwihr (Haut-Rhin)",
+      "year": 1968,
+      "volume": "Gallia, 26-2",
+      "first_page": "295",
+      "last_page": "300",
+      "url": "https://www.persee.fr/doc/galia_0016-4119_1968_num_26_2_2500",
+      "doi": "10.3406/galia.1968.2500"
+    },
+    {
+      "id": "heurist:1519:73:854",
+      "journal": "gallia",
+      "title": "Les quais nos 1, 12 et 13 du port romain de Saint-Lupien à Rezé/Ratiatum (Loire-Atlantique)",
+      "year": 2020,
+      "volume": "Gallia, 77-1",
+      "first_page": "119",
+      "last_page": "129",
+      "url": "https://journals.openedition.org/gallia/5488",
+      "doi": "10.4000/gallia.5488"
+    },
+    {
+      "id": "heurist:1519:73:986",
+      "journal": "gallia",
+      "title": "Les agglomérations de Nyon, Lausanne et Yverdon (Suisse) : trois exemples de l'ouest du plateau suisse entre Antiquité tardive et haut Moyen Âge",
+      "year": 2017,
+      "volume": "Gallia, 74-1",
+      "first_page": "195",
+      "last_page": "208",
+      "url": "https://journals.openedition.org/gallia/2421",
+      "doi": "10.4000/gallia.2421"
+    },
+    {
+      "id": "heurist:1519:73:41587",
+      "journal": "gallia_prehistoire",
+      "title": "Circonscription [préhistorique] de Champagne-Ardenne",
+      "year": 1983,
+      "volume": "Gallia Préhistoire, 26-2",
+      "first_page": "375",
+      "last_page": "395",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1983_num_26_2_1725",
+      "doi": ""
+    },
+    {
+      "id": "heurist:1519:73:41590",
+      "journal": "gallia_prehistoire",
+      "title": "Circonscription [préhistorique] de Bourgogne",
+      "year": 1982,
+      "volume": "Gallia Préhistoire, 25-2",
+      "first_page": "311",
+      "last_page": "356",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1982_num_25_2_1701",
+      "doi": ""
+    },
+    {
+      "id": "heurist:1519:73:41608",
+      "journal": "gallia_prehistoire",
+      "title": "Circonscription [préhistorique] de Champagne-Ardenne",
+      "year": 1981,
+      "volume": "Gallia Préhistoire, 24-2",
+      "first_page": "439",
+      "last_page": "476",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1981_num_24_2_1682",
+      "doi": ""
+    },
+    {
+      "id": "heurist:1519:73:41631",
+      "journal": "gallia_prehistoire",
+      "title": "Circonscription [préhistorique] de Bourgogne",
+      "year": 1978,
+      "volume": "Gallia Préhistoire, 21-2",
+      "first_page": "573",
+      "last_page": "604",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1978_num_21_2_1603",
+      "doi": ""
+    },
+    {
+      "id": "heurist:1519:73:41640",
+      "journal": "gallia_prehistoire",
+      "title": "Circonscription [préhistorique] de Champagne-Ardenne",
+      "year": 1978,
+      "volume": "Gallia Préhistoire, 21-2",
+      "first_page": "515",
+      "last_page": "546",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1978_num_21_2_1601",
+      "doi": ""
+    },
+    {
+      "id": "heurist:1519:73:41660",
+      "journal": "gallia_prehistoire",
+      "title": "Circonscription [préhistorique] de Champagne-Ardenne",
+      "year": 1976,
+      "volume": "Gallia Préhistoire, 19-2",
+      "first_page": "445",
+      "last_page": "478",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1976_num_19_2_1538",
+      "doi": ""
+    },
+    {
+      "id": "heurist:1519:73:41673",
+      "journal": "gallia_prehistoire",
+      "title": "Circonscription [préhistorique] de Bourgogne",
+      "year": 1974,
+      "volume": "Gallia Préhistoire, 17-2",
+      "first_page": "561",
+      "last_page": "587",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1974_num_17_2_1479",
+      "doi": ""
+    },
+    {
+      "id": "heurist:1519:73:41679",
+      "journal": "gallia_prehistoire",
+      "title": "Circonscription [préhistorique] de Champagne-Ardenne",
+      "year": 1974,
+      "volume": "Gallia Préhistoire, 17-2",
+      "first_page": "503",
+      "last_page": "539",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1974_num_17_2_1477",
+      "doi": ""
+    },
+    {
+      "id": "heurist:1519:73:41789",
+      "journal": "gallia_prehistoire",
+      "title": "Circonscription [préhistorique] de Champagne-Ardenne",
+      "year": 1986,
+      "volume": "Gallia Préhistoire, 29-2",
+      "first_page": "321",
+      "last_page": "336",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1986_num_29_2_2255",
+      "doi": ""
+    },
+    {
+      "id": "heurist:1519:73:41793",
+      "journal": "gallia_prehistoire",
+      "title": "Circonscription [préhistorique] de Bourgogne",
+      "year": 1985,
+      "volume": "Gallia Préhistoire, 28-2",
+      "first_page": "171",
+      "last_page": "210",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1985_num_28_2_2229",
+      "doi": ""
+    },
+    {
+      "id": "heurist:1519:73:41929",
+      "journal": "gallia_prehistoire",
+      "title": "La fin du Paléolithique supérieur en Franche-Comté : environnement, cultures, chronologie",
+      "year": 1996,
+      "volume": "Gallia Préhistoire, 38",
+      "first_page": "111",
+      "last_page": "248",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1996_num_38_1_2146",
+      "doi": "10.3406/galip.1996.2146"
+    },
+    {
+      "id": "heurist:1519:73:41976",
+      "journal": "gallia_prehistoire",
+      "title": "Étude d'un vase préhistorique",
+      "year": 1981,
+      "volume": "Gallia Préhistoire, 24-1",
+      "first_page": "255",
+      "last_page": "268",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1981_num_24_1_1672",
+      "doi": "10.3406/galip.1981.1672"
+    },
+    {
+      "id": "heurist:1519:73:41978",
+      "journal": "gallia_prehistoire",
+      "title": "La diffusion de l'outillage de pierre polie en Provence orientale",
+      "year": 1981,
+      "volume": "Gallia Préhistoire, 24-2",
+      "first_page": "281",
+      "last_page": "290",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1981_num_24_2_1675",
+      "doi": "10.3406/galip.1981.1675"
+    },
+    {
+      "id": "heurist:1519:73:41990",
+      "journal": "gallia_prehistoire",
+      "title": "Utilisation du ciseau dans le débitage du bois de renne à La Garenne-Saint-Marcel (Indre)",
+      "year": 1984,
+      "volume": "Gallia Préhistoire, 27-2",
+      "first_page": "245",
+      "last_page": "253",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1984_num_27_2_2211",
+      "doi": "10.3406/galip.1984.2211"
+    },
+    {
+      "id": "heurist:1519:73:42012",
+      "journal": "gallia_prehistoire",
+      "title": "L'industrie osseuse aurignacienne : essai régional de classification (Poitou, Charentes, Périgord)",
+      "year": 1975,
+      "volume": "Gallia Préhistoire, 18-1",
+      "first_page": "65",
+      "last_page": "156",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1975_num_18_1_1488",
+      "doi": "10.3406/galip.1975.1488"
+    },
+    {
+      "id": "heurist:1519:73:42018",
+      "journal": "gallia_prehistoire",
+      "title": "Analyse typologique et technologique des grattoirs magdaléniens de La Garenne à Saint-Marcel (Indre)",
+      "year": 1977,
+      "volume": "Gallia Préhistoire, 20-1",
+      "first_page": "1",
+      "last_page": "43",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1977_num_20_1_1547",
+      "doi": "10.3406/galip.1977.1547"
+    },
+    {
+      "id": "heurist:1519:73:42025",
+      "journal": "gallia_prehistoire",
+      "title": "L'industrie osseuse aurignacienne : essai régional de classification (Poitou, Charente, Périgord) (suite)",
+      "year": 1979,
+      "volume": "Gallia Préhistoire, 22-1",
+      "first_page": "205",
+      "last_page": "370",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1979_num_22_1_1624",
+      "doi": "10.3406/galip.1979.1624"
+    },
+    {
+      "id": "heurist:1519:73:42090",
+      "journal": "gallia_prehistoire",
+      "title": "Les bâtons percés : décors énigmatiques et fonction possible",
+      "year": 2001,
+      "volume": "Gallia Préhistoire, 43",
+      "first_page": "101",
+      "last_page": "151",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_2001_num_43_1_2176",
+      "doi": "10.3406/galip.2001.2176"
+    },
+    {
+      "id": "heurist:1519:73:42097",
+      "journal": "gallia_prehistoire",
+      "title": "Les productions lamellaires dans l'Aurignacien de l'abri Pataud, Les Eyzies-de-Tayac (Dordogne)",
+      "year": 2003,
+      "volume": "Gallia Préhistoire, 45",
+      "first_page": "113",
+      "last_page": "156",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_2003_num_45_1_2037",
+      "doi": "10.3406/galip.2003.2037"
+    },
+    {
+      "id": "heurist:1519:73:42102",
+      "journal": "gallia_prehistoire",
+      "title": "Usures expérimentales sur quatre bâtons percés utilisés comme bloqueurs de câble",
+      "year": 2004,
+      "volume": "Gallia Préhistoire, 46",
+      "first_page": "155",
+      "last_page": "169",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_2004_num_46_1_2041",
+      "doi": "10.3406/galip.2004.2041"
+    },
+    {
+      "id": "heurist:1519:73:42201",
+      "journal": "gallia_prehistoire",
+      "title": "L'abri Durand-Ruel, près Brantôme (Dordogne) et ses problèmes stratigraphiques",
+      "year": 1972,
+      "volume": "Gallia Préhistoire, 15-2",
+      "first_page": "323",
+      "last_page": "337",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1972_num_15_2_1419",
+      "doi": "10.3406/galip.1972.1419"
+    },
+    {
+      "id": "heurist:1519:73:42214",
+      "journal": "gallia_prehistoire",
+      "title": "Étude du climat des cavités naturelles dans les roches calcaires (grotte de Niaux)",
+      "year": 1977,
+      "volume": "Gallia Préhistoire, 20-1",
+      "first_page": "301",
+      "last_page": "322",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1977_num_20_1_1564",
+      "doi": "10.3406/galip.1977.1564"
+    },
+    {
+      "id": "heurist:1519:73:42232",
+      "journal": "gallia_prehistoire",
+      "title": "III. Étude odontologique",
+      "year": 1968,
+      "volume": "Gallia Préhistoire, 11-1",
+      "first_page": "225",
+      "last_page": "231",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1968_num_11_1_1316",
+      "doi": "10.3406/galip.1968.1316"
+    },
+    {
+      "id": "heurist:1519:73:42234",
+      "journal": "gallia_prehistoire",
+      "title": "II. Étude anthracologique",
+      "year": 1968,
+      "volume": "Gallia Préhistoire, 11-1",
+      "first_page": "219",
+      "last_page": "224",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1968_num_11_1_1315",
+      "doi": "10.3406/galip.1968.1315"
+    },
+    {
+      "id": "heurist:1519:73:42265",
+      "journal": "gallia_prehistoire",
+      "title": "IV. Synthèse odonto-anthropologique",
+      "year": 1992,
+      "volume": "Gallia Préhistoire, 34",
+      "first_page": "285",
+      "last_page": "288",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1992_num_34_1_2308",
+      "doi": "10.3406/galip.1992.2308"
+    },
+    {
+      "id": "heurist:1519:73:42267",
+      "journal": "gallia_prehistoire",
+      "title": "II. Étude anthropologique",
+      "year": 1992,
+      "volume": "Gallia Préhistoire, 34",
+      "first_page": "279",
+      "last_page": "281",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1992_num_34_1_2306",
+      "doi": "10.3406/galip.1992.2306"
+    },
+    {
+      "id": "heurist:1519:73:42329",
+      "journal": "gallia_prehistoire",
+      "title": "III. Les hommes de la sépulture II",
+      "year": 1967,
+      "volume": "Gallia Préhistoire, 10-1",
+      "first_page": "140",
+      "last_page": "155",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1967_num_10_1_1286",
+      "doi": "10.3406/galip.1967.1286"
+    },
+    {
+      "id": "heurist:1519:73:42349",
+      "journal": "gallia_prehistoire",
+      "title": "La parure : de sa production à l’image de soi",
+      "year": 2006,
+      "volume": "Gallia Préhistoire, 48",
+      "first_page": "35",
+      "last_page": "49",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_2006_num_48_1_2434",
+      "doi": "10.3406/galip.2006.2434"
+    },
+    {
+      "id": "heurist:1519:73:42358",
+      "journal": "gallia_prehistoire",
+      "title": "La parure : du lieu de production au lieu d’abandon",
+      "year": 2006,
+      "volume": "Gallia Préhistoire, 48",
+      "first_page": "132",
+      "last_page": "134",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_2006_num_48_1_2443",
+      "doi": "10.3406/galip.2006.2443"
+    },
+    {
+      "id": "heurist:1519:73:42390",
+      "journal": "gallia_prehistoire",
+      "title": "I. Étude préliminaire du matériel",
+      "year": 1972,
+      "volume": "Gallia Préhistoire, 15-2",
+      "first_page": "261",
+      "last_page": "308",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1972_num_15_2_1416",
+      "doi": "10.3406/galip.1972.1416"
+    },
+    {
+      "id": "heurist:1519:73:42401",
+      "journal": "gallia_prehistoire",
+      "title": "III. Étude des anomalies osseuses",
+      "year": 1975,
+      "volume": "Gallia Préhistoire, 18-2",
+      "first_page": "441",
+      "last_page": "443",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1975_num_18_2_1500",
+      "doi": "10.3406/galip.1975.1500"
+    },
+    {
+      "id": "heurist:1519:73:42429",
+      "journal": "gallia_prehistoire",
+      "title": "I. Étude archéologique",
+      "year": 1978,
+      "volume": "Gallia Préhistoire, 21-1",
+      "first_page": "1",
+      "last_page": "42",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1978_num_21_1_1580",
+      "doi": "10.3406/galip.1978.1580"
+    },
+    {
+      "id": "heurist:1519:73:42447",
+      "journal": "gallia_prehistoire",
+      "title": "Étude géologique du site",
+      "year": 1994,
+      "volume": "Gallia Préhistoire, 36",
+      "first_page": "72",
+      "last_page": "95",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1994_num_36_1_2097",
+      "doi": "10.3406/galip.1994.2097"
+    },
+    {
+      "id": "heurist:1519:73:42450",
+      "journal": "gallia_prehistoire",
+      "title": "III. Confrontation des résultats, réflexions",
+      "year": 1994,
+      "volume": "Gallia Préhistoire, 36",
+      "first_page": "106",
+      "last_page": "107",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1994_num_36_1_2099",
+      "doi": "10.3406/galip.1994.2099"
+    },
+    {
+      "id": "heurist:1519:73:42877",
+      "journal": "gallia",
+      "title": "Alimenter la ville de Lyon en eau : les galeries de captage antiques sous les collines de Fourvière et de la Croix-Rousse",
+      "year": 2023,
+      "volume": "Gallia, 80-1",
+      "first_page": "407",
+      "last_page": "420",
+      "url": "https://journals.openedition.org/gallia/8660",
+      "doi": "10.4000/11udl"
     }
   ],
   "contributions": [
@@ -46967,6 +47385,696 @@
       "person_id": "PER-001432",
       "role": "collaborateur",
       "position_in_role": 4
+    },
+    {
+      "article_id": "heurist:1519:73:43051",
+      "person_id": "PER-001441",
+      "role": "auteur",
+      "position_in_role": 4
+    },
+    {
+      "article_id": "heurist:1519:73:237",
+      "person_id": "PER-001441",
+      "role": "auteur",
+      "position_in_role": 4
+    },
+    {
+      "article_id": "heurist:1519:73:237",
+      "person_id": "PER-001453",
+      "role": "auteur",
+      "position_in_role": 6
+    },
+    {
+      "article_id": "heurist:1519:73:237",
+      "person_id": "PER-001450",
+      "role": "collaborateur",
+      "position_in_role": 4
+    },
+    {
+      "article_id": "heurist:1519:73:237",
+      "person_id": "PER-001448",
+      "role": "collaborateur",
+      "position_in_role": 10
+    },
+    {
+      "article_id": "heurist:1519:73:42719",
+      "person_id": "PER-001451",
+      "role": "auteur",
+      "position_in_role": 8
+    },
+    {
+      "article_id": "heurist:1519:73:42773",
+      "person_id": "PER-001435",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:624",
+      "person_id": "PER-001475",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:422",
+      "person_id": "PER-001475",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:42976",
+      "person_id": "PER-001477",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:42975",
+      "person_id": "PER-001476",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:42949",
+      "person_id": "PER-001477",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:42877",
+      "person_id": "PER-001476",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:1213",
+      "person_id": "PER-001450",
+      "role": "collaborateur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:902",
+      "person_id": "PER-001449",
+      "role": "auteur",
+      "position_in_role": 5
+    },
+    {
+      "article_id": "heurist:1519:73:1175",
+      "person_id": "PER-001453",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:991",
+      "person_id": "PER-001437",
+      "role": "collaborateur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:1378",
+      "person_id": "PER-001448",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:1173",
+      "person_id": "PER-001440",
+      "role": "collaborateur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:475",
+      "person_id": "PER-001452",
+      "role": "collaborateur",
+      "position_in_role": 11
+    },
+    {
+      "article_id": "heurist:1519:73:406",
+      "person_id": "PER-001454",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:43042",
+      "person_id": "PER-001435",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:470",
+      "person_id": "PER-001440",
+      "role": "auteur",
+      "position_in_role": 14
+    },
+    {
+      "article_id": "heurist:1519:73:1060",
+      "person_id": "PER-001440",
+      "role": "auteur",
+      "position_in_role": 4
+    },
+    {
+      "article_id": "heurist:1519:73:482",
+      "person_id": "PER-001455",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:1027",
+      "person_id": "PER-001442",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:986",
+      "person_id": "PER-001452",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:533",
+      "person_id": "PER-001442",
+      "role": "auteur",
+      "position_in_role": 5
+    },
+    {
+      "article_id": "heurist:1519:73:891",
+      "person_id": "PER-001454",
+      "role": "auteur",
+      "position_in_role": 4
+    },
+    {
+      "article_id": "heurist:1519:73:941",
+      "person_id": "PER-001442",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:346",
+      "person_id": "PER-001451",
+      "role": "collaborateur",
+      "position_in_role": 3
+    },
+    {
+      "article_id": "heurist:1519:73:1176",
+      "person_id": "PER-001455",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:854",
+      "person_id": "PER-001441",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:42771",
+      "person_id": "PER-001437",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:42762",
+      "person_id": "PER-001435",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:42753",
+      "person_id": "PER-001474",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:42759",
+      "person_id": "PER-001437",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:42763",
+      "person_id": "PER-001435",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:42763",
+      "person_id": "PER-001437",
+      "role": "collaborateur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:42754",
+      "person_id": "PER-001474",
+      "role": "auteur",
+      "position_in_role": 4
+    },
+    {
+      "article_id": "heurist:1519:73:42766",
+      "person_id": "PER-001435",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:42764",
+      "person_id": "PER-001435",
+      "role": "auteur",
+      "position_in_role": 3
+    },
+    {
+      "article_id": "heurist:1519:73:41793",
+      "person_id": "PER-001434",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:41590",
+      "person_id": "PER-001434",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:41679",
+      "person_id": "PER-001433",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:41660",
+      "person_id": "PER-001433",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:41673",
+      "person_id": "PER-001434",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:41789",
+      "person_id": "PER-001433",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:41587",
+      "person_id": "PER-001433",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:41608",
+      "person_id": "PER-001433",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:41640",
+      "person_id": "PER-001433",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:41631",
+      "person_id": "PER-001434",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:41929",
+      "person_id": "PER-001456",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:41938",
+      "person_id": "PER-001456",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:41939",
+      "person_id": "PER-001464",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:41951",
+      "person_id": "PER-001462",
+      "role": "auteur",
+      "position_in_role": 4
+    },
+    {
+      "article_id": "heurist:1519:73:41953",
+      "person_id": "PER-001445",
+      "role": "auteur",
+      "position_in_role": 4
+    },
+    {
+      "article_id": "heurist:1519:73:41955",
+      "person_id": "PER-001462",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:41956",
+      "person_id": "PER-001447",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:41976",
+      "person_id": "PER-001443",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:41978",
+      "person_id": "PER-001447",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:41990",
+      "person_id": "PER-001436",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:41992",
+      "person_id": "PER-001436",
+      "role": "auteur",
+      "position_in_role": 4
+    },
+    {
+      "article_id": "heurist:1519:73:42007",
+      "person_id": "PER-001446",
+      "role": "collaborateur",
+      "position_in_role": 3
+    },
+    {
+      "article_id": "heurist:1519:73:42009",
+      "person_id": "PER-001446",
+      "role": "collaborateur",
+      "position_in_role": 3
+    },
+    {
+      "article_id": "heurist:1519:73:42012",
+      "person_id": "PER-001470",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:42018",
+      "person_id": "PER-001436",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:42025",
+      "person_id": "PER-001470",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:42031",
+      "person_id": "PER-001457",
+      "role": "auteur",
+      "position_in_role": 5
+    },
+    {
+      "article_id": "heurist:1519:73:42038",
+      "person_id": "PER-001443",
+      "role": "auteur",
+      "position_in_role": 4
+    },
+    {
+      "article_id": "heurist:1519:73:42049",
+      "person_id": "PER-001438",
+      "role": "auteur",
+      "position_in_role": 3
+    },
+    {
+      "article_id": "heurist:1519:73:42059",
+      "person_id": "PER-001461",
+      "role": "collaborateur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:42069",
+      "person_id": "PER-001438",
+      "role": "auteur",
+      "position_in_role": 4
+    },
+    {
+      "article_id": "heurist:1519:73:42069",
+      "person_id": "PER-001439",
+      "role": "auteur",
+      "position_in_role": 7
+    },
+    {
+      "article_id": "heurist:1519:73:42069",
+      "person_id": "PER-001467",
+      "role": "collaborateur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:42069",
+      "person_id": "PER-001461",
+      "role": "collaborateur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:42090",
+      "person_id": "PER-001436",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:42096",
+      "person_id": "PER-001457",
+      "role": "auteur",
+      "position_in_role": 8
+    },
+    {
+      "article_id": "heurist:1519:73:42097",
+      "person_id": "PER-001468",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:42099",
+      "person_id": "PER-001468",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:42102",
+      "person_id": "PER-001436",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:42201",
+      "person_id": "PER-001444",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:42214",
+      "person_id": "PER-001446",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:42252",
+      "person_id": "PER-001472",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:42265",
+      "person_id": "PER-001469",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:42267",
+      "person_id": "PER-001469",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:42276",
+      "person_id": "PER-001472",
+      "role": "collaborateur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:42300",
+      "person_id": "PER-001473",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:42303",
+      "person_id": "PER-001460",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:42321",
+      "person_id": "PER-001460",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:42329",
+      "person_id": "PER-001466",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:42329",
+      "person_id": "PER-001458",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:42329",
+      "person_id": "PER-001445",
+      "role": "auteur",
+      "position_in_role": 3
+    },
+    {
+      "article_id": "heurist:1519:73:42349",
+      "person_id": "PER-001439",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:42358",
+      "person_id": "PER-001439",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:42390",
+      "person_id": "PER-001443",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:42392",
+      "person_id": "PER-001444",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:42392",
+      "person_id": "PER-001463",
+      "role": "auteur",
+      "position_in_role": 4
+    },
+    {
+      "article_id": "heurist:1519:73:42394",
+      "person_id": "PER-001444",
+      "role": "auteur",
+      "position_in_role": 3
+    },
+    {
+      "article_id": "heurist:1519:73:42401",
+      "person_id": "PER-001445",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:42429",
+      "person_id": "PER-001465",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:42431",
+      "person_id": "PER-001463",
+      "role": "collaborateur",
+      "position_in_role": 4
+    },
+    {
+      "article_id": "heurist:1519:73:42447",
+      "person_id": "PER-001438",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:42450",
+      "person_id": "PER-001438",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:42256",
+      "person_id": "PER-001447",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:42234",
+      "person_id": "PER-001458",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:42232",
+      "person_id": "PER-001466",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:42138",
+      "person_id": "PER-001459",
+      "role": "auteur",
+      "position_in_role": 4
+    },
+    {
+      "article_id": "heurist:1519:73:42045",
+      "person_id": "PER-001471",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:43204",
+      "person_id": "PER-001439",
+      "role": "auteur",
+      "position_in_role": 4
+    },
+    {
+      "article_id": "heurist:1519:73:43208",
+      "person_id": "PER-001459",
+      "role": "auteur",
+      "position_in_role": 6
+    },
+    {
+      "article_id": "heurist:1519:73:43222",
+      "person_id": "PER-001467",
+      "role": "auteur",
+      "position_in_role": 5
+    },
+    {
+      "article_id": "heurist:1519:73:43224",
+      "person_id": "PER-001464",
+      "role": "auteur",
+      "position_in_role": 7
+    },
+    {
+      "article_id": "heurist:1519:73:43195",
+      "person_id": "PER-001449",
+      "role": "auteur",
+      "position_in_role": 9
+    },
+    {
+      "article_id": "heurist:1519:73:42961",
+      "person_id": "PER-001471",
+      "role": "auteur",
+      "position_in_role": 2
     }
   ]
 }

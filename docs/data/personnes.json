@@ -2,9 +2,9 @@
   "schema_version": "0.5.0",
   "dataset": "adlfi-referentiels/personnes",
   "publication_status": "PUBLIC_PILOT",
-  "scope_note": "Catalogue pilote du référentiel Personnes : 1 432 autorités validées, dont 202 liées à 1 980 contributions aux notices AdlFI (1 779 notices) et 1 230 autorités supplémentaires issues de Heurist avec des articles dans Gallia et Gallia Préhistoire. Les liens aux articles sont documentés dans le catalogue bibliographique distinct.",
+  "scope_note": "Catalogue pilote du référentiel Personnes : 1 477 autorités validées, dont 202 liées à 1 980 contributions aux notices AdlFI (1 779 notices) et 1 275 autorités supplémentaires issues de Heurist avec des articles dans Gallia et Gallia Préhistoire. Les liens aux articles sont documentés dans le catalogue bibliographique distinct.",
   "totals": {
-    "authorities": 1432,
+    "authorities": 1477,
     "contributions": 1980,
     "notices": 1779
   },
@@ -20929,6 +20929,564 @@
       "identifiers": {
         "idref": "251463281",
         "bnf": "cb16545468m"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001433",
+      "name": "Bernard Chertier",
+      "family_name": "Chertier",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "117286958",
+        "persee": "171061"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001434",
+      "name": "Jean-Paul Thévenot",
+      "family_name": "Thévenot",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "034447512",
+        "idhal": "jean-paul-thevenot"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001435",
+      "name": "Magalie Cavé",
+      "family_name": "Cavé",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "266209289",
+        "wikidata": "Q138572154"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001436",
+      "name": "André Rigaud",
+      "family_name": "Rigaud",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "155316532",
+        "persee": "11058"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001437",
+      "name": "Émilie Jouhet",
+      "family_name": "Jouhet",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "25631411X",
+        "wikidata": "Q138572380"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001438",
+      "name": "Bertrand Kervazo",
+      "family_name": "Kervazo",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "080558348",
+        "orcid": "0000-0002-6371-7434"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001439",
+      "name": "Marian Vanhaeren",
+      "family_name": "Vanhaeren",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "074055666",
+        "wikidata": "Q30089898"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001440",
+      "name": "Cécile Pillard",
+      "family_name": "Pillard",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "27128479X",
+        "wikidata": "Q138572573"
+      },
+      "contributions_count": 0,
+      "name_variants": [
+        {
+          "value": "Cécile Pillard-Jude",
+          "kind": "autre_forme_attestee",
+          "source": "Heurist"
+        }
+      ]
+    },
+    {
+      "id": "PER-001441",
+      "name": "Xavier Favreau",
+      "family_name": "Favreau",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "293139970",
+        "wikidata": "Q138038174"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001442",
+      "name": "Cédric Cramatte",
+      "family_name": "Cramatte",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "180287842",
+        "wikidata": "Q138572196"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001443",
+      "name": "Gaston-Bernard Arnal",
+      "family_name": "Arnal",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "028246616",
+        "persee": "162857"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001444",
+      "name": "Raoul Daniel",
+      "family_name": "Daniel",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "175449457",
+        "persee": "167251"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001445",
+      "name": "Claire Monmignaut",
+      "family_name": "Monmignaut",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "234379413",
+        "wikidata": "Q125350548"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001446",
+      "name": "Claude Andrieux",
+      "family_name": "Andrieux",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "252373251",
+        "persee": "167357"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001447",
+      "name": "Monique Ricq-de Bouard",
+      "family_name": "Ricq-de Bouard",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "088710319",
+        "persee": "215306"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001448",
+      "name": "Déjla Garmi",
+      "family_name": "Garmi",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "195822048",
+        "wikidata": "Q138572302"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001449",
+      "name": "Vincent Miailhe",
+      "family_name": "Miailhe",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "28143106X",
+        "wikidata": "Q138572515"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001450",
+      "name": "Patrice Cervellin",
+      "family_name": "Cervellin",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "243235666",
+        "persee": "685915"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001451",
+      "name": "Anthony Ledauphin",
+      "family_name": "Ledauphin",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "270772707",
+        "wikidata": "Q138572428"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001452",
+      "name": "Clément Hervé",
+      "family_name": "Hervé",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "257146628",
+        "wikidata": "Q138572354"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001453",
+      "name": "Matthieu Yacger",
+      "family_name": "Yacger",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "272957437",
+        "wikidata": "Q138572722"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001454",
+      "name": "Christiane Fontaine",
+      "family_name": "Fontaine",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "272969303",
+        "wikidata": "Q138572272"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001455",
+      "name": "Antoine Louis",
+      "family_name": "Louis",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "27272890X",
+        "wikidata": "Q138572464"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001456",
+      "name": "Serge David",
+      "family_name": "David",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "189207132",
+        "persee": "170299"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001457",
+      "name": "Nick Debenham",
+      "family_name": "Debenham",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "24355964X",
+        "persee": "76730"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001458",
+      "name": "Jean-Louis Demetz",
+      "family_name": "Demetz",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "114652023",
+        "persee": "166700"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001459",
+      "name": "Mickaël Baillet",
+      "family_name": "Baillet",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "227481240",
+        "persee": "800599"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001460",
+      "name": "André Gilbert",
+      "family_name": "Gilbert",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "060987537",
+        "persee": "170228"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001461",
+      "name": "Danièle Molez",
+      "family_name": "Molez",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "243528094",
+        "persee": "169482"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001462",
+      "name": "Michel Billard",
+      "family_name": "Billard",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "131177435",
+        "persee": "171396"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001463",
+      "name": "André Vinot",
+      "family_name": "Vinot",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "243503016",
+        "persee": "7996"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001464",
+      "name": "Julia Wattez",
+      "family_name": "Wattez",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "118990691",
+        "persee": "220614"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001465",
+      "name": "Michel Allard",
+      "family_name": "Allard",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "026682389",
+        "persee": "143254"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001466",
+      "name": "Roland Baron",
+      "family_name": "Baron",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "128766794",
+        "persee": "280319"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001467",
+      "name": "Ève Boitard",
+      "family_name": "Boitard",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "249914220",
+        "persee": "287575"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001468",
+      "name": "Laurent Chiotti",
+      "family_name": "Chiotti",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "094519234",
+        "idhal": "laurent-chiotti"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001469",
+      "name": "Jean-Paul Cros",
+      "family_name": "Cros",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "087863332",
+        "persee": "163804"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001470",
+      "name": "Christiane Prost",
+      "family_name": "Prost",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "130945544",
+        "persee": "60336"
+      },
+      "contributions_count": 0,
+      "name_variants": [
+        {
+          "value": "Christiane Leroy-Prost",
+          "kind": "autre_forme_attestee",
+          "source": "Heurist"
+        }
+      ]
+    },
+    {
+      "id": "PER-001471",
+      "name": "Muriel Mélin",
+      "family_name": "Mélin",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "164949747",
+        "idhal": "muriel-melin"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001472",
+      "name": "Jean-Roger Bourhis",
+      "family_name": "Bourhis",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "260216712",
+        "persee": "256535"
+      },
+      "contributions_count": 0,
+      "name_variants": [
+        {
+          "value": "Jean Bourhis",
+          "kind": "autre_forme_attestee",
+          "source": "Heurist"
+        }
+      ]
+    },
+    {
+      "id": "PER-001473",
+      "name": "Bruno Bréart",
+      "family_name": "Bréart",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "058594795",
+        "persee": "146393"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001474",
+      "name": "Claire Pichard",
+      "family_name": "Pichard",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "228764122",
+        "wikidata": "Q138572570"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001475",
+      "name": "Charles Bonnet",
+      "family_name": "Bonnet",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "143367943",
+        "persee": "239740"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001476",
+      "name": "Emmanuel Bernot",
+      "family_name": "Bernot",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "279531680",
+        "wikidata": "Q138572078"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001477",
+      "name": "Marie Grall",
+      "family_name": "Grall",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "28213364X",
+        "wikidata": "Q138572330"
       },
       "contributions_count": 0,
       "name_variants": []
