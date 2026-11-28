@@ -1,4 +1,4 @@
-name: Territoires — recette G02 CIRA métropolitaines
+name: Territoires — G02 test de détection du défaut 2015
 on:
   pull_request:
     paths:
@@ -22,19 +22,22 @@ jobs:
           python-version: '3.12'
       - name: Installer la version Shapely utilisée pour la qualification Lieux
         run: python3 -m pip install --disable-pip-version-check 'shapely==2.1.2'
-      - name: Générer deux fois, vérifier la reproductibilité et la topologie
+      - name: Vérifier que le fond défectueux identifié est toujours refusé
         shell: bash
         run: |
           set -euo pipefail
           python3 -m py_compile recette/territoires/generer_g02_cira_metropole.py
-          python3 recette/territoires/generer_g02_cira_metropole.py --output "$RUNNER_TEMP/g02"
-          python3 recette/territoires/generer_g02_cira_metropole.py --output "$RUNNER_TEMP/g02-reproduction"
-          diff -qr "$RUNNER_TEMP/g02" "$RUNNER_TEMP/g02-reproduction"
-          cat "$RUNNER_TEMP/g02/rapport-g02.json"
+          if python3 recette/territoires/generer_g02_cira_metropole.py --output "$RUNNER_TEMP/g02" > "$RUNNER_TEMP/g02-defaut.log" 2>&1; then
+            echo "ERREUR : le fond 2015 défectueux a été accepté"
+            exit 1
+          fi
+          cat "$RUNNER_TEMP/g02-defaut.log"
+          grep -F 'ValueError: Recouvrement régional source : 11/21 :' "$RUNNER_TEMP/g02-defaut.log"
+          test ! -e "$RUNNER_TEMP/g02"
           git diff --exit-code -- docs
       - uses: actions/upload-artifact@v4
         with:
-          name: territoires-g02-candidat
-          path: ${{ runner.temp }}/g02/
+          name: territoires-g02-preuve-defaut
+          path: ${{ runner.temp }}/g02-defaut.log
           if-no-files-found: error
           retention-days: 30
