@@ -611,7 +611,7 @@
       "status": "pilote",
       "data": "data/personnes.json",
       "data_schema": "0.5.0",
-      "autorites_validees": 1477,
+      "autorites_validees": 1522,
       "contributions_adlfi": 1980,
       "notices_adlfi": 1779,
       "page": "personnes/",
@@ -620,13 +620,13 @@
         "data": "data/personnes-articles.json",
         "data_schema": "0.1.0",
         "source": "Heurist, export du 27 novembre 2026",
-        "autorites_reliees": 1468,
-        "articles": 2246,
-        "contributions": 3893,
-        "auteurs": 3454,
+        "autorites_reliees": 1513,
+        "articles": 2318,
+        "contributions": 4024,
+        "auteurs": 3585,
         "collaborateurs": 439,
         "par_revue": {
-          "gallia": 1527,
+          "gallia": 1599,
           "gallia_prehistoire": 719
         },
         "perimetre": "Contributions bibliographiques des auteurs et collaborateurs aux articles ; couverture non exhaustive"
