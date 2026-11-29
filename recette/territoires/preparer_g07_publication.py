@@ -6,7 +6,7 @@ import subprocess
 import tempfile
 from pathlib import Path
 from assembler_g07_recette import assemble, EXPECTED_SHA, replace_once
-from generer_g07_ctra_annuelles import ROOT, BLOBS, require, main as _unused
+from generer_g07_ctra_annuelles import ROOT, require
 
 BRANCH="feat/territoires-g07-ctra-annuelles"
 BASE="f79d1c17410d1215c7e19d73e73dea3ab741be94"
@@ -51,7 +51,9 @@ def main():
             p["bytes"]=len(public)
             add("docs/data/territoires/"+p["file"],public)
         add("docs/data/territoires/registre.json",json.dumps(r,ensure_ascii=False,indent=2)+"\n")
-        add("docs/assets/territoires.js",(site/"assets/territoires.js").read_bytes())
+        js=(site/"assets/territoires.js").read_text()
+        js=replace_once(js,"options.root+'registre.json'","options.root+'registre.json?v=20261129-g07'")
+        add("docs/assets/territoires.js",js)
         html=(ROOT/"docs/lieux/index.html").read_text()
         html=replace_once(html,"territoires.js?v=20261128-165","territoires.js?v=20261129-g07")
         # La convention de repli des ressorts est distincte de celle des fonds administratifs.
