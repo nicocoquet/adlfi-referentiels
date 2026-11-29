@@ -64,11 +64,10 @@ def main():
         page.locator("#territoires-toggle").uncheck()
         assert panel.is_hidden()
         page.goto(base+"/lieux/?annee=2022&ressort=ORG-0768",wait_until="domcontentloaded",timeout=60000)
-        # La convention URL (année) est vérifiée séparément par la recette G06 ;
-        # ici on teste la conservation du lien en sélectionnant explicitement l'année.
-        year(2022);ready(2022,6,6)
-        row=rows.filter(has_text="CTRA Ouest")
-        if panel.get_attribute("data-selected")!="ctra-ouest-v1":row.click()
+        ready(2022,6,6)
+        assert page.locator("#year").input_value()=="2022"
+        assert panel.get_attribute("data-selected")=="ctra-ouest-v1"
+        assert page.locator("#territoires-toggle").is_checked()
         assert "ORG-0768" in page.locator("#territoires-detail").inner_text()
         assert page.locator("#territoires-detail .territoires-organisme-link").get_attribute("href")=="../organismes/#ORG-0768"
         assert "Contour de référence : 2022" in page.locator("#territoires-detail").inner_text()
