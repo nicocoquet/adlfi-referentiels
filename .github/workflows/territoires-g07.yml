@@ -1,0 +1,125 @@
+name: Territoires — G07.2 contours annuels CTRA
+on:
+  pull_request:
+    paths:
+      - 'recette/territoires/generer_g07_ctra_annuelles.py'
+      - 'recette/territoires/assembler_g07_recette.py'
+      - 'recette/territoires/test_g07_navigateur.py'
+      - 'docs/assets/territoires.js'
+      - 'docs/lieux/index.html'
+      - 'recette/territoires/generer_g01_ctra_metropole.py'
+      - 'recette/territoires/rapport-g04-audit-compatibilite.json'
+      - 'docs/data/lieux-historique/regions-*.geojson'
+      - 'docs/data/territoires/registre.json'
+      - '.github/workflows/territoires-g07.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  g07:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 'f79d1c17410d1215c7e19d73e73dea3ab741be94'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Installer Shapely
+        run: python3 -m pip install --disable-pip-version-check 'shapely==2.1.2'
+      - name: Générer, contrôler et reproduire
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m py_compile recette/territoires/generer_g07_ctra_annuelles.py
+          python3 recette/territoires/generer_g07_ctra_annuelles.py --output "$RUNNER_TEMP/g07"
+          python3 recette/territoires/generer_g07_ctra_annuelles.py --output "$RUNNER_TEMP/g07-reproduction"
+          diff -qr "$RUNNER_TEMP/g07" "$RUNNER_TEMP/g07-reproduction"
+          cat "$RUNNER_TEMP/g07/rapport-g07.json"
+          git diff --exit-code -- docs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: territoires-g07-annuelles-CANDIDATS
+          path: ${{ runner.temp }}/g07/
+          if-no-files-found: error
+          retention-days: 30
+  integration:
+    needs: g07
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 'f79d1c17410d1215c7e19d73e73dea3ab741be94'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          python3 -m pip install --disable-pip-version-check 'shapely==2.1.2' 'playwright==1.58.0'
+          python3 -m playwright install chromium
+      - name: Régénérer les produits verrouillés et assembler la copie
+        run: |
+          python3 recette/territoires/generer_g07_ctra_annuelles.py --output "$RUNNER_TEMP/g07"
+          python3 recette/territoires/assembler_g07_recette.py --products "$RUNNER_TEMP/g07" --site "$RUNNER_TEMP/site-g07"
+          git diff --exit-code -- docs
+      - name: Vérifier les 84 états et le modèle multi-bindings
+        run: |
+          node --check "$RUNNER_TEMP/site-g07/assets/territoires.js"
+          node - <<'JS'
+          const assert=require('node:assert/strict');
+          const path=require('node:path');
+          const root=path.join(process.env.RUNNER_TEMP,'site-g07');
+          const r=require(root+'/data/territoires/registre.json');
+          const c=require(root+'/assets/territoires.js');
+          const old=require('./docs/data/territoires/registre.json');
+          assert.deepEqual(r.territories,old.territories);
+          assert.deepEqual(r.versions,old.versions);
+          assert.deepEqual(r.bindings.slice(0,14),old.bindings);
+          assert.equal(r.bindings.length,49);
+          assert.equal(r.products.length,10);
+          const years=new Set([2018,2019,2021,2022,2023,2024,2025]);
+          let concordant=0,total=0;
+          for(let y=1943;y<=2026;y++){
+            const expected=y<=1994?0:y<=2007?6:y<=2017?7:6;
+            const rows=c.selection(r,y,true), previous=c.selection(old,y,true);
+            assert.equal(rows.length,expected);
+            assert.equal(new Set(rows.map(x=>x.t.authority_id)).size,expected);
+            assert.deepEqual(rows.map(x=>x.v.key),previous.map(x=>x.v.key));
+            const visible=c.selection(r,y,false).filter(x=>x.visible);
+            assert.equal(visible.length,y===2015||y===2026?6:years.has(y)?5:0);
+            for(const row of rows){
+              const p=previous.find(x=>x.v.key===row.v.key);
+              if(years.has(y)&&row.t.family==='CTRA'&&!row.t.key.endsWith('-outre-mer')){
+                assert.equal(row.b.reference_date,y+'-01-01');
+                assert.equal(row.b.product_key,'g07-ctra-'+y);
+              }else assert.deepEqual(row.b,p.b);
+            }
+            const reverse={...r,bindings:[...r.bindings].reverse()};
+            assert.deepEqual(c.selection(reverse,y,true),rows);
+            total+=rows.length;concordant+=visible.length;
+          }
+          assert.equal(total,202);assert.equal(concordant,47);
+          assert.throws(()=>c.selection({...r,bindings:[...r.bindings,r.bindings[0]]},2018,true),/Millésime dupliqué/);
+          const missing={...r,bindings:r.bindings.filter(b=>!(b.version_key==='ctra-ouest-v1'&&b.reference_date==='2026-01-01'))};
+          assert.throws(()=>c.selection(missing,2018,true),/Ressort non résolu/);
+          console.log('G07 Node OK : 84 états, 47/202 millésimes concordants, ordre indépendant, refus des ambiguïtés');
+          JS
+      - name: Recette Chromium intégrée et non-régressions
+        run: |
+          python3 recette/territoires/test_g07_navigateur.py --site "$RUNNER_TEMP/site-g07" --captures "$RUNNER_TEMP/captures-g07/annuelles"
+          python3 recette/territoires/g05/test_prototype_navigateur.py --site "$RUNNER_TEMP/site-g07" --captures "$RUNNER_TEMP/captures-g07/carte"
+          python3 recette/territoires/g06/test_navigation.py --site "$RUNNER_TEMP/site-g07" --captures "$RUNNER_TEMP/captures-g07/navigation"
+          git diff --exit-code -- docs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: territoires-g07-captures
+          path: ${{ runner.temp }}/captures-g07/
+          if-no-files-found: ignore
+          retention-days: 30

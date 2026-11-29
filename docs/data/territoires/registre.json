@@ -1,5 +1,5 @@
 {
-  "schema": "adlfi.lieux.ressorts.v1",
+  "schema": "adlfi.lieux.ressorts.v2",
   "status": "ressorts_reglementaires_documentes",
   "master": "1.65",
   "date_convention": "situation au 1er janvier, intervalles début inclusif / fin exclusive",
@@ -1016,6 +1016,132 @@
         "cira-outre-mer-v2",
         "ctra-outre-mer-v1"
       ]
+    },
+    {
+      "edition": "2018",
+      "edition_precision": "year",
+      "file": "ctra-metropole-reference-2018.geojson",
+      "key": "g07-ctra-2018",
+      "reference_date": "2018-01-01",
+      "versions": [
+        "ctra-centre-nord-v1",
+        "ctra-est-v1",
+        "ctra-ouest-v1",
+        "ctra-sud-est-v1",
+        "ctra-sud-ouest-v1"
+      ],
+      "candidate_sha256": "152933b333987e05540e0cb98e14d0d55c712e53747b96b15cd9a004fa23a12f",
+      "candidate_bytes": 764234,
+      "sha256": "1a23a4928f0ffd29754f9b823479812cd0b2ace71bdc05fb4cf27c393e089706",
+      "bytes": 764407
+    },
+    {
+      "edition": "2019",
+      "edition_precision": "year",
+      "file": "ctra-metropole-reference-2019.geojson",
+      "key": "g07-ctra-2019",
+      "reference_date": "2019-01-01",
+      "versions": [
+        "ctra-centre-nord-v1",
+        "ctra-est-v1",
+        "ctra-ouest-v1",
+        "ctra-sud-est-v1",
+        "ctra-sud-ouest-v1"
+      ],
+      "candidate_sha256": "f4f64107ae9c072eb31c6f3704309986f98bf1a2021058c1da173cb8afd98e84",
+      "candidate_bytes": 622401,
+      "sha256": "6e1220502f4d97b7db164349710bbd3f32df19f1d6673ae837ecffbae529ed9e",
+      "bytes": 622574
+    },
+    {
+      "edition": "2021",
+      "edition_precision": "year",
+      "file": "ctra-metropole-reference-2021.geojson",
+      "key": "g07-ctra-2021",
+      "reference_date": "2021-01-01",
+      "versions": [
+        "ctra-centre-nord-v1",
+        "ctra-est-v1",
+        "ctra-ouest-v1",
+        "ctra-sud-est-v1",
+        "ctra-sud-ouest-v1"
+      ],
+      "candidate_sha256": "f93a8c2b9df4ea6e12e1c8535c4d4b32de9604a66d171dba6193501b19281cfc",
+      "candidate_bytes": 611748,
+      "sha256": "f4e6b1091ad142872dc937cf5c03ff3fa56d0d31b92a2974ed68e5735cfa7874",
+      "bytes": 611921
+    },
+    {
+      "edition": "2022",
+      "edition_precision": "year",
+      "file": "ctra-metropole-reference-2022.geojson",
+      "key": "g07-ctra-2022",
+      "reference_date": "2022-01-01",
+      "versions": [
+        "ctra-centre-nord-v1",
+        "ctra-est-v1",
+        "ctra-ouest-v1",
+        "ctra-sud-est-v1",
+        "ctra-sud-ouest-v1"
+      ],
+      "candidate_sha256": "262ffb3ecb698c7c9c8904c567695846b867f8a4c371ae9ff3b328766c366c54",
+      "candidate_bytes": 611748,
+      "sha256": "2ebfc1ad5ef86161330db513ec49e029ef39efc8df04f92e4b06d7225ea10c68",
+      "bytes": 611921
+    },
+    {
+      "edition": "2023",
+      "edition_precision": "year",
+      "file": "ctra-metropole-reference-2023.geojson",
+      "key": "g07-ctra-2023",
+      "reference_date": "2023-01-01",
+      "versions": [
+        "ctra-centre-nord-v1",
+        "ctra-est-v1",
+        "ctra-ouest-v1",
+        "ctra-sud-est-v1",
+        "ctra-sud-ouest-v1"
+      ],
+      "candidate_sha256": "927f504d2ff391bf8e009503ba405fd7ef7c3a1e96e0e2e6843e57728732f2dd",
+      "candidate_bytes": 611950,
+      "sha256": "df07302a49fc4101582406dd956dffd5f735c2c87f1c54ca64de455bc0a0b138",
+      "bytes": 612123
+    },
+    {
+      "edition": "2024",
+      "edition_precision": "year",
+      "file": "ctra-metropole-reference-2024.geojson",
+      "key": "g07-ctra-2024",
+      "reference_date": "2024-01-01",
+      "versions": [
+        "ctra-centre-nord-v1",
+        "ctra-est-v1",
+        "ctra-ouest-v1",
+        "ctra-sud-est-v1",
+        "ctra-sud-ouest-v1"
+      ],
+      "candidate_sha256": "48a8661f77b1491a54ba54c701f1bb386575986baf8c54f3e24f76b73fb740b1",
+      "candidate_bytes": 613249,
+      "sha256": "c8c906c2330dcb19b0ac2296447fda767d37e83b5648aec180c6460054e39809",
+      "bytes": 613422
+    },
+    {
+      "edition": "2025",
+      "edition_precision": "year",
+      "file": "ctra-metropole-reference-2025.geojson",
+      "key": "g07-ctra-2025",
+      "reference_date": "2025-01-01",
+      "versions": [
+        "ctra-centre-nord-v1",
+        "ctra-est-v1",
+        "ctra-ouest-v1",
+        "ctra-sud-est-v1",
+        "ctra-sud-ouest-v1"
+      ],
+      "candidate_sha256": "e3348c102c0c90abaef1a82018c36308860b6e410965e0edc983ec25113accca",
+      "candidate_bytes": 611013,
+      "sha256": "750a3253e9adfc31468c6eba29ae98598a45cd05062285a883bde3b61e8ab9cd",
+      "bytes": 611186
     }
   ],
   "bindings": [
@@ -1130,6 +1256,321 @@
       "geometry_edition": "2026-05-04",
       "geometry_status": "contour_cartographique_de_reference",
       "historical_boundary_certified": false
+    },
+    {
+      "geometry_edition": "2018",
+      "geometry_edition_precision": "year",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false,
+      "product_key": "g07-ctra-2018",
+      "reference_date": "2018-01-01",
+      "version_key": "ctra-centre-nord-v1"
+    },
+    {
+      "geometry_edition": "2018",
+      "geometry_edition_precision": "year",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false,
+      "product_key": "g07-ctra-2018",
+      "reference_date": "2018-01-01",
+      "version_key": "ctra-est-v1"
+    },
+    {
+      "geometry_edition": "2018",
+      "geometry_edition_precision": "year",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false,
+      "product_key": "g07-ctra-2018",
+      "reference_date": "2018-01-01",
+      "version_key": "ctra-ouest-v1"
+    },
+    {
+      "geometry_edition": "2018",
+      "geometry_edition_precision": "year",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false,
+      "product_key": "g07-ctra-2018",
+      "reference_date": "2018-01-01",
+      "version_key": "ctra-sud-est-v1"
+    },
+    {
+      "geometry_edition": "2018",
+      "geometry_edition_precision": "year",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false,
+      "product_key": "g07-ctra-2018",
+      "reference_date": "2018-01-01",
+      "version_key": "ctra-sud-ouest-v1"
+    },
+    {
+      "geometry_edition": "2019",
+      "geometry_edition_precision": "year",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false,
+      "product_key": "g07-ctra-2019",
+      "reference_date": "2019-01-01",
+      "version_key": "ctra-centre-nord-v1"
+    },
+    {
+      "geometry_edition": "2019",
+      "geometry_edition_precision": "year",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false,
+      "product_key": "g07-ctra-2019",
+      "reference_date": "2019-01-01",
+      "version_key": "ctra-est-v1"
+    },
+    {
+      "geometry_edition": "2019",
+      "geometry_edition_precision": "year",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false,
+      "product_key": "g07-ctra-2019",
+      "reference_date": "2019-01-01",
+      "version_key": "ctra-ouest-v1"
+    },
+    {
+      "geometry_edition": "2019",
+      "geometry_edition_precision": "year",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false,
+      "product_key": "g07-ctra-2019",
+      "reference_date": "2019-01-01",
+      "version_key": "ctra-sud-est-v1"
+    },
+    {
+      "geometry_edition": "2019",
+      "geometry_edition_precision": "year",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false,
+      "product_key": "g07-ctra-2019",
+      "reference_date": "2019-01-01",
+      "version_key": "ctra-sud-ouest-v1"
+    },
+    {
+      "geometry_edition": "2021",
+      "geometry_edition_precision": "year",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false,
+      "product_key": "g07-ctra-2021",
+      "reference_date": "2021-01-01",
+      "version_key": "ctra-centre-nord-v1"
+    },
+    {
+      "geometry_edition": "2021",
+      "geometry_edition_precision": "year",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false,
+      "product_key": "g07-ctra-2021",
+      "reference_date": "2021-01-01",
+      "version_key": "ctra-est-v1"
+    },
+    {
+      "geometry_edition": "2021",
+      "geometry_edition_precision": "year",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false,
+      "product_key": "g07-ctra-2021",
+      "reference_date": "2021-01-01",
+      "version_key": "ctra-ouest-v1"
+    },
+    {
+      "geometry_edition": "2021",
+      "geometry_edition_precision": "year",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false,
+      "product_key": "g07-ctra-2021",
+      "reference_date": "2021-01-01",
+      "version_key": "ctra-sud-est-v1"
+    },
+    {
+      "geometry_edition": "2021",
+      "geometry_edition_precision": "year",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false,
+      "product_key": "g07-ctra-2021",
+      "reference_date": "2021-01-01",
+      "version_key": "ctra-sud-ouest-v1"
+    },
+    {
+      "geometry_edition": "2022",
+      "geometry_edition_precision": "year",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false,
+      "product_key": "g07-ctra-2022",
+      "reference_date": "2022-01-01",
+      "version_key": "ctra-centre-nord-v1"
+    },
+    {
+      "geometry_edition": "2022",
+      "geometry_edition_precision": "year",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false,
+      "product_key": "g07-ctra-2022",
+      "reference_date": "2022-01-01",
+      "version_key": "ctra-est-v1"
+    },
+    {
+      "geometry_edition": "2022",
+      "geometry_edition_precision": "year",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false,
+      "product_key": "g07-ctra-2022",
+      "reference_date": "2022-01-01",
+      "version_key": "ctra-ouest-v1"
+    },
+    {
+      "geometry_edition": "2022",
+      "geometry_edition_precision": "year",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false,
+      "product_key": "g07-ctra-2022",
+      "reference_date": "2022-01-01",
+      "version_key": "ctra-sud-est-v1"
+    },
+    {
+      "geometry_edition": "2022",
+      "geometry_edition_precision": "year",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false,
+      "product_key": "g07-ctra-2022",
+      "reference_date": "2022-01-01",
+      "version_key": "ctra-sud-ouest-v1"
+    },
+    {
+      "geometry_edition": "2023",
+      "geometry_edition_precision": "year",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false,
+      "product_key": "g07-ctra-2023",
+      "reference_date": "2023-01-01",
+      "version_key": "ctra-centre-nord-v1"
+    },
+    {
+      "geometry_edition": "2023",
+      "geometry_edition_precision": "year",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false,
+      "product_key": "g07-ctra-2023",
+      "reference_date": "2023-01-01",
+      "version_key": "ctra-est-v1"
+    },
+    {
+      "geometry_edition": "2023",
+      "geometry_edition_precision": "year",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false,
+      "product_key": "g07-ctra-2023",
+      "reference_date": "2023-01-01",
+      "version_key": "ctra-ouest-v1"
+    },
+    {
+      "geometry_edition": "2023",
+      "geometry_edition_precision": "year",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false,
+      "product_key": "g07-ctra-2023",
+      "reference_date": "2023-01-01",
+      "version_key": "ctra-sud-est-v1"
+    },
+    {
+      "geometry_edition": "2023",
+      "geometry_edition_precision": "year",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false,
+      "product_key": "g07-ctra-2023",
+      "reference_date": "2023-01-01",
+      "version_key": "ctra-sud-ouest-v1"
+    },
+    {
+      "geometry_edition": "2024",
+      "geometry_edition_precision": "year",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false,
+      "product_key": "g07-ctra-2024",
+      "reference_date": "2024-01-01",
+      "version_key": "ctra-centre-nord-v1"
+    },
+    {
+      "geometry_edition": "2024",
+      "geometry_edition_precision": "year",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false,
+      "product_key": "g07-ctra-2024",
+      "reference_date": "2024-01-01",
+      "version_key": "ctra-est-v1"
+    },
+    {
+      "geometry_edition": "2024",
+      "geometry_edition_precision": "year",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false,
+      "product_key": "g07-ctra-2024",
+      "reference_date": "2024-01-01",
+      "version_key": "ctra-ouest-v1"
+    },
+    {
+      "geometry_edition": "2024",
+      "geometry_edition_precision": "year",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false,
+      "product_key": "g07-ctra-2024",
+      "reference_date": "2024-01-01",
+      "version_key": "ctra-sud-est-v1"
+    },
+    {
+      "geometry_edition": "2024",
+      "geometry_edition_precision": "year",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false,
+      "product_key": "g07-ctra-2024",
+      "reference_date": "2024-01-01",
+      "version_key": "ctra-sud-ouest-v1"
+    },
+    {
+      "geometry_edition": "2025",
+      "geometry_edition_precision": "year",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false,
+      "product_key": "g07-ctra-2025",
+      "reference_date": "2025-01-01",
+      "version_key": "ctra-centre-nord-v1"
+    },
+    {
+      "geometry_edition": "2025",
+      "geometry_edition_precision": "year",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false,
+      "product_key": "g07-ctra-2025",
+      "reference_date": "2025-01-01",
+      "version_key": "ctra-est-v1"
+    },
+    {
+      "geometry_edition": "2025",
+      "geometry_edition_precision": "year",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false,
+      "product_key": "g07-ctra-2025",
+      "reference_date": "2025-01-01",
+      "version_key": "ctra-ouest-v1"
+    },
+    {
+      "geometry_edition": "2025",
+      "geometry_edition_precision": "year",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false,
+      "product_key": "g07-ctra-2025",
+      "reference_date": "2025-01-01",
+      "version_key": "ctra-sud-est-v1"
+    },
+    {
+      "geometry_edition": "2025",
+      "geometry_edition_precision": "year",
+      "geometry_status": "contour_cartographique_de_reference",
+      "historical_boundary_certified": false,
+      "product_key": "g07-ctra-2025",
+      "reference_date": "2025-01-01",
+      "version_key": "ctra-sud-ouest-v1"
     }
   ],
   "annual_states": [
@@ -1248,7 +1689,7 @@
     "default_layer_enabled": false,
     "non_matching_reference": "explicit_reference_warning",
     "geometry_not_regulatory_date": true,
-    "annual_geometry_policy": "fixed_reference_first_release; annual fonds must be qualified before substitution",
+    "annual_geometry_policy": "exact_reference_date_else_original_default",
     "transition_2017": "Ancien découpage annexé au 1er janvier ; dénomination législative CTRA depuis juillet 2016, régime des mandats non résolu.",
     "outre_mer": "Ressort réglementaire explicite, distinct des pratiques rapportées ; limites de référence 2026.",
     "pre_1995": "Aucune CIRA/CTRA ; ne signifie pas absence d’instance d’évaluation.",

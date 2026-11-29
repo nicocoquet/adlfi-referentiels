@@ -609,7 +609,7 @@
       "ressorts_archeologiques": {
         "status": "publication documentaire et cartographique de reference",
         "data": "data/territoires/registre.json",
-        "data_schema": "adlfi.lieux.ressorts.v1",
+        "data_schema": "adlfi.lieux.ressorts.v2",
         "autorites_liees": 13,
         "versions": 14,
         "commissions": {
@@ -623,16 +623,31 @@
         "convention_date": "1er janvier",
         "millesimes_geometriques": [
           2015,
+          2018,
+          2019,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
           2026
         ],
         "geometries": [
           "data/territoires/cira-metropole-reference-2015.geojson",
           "data/territoires/ctra-metropole-reference-2026.geojson",
-          "data/territoires/commissions-outre-mer-reference-2026.geojson"
+          "data/territoires/commissions-outre-mer-reference-2026.geojson",
+          "data/territoires/ctra-metropole-reference-2018.geojson",
+          "data/territoires/ctra-metropole-reference-2019.geojson",
+          "data/territoires/ctra-metropole-reference-2021.geojson",
+          "data/territoires/ctra-metropole-reference-2022.geojson",
+          "data/territoires/ctra-metropole-reference-2023.geojson",
+          "data/territoires/ctra-metropole-reference-2024.geojson",
+          "data/territoires/ctra-metropole-reference-2025.geojson"
         ],
         "historical_boundary_certified": false,
         "source_organismes": "1.65",
-        "reserve": "transition 2017 ; contours de référence distincts des fonds administratifs annuels ; pas de compétence opérationnelle inférée"
+        "reserve": "transition 2017 ; contours de référence non homologués ; millésime exact si disponible, sinon repère initial ; pas de compétence opérationnelle inférée",
+        "associations_geometriques": 49
       }
     },
     "personnes": {
