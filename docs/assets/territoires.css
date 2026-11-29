@@ -1,9 +1,6 @@
 /* CIRA/CTRA — surcouche scientifique, sans modifier les règles Lieux. */
 #territoires-map-pane,#territoires-map-pane canvas{pointer-events:none!important}
 .territoires-layer{padding:.75rem 1rem;border-top:1px solid #d5dfe2;font-size:.86rem;color:#173448;background:#fff}
-.territoires-toggle-label{display:flex;align-items:flex-start;gap:.55rem;font-weight:650;cursor:pointer}
-.territoires-toggle-label input{accent-color:#346e7c;margin-top:.25rem;flex:none}
-.territoires-toggle-label small{font-weight:400;color:#607985;margin-left:.4rem;font-size:.8em}
 .territoires-layer [hidden]{display:none!important}
 #territoires-status{margin:.65rem 0 .45rem;line-height:1.55;color:#456071}
 .territoires-key{display:flex;gap:.5rem 1rem;flex-wrap:wrap;font-size:.76rem;color:#526b78;margin:.4rem 0 .75rem}
@@ -34,4 +31,23 @@
 .territoires-note{border-left:3px solid #83a8b6;padding:.25rem .55rem;background:#f0f6f8}
 .territoires-sources{border-top:1px solid #dce5e8;padding-top:.45rem;margin-top:.65rem;font-size:.8rem}
 .territoires-sources summary{cursor:pointer;font-weight:600}
-@media(max-width:600px){.territoires-layer{padding:.65rem .7rem}.territoires-toggle-label small{display:block;margin-left:0}#territoires-list{grid-template-columns:repeat(2,minmax(0,1fr))}#territoires-detail ul{columns:1}}
+@media(max-width:600px){.territoires-layer{padding:.65rem .7rem}#territoires-list{grid-template-columns:repeat(2,minmax(0,1fr))}#territoires-detail ul{columns:1}}
+
+/* La commande appartient à la barre cartographique ; la légende demeure sous la carte. */
+.territoires-layer:has(> #territoires-panel[hidden]){display:none}
+.lieux-multiechelon .controls{right:14px;flex-wrap:wrap}
+.lieux-multiechelon .controls .territoires-toggle-label{
+ display:flex;align-items:center;gap:8px;flex:none;margin-left:auto;
+ min-height:43px;padding:8px 12px;border:1px solid #bdced5;border-radius:8px;
+ background:rgba(255,255,255,.97);color:#23495d;font-size:12px;font-weight:650;
+ box-shadow:0 3px 12px #081e2b26;cursor:pointer;white-space:nowrap;
+}
+.lieux-multiechelon .controls .territoires-toggle-label:hover{background:#f1f8fa;border-color:#7daab6}
+.lieux-multiechelon .controls .territoires-toggle-label:has(input:checked){background:#edf5f7;border-color:#7daab6}
+.lieux-multiechelon .controls .territoires-toggle-label input{accent-color:#346e7c;margin:0;flex:none}
+@media(max-width:700px){
+ .lieux-multiechelon .controls{right:auto}
+ .lieux-multiechelon .controls .territoires-toggle-label{
+  grid-column:1/-1;justify-self:end;min-height:36px;font-size:11px;box-shadow:none;padding:6px 9px;
+ }
+}

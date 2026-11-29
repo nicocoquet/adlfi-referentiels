@@ -493,18 +493,6 @@ async function start(){
     }
   });
   osmTiles.addTo(state.map);
-  // OpenSeaMap publie une surcouche transparente de signalisation nautique.
-  // Le fond OSM reste visible dans les deux modes.
-  const seaMarks=L.tileLayer('https://tiles.openseamap.org/seamark/{z}/{x}/{y}.png',{
-    maxZoom:18,opacity:1,
-    attribution:'Données nautiques : © <a href="https://openseamap.org/" target="_blank" rel="noopener noreferrer">OpenSeaMap</a> (CC BY-SA 2.0)'
-  });
-  const seaMode=L.layerGroup([seaMarks]);
-  const fondControl=L.control.layers(null,{
-    'Afficher OpenSeaMap (informations nautiques)':seaMode
-  },{position:'topright',collapsed:false});
-  fondControl.addTo(state.map);
-  // La couche nautique est optionnelle ; elle ne remplace pas OSM.
   L.control.scale({position:'bottomleft',imperial:false,metric:true,maxWidth:150}).addTo(state.map);
   // La carte partage une grille responsive avec le panneau des fiches.
   // Recalculer la taille après le premier affichage évite un fond incomplet

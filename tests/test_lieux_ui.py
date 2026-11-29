@@ -269,15 +269,24 @@ class LieuxUITests(unittest.TestCase):
         self.assertIn('<option value="saint-martin">Saint-Martin</option>', self.html)
         self.assertIn('<option value="saint-barthelemy">Saint-Barthélemy</option>', self.html)
 
-    def test_fond_nautique_echelle_et_molette(self):
+    def test_fond_osm_echelle_et_molette(self):
         js = (ROOT / "docs/assets/lieux-multiechelon.js").read_text(encoding="utf-8")
         self.assertIn("scrollWheelZoom:true", js)
-        self.assertIn("https://tiles.openseamap.org/seamark/{z}/{x}/{y}.png", js)
-        self.assertIn("L.control.layers(null", js)
-        self.assertIn("Afficher OpenSeaMap (informations nautiques)", js)
         self.assertIn("L.control.scale({position:'bottomleft',imperial:false,metric:true", js)
-        self.assertIn("const seaMode=L.layerGroup([seaMarks])", js)
         self.assertIn("osmTiles.addTo(state.map)", js)
+        self.assertNotIn("tiles.openseamap.org", js)
+        self.assertNotIn("Afficher OpenSeaMap", js)
+
+    def test_commande_ressorts_dans_la_barre_cartographique(self):
+        self.assertEqual(self.html.count('id="territoires-toggle"'),1)
+        controls=self.html.index('<section class="controls"')
+        toggle=self.html.index('id="territoires-toggle"')
+        map_node=self.html.index('<div id="map"')
+        self.assertLess(controls,toggle)
+        self.assertLess(toggle,map_node)
+        self.assertGreater(self.html.index('id="territoires-panel"'),map_node)
+        self.assertIn("Afficher les ressorts CIRA / CTRA",self.html)
+        self.assertIn('aria-controls="territoires-panel"',self.html)
 
     def test_chronologie_dans_menu_annee_et_recherche_renommee(self):
         html = (ROOT / "docs/lieux/index.html").read_text(encoding="utf-8")
@@ -346,7 +355,7 @@ class LieuxUITests(unittest.TestCase):
                 "../assets/lieux-pf-contours.js",
                 "../assets/lieux-communes-vue.js?v=20261120-v1",
                 "../assets/territoires.js?v=20261128-165",
-                "../assets/lieux-multiechelon.js?v=20261128-territoires165",
+                "../assets/lieux-multiechelon.js?v=20261129-commande",
             ],
         )
         for path in (
@@ -369,7 +378,7 @@ class LieuxUITests(unittest.TestCase):
             self.assertTrue((ROOT / path).is_file(), path)
         for stylesheet in (
             "../assets/site.css", "../assets/lieux.css",
-            "../assets/territoires.css?v=20261128-165",
+            "../assets/territoires.css?v=20261129-commande",
             "../assets/lieux-multiechelon.css",
             "https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css",
         ):

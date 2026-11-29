@@ -30,6 +30,17 @@ def main():
         assert not page.locator("#territoires-toggle").is_checked()
         assert page.locator("#territoires-panel").is_hidden()
         assert not any("/data/territoires" in r for r in requests)
+        def toolbar_check():
+            if page.locator(".territoires-layer").count():
+                assert page.locator(".controls #territoires-toggle").count()==1
+                assert page.locator(".territoires-layer").is_hidden()
+                assert page.get_by_text("Afficher les ressorts CIRA / CTRA",exact=True).is_visible()
+                assert page.get_by_text("Afficher OpenSeaMap",exact=False).count()==0
+                boxes=page.locator(".controls > details, .controls > button, .controls > label").evaluate_all("els=>els.map(e=>{const r=e.getBoundingClientRect();return [r.left,r.top,r.right,r.bottom]})")
+                for i,a in enumerate(boxes):
+                    for b in boxes[i+1:]:
+                        assert min(a[2],b[2])-max(a[0],b[0])<=1 or min(a[3],b[3])-max(a[1],b[1])<=1,(a,b)
+        toolbar_check()
         def ready(y,n,drawn):
             page.wait_for_function("""([y,n,d])=>{const p=document.querySelector('#territoires-panel');return p.dataset.state==='ready'&&p.dataset.year===String(y)&&p.dataset.active===String(n)&&p.dataset.drawn===String(d)}""",arg=[y,n,drawn],timeout=30000)
             assert page.locator("#territoires-list button").count()==n
@@ -97,9 +108,11 @@ def main():
         page.locator("#territoires-toggle").uncheck()
         assert page.locator("#territoires-panel").is_hidden()
         assert page.locator("#territoires-map-pane canvas").count()==0
+        toolbar_check()
         page.set_viewport_size({"width":390,"height":844})
         page.goto(base+"/lieux/",wait_until="domcontentloaded",timeout=60000)
         page.wait_for_function("document.querySelector(\'#map-status\').textContent.includes(\'18 contours régionaux\')",timeout=60000)
+        toolbar_check()
         page.locator("#territoires-toggle").check();ready(2026,6,6)
         assert page.locator("#territoires-list").evaluate("el=>el.scrollWidth<=el.clientWidth+1")
         capture("g05-mobile-2026")
