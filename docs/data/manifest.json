@@ -647,7 +647,32 @@
         "historical_boundary_certified": false,
         "source_organismes": "1.65",
         "reserve": "transition 2017 ; contours de référence non homologués ; millésime exact si disponible, sinon repère initial ; pas de compétence opérationnelle inférée",
-        "associations_geometriques": 49
+        "associations_geometriques": 49,
+        "reconstruction_2015": {
+          "qualification_commit": "35e0e34f080c7079947c833910aabe85f10ab1b4",
+          "precision_coordonnees_degres": 1e-05,
+          "historical_boundary_certified": false,
+          "products": {
+            "departements": {
+              "file": "data/lieux-historique/departements-2015.geojson",
+              "sha256": "4603872ef31db1dbaa3212cb04fe71143fbddaa458d62b19dd05f8123923271f",
+              "bytes": 1713184,
+              "candidate_sha256": "6ba5957b70d2e37e1f883462d658f8849370241815f85dbd9773f9f3bfd66d0b"
+            },
+            "regions": {
+              "file": "data/lieux-historique/regions-2015.geojson",
+              "sha256": "6f0dfd831f1408534ed17be58c7582e3a1b30d2d5b7bcc6ab8fbc8e6493c201a",
+              "bytes": 915761,
+              "candidate_sha256": "74270de0d264ea4b2b488de0c8b1be700ae8fb6a155b41404f470ab822f7e26c"
+            },
+            "cira": {
+              "file": "data/territoires/cira-metropole-reference-2015.geojson",
+              "sha256": "46f0eb91b88f56a235864258d62d5e23db32045f52d56054c06101128f2e84fe",
+              "bytes": 586170,
+              "candidate_sha256": "d3bb05e9de186e7c982e4cba9947d7f23b331b2fd279dc38fd5006334af63da2"
+            }
+          }
+        }
       }
     },
     "personnes": {

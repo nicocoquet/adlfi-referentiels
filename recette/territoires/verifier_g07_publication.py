@@ -44,7 +44,8 @@ def main():
     require(len(r["products"])==10 and r["products"][:3]==old["products"],"Produits initiaux")
     for p in old["products"]:
         rel=prefix+p["file"]
-        require((ROOT/rel).read_bytes()==original(rel),rel)
+        current=subprocess.check_output(["git","show","6b96c81e040f744732f697c96cb3408ea98d5ef6:"+rel],cwd=ROOT) if p["key"]=="g02b" else (ROOT/rel).read_bytes()
+        require(current==original(rel),rel)
     metro={v["key"]:v for v in r["versions"] if v["territory_key"].startswith("ctra-") and not v["territory_key"].endswith("-outre-mer")}
     require(len(metro)==5,"Versions métropolitaines")
     seen=set()
