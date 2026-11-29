@@ -1,0 +1,48 @@
+name: Territoires — G09.1 reconstruction 2016
+on:
+  pull_request:
+    paths:
+      - 'recette/territoires/reconstruire_g09_fonds_2016.py'
+      - '.github/workflows/territoires-g09.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  qualification:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -m pip install --disable-pip-version-check 'shapely==2.1.2' 'py7zr==1.0.0' 'geopandas==1.1.2' 'pyproj==3.7.2'
+      - name: Récupérer et vérifier l'archive IGN déjà qualifiée
+        run: |
+          set -euo pipefail
+          curl -fSL --retry 3 --connect-timeout 20 --max-time 180 'https://data.geopf.fr/telechargement/download/GEOFLA/GEOFLA_2-2_DEPARTEMENT_SHP_LAMB93_FXX_2016-06-28/GEOFLA_2-2_DEPARTEMENT_SHP_LAMB93_FXX_2016-06-28.7z' -o "$RUNNER_TEMP/geofla2016.7z"
+          echo "8e1538791c12b7679ef0ffb638a0fc53f8e9dede359c170af6e15576826ea91a  $RUNNER_TEMP/geofla2016.7z" | sha256sum --check
+          python3 - <<'PY'
+          import os,py7zr
+          from pathlib import Path
+          root=Path(os.environ["RUNNER_TEMP"])
+          with py7zr.SevenZipFile(root/"geofla2016.7z") as a:
+              a.extractall(root/"geofla-extrait")
+          PY
+      - name: Reconstruire et reproduire les trois échelons
+        run: |
+          set -euo pipefail
+          mapfile -t fichiers < <(find "$RUNNER_TEMP/geofla-extrait" -iname departement.shp)
+          test "${#fichiers[@]}" -eq 1
+          for nom in g09 g09-reproduction; do
+            python3 recette/territoires/reconstruire_g09_fonds_2016.py --archive "$RUNNER_TEMP/geofla2016.7z" --shp "${fichiers[0]}" --output "$RUNNER_TEMP/$nom"
+          done
+          diff -qr "$RUNNER_TEMP/g09" "$RUNNER_TEMP/g09-reproduction"
+          git diff --exit-code -- docs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: territoires-g09-2016-CANDIDATS
+          path: ${{ runner.temp }}/g09/
+          if-no-files-found: warn
+          retention-days: 30
