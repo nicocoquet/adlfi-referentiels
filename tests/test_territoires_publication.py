@@ -30,7 +30,7 @@ class TerritoiresPublication(unittest.TestCase):
 
     def test_registre_et_liens(self):
         p=self.public
-        self.assertEqual(p["schema"],"adlfi.lieux.ressorts.v1")
+        self.assertEqual(p["schema"],"adlfi.lieux.ressorts.v2")
         self.assertEqual(len(p["territories"]),13)
         self.assertEqual(len(p["versions"]),14)
         old={t["key"]:t for t in self.reg["territories"]}
@@ -38,7 +38,8 @@ class TerritoiresPublication(unittest.TestCase):
             self.assertEqual(t["authority_id"],old[t["key"]]["authority_id_candidate"])
             self.assertNotIn("authority_id_candidate",t)
         self.assertEqual(p["annual_states"],self.qual["annual_states"])
-        self.assertEqual(p["bindings"],self.qual["bindings"])
+        self.assertEqual(p["bindings"][:14],self.qual["bindings"])
+        self.assertEqual(len(p["bindings"]),49)
         self.assertEqual(p["sources"],self.reg["sources"])
         self.assertEqual(p["non_regulatory_evidence"],self.reg["non_regulatory_evidence"])
         self.assertEqual(p["documentary_reservations"],self.reg["open_questions"])

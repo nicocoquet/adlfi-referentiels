@@ -13,6 +13,7 @@ def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("--site",type=Path,required=True)
     parser.add_argument("--captures",type=Path,required=True)
+    parser.add_argument("--public",action="store_true")
     a=parser.parse_args()
     a.captures.mkdir(parents=True,exist_ok=True)
     with serve(a.site) as base,sync_playwright() as pw:
@@ -32,7 +33,7 @@ def main():
         def year(y):
             page.locator("#year").evaluate("(el,y)=>{el.value=String(y);el.dispatchEvent(new Event('change',{bubbles:true}))}",y)
         page.locator("#territoires-toggle").check();ready(2026,6,6)
-        assert not any("-CANDIDAT.geojson" in r for r in requests)
+        assert not any(any(r.endswith(f"/ctra-metropole-reference-{y}.geojson") or r.endswith(f"/ctra-metropole-{y}-CANDIDAT.geojson") for y in YEARS) for r in requests)
         page.locator("#reference").uncheck();ready(2026,6,6)
         selected=rows.filter(has_text="CTRA Ouest")
         selected.click()
@@ -47,7 +48,8 @@ def main():
                     assert row.get_attribute("data-product")==f"g07-ctra-{y}"
             assert f"Contour de référence : {y}" in page.locator("#territoires-detail").inner_text()
             assert panel.get_attribute("data-selected")=="ctra-ouest-v1"
-            assert any(r.endswith(f"/ctra-metropole-{y}-CANDIDAT.geojson") for r in requests)
+            filename=f"ctra-metropole-reference-{y}.geojson" if a.public else f"ctra-metropole-{y}-CANDIDAT.geojson"
+            assert any(r.endswith("/"+filename) for r in requests)
         page.screenshot(path=str(a.captures/"g07-2025-sans-reperes.png"),full_page=True)
         page.locator("#reference").check();ready(2025,6,6)
         assert rows.locator(".is-reference").count()==1

@@ -10,11 +10,19 @@ function selection(registry,year,reference){
  if(!Number.isInteger(year)||year<1943||year>2026)throw Error('Année hors corpus');
  const date=year+'-01-01';
  const ts=new Map(registry.territories.map(t=>[t.key,t]));
- const bindings=new Map(registry.bindings.map(b=>[b.version_key,b]));
+ const bindings=new Map();
+ for(const b of registry.bindings){
+   if(!bindings.has(b.version_key))bindings.set(b.version_key,new Map());
+   const byDate=bindings.get(b.version_key);
+   if(byDate.has(b.reference_date))throw Error('Millésime dupliqué '+b.version_key);
+   byDate.set(b.reference_date,b);
+ }
  const active=registry.versions.filter(v=>v.interval.from<=date&&(!v.interval.to_exclusive||date<v.interval.to_exclusive));
  return active.map(v=>{
-   const t=ts.get(v.territory_key),b=bindings.get(v.key);
-   if(!t||!b)throw Error('Ressort non résolu '+v.key);
+   const t=ts.get(v.territory_key),byDate=bindings.get(v.key);
+   const fallback=byDate?.get(v.geometry?.reference_date);
+   if(!t||!fallback||fallback.product_key!==v.geometry.product_key)throw Error('Ressort non résolu '+v.key);
+   const b=byDate.get(date)||fallback;
    const isReference=b.reference_date!==date;
    return {v,t,b,isReference,visible:reference||!isReference,color:colors[t.key.replace(/^(cira|ctra)-/,'')]||'#555'};
  });
@@ -85,7 +93,7 @@ function attach(map,L,options){
    panel.dataset.year=String(year);panel.dataset.state='loading';panel.dataset.active='0';panel.dataset.drawn='0';
    status.textContent='Chargement des ressorts…';
    try{
-     source=await fetchJSON(options.root+'registre.json');
+     source=await fetchJSON(options.root+'registre.json?v=20261129-g07');
      if(token!==sequence)return;
      const rows=selection(source,year,reference);
      let inactiveRequest=false;
@@ -98,10 +106,19 @@ function attach(map,L,options){
      const products=[...new Set(drawable.map(r=>r.b.product_key))];
      const fcs=await Promise.all(products.map(k=>fetchJSON(options.root+source.products.find(p=>p.key===k).file)));
      if(token!==sequence)return;
-     const features=new Map(fcs.flatMap(fc=>fc.features.map(f=>[String(f.id??f.properties.version_key),f])));
+     const features=new Map();
+     fcs.forEach((fc,i)=>{
+       const byVersion=new Map();
+       for(const f of fc.features){
+         const key=String(f.id??f.properties.version_key);
+         if(byVersion.has(key))throw Error('Géométrie dupliquée '+key);
+         byVersion.set(key,f);
+       }
+       features.set(products[i],byVersion);
+     });
      const byKey=new Map(drawable.map(r=>[r.v.key,r]));rowsByKey=byKey;
      const displayed=drawable.map(r=>{
-       const f=features.get(r.v.key);if(!f)throw Error('Géométrie absente '+r.v.key);
+       const f=features.get(r.b.product_key)?.get(r.v.key);if(!f)throw Error('Géométrie absente '+r.v.key);
        return f;
      });
      if(displayed.length){renderer=L.canvas({pane:'territoiresReferencePane',padding:0.3});layer=L.geoJSON({type:'FeatureCollection',features:displayed},{
@@ -110,7 +127,7 @@ function attach(map,L,options){
        onEachFeature:(f,l)=>drawnByKey.set(String(f.id??f.properties.version_key),l)
      }).addTo(map);}
      for(const r of rows){
-       const btn=document.createElement('button');btn.type='button';btn.className='territoires-row';btn.dataset.version=r.v.key;
+       const btn=document.createElement('button');btn.type='button';btn.className='territoires-row';btn.dataset.version=r.v.key;btn.dataset.geometryYear=r.b.reference_date.slice(0,4);btn.dataset.product=r.b.product_key;
        const sw=document.createElement('span');sw.className='territoires-swatch';sw.style.color=r.color;sw.classList.toggle('is-reference',r.isReference);sw.classList.toggle('is-hidden',!r.visible);sw.setAttribute('aria-hidden','true');
        const txt=document.createElement('span');txt.className='territoires-row-text';
        const name=document.createElement('strong');name.textContent=r.t.label;
