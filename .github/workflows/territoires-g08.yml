@@ -1,0 +1,35 @@
+name: Territoires — G08.1 performances des fonds 2015
+on:
+  pull_request:
+    paths:
+      - 'recette/territoires/mesurer_g08_fonds_2015.py'
+      - '.github/workflows/territoires-g08.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Installer les versions de recette
+        run: |
+          python3 -m pip install --disable-pip-version-check 'shapely==2.1.2' 'playwright==1.58.0'
+          python3 -m playwright install chromium
+      - name: Régénérer les quatre variantes G04 et mesurer leur rendu
+        run: |
+          set -euo pipefail
+          python3 recette/territoires/preparer_compatibilite_g04.py --input recette/territoires/produits-g04/g02b --output "$RUNNER_TEMP/variantes-g08"
+          python3 recette/territoires/mesurer_g08_fonds_2015.py --variants "$RUNNER_TEMP/variantes-g08" --output "$RUNNER_TEMP/diagnostic-g08"
+          git diff --exit-code -- docs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: territoires-g08-diagnostic-2015
+          path: ${{ runner.temp }}/diagnostic-g08/
+          if-no-files-found: ignore
+          retention-days: 30
