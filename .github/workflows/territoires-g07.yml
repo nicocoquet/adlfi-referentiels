@@ -1,0 +1,42 @@
+name: Territoires — G07.2 contours annuels CTRA
+on:
+  pull_request:
+    paths:
+      - 'recette/territoires/generer_g07_ctra_annuelles.py'
+      - 'recette/territoires/generer_g01_ctra_metropole.py'
+      - 'recette/territoires/rapport-g04-audit-compatibilite.json'
+      - 'docs/data/lieux-historique/regions-*.geojson'
+      - 'docs/data/territoires/registre.json'
+      - '.github/workflows/territoires-g07.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  g07:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Installer Shapely
+        run: python3 -m pip install --disable-pip-version-check 'shapely==2.1.2'
+      - name: Générer, contrôler et reproduire
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m py_compile recette/territoires/generer_g07_ctra_annuelles.py
+          python3 recette/territoires/generer_g07_ctra_annuelles.py --output "$RUNNER_TEMP/g07"
+          python3 recette/territoires/generer_g07_ctra_annuelles.py --output "$RUNNER_TEMP/g07-reproduction"
+          diff -qr "$RUNNER_TEMP/g07" "$RUNNER_TEMP/g07-reproduction"
+          cat "$RUNNER_TEMP/g07/rapport-g07.json"
+          git diff --exit-code -- docs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: territoires-g07-annuelles-CANDIDATS
+          path: ${{ runner.temp }}/g07/
+          if-no-files-found: error
+          retention-days: 30
