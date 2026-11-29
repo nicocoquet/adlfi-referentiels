@@ -17,6 +17,9 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Rejeu de la recette historique, avant remplacement des fonds 2015 (G08).
+          ref: '6b96c81e040f744732f697c96cb3408ea98d5ef6'
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'

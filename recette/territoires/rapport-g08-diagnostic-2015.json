@@ -1,0 +1,369 @@
+{
+  "schema": "adlfi.recette.territoires.g08.rapport.v1",
+  "commit": "0ae47a4688f73aaa12735f433c20426c4eed4363",
+  "run": 46254800168,
+  "job": 141320894415,
+  "report": {
+    "status": "DIAGNOSTIC_NON_PUBLIABLE",
+    "sizes": {
+      "5": {
+        "files": {
+          "/data/lieux-historique/regions-2015.geojson": {
+            "bytes": 915437,
+            "gzip_bytes": 312009,
+            "vertices": 47691,
+            "sha256": "74270de0d264ea4b2b488de0c8b1be700ae8fb6a155b41404f470ab822f7e26c"
+          },
+          "/data/lieux-historique/departements-2015.geojson": {
+            "bytes": 1712860,
+            "gzip_bytes": 572597,
+            "vertices": 88413,
+            "sha256": "6ba5957b70d2e37e1f883462d658f8849370241815f85dbd9773f9f3bfd66d0b"
+          },
+          "/data/territoires/cira-metropole-reference-2015.geojson": {
+            "bytes": 585818,
+            "gzip_bytes": 201138,
+            "vertices": 30548,
+            "sha256": "d3bb05e9de186e7c982e4cba9947d7f23b331b2fd279dc38fd5006334af63da2"
+          }
+        },
+        "coverage_difference_deg2": 0
+      },
+      "6": {
+        "files": {
+          "/data/lieux-historique/regions-2015.geojson": {
+            "bytes": 1011139,
+            "gzip_bytes": 366060,
+            "vertices": 47691,
+            "sha256": "a270885c4c8c0ed992091b9231ed544500ba3235b86f2052f832972be79b123e"
+          },
+          "/data/lieux-historique/departements-2015.geojson": {
+            "bytes": 1890042,
+            "gzip_bytes": 670550,
+            "vertices": 88413,
+            "sha256": "793a964184c1e40383d96dd93832a6d055aba4cb17b68ba9c3df4b32280c756b"
+          },
+          "/data/territoires/cira-metropole-reference-2015.geojson": {
+            "bytes": 647197,
+            "gzip_bytes": 236370,
+            "vertices": 30548,
+            "sha256": "6c7e3d8982b25a18bd911fe9d3d180d1bd2ac4562c56190da9aa92d5fb7827db"
+          }
+        },
+        "coverage_difference_deg2": 0
+      },
+      "7": {
+        "files": {
+          "/data/lieux-historique/regions-2015.geojson": {
+            "bytes": 1106598,
+            "gzip_bytes": 418608,
+            "vertices": 47691,
+            "sha256": "842739f5e857d3f0358f29e5352cd796c59c2d8a1aef14391f6815d217f6c5e2"
+          },
+          "/data/lieux-historique/departements-2015.geojson": {
+            "bytes": 2066660,
+            "gzip_bytes": 763917,
+            "vertices": 88413,
+            "sha256": "ab1ca838ebea4de05cd1c2e94c1f543ada0b36b69953904bfadf184af92f8ebc"
+          },
+          "/data/territoires/cira-metropole-reference-2015.geojson": {
+            "bytes": 708364,
+            "gzip_bytes": 269003,
+            "vertices": 30548,
+            "sha256": "cc2c08ba6c597ba11a1ef8cd7acc6556ab2fcd7402604c8e4b6dc22f38a20e92"
+          }
+        },
+        "coverage_difference_deg2": 0
+      },
+      "actuel": {
+        "files": {
+          "/data/lieux-historique/regions-2015.geojson": {
+            "bytes": 519477,
+            "gzip_bytes": 175875,
+            "vertices": 26890,
+            "sha256": "63a8dcafd54297b5a7f391bed5143ffa9a991f9d36f0a60ac0b246cbb1c6e441"
+          },
+          "/data/lieux-historique/departements-2015.geojson": {
+            "bytes": 988854,
+            "gzip_bytes": 338155,
+            "vertices": 50333,
+            "sha256": "e0e8727648cdc0e45bb2447e7b9f494a0d0cea7eb543451d94d3a9e57b91ac32"
+          },
+          "/data/territoires/cira-metropole-reference-2015.geojson": {
+            "bytes": 1192741,
+            "gzip_bytes": 515301,
+            "vertices": 30548,
+            "sha256": "74496f053607e7396a436bbfca526de121a4c762a9621cb250dc562c32e951b9"
+          }
+        },
+        "coverage_difference_deg2": null
+      },
+      "full": {
+        "files": {
+          "/data/lieux-historique/regions-2015.geojson": {
+            "bytes": 1866186,
+            "gzip_bytes": 804227,
+            "vertices": 47691,
+            "sha256": "2981fe7719b97fd83bf6c284aea97a345d330c5a944d58c8bb783f7fe4de747d"
+          },
+          "/data/lieux-historique/departements-2015.geojson": {
+            "bytes": 3478710,
+            "gzip_bytes": 1488821,
+            "vertices": 88413,
+            "sha256": "39dcc0a0d1e06555093e6bfe8c68afed1d32c7a3e229efe008faaaf1130625a9"
+          },
+          "/data/territoires/cira-metropole-reference-2015.geojson": {
+            "bytes": 1192758,
+            "gzip_bytes": 515315,
+            "vertices": 30548,
+            "sha256": "9303986d5fe26ddd14baed4ae0e1fd43031fe447a46f107d3f5604744c0a5b8d"
+          }
+        },
+        "coverage_difference_deg2": 0
+      }
+    },
+    "samples": [
+      {
+        "variant": "actuel",
+        "viewport": 1400,
+        "rep": 1,
+        "region_ms": 93.6,
+        "departement_ms": 82.6,
+        "cira_ms": 147.5
+      },
+      {
+        "variant": "full",
+        "viewport": 1400,
+        "rep": 1,
+        "region_ms": 132.6,
+        "departement_ms": 220.4,
+        "cira_ms": 127
+      },
+      {
+        "variant": "7",
+        "viewport": 1400,
+        "rep": 1,
+        "region_ms": 92,
+        "departement_ms": 149.6,
+        "cira_ms": 147.8
+      },
+      {
+        "variant": "6",
+        "viewport": 1400,
+        "rep": 1,
+        "region_ms": 85.2,
+        "departement_ms": 118.1,
+        "cira_ms": 129.5
+      },
+      {
+        "variant": "5",
+        "viewport": 1400,
+        "rep": 1,
+        "region_ms": 92.8,
+        "departement_ms": 100,
+        "cira_ms": 148
+      },
+      {
+        "variant": "5",
+        "viewport": 1400,
+        "rep": 2,
+        "region_ms": 104.8,
+        "departement_ms": 125.5,
+        "cira_ms": 147.7
+      },
+      {
+        "variant": "6",
+        "viewport": 1400,
+        "rep": 2,
+        "region_ms": 101,
+        "departement_ms": 133.1,
+        "cira_ms": 148.2
+      },
+      {
+        "variant": "7",
+        "viewport": 1400,
+        "rep": 2,
+        "region_ms": 95.7,
+        "departement_ms": 138.3,
+        "cira_ms": 126.6
+      },
+      {
+        "variant": "full",
+        "viewport": 1400,
+        "rep": 2,
+        "region_ms": 116.3,
+        "departement_ms": 233.2,
+        "cira_ms": 147.7
+      },
+      {
+        "variant": "actuel",
+        "viewport": 1400,
+        "rep": 2,
+        "region_ms": 78.8,
+        "departement_ms": 83.2,
+        "cira_ms": 147.7
+      },
+      {
+        "variant": "actuel",
+        "viewport": 390,
+        "rep": 1,
+        "region_ms": 86.4,
+        "departement_ms": 83.4,
+        "cira_ms": 148.3
+      },
+      {
+        "variant": "full",
+        "viewport": 390,
+        "rep": 1,
+        "region_ms": 119.7,
+        "departement_ms": 232.6,
+        "cira_ms": 148.3
+      },
+      {
+        "variant": "7",
+        "viewport": 390,
+        "rep": 1,
+        "region_ms": 111.9,
+        "departement_ms": 140.3,
+        "cira_ms": 131.5
+      },
+      {
+        "variant": "6",
+        "viewport": 390,
+        "rep": 1,
+        "region_ms": 100.9,
+        "departement_ms": 132.7,
+        "cira_ms": 131.3
+      },
+      {
+        "variant": "5",
+        "viewport": 390,
+        "rep": 1,
+        "region_ms": 92.3,
+        "departement_ms": 122.6,
+        "cira_ms": 108
+      },
+      {
+        "variant": "5",
+        "viewport": 390,
+        "rep": 2,
+        "region_ms": 112.4,
+        "departement_ms": 106.4,
+        "cira_ms": 124.8
+      },
+      {
+        "variant": "6",
+        "viewport": 390,
+        "rep": 2,
+        "region_ms": 99.2,
+        "departement_ms": 115.4,
+        "cira_ms": 132.3
+      },
+      {
+        "variant": "7",
+        "viewport": 390,
+        "rep": 2,
+        "region_ms": 99.8,
+        "departement_ms": 150.1,
+        "cira_ms": 130.7
+      },
+      {
+        "variant": "full",
+        "viewport": 390,
+        "rep": 2,
+        "region_ms": 124.2,
+        "departement_ms": 216.7,
+        "cira_ms": 147.1
+      },
+      {
+        "variant": "actuel",
+        "viewport": 390,
+        "rep": 2,
+        "region_ms": 85.3,
+        "departement_ms": 82.9,
+        "cira_ms": 148.5
+      }
+    ],
+    "medians_ms": [
+      {
+        "variant": "actuel",
+        "viewport": 1400,
+        "region_ms": 86.19999999999999,
+        "departement_ms": 82.9,
+        "cira_ms": 147.6
+      },
+      {
+        "variant": "actuel",
+        "viewport": 390,
+        "region_ms": 85.85,
+        "departement_ms": 83.15,
+        "cira_ms": 148.4
+      },
+      {
+        "variant": "full",
+        "viewport": 1400,
+        "region_ms": 124.44999999999999,
+        "departement_ms": 226.8,
+        "cira_ms": 137.35
+      },
+      {
+        "variant": "full",
+        "viewport": 390,
+        "region_ms": 121.95,
+        "departement_ms": 224.64999999999998,
+        "cira_ms": 147.7
+      },
+      {
+        "variant": "7",
+        "viewport": 1400,
+        "region_ms": 93.85,
+        "departement_ms": 143.95,
+        "cira_ms": 137.2
+      },
+      {
+        "variant": "7",
+        "viewport": 390,
+        "region_ms": 105.85,
+        "departement_ms": 145.2,
+        "cira_ms": 131.1
+      },
+      {
+        "variant": "6",
+        "viewport": 1400,
+        "region_ms": 93.1,
+        "departement_ms": 125.6,
+        "cira_ms": 138.85
+      },
+      {
+        "variant": "6",
+        "viewport": 390,
+        "region_ms": 100.05000000000001,
+        "departement_ms": 124.05,
+        "cira_ms": 131.8
+      },
+      {
+        "variant": "5",
+        "viewport": 1400,
+        "region_ms": 98.8,
+        "departement_ms": 112.75,
+        "cira_ms": 147.85
+      },
+      {
+        "variant": "5",
+        "viewport": 390,
+        "region_ms": 102.35,
+        "departement_ms": 114.5,
+        "cira_ms": 116.4
+      }
+    ],
+    "limits": "Deux répétitions, Chromium headless, requêtes locales interceptées, tuiles OSM bloquées ; mesures indicatives hors réseau réel ; aucun seuil de performance modifié."
+  },
+  "proposition": {
+    "digits": 5,
+    "status": "CANDIDAT_NON_PUBLIE",
+    "rationale": "Validité et couverture commune des trois échelons, aucun recouvrement, poids gzip cumulé proche du fond actuel ; précision numérique distincte de l'exactitude historique. Deux répétitions indicatives seulement.",
+    "budget_departement_2015_propose_octets": 2000000,
+    "budget_other_files": "inchangé",
+    "next": "Contrôler la parité documentaire et géométrique des trois produits sérialisés ; mesurer écarts en Lambert-93 par rapport à G02b ; adapter explicitement les tests de budget, provenance, parité et cache avant publication."
+  }
+}

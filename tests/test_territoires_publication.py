@@ -65,7 +65,9 @@ class TerritoiresPublication(unittest.TestCase):
             rel=product["key"]+"/"+product["file"]
             raw=(R/"produits-g04"/rel).read_bytes()
             self.assertEqual(hashlib.sha256(raw).hexdigest(),hashes[rel])
-            old=json.loads(raw);new=read(PUB/product["file"])
+            old=json.loads(raw)
+            # Le témoin G06 demeure inchangé ; G08 vérifie séparément sa nouvelle projection.
+            new=json.loads(subprocess.check_output(["git","show","6b96c81e040f744732f697c96cb3408ea98d5ef6:docs/data/territoires/"+product["file"]],cwd=ROOT)) if product["key"]=="g02b" else read(PUB/product["file"])
             self.assertEqual(new["type"],"FeatureCollection")
             self.assertEqual(new["provenance"]["schema"],"adlfi.lieux.ressorts.geometries.v1")
             self.assertEqual(new["provenance"]["status"],"contours_cartographiques_de_reference")
@@ -100,7 +102,10 @@ class TerritoiresPublication(unittest.TestCase):
         for year in range(2015,2027):
             for level in ("regions","departements"):
                 rel=f"docs/data/lieux-historique/{level}-{year}.geojson"
-                self.assertEqual((ROOT/rel).read_bytes(),git_original(rel))
+                if year==2015:
+                    self.assertEqual(subprocess.check_output(["git","show","6b96c81e040f744732f697c96cb3408ea98d5ef6:"+rel],cwd=ROOT),git_original(rel))
+                else:
+                    self.assertEqual((ROOT/rel).read_bytes(),git_original(rel))
         for rel in ("docs/data/personnes.json","docs/data/personnes-articles.json"):
             self.assertEqual((ROOT/rel).read_bytes(),git_original(rel))
 

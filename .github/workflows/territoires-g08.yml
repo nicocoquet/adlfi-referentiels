@@ -1,0 +1,111 @@
+name: Territoires — G08.1 performances des fonds 2015
+on:
+  pull_request:
+    paths:
+      - 'recette/territoires/mesurer_g08_fonds_2015.py'
+      - 'recette/territoires/qualifier_g08_fonds_2015.py'
+      - 'recette/territoires/preparer_g08_publication.py'
+      - 'recette/territoires/verifier_g08_publication.py'
+      - 'docs/data/lieux-historique/*-2015.geojson'
+      - 'docs/data/territoires/cira-metropole-reference-2015.geojson'
+      - 'recette/territoires/rapport-g08-diagnostic-2015.json'
+      - '.github/workflows/territoires-g08.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: '35e0e34f080c7079947c833910aabe85f10ab1b4'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Installer les versions de recette
+        run: |
+          python3 -m pip install --disable-pip-version-check 'shapely==2.1.2' 'playwright==1.58.0'
+          python3 -m playwright install chromium
+      - name: Régénérer les quatre variantes G04 et mesurer leur rendu
+        run: |
+          set -euo pipefail
+          python3 recette/territoires/preparer_compatibilite_g04.py --input recette/territoires/produits-g04/g02b --output "$RUNNER_TEMP/variantes-g08"
+          python3 recette/territoires/mesurer_g08_fonds_2015.py --variants "$RUNNER_TEMP/variantes-g08" --output "$RUNNER_TEMP/diagnostic-g08"
+          git diff --exit-code -- docs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: territoires-g08-diagnostic-2015
+          path: ${{ runner.temp }}/diagnostic-g08/
+          if-no-files-found: ignore
+          retention-days: 30
+  qualification:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: '35e0e34f080c7079947c833910aabe85f10ab1b4'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -m pip install --disable-pip-version-check 'shapely==2.1.2' 'pyproj==3.7.2' 'playwright==1.58.0'
+      - name: Contrôler les empreintes, les unions et les écarts métriques
+        run: |
+          set -euo pipefail
+          python3 recette/territoires/preparer_compatibilite_g04.py --input recette/territoires/produits-g04/g02b --output "$RUNNER_TEMP/variantes-g08"
+          python3 recette/territoires/qualifier_g08_fonds_2015.py --variants "$RUNNER_TEMP/variantes-g08" --output "$RUNNER_TEMP/qualification-g08"
+          git diff --exit-code -- docs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: territoires-g08-2015-qualifies-CANDIDATS
+          path: ${{ runner.temp }}/qualification-g08/
+          if-no-files-found: error
+          retention-days: 30
+  projection:
+    needs: qualification
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/download-artifact@v4
+        with:
+          name: territoires-g08-2015-qualifies-CANDIDATS
+          path: ${{ runner.temp }}/qualification-g08
+      - name: Préparer une projection non commise ou contrôler la projection déposée
+        run: |
+          set -euo pipefail
+          if ! grep -q '"reconstruction_g08"' docs/data/lieux-historique/regions-2015.geojson; then
+            python3 recette/territoires/preparer_g08_publication.py --ci --input "$RUNNER_TEMP/qualification-g08"
+          fi
+          python3 recette/territoires/verifier_g08_publication.py
+          python3 recette/territoires/verifier_g07_publication.py
+          python3 -m unittest discover -s tests -p test_territoires_publication.py -v
+          python3 -m unittest discover -s tests -p test_lieux_publication_multiechelon.py -v
+          python3 -m unittest discover -s tests -p test_lieux_ui.py -v
+          node --check docs/assets/lieux-multiechelon.js
+          node --check docs/assets/territoires.js
+      - name: Tester la navigation réelle
+        run: |
+          python3 -m pip install --disable-pip-version-check 'playwright==1.58.0'
+          python3 -m playwright install chromium
+          python3 recette/territoires/g05/test_prototype_navigateur.py --site docs --captures "$RUNNER_TEMP/captures-g08/g05"
+          python3 recette/territoires/g06/test_navigation.py --site docs --captures "$RUNNER_TEMP/captures-g08/g06"
+          python3 recette/territoires/test_g07_navigateur.py --public --site docs --captures "$RUNNER_TEMP/captures-g08/g07"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: territoires-g08-projection-captures
+          path: ${{ runner.temp }}/captures-g08/
+          if-no-files-found: ignore
+          retention-days: 30

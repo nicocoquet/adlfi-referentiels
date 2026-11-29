@@ -354,8 +354,8 @@ class LieuxUITests(unittest.TestCase):
                 "../assets/lieux-nc-contours.js",
                 "../assets/lieux-pf-contours.js",
                 "../assets/lieux-communes-vue.js?v=20261120-v1",
-                "../assets/territoires.js?v=20261129-g07",
-                "../assets/lieux-multiechelon.js?v=20261129-commande",
+                "../assets/territoires.js?v=20261129-g08",
+                "../assets/lieux-multiechelon.js?v=20261129-g08",
             ],
         )
         for path in (

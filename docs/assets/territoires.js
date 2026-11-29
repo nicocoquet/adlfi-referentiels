@@ -104,7 +104,7 @@ function attach(map,L,options){
      if(!rows.some(r=>r.v.key===selected))selected=null;
      const drawable=rows.filter(r=>r.visible);
      const products=[...new Set(drawable.map(r=>r.b.product_key))];
-     const fcs=await Promise.all(products.map(k=>fetchJSON(options.root+source.products.find(p=>p.key===k).file)));
+     const fcs=await Promise.all(products.map(k=>fetchJSON(options.root+source.products.find(p=>p.key===k).file+(k==='g02b'?'?v=20261129-g08':''))));
      if(token!==sequence)return;
      const features=new Map();
      fcs.forEach((fc,i)=>{
@@ -141,7 +141,7 @@ function attach(map,L,options){
      if(rows.some(r=>r.isReference))msg+=' Les millésimes des contours sont indiqués séparément ; les repères hors année sont discontinus et peuvent être masqués.';
      if(inactiveRequest)msg+=' Le ressort demandé n’est pas attesté pour cette année, ou son identifiant est inconnu.';
      if(year===2017)msg+=' Transition : ancien découpage annexé au 1er janvier ; dénomination législative CTRA depuis 2016, mandats effectifs à instruire.';
-     if(year>=1995&&year<=2017)msg+=' CIRA métropolitaines : fond de référence 2015 reconstruit topologiquement, distinct du fond administratif affiché.';
+     if(year>=1995&&year<=2017)msg+=year===2015?' CIRA métropolitaines : fond de référence 2015 reconstruit à partir du même fond administratif.':' CIRA métropolitaines : fond de référence 2015 reconstruit topologiquement, distinct du millésime sélectionné.';
      status.textContent=msg;panel.dataset.state='ready';panel.dataset.active=String(rows.length);panel.dataset.drawn=String(displayed.length);
    }catch(e){if(token!==sequence)return;clear();list.replaceChildren();detail.replaceChildren();panel.dataset.state='error';status.textContent='Ressorts indisponibles : '+e.message;}
  }

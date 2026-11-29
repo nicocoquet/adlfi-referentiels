@@ -34,6 +34,7 @@ jobs:
         run: |
           python3 -m unittest discover -s tests -p test_territoires_publication.py -v
           python3 recette/territoires/verifier_g07_publication.py
+          python3 recette/territoires/verifier_g08_publication.py
           node --check docs/assets/territoires.js
           node --check docs/assets/organismes.js
           node --check docs/assets/lieux-multiechelon.js
