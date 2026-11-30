@@ -1,0 +1,32 @@
+name: Territoires — G14.1 reconstruction pilote 2013
+on:
+  pull_request:
+    paths:
+      - 'recette/territoires/reconstruire_g14_pilote_2013.py'
+      - '.github/workflows/territoires-g14.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pilote:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -m pip install --disable-pip-version-check 'shapely==2.1.2' 'py7zr==1.0.0' 'geopandas==1.1.2' 'pyproj==3.7.2' 'beautifulsoup4==4.13.4'
+      - name: Reconstruire puis reproduire à l'octet les trois fonds candidats
+        run: |
+          python3 recette/territoires/reconstruire_g14_pilote_2013.py --output "$RUNNER_TEMP/g14-candidats"
+          python3 recette/territoires/reconstruire_g14_pilote_2013.py --output "$RUNNER_TEMP/g14-reproduction"
+          diff -qr "$RUNNER_TEMP/g14-candidats" "$RUNNER_TEMP/g14-reproduction"
+          git diff --exit-code -- docs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: territoires-g14-2013-recette-NON-PUBLIABLE
+          path: ${{ runner.temp }}/g14-candidats/
+          if-no-files-found: warn
+          retention-days: 30
