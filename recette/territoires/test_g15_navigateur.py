@@ -18,7 +18,7 @@ YEARS=[2013,*range(2015,2027)]
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument("--source",type=Path,required=True);p.add_argument("--sites",type=Path,required=True);p.add_argument("--output",type=Path,required=True);a=p.parse_args()
     assert not a.output.exists();a.output.mkdir(parents=True)
-    roots={"geojson":a.source/"docs","collection":a.sites/"collection","millesime":a.sites/"millesime"}
+    roots={"geojson":a.source/"docs","collection":a.sites/"collection","millesime":a.sites/"millesime","partage":a.sites/"partage"}
     registry=json.loads((roots["geojson"]/"data/territoires/registre.json").read_bytes())
     ts={t["key"]:t for t in registry["territories"]};bs={(b["version_key"],b["reference_date"]):b for b in registry["bindings"]}
     variants=list(roots);samples=[];functional={};captures=a.output/"captures";captures.mkdir()
@@ -64,7 +64,12 @@ def main():
                     t=time.perf_counter();level("departement");admin(2026,"departement");dep=elapsed(t)
                     t=time.perf_counter();page.locator("#territoires-toggle").check();ready(2026);painted();comm=elapsed(t)
                     t=time.perf_counter();year(2021);admin(2021,"departement");ready(2021);painted();y21=elapsed(t)
+                    before22=len(requests)
                     t=time.perf_counter();year(2022);admin(2022,"departement");ready(2022);painted();y22=elapsed(t)
+                    if variant=="partage":
+                        new22=requests[before22:]
+                        assert not any("/g15-topologies/topologies/" in x for x in new22),new22
+                        assert sum("/g15-topologies/metadata/" in x for x in new22)==1,new22
                     t=time.perf_counter();year(2021);admin(2021,"departement");ready(2021);painted();back=elapsed(t)
                     sample={"variant":variant,"viewport":width,"rep":rep+1,"initial_ms":initial,"department_ms":dep,"commission_ms":comm,"to_2021_ms":y21,"to_2022_ms":y22,"return_2021_ms":back}
                     samples.append(sample);print("G15 navigateur mesure",json.dumps(sample),flush=True)
@@ -96,12 +101,15 @@ def main():
                         functional[(variant,width)]=checks
                     if variant!="geojson":
                         assert not any(x.endswith(".geojson") and ("/lieux-historique/regions-" in x or "/lieux-historique/departements-" in x or "/data/territoires/" in x) for x in requests)
-                        assert any(x.endswith(".topojson") for x in requests)
+                        if variant=="partage":
+                            assert any("/g15-topologies/topologies/" in x for x in requests)
+                            assert any("/g15-topologies/metadata/" in x for x in requests)
+                        else:assert any(x.endswith(".topojson") for x in requests)
                     assert not errors,errors;assert not bad,bad
                     ctx.close()
         browser.close()
     for width in (1400,390):
-        for variant in ("collection","millesime"):assert functional[(variant,width)]==functional[("geojson",width)],(variant,width)
+        for variant in ("collection","millesime","partage"):assert functional[(variant,width)]==functional[("geojson",width)],(variant,width)
     medians=[]
     for variant in variants:
         for width in (1400,390):
