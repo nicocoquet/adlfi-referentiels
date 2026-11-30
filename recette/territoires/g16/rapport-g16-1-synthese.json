@@ -1,0 +1,38 @@
+{
+  "commit": "ef6040efd399bc6dd80bbf56187279c04632dd19",
+  "run": 46481317781,
+  "job": 142069093407,
+  "artifact": 15408000686,
+  "artifact_sha256": "a5b5bb848673a7dd9ffe8494ad168071e2982eba85841fc3f778ffc4cda51651",
+  "reproducibility": "byte_identical_two_independent_generations",
+  "negative_tests": [
+    "corruption",
+    "orphelin",
+    "provenance"
+  ],
+  "report": {
+    "status": "RECETTE_G16_OK_NON_PUBLIE",
+    "source_commit": "62b655dd29538c0a0e8e438aeb194d0f73c1ea57",
+    "counts": {
+      "collections": 40,
+      "features": 1607,
+      "groups": 14,
+      "topologies": 13,
+      "metadata": 14
+    },
+    "shared_years": [
+      [
+        2021,
+        2022
+      ]
+    ],
+    "equal_topology": 1607,
+    "equal_normalized_wkb": 1607,
+    "manifest_sha256": "65bc5781d81d24952410ff51dc540f08103f3637249428b8d6749c62c3f850d1",
+    "distribution": {
+      "bytes": 16519950,
+      "gzip_bytes": 5183041,
+      "files": 28
+    }
+  }
+}
