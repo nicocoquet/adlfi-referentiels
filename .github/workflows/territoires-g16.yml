@@ -3,6 +3,7 @@ on:
   pull_request:
     paths:
       - 'recette/territoires/g16/**'
+      - 'docs/data/territoires-diffusion/**'
       - '.github/workflows/territoires-g16.yml'
   workflow_dispatch:
 permissions:
@@ -39,6 +40,12 @@ jobs:
           diff -r "$RUNNER_TEMP/g16/a" "$RUNNER_TEMP/g16/b"
           python3 recette/territoires/g16/verifier.py --source corpus-g14 --distribution "$RUNNER_TEMP/g16/a" --report "$RUNNER_TEMP/g16/rapports/rapport-g16.json"
           echo "G16 reproductibilité : identité de tous les octets"
+      - name: Vérifier les ressources déposées dans la branche candidate
+        if: ${{ hashFiles('docs/data/territoires-diffusion/manifest.json') != '' }}
+        run: |
+          diff -r "$RUNNER_TEMP/g16/a" docs/data/territoires-diffusion
+          python3 recette/territoires/g16/verifier.py --source corpus-g14 --distribution docs/data/territoires-diffusion --report "$RUNNER_TEMP/g16/rapports/rapport-depot.json"
+          echo "G16 dépôt candidat : identité binaire avec la génération qualifiée"
       - name: Rejeter les altérations et les ressources orphelines
         run: |
           python3 - <<'PY'
