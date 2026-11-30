@@ -3,6 +3,9 @@ on:
   pull_request:
     paths:
       - 'recette/territoires/reconstruire_g14_pilote_2013.py'
+      - 'recette/territoires/assembler_g14_recette.py'
+      - 'recette/territoires/test_g14_navigateur.py'
+      - 'recette/territoires/rapport-g14-reconstruction-2013.json'
       - '.github/workflows/territoires-g14.yml'
   workflow_dispatch:
 permissions:
@@ -28,5 +31,66 @@ jobs:
         with:
           name: territoires-g14-2013-recette-NON-PUBLIABLE
           path: ${{ runner.temp }}/g14-candidats/
+          if-no-files-found: warn
+          retention-days: 30
+  integration:
+    needs: pilote
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python3 -m pip install --disable-pip-version-check 'shapely==2.1.2' 'py7zr==1.0.0' 'geopandas==1.1.2' 'pyproj==3.7.2' 'beautifulsoup4==4.13.4' 'playwright==1.58.0'
+          python3 -m playwright install chromium
+      - uses: actions/download-artifact@v4
+        with:
+          name: territoires-g14-2013-recette-NON-PUBLIABLE
+          path: ${{ runner.temp }}/g14-candidats
+      - name: Assembler le site isolé, sans modifier docs
+        run: |
+          python3 recette/territoires/assembler_g14_recette.py --input "$RUNNER_TEMP/g14-candidats" --site "$RUNNER_TEMP/g14-site"
+          git diff --exit-code -- docs
+      - name: Contrôler les 84 états et les repères inchangés hors 2013
+        run: |
+          node - <<'JS'
+          const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
+          const old=require('./docs/assets/territoires.js'), root=process.env.RUNNER_TEMP+'/g14-site';
+          const api=require(root+'/assets/territoires.js');
+          const a=JSON.parse(fs.readFileSync('docs/data/territoires/registre.json'));
+          const b=JSON.parse(fs.readFileSync(root+'/data/territoires/registre.json'));
+          let active=0,exact=0;
+          for(let y=1943;y<=2026;y++){
+            for(const ref of [false,true]){
+              const x=old.selection(a,y,ref),z=api.selection(b,y,ref);
+              if(y!==2013)assert.deepEqual(z,x);
+              else{
+                assert.equal(z.length,7);
+                assert.equal(z.filter(r=>!r.isReference).length,6);
+                assert.equal(z.filter(r=>r.visible).length,ref?7:6);
+                assert.deepEqual(z.find(r=>r.t.key.endsWith('-outre-mer')),x.find(r=>r.t.key.endsWith('-outre-mer')));
+                for(const row of z.filter(r=>!r.isReference)){
+                  assert.equal(row.b.product_key,'g14-cira-2013');
+                  assert.equal(row.b.reference_date,'2013-01-01');
+                }
+              }
+              if(ref){active+=z.length;exact+=z.filter(r=>!r.isReference).length;}
+            }
+          }
+          assert.equal(active,202);assert.equal(exact,70);
+          console.log('G14 Node OK : 84 états, 70/202 concordances de millésime ; seul 2013 change.');
+          JS
+      - name: Recette Chromium pilote et non-régression des douze millésimes G12
+        run: |
+          python3 recette/territoires/test_g14_navigateur.py --site "$RUNNER_TEMP/g14-site" --captures "$RUNNER_TEMP/g14-captures"
+          python3 recette/territoires/test_g12_navigateur.py --site "$RUNNER_TEMP/g14-site" --captures "$RUNNER_TEMP/g14-captures/g12"
+          git diff --exit-code -- docs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: territoires-g14-integration-NON-PUBLIABLE
+          path: ${{ runner.temp }}/g14-captures/
           if-no-files-found: warn
           retention-days: 30
