@@ -8,6 +8,9 @@ on:
       - 'recette/territoires/rapport-g15-blocs-synthese.json'
       - 'recette/territoires/prototyper_g15_topojson.cjs'
       - 'recette/territoires/verifier_g15_topojson.py'
+      - 'recette/territoires/rapport-g15-topojson-synthese.json'
+      - 'recette/territoires/assembler_g15_topo_sites.py'
+      - 'recette/territoires/test_g15_navigateur.py'
       - '.github/workflows/territoires-g15.yml'
   workflow_dispatch:
 permissions:
@@ -93,6 +96,21 @@ jobs:
           cp "$RUNNER_TEMP/g15-node/package-lock.json" "$RUNNER_TEMP/g15-topo-rapport/"
           git -C corpus-g14 diff --exit-code
           git diff --exit-code -- docs
+      - name: Assembler deux sites de recette et comparer Chromium
+        run: |
+          python3 -m pip install --disable-pip-version-check 'playwright==1.58.0'
+          python3 -m playwright install chromium
+          python3 recette/territoires/assembler_g15_topo_sites.py --source corpus-g14 --prototype "$RUNNER_TEMP/g15-topologies" --client "$RUNNER_TEMP/g15-node/node_modules/topojson-client/dist/topojson-client.min.js" --output "$RUNNER_TEMP/g15-sites"
+          python3 recette/territoires/test_g15_navigateur.py --source corpus-g14 --sites "$RUNNER_TEMP/g15-sites" --output "$RUNNER_TEMP/g15-navigateur"
+          git -C corpus-g14 diff --exit-code
+          git diff --exit-code -- docs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: territoires-g15-navigateur-NON-PUBLIABLE
+          path: ${{ runner.temp }}/g15-navigateur/
+          if-no-files-found: warn
+          retention-days: 30
       - uses: actions/upload-artifact@v4
         with:
           name: territoires-g15-topojson-rapport-NON-PUBLIABLE
