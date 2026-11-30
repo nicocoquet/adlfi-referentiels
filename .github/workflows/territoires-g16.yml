@@ -106,6 +106,20 @@ jobs:
           diff -r --exclude=territoires-diffusion corpus-g14/docs "$RUNNER_TEMP/g16/site/docs"
           test -z "$(git -C corpus-g14 status --porcelain --untracked-files=all)"
           git diff --exit-code -- docs
+      - name: G16.3 — intégrer le lecteur dans une copie et contrôler Chromium
+        run: |
+          python3 -m pip install --disable-pip-version-check 'playwright==1.58.0'
+          python3 -m playwright install chromium
+          python3 recette/territoires/g16/assembler_site.py --docs docs --output "$RUNNER_TEMP/g16-integre"
+          python3 recette/territoires/g16/test_site.py --site "$RUNNER_TEMP/g16-integre" --output "$RUNNER_TEMP/g16-navigation"
+          git diff --exit-code -- docs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: territoires-g16-navigation-NON-PUBLIE
+          path: ${{ runner.temp }}/g16-navigation/
+          if-no-files-found: warn
+          retention-days: 30
       - uses: actions/upload-artifact@v4
         with:
           name: territoires-g16-livraison-CANDIDAT-NON-PUBLIE
