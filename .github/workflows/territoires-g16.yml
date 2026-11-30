@@ -68,6 +68,43 @@ jobs:
           git -C corpus-g14 status --porcelain --untracked-files=all
           test -z "$(git -C corpus-g14 status --porcelain --untracked-files=all)"
           git diff --exit-code -- docs
+      - name: Constituer et contrôler la livraison G16.2
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, pathlib, zipfile
+          base=pathlib.Path(os.environ["RUNNER_TEMP"])/"g16"
+          src=base/"a"
+          proof=json.loads(pathlib.Path("recette/territoires/g16/rapport-g16-1-synthese.json").read_bytes())["report"]
+          current=json.loads((base/"rapports/rapport-g16.json").read_bytes())
+          assert current==proof,"Qualification G16.1 non reproduite"
+          dest=base/"livraison"
+          dest.mkdir()
+          archive=dest/"AdlFI_G16-2_diffusion_CANDIDAT.zip"
+          files=sorted(p for p in src.rglob("*") if p.is_file())
+          assert len(files)==28
+          with zipfile.ZipFile(archive,"w",compression=zipfile.ZIP_DEFLATED,compresslevel=9) as z:
+              for p in files:
+                  i=zipfile.ZipInfo(p.relative_to(src).as_posix(),date_time=(1980,1,1,0,0,0))
+                  i.create_system=3
+                  i.external_attr=0o100644<<16
+                  z.writestr(i,p.read_bytes(),compress_type=zipfile.ZIP_DEFLATED,compresslevel=9)
+          receipt={"status":"CANDIDAT_NON_PUBLIE","archive":archive.name,"archive_sha256":hashlib.sha256(archive.read_bytes()).hexdigest(),"archive_bytes":archive.stat().st_size,"qualification":current}
+          (dest/"rapport-livraison.json").write_text(json.dumps(receipt,sort_keys=True,indent=2)+"\n")
+          print("G16 livraison",json.dumps(receipt))
+          PY
+          mkdir -p "$RUNNER_TEMP/g16/site"
+          cp -a corpus-g14/docs "$RUNNER_TEMP/g16/site/docs"
+          python3 recette/territoires/g16/importer_livraison.py --source corpus-g14 --archive "$RUNNER_TEMP/g16/livraison/AdlFI_G16-2_diffusion_CANDIDAT.zip" --docs "$RUNNER_TEMP/g16/site/docs"
+          diff -r "$RUNNER_TEMP/g16/a" "$RUNNER_TEMP/g16/site/docs/data/territoires-diffusion"
+          diff -r --exclude=territoires-diffusion corpus-g14/docs "$RUNNER_TEMP/g16/site/docs"
+          test -z "$(git -C corpus-g14 status --porcelain --untracked-files=all)"
+          git diff --exit-code -- docs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: territoires-g16-livraison-CANDIDAT-NON-PUBLIE
+          path: ${{ runner.temp }}/g16/livraison/
+          if-no-files-found: error
+          retention-days: 30
       - uses: actions/upload-artifact@v4
         with:
           name: territoires-g16-rapport-NON-PUBLIE
