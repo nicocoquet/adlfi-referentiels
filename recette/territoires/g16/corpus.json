@@ -1,0 +1,37 @@
+{
+  "schema": "adlfi.territoires.diffusion.corpus.v1",
+  "source_commit": "62b655dd29538c0a0e8e438aeb194d0f73c1ea57",
+  "registry": "territoires/registre.json",
+  "registry_git_blob": "e4cc6ae80657a13c02fd95116b5821f0250707d3",
+  "years": [
+    2013,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "separate_products": [
+    "g03b"
+  ],
+  "expected": {
+    "collections": 40,
+    "features": 1607,
+    "groups": 14,
+    "topologies": 13,
+    "metadata": 14,
+    "shared_years": [
+      [
+        2021,
+        2022
+      ]
+    ]
+  }
+}
