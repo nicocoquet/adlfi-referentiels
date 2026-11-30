@@ -1,0 +1,76 @@
+name: Territoires — G16.1 générateur reproductible
+on:
+  pull_request:
+    paths:
+      - 'recette/territoires/g16/**'
+      - '.github/workflows/territoires-g16.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  generation:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: 62b655dd29538c0a0e8e438aeb194d0f73c1ea57
+          path: corpus-g14
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12.16'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.23.5'
+      - name: Installer les dépendances verrouillées
+        run: |
+          python3 -m pip install --disable-pip-version-check -r recette/territoires/g16/requirements.txt
+          npm ci --prefix recette/territoires/g16 --ignore-scripts --no-audit --no-fund
+          python3 -c 'import sys, numpy, shapely; print(sys.version, numpy.__version__, shapely.__version__, shapely.geos_version_string)'
+          node --version
+      - name: Deux générations indépendantes, mêmes octets
+        run: |
+          mkdir -p "$RUNNER_TEMP/g16/rapports"
+          for n in a b; do
+            PYTHONHASHSEED=$([ "$n" = a ] && echo 123 || echo 456) python3 recette/territoires/g16/generer.py --source corpus-g14 --output "$RUNNER_TEMP/g16/$n"
+          done
+          diff -r "$RUNNER_TEMP/g16/a" "$RUNNER_TEMP/g16/b"
+          python3 recette/territoires/g16/verifier.py --source corpus-g14 --distribution "$RUNNER_TEMP/g16/a" --report "$RUNNER_TEMP/g16/rapports/rapport-g16.json"
+          echo "G16 reproductibilité : identité de tous les octets"
+      - name: Rejeter les altérations et les ressources orphelines
+        run: |
+          python3 - <<'PY'
+          import json, os, pathlib, shutil, subprocess
+          base=pathlib.Path(os.environ["RUNNER_TEMP"])/"g16"
+          cmd=["python3","recette/territoires/g16/verifier.py","--source","corpus-g14","--distribution",str(base/"negative"),"--report",str(base/"negative-report.json")]
+          for case in ("corruption","orphelin","provenance"):
+              dst=base/"negative"
+              shutil.copytree(base/"a",dst)
+              manifest=dst/"manifest.json"
+              data=json.loads(manifest.read_bytes())
+              if case=="corruption":
+                  p=dst/next(iter(data["resources"]))
+                  p.write_bytes(p.read_bytes()+b" ")
+              elif case=="orphelin":
+                  (dst/"orphelin.json").write_text("{}")
+              else:
+                  data["source_commit"]="0"*40
+                  manifest.write_text(json.dumps(data))
+              result=subprocess.run(cmd,capture_output=True,text=True)
+              assert result.returncode!=0 and not (base/"negative-report.json").exists(),case
+              expected={"corruption":"Empreinte ressource","orphelin":"Fichiers orphelins/manquants","provenance":"Provenance"}[case]
+              assert expected in result.stderr,result.stderr
+              print("G16 rejet attendu",case,expected)
+              shutil.rmtree(dst)
+          PY
+          git -C corpus-g14 status --porcelain --untracked-files=all
+          test -z "$(git -C corpus-g14 status --porcelain --untracked-files=all)"
+          git diff --exit-code -- docs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: territoires-g16-rapport-NON-PUBLIE
+          path: ${{ runner.temp }}/g16/rapports/
+          if-no-files-found: error
+          retention-days: 30
