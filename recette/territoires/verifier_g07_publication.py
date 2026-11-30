@@ -40,8 +40,8 @@ def main():
     require(set(r)==set(old),"Clés registre")
     require(r["schema"]=="adlfi.lieux.ressorts.v2","Schéma")
     require(r["display_policy"]=={**old["display_policy"],"annual_geometry_policy":"exact_reference_date_else_original_default"},"Politique")
-    require(len(r["bindings"])==61 and r["bindings"][:14]==old["bindings"],"Bindings initiaux")
-    require(len(r["products"])==12 and r["products"][:3]==old["products"],"Produits initiaux")
+    require(len(r["bindings"])==66 and r["bindings"][:14]==old["bindings"],"Bindings initiaux")
+    require(len(r["products"])==13 and r["products"][:3]==old["products"],"Produits initiaux")
     for p in old["products"]:
         rel=prefix+p["file"]
         current=subprocess.check_output(["git","show","6b96c81e040f744732f697c96cb3408ea98d5ef6:"+rel],cwd=ROOT) if p["key"]=="g02b" else (ROOT/rel).read_bytes()
@@ -71,14 +71,14 @@ def main():
             require(b["reference_date"]==date and b["geometry_edition"]==str(y) and b["geometry_edition_precision"]=="year" and b["geometry_status"]=="contour_cartographique_de_reference" and b["historical_boundary_certified"] is False,"Statut binding")
     require(seen==set(SHA),"Sept années")
     pairs={(b["version_key"],b["reference_date"]) for b in r["bindings"]}
-    require(len(pairs)==61,"Couples uniques")
+    require(len(pairs)==66,"Couples uniques")
     m=json.loads((ROOT/"docs/data/manifest.json").read_bytes())
     before=json.loads(original("docs/data/manifest.json"))
     e=m["modules"]["lieux"].pop("ressorts_archeologiques")
     before["modules"]["lieux"].pop("ressorts_archeologiques")
     require(m==before,"Manifeste hors ressorts")
-    require(e["data_schema"]==r["schema"] and e["associations_geometriques"]==61 and e["millesimes_geometriques"]==sorted({int(b["reference_date"][:4]) for b in r["bindings"]}),"Manifeste ressorts")
+    require(e["data_schema"]==r["schema"] and e["associations_geometriques"]==66 and e["millesimes_geometriques"]==sorted({int(b["reference_date"][:4]) for b in r["bindings"]}),"Manifeste ressorts")
     require(e["geometries"]==["data/territoires/"+p["file"] for p in r["products"]],"Fichiers manifeste")
-    print("G07 publication OK : 7 fichiers, 35 géométries identiques aux candidats, 35 géométries G07 conservées, 61 associations au total.")
+    print("G07 publication OK : 7 fichiers, 35 géométries identiques aux candidats, 35 géométries G07 conservées, 66 associations au total.")
 
 if __name__=="__main__":main()

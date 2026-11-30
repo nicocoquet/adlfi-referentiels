@@ -1,0 +1,1133 @@
+{
+  "commit": "bab9b236eacf201e51a40f77ed4bf1bd24321ace",
+  "run": 46409483644,
+  "job": 141816333172,
+  "report": {
+    "schema": "adlfi.recette.territoires.g11.diagnostic.v1",
+    "status": "DIAGNOSTIC_ACHEVE_NON_PUBLIABLE",
+    "base_commit": "b0040f9fc1b1da4e9999070cc595dd0dfe3c4063",
+    "archive_sha256": "ff7a732872a069cbc31f426b613a751cf990e80f4a98e984ecd81d9adbf0fd08",
+    "edition_IGN": "2020-11-20",
+    "cog_reference": "2020-01-01",
+    "historical_boundary_certified": false,
+    "checks": {
+      "ADMIN-EXPRESS-COG_2-1__SHP__FRA_2020-11-20/ADMIN-EXPRESS-COG/1_DONNEES_LIVRAISON_2020-11-20/ADE-COG_2-1_SHP_WGS84G_FRA/DEPARTEMENT.shp": {
+        "crs": "EPSG:4326",
+        "shapefile_sha256": "63ce132582ede8851b7a1d8c056658bb8451f283526afd9c36f9d90eb50c2552",
+        "count": 101,
+        "invalid": {},
+        "coverage_edges_valid": true,
+        "overlaps": [],
+        "vertices": 767922
+      },
+      "ADMIN-EXPRESS-COG_2-1__SHP__FRA_2020-11-20/ADMIN-EXPRESS-COG/1_DONNEES_LIVRAISON_2020-11-20/ADE-COG_2-1_SHP_WGS84G_FRA/REGION.shp": {
+        "crs": "EPSG:4326",
+        "shapefile_sha256": "4bb2ce0ee1fa6a58c08511d76559042a19f907235eccb4fd37b5f563961b7e2b",
+        "count": 18,
+        "invalid": {},
+        "coverage_edges_valid": true,
+        "overlaps": [],
+        "vertices": 433877
+      },
+      "rattachements_IGN_COG": {
+        "departements": 101,
+        "regions": 18,
+        "divergences": 0
+      }
+    },
+    "territories": {
+      "971": {
+        "target_crs": "EPSG:32620",
+        "source": {
+          "departements": {
+            "count": 1,
+            "invalid": {},
+            "coverage_edges_valid": true,
+            "overlaps": [],
+            "vertices": 14722
+          },
+          "regions": {
+            "count": 1,
+            "invalid": {},
+            "coverage_edges_valid": true,
+            "overlaps": [],
+            "vertices": 14722
+          },
+          "unions": {
+            "01": {
+              "status": "MESURE",
+              "equals": true,
+              "difference_symetrique_deg2": 0
+            }
+          }
+        },
+        "projected": {
+          "departements": {
+            "count": 1,
+            "invalid": {},
+            "coverage_edges_valid": true,
+            "overlaps": [],
+            "vertices": 14722
+          },
+          "regions": {
+            "count": 1,
+            "invalid": {},
+            "coverage_edges_valid": true,
+            "overlaps": [],
+            "vertices": 14722
+          },
+          "unions": {
+            "01": {
+              "status": "MESURE",
+              "equals": true,
+              "difference_symetrique_m2": 0,
+              "difference_relative": 0,
+              "hausdorff_bords_m": 0
+            }
+          }
+        }
+      },
+      "972": {
+        "target_crs": "EPSG:32620",
+        "source": {
+          "departements": {
+            "count": 1,
+            "invalid": {},
+            "coverage_edges_valid": true,
+            "overlaps": [],
+            "vertices": 10385
+          },
+          "regions": {
+            "count": 1,
+            "invalid": {},
+            "coverage_edges_valid": true,
+            "overlaps": [],
+            "vertices": 10385
+          },
+          "unions": {
+            "02": {
+              "status": "MESURE",
+              "equals": true,
+              "difference_symetrique_deg2": 0
+            }
+          }
+        },
+        "projected": {
+          "departements": {
+            "count": 1,
+            "invalid": {},
+            "coverage_edges_valid": true,
+            "overlaps": [],
+            "vertices": 10385
+          },
+          "regions": {
+            "count": 1,
+            "invalid": {},
+            "coverage_edges_valid": true,
+            "overlaps": [],
+            "vertices": 10385
+          },
+          "unions": {
+            "02": {
+              "status": "MESURE",
+              "equals": true,
+              "difference_symetrique_m2": 0,
+              "difference_relative": 0,
+              "hausdorff_bords_m": 0
+            }
+          }
+        }
+      },
+      "973": {
+        "target_crs": "EPSG:32622",
+        "source": {
+          "departements": {
+            "count": 1,
+            "invalid": {},
+            "coverage_edges_valid": true,
+            "overlaps": [],
+            "vertices": 16869
+          },
+          "regions": {
+            "count": 1,
+            "invalid": {},
+            "coverage_edges_valid": true,
+            "overlaps": [],
+            "vertices": 16869
+          },
+          "unions": {
+            "03": {
+              "status": "MESURE",
+              "equals": true,
+              "difference_symetrique_deg2": 0
+            }
+          }
+        },
+        "projected": {
+          "departements": {
+            "count": 1,
+            "invalid": {},
+            "coverage_edges_valid": true,
+            "overlaps": [],
+            "vertices": 16869
+          },
+          "regions": {
+            "count": 1,
+            "invalid": {},
+            "coverage_edges_valid": true,
+            "overlaps": [],
+            "vertices": 16869
+          },
+          "unions": {
+            "03": {
+              "status": "MESURE",
+              "equals": true,
+              "difference_symetrique_m2": 0,
+              "difference_relative": 0,
+              "hausdorff_bords_m": 0
+            }
+          }
+        }
+      },
+      "974": {
+        "target_crs": "EPSG:32740",
+        "source": {
+          "departements": {
+            "count": 1,
+            "invalid": {},
+            "coverage_edges_valid": true,
+            "overlaps": [],
+            "vertices": 4527
+          },
+          "regions": {
+            "count": 1,
+            "invalid": {},
+            "coverage_edges_valid": true,
+            "overlaps": [],
+            "vertices": 4527
+          },
+          "unions": {
+            "04": {
+              "status": "MESURE",
+              "equals": true,
+              "difference_symetrique_deg2": 0
+            }
+          }
+        },
+        "projected": {
+          "departements": {
+            "count": 1,
+            "invalid": {},
+            "coverage_edges_valid": true,
+            "overlaps": [],
+            "vertices": 4527
+          },
+          "regions": {
+            "count": 1,
+            "invalid": {},
+            "coverage_edges_valid": true,
+            "overlaps": [],
+            "vertices": 4527
+          },
+          "unions": {
+            "04": {
+              "status": "MESURE",
+              "equals": true,
+              "difference_symetrique_m2": 0,
+              "difference_relative": 0,
+              "hausdorff_bords_m": 0
+            }
+          }
+        }
+      },
+      "976": {
+        "target_crs": "EPSG:32738",
+        "source": {
+          "departements": {
+            "count": 1,
+            "invalid": {},
+            "coverage_edges_valid": true,
+            "overlaps": [],
+            "vertices": 5645
+          },
+          "regions": {
+            "count": 1,
+            "invalid": {},
+            "coverage_edges_valid": true,
+            "overlaps": [],
+            "vertices": 5645
+          },
+          "unions": {
+            "06": {
+              "status": "MESURE",
+              "equals": true,
+              "difference_symetrique_deg2": 0
+            }
+          }
+        },
+        "projected": {
+          "departements": {
+            "count": 1,
+            "invalid": {},
+            "coverage_edges_valid": true,
+            "overlaps": [],
+            "vertices": 5645
+          },
+          "regions": {
+            "count": 1,
+            "invalid": {},
+            "coverage_edges_valid": true,
+            "overlaps": [],
+            "vertices": 5645
+          },
+          "unions": {
+            "06": {
+              "status": "MESURE",
+              "equals": true,
+              "difference_symetrique_m2": 0,
+              "difference_relative": 0,
+              "hausdorff_bords_m": 0
+            }
+          }
+        }
+      },
+      "metropole": {
+        "target_crs": "EPSG:2154",
+        "source": {
+          "departements": {
+            "count": 96,
+            "invalid": {},
+            "coverage_edges_valid": true,
+            "overlaps": [],
+            "vertices": 715774
+          },
+          "regions": {
+            "count": 13,
+            "invalid": {},
+            "coverage_edges_valid": true,
+            "overlaps": [],
+            "vertices": 381729
+          },
+          "unions": {
+            "11": {
+              "status": "MESURE",
+              "equals": true,
+              "difference_symetrique_deg2": 0
+            },
+            "24": {
+              "status": "MESURE",
+              "equals": true,
+              "difference_symetrique_deg2": 0
+            },
+            "27": {
+              "status": "MESURE",
+              "equals": true,
+              "difference_symetrique_deg2": 0
+            },
+            "28": {
+              "status": "MESURE",
+              "equals": true,
+              "difference_symetrique_deg2": 0
+            },
+            "32": {
+              "status": "MESURE",
+              "equals": true,
+              "difference_symetrique_deg2": 0
+            },
+            "44": {
+              "status": "MESURE",
+              "equals": true,
+              "difference_symetrique_deg2": 0
+            },
+            "52": {
+              "status": "MESURE",
+              "equals": true,
+              "difference_symetrique_deg2": 0
+            },
+            "53": {
+              "status": "MESURE",
+              "equals": true,
+              "difference_symetrique_deg2": 0
+            },
+            "75": {
+              "status": "MESURE",
+              "equals": true,
+              "difference_symetrique_deg2": 0
+            },
+            "76": {
+              "status": "MESURE",
+              "equals": true,
+              "difference_symetrique_deg2": 0
+            },
+            "84": {
+              "status": "MESURE",
+              "equals": true,
+              "difference_symetrique_deg2": 0
+            },
+            "93": {
+              "status": "MESURE",
+              "equals": true,
+              "difference_symetrique_deg2": 0
+            },
+            "94": {
+              "status": "MESURE",
+              "equals": true,
+              "difference_symetrique_deg2": 0
+            }
+          }
+        },
+        "projected": {
+          "departements": {
+            "count": 96,
+            "invalid": {},
+            "coverage_edges_valid": true,
+            "overlaps": [],
+            "vertices": 715774
+          },
+          "regions": {
+            "count": 13,
+            "invalid": {},
+            "coverage_edges_valid": true,
+            "overlaps": [],
+            "vertices": 381729
+          },
+          "unions": {
+            "11": {
+              "status": "MESURE",
+              "equals": true,
+              "difference_symetrique_m2": 0,
+              "difference_relative": 0,
+              "hausdorff_bords_m": 0
+            },
+            "24": {
+              "status": "MESURE",
+              "equals": true,
+              "difference_symetrique_m2": 0,
+              "difference_relative": 0,
+              "hausdorff_bords_m": 0
+            },
+            "27": {
+              "status": "MESURE",
+              "equals": true,
+              "difference_symetrique_m2": 0,
+              "difference_relative": 0,
+              "hausdorff_bords_m": 0
+            },
+            "28": {
+              "status": "MESURE",
+              "equals": true,
+              "difference_symetrique_m2": 0,
+              "difference_relative": 0,
+              "hausdorff_bords_m": 0
+            },
+            "32": {
+              "status": "MESURE",
+              "equals": true,
+              "difference_symetrique_m2": 0,
+              "difference_relative": 0,
+              "hausdorff_bords_m": 0
+            },
+            "44": {
+              "status": "MESURE",
+              "equals": true,
+              "difference_symetrique_m2": 0,
+              "difference_relative": 0,
+              "hausdorff_bords_m": 0
+            },
+            "52": {
+              "status": "MESURE",
+              "equals": true,
+              "difference_symetrique_m2": 0,
+              "difference_relative": 0,
+              "hausdorff_bords_m": 0
+            },
+            "53": {
+              "status": "MESURE",
+              "equals": true,
+              "difference_symetrique_m2": 0,
+              "difference_relative": 0,
+              "hausdorff_bords_m": 0
+            },
+            "75": {
+              "status": "MESURE",
+              "equals": true,
+              "difference_symetrique_m2": 0,
+              "difference_relative": 0,
+              "hausdorff_bords_m": 0
+            },
+            "76": {
+              "status": "MESURE",
+              "equals": true,
+              "difference_symetrique_m2": 0,
+              "difference_relative": 0,
+              "hausdorff_bords_m": 0
+            },
+            "84": {
+              "status": "MESURE",
+              "equals": true,
+              "difference_symetrique_m2": 0,
+              "difference_relative": 0,
+              "hausdorff_bords_m": 0
+            },
+            "93": {
+              "status": "MESURE",
+              "equals": true,
+              "difference_symetrique_m2": 0,
+              "difference_relative": 0,
+              "hausdorff_bords_m": 0
+            },
+            "94": {
+              "status": "MESURE",
+              "equals": true,
+              "difference_symetrique_m2": 0,
+              "difference_relative": 0,
+              "hausdorff_bords_m": 0
+            }
+          }
+        }
+      }
+    },
+    "units": {
+      "source": "degrés carrés pour les surfaces de recouvrement",
+      "projected": "mètres carrés"
+    },
+    "crosswalk": {
+      "active_versions": [
+        "ctra-centre-nord-v1",
+        "ctra-est-v1",
+        "ctra-sud-est-v1",
+        "ctra-sud-ouest-v1",
+        "ctra-ouest-v1",
+        "ctra-outre-mer-v1"
+      ],
+      "ctra_departments": {
+        "ctra-centre-nord-v1": [
+          "02",
+          "18",
+          "28",
+          "36",
+          "37",
+          "41",
+          "45",
+          "59",
+          "60",
+          "62",
+          "75",
+          "77",
+          "78",
+          "80",
+          "91",
+          "92",
+          "93",
+          "94",
+          "95"
+        ],
+        "ctra-est-v1": [
+          "08",
+          "10",
+          "21",
+          "25",
+          "39",
+          "51",
+          "52",
+          "54",
+          "55",
+          "57",
+          "58",
+          "67",
+          "68",
+          "70",
+          "71",
+          "88",
+          "89",
+          "90"
+        ],
+        "ctra-sud-est-v1": [
+          "01",
+          "03",
+          "04",
+          "05",
+          "06",
+          "07",
+          "13",
+          "15",
+          "26",
+          "2A",
+          "2B",
+          "38",
+          "42",
+          "43",
+          "63",
+          "69",
+          "73",
+          "74",
+          "83",
+          "84"
+        ],
+        "ctra-sud-ouest-v1": [
+          "09",
+          "11",
+          "12",
+          "16",
+          "17",
+          "19",
+          "23",
+          "24",
+          "30",
+          "31",
+          "32",
+          "33",
+          "34",
+          "40",
+          "46",
+          "47",
+          "48",
+          "64",
+          "65",
+          "66",
+          "79",
+          "81",
+          "82",
+          "86",
+          "87"
+        ],
+        "ctra-ouest-v1": [
+          "14",
+          "22",
+          "27",
+          "29",
+          "35",
+          "44",
+          "49",
+          "50",
+          "53",
+          "56",
+          "61",
+          "72",
+          "76",
+          "85"
+        ]
+      },
+      "ctra_regions": {
+        "ctra-centre-nord-v1": [
+          "11",
+          "24",
+          "32"
+        ],
+        "ctra-est-v1": [
+          "27",
+          "44"
+        ],
+        "ctra-sud-est-v1": [
+          "84",
+          "93",
+          "94"
+        ],
+        "ctra-sud-ouest-v1": [
+          "75",
+          "76"
+        ],
+        "ctra-ouest-v1": [
+          "28",
+          "52",
+          "53"
+        ]
+      },
+      "departments": [
+        {
+          "code": "02",
+          "region_2020": "32",
+          "ctra_version": "ctra-centre-nord-v1"
+        },
+        {
+          "code": "18",
+          "region_2020": "24",
+          "ctra_version": "ctra-centre-nord-v1"
+        },
+        {
+          "code": "28",
+          "region_2020": "24",
+          "ctra_version": "ctra-centre-nord-v1"
+        },
+        {
+          "code": "36",
+          "region_2020": "24",
+          "ctra_version": "ctra-centre-nord-v1"
+        },
+        {
+          "code": "37",
+          "region_2020": "24",
+          "ctra_version": "ctra-centre-nord-v1"
+        },
+        {
+          "code": "41",
+          "region_2020": "24",
+          "ctra_version": "ctra-centre-nord-v1"
+        },
+        {
+          "code": "45",
+          "region_2020": "24",
+          "ctra_version": "ctra-centre-nord-v1"
+        },
+        {
+          "code": "59",
+          "region_2020": "32",
+          "ctra_version": "ctra-centre-nord-v1"
+        },
+        {
+          "code": "60",
+          "region_2020": "32",
+          "ctra_version": "ctra-centre-nord-v1"
+        },
+        {
+          "code": "62",
+          "region_2020": "32",
+          "ctra_version": "ctra-centre-nord-v1"
+        },
+        {
+          "code": "75",
+          "region_2020": "11",
+          "ctra_version": "ctra-centre-nord-v1"
+        },
+        {
+          "code": "77",
+          "region_2020": "11",
+          "ctra_version": "ctra-centre-nord-v1"
+        },
+        {
+          "code": "78",
+          "region_2020": "11",
+          "ctra_version": "ctra-centre-nord-v1"
+        },
+        {
+          "code": "80",
+          "region_2020": "32",
+          "ctra_version": "ctra-centre-nord-v1"
+        },
+        {
+          "code": "91",
+          "region_2020": "11",
+          "ctra_version": "ctra-centre-nord-v1"
+        },
+        {
+          "code": "92",
+          "region_2020": "11",
+          "ctra_version": "ctra-centre-nord-v1"
+        },
+        {
+          "code": "93",
+          "region_2020": "11",
+          "ctra_version": "ctra-centre-nord-v1"
+        },
+        {
+          "code": "94",
+          "region_2020": "11",
+          "ctra_version": "ctra-centre-nord-v1"
+        },
+        {
+          "code": "95",
+          "region_2020": "11",
+          "ctra_version": "ctra-centre-nord-v1"
+        },
+        {
+          "code": "08",
+          "region_2020": "44",
+          "ctra_version": "ctra-est-v1"
+        },
+        {
+          "code": "10",
+          "region_2020": "44",
+          "ctra_version": "ctra-est-v1"
+        },
+        {
+          "code": "21",
+          "region_2020": "27",
+          "ctra_version": "ctra-est-v1"
+        },
+        {
+          "code": "25",
+          "region_2020": "27",
+          "ctra_version": "ctra-est-v1"
+        },
+        {
+          "code": "39",
+          "region_2020": "27",
+          "ctra_version": "ctra-est-v1"
+        },
+        {
+          "code": "51",
+          "region_2020": "44",
+          "ctra_version": "ctra-est-v1"
+        },
+        {
+          "code": "52",
+          "region_2020": "44",
+          "ctra_version": "ctra-est-v1"
+        },
+        {
+          "code": "54",
+          "region_2020": "44",
+          "ctra_version": "ctra-est-v1"
+        },
+        {
+          "code": "55",
+          "region_2020": "44",
+          "ctra_version": "ctra-est-v1"
+        },
+        {
+          "code": "57",
+          "region_2020": "44",
+          "ctra_version": "ctra-est-v1"
+        },
+        {
+          "code": "58",
+          "region_2020": "27",
+          "ctra_version": "ctra-est-v1"
+        },
+        {
+          "code": "67",
+          "region_2020": "44",
+          "ctra_version": "ctra-est-v1"
+        },
+        {
+          "code": "68",
+          "region_2020": "44",
+          "ctra_version": "ctra-est-v1"
+        },
+        {
+          "code": "70",
+          "region_2020": "27",
+          "ctra_version": "ctra-est-v1"
+        },
+        {
+          "code": "71",
+          "region_2020": "27",
+          "ctra_version": "ctra-est-v1"
+        },
+        {
+          "code": "88",
+          "region_2020": "44",
+          "ctra_version": "ctra-est-v1"
+        },
+        {
+          "code": "89",
+          "region_2020": "27",
+          "ctra_version": "ctra-est-v1"
+        },
+        {
+          "code": "90",
+          "region_2020": "27",
+          "ctra_version": "ctra-est-v1"
+        },
+        {
+          "code": "14",
+          "region_2020": "28",
+          "ctra_version": "ctra-ouest-v1"
+        },
+        {
+          "code": "22",
+          "region_2020": "53",
+          "ctra_version": "ctra-ouest-v1"
+        },
+        {
+          "code": "27",
+          "region_2020": "28",
+          "ctra_version": "ctra-ouest-v1"
+        },
+        {
+          "code": "29",
+          "region_2020": "53",
+          "ctra_version": "ctra-ouest-v1"
+        },
+        {
+          "code": "35",
+          "region_2020": "53",
+          "ctra_version": "ctra-ouest-v1"
+        },
+        {
+          "code": "44",
+          "region_2020": "52",
+          "ctra_version": "ctra-ouest-v1"
+        },
+        {
+          "code": "49",
+          "region_2020": "52",
+          "ctra_version": "ctra-ouest-v1"
+        },
+        {
+          "code": "50",
+          "region_2020": "28",
+          "ctra_version": "ctra-ouest-v1"
+        },
+        {
+          "code": "53",
+          "region_2020": "52",
+          "ctra_version": "ctra-ouest-v1"
+        },
+        {
+          "code": "56",
+          "region_2020": "53",
+          "ctra_version": "ctra-ouest-v1"
+        },
+        {
+          "code": "61",
+          "region_2020": "28",
+          "ctra_version": "ctra-ouest-v1"
+        },
+        {
+          "code": "72",
+          "region_2020": "52",
+          "ctra_version": "ctra-ouest-v1"
+        },
+        {
+          "code": "76",
+          "region_2020": "28",
+          "ctra_version": "ctra-ouest-v1"
+        },
+        {
+          "code": "85",
+          "region_2020": "52",
+          "ctra_version": "ctra-ouest-v1"
+        },
+        {
+          "code": "01",
+          "region_2020": "84",
+          "ctra_version": "ctra-sud-est-v1"
+        },
+        {
+          "code": "03",
+          "region_2020": "84",
+          "ctra_version": "ctra-sud-est-v1"
+        },
+        {
+          "code": "04",
+          "region_2020": "93",
+          "ctra_version": "ctra-sud-est-v1"
+        },
+        {
+          "code": "05",
+          "region_2020": "93",
+          "ctra_version": "ctra-sud-est-v1"
+        },
+        {
+          "code": "06",
+          "region_2020": "93",
+          "ctra_version": "ctra-sud-est-v1"
+        },
+        {
+          "code": "07",
+          "region_2020": "84",
+          "ctra_version": "ctra-sud-est-v1"
+        },
+        {
+          "code": "13",
+          "region_2020": "93",
+          "ctra_version": "ctra-sud-est-v1"
+        },
+        {
+          "code": "15",
+          "region_2020": "84",
+          "ctra_version": "ctra-sud-est-v1"
+        },
+        {
+          "code": "26",
+          "region_2020": "84",
+          "ctra_version": "ctra-sud-est-v1"
+        },
+        {
+          "code": "2A",
+          "region_2020": "94",
+          "ctra_version": "ctra-sud-est-v1"
+        },
+        {
+          "code": "2B",
+          "region_2020": "94",
+          "ctra_version": "ctra-sud-est-v1"
+        },
+        {
+          "code": "38",
+          "region_2020": "84",
+          "ctra_version": "ctra-sud-est-v1"
+        },
+        {
+          "code": "42",
+          "region_2020": "84",
+          "ctra_version": "ctra-sud-est-v1"
+        },
+        {
+          "code": "43",
+          "region_2020": "84",
+          "ctra_version": "ctra-sud-est-v1"
+        },
+        {
+          "code": "63",
+          "region_2020": "84",
+          "ctra_version": "ctra-sud-est-v1"
+        },
+        {
+          "code": "69",
+          "region_2020": "84",
+          "ctra_version": "ctra-sud-est-v1"
+        },
+        {
+          "code": "73",
+          "region_2020": "84",
+          "ctra_version": "ctra-sud-est-v1"
+        },
+        {
+          "code": "74",
+          "region_2020": "84",
+          "ctra_version": "ctra-sud-est-v1"
+        },
+        {
+          "code": "83",
+          "region_2020": "93",
+          "ctra_version": "ctra-sud-est-v1"
+        },
+        {
+          "code": "84",
+          "region_2020": "93",
+          "ctra_version": "ctra-sud-est-v1"
+        },
+        {
+          "code": "09",
+          "region_2020": "76",
+          "ctra_version": "ctra-sud-ouest-v1"
+        },
+        {
+          "code": "11",
+          "region_2020": "76",
+          "ctra_version": "ctra-sud-ouest-v1"
+        },
+        {
+          "code": "12",
+          "region_2020": "76",
+          "ctra_version": "ctra-sud-ouest-v1"
+        },
+        {
+          "code": "16",
+          "region_2020": "75",
+          "ctra_version": "ctra-sud-ouest-v1"
+        },
+        {
+          "code": "17",
+          "region_2020": "75",
+          "ctra_version": "ctra-sud-ouest-v1"
+        },
+        {
+          "code": "19",
+          "region_2020": "75",
+          "ctra_version": "ctra-sud-ouest-v1"
+        },
+        {
+          "code": "23",
+          "region_2020": "75",
+          "ctra_version": "ctra-sud-ouest-v1"
+        },
+        {
+          "code": "24",
+          "region_2020": "75",
+          "ctra_version": "ctra-sud-ouest-v1"
+        },
+        {
+          "code": "30",
+          "region_2020": "76",
+          "ctra_version": "ctra-sud-ouest-v1"
+        },
+        {
+          "code": "31",
+          "region_2020": "76",
+          "ctra_version": "ctra-sud-ouest-v1"
+        },
+        {
+          "code": "32",
+          "region_2020": "76",
+          "ctra_version": "ctra-sud-ouest-v1"
+        },
+        {
+          "code": "33",
+          "region_2020": "75",
+          "ctra_version": "ctra-sud-ouest-v1"
+        },
+        {
+          "code": "34",
+          "region_2020": "76",
+          "ctra_version": "ctra-sud-ouest-v1"
+        },
+        {
+          "code": "40",
+          "region_2020": "75",
+          "ctra_version": "ctra-sud-ouest-v1"
+        },
+        {
+          "code": "46",
+          "region_2020": "76",
+          "ctra_version": "ctra-sud-ouest-v1"
+        },
+        {
+          "code": "47",
+          "region_2020": "75",
+          "ctra_version": "ctra-sud-ouest-v1"
+        },
+        {
+          "code": "48",
+          "region_2020": "76",
+          "ctra_version": "ctra-sud-ouest-v1"
+        },
+        {
+          "code": "64",
+          "region_2020": "75",
+          "ctra_version": "ctra-sud-ouest-v1"
+        },
+        {
+          "code": "65",
+          "region_2020": "76",
+          "ctra_version": "ctra-sud-ouest-v1"
+        },
+        {
+          "code": "66",
+          "region_2020": "76",
+          "ctra_version": "ctra-sud-ouest-v1"
+        },
+        {
+          "code": "79",
+          "region_2020": "75",
+          "ctra_version": "ctra-sud-ouest-v1"
+        },
+        {
+          "code": "81",
+          "region_2020": "76",
+          "ctra_version": "ctra-sud-ouest-v1"
+        },
+        {
+          "code": "82",
+          "region_2020": "76",
+          "ctra_version": "ctra-sud-ouest-v1"
+        },
+        {
+          "code": "86",
+          "region_2020": "75",
+          "ctra_version": "ctra-sud-ouest-v1"
+        },
+        {
+          "code": "87",
+          "region_2020": "75",
+          "ctra_version": "ctra-sud-ouest-v1"
+        }
+      ],
+      "outre_mer": "La source contient cinq DROM, pas les trois COM nécessaires au ressort complet. Aucun contour de commission ultramarine créé."
+    },
+    "decision": {
+      "zones_reconstructibles_sans_reparation": [
+        "metropole",
+        "971",
+        "972",
+        "973",
+        "974",
+        "976"
+      ],
+      "zones_a_instruire": [],
+      "publication_autorisee": false
+    }
+  }
+}

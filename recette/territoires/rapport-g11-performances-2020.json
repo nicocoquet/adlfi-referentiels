@@ -1,0 +1,188 @@
+{
+  "commit": "39118b596e46df8ca859af7c33f915223ac8dca8",
+  "run": 46413861226,
+  "job": 141837883989,
+  "report": {
+    "status": "DIAGNOSTIC_NON_PUBLIABLE",
+    "sizes": {
+      "actuel": {
+        "departements": {
+          "bytes": 5075325,
+          "gzip_bytes": 2158319
+        },
+        "regions": {
+          "bytes": 2435196,
+          "gzip_bytes": 1024764
+        },
+        "ctra": {
+          "bytes": 611694,
+          "gzip_bytes": 188374
+        },
+        "total": {
+          "bytes": 8122215,
+          "gzip_bytes": 3371457
+        }
+      },
+      "g11": {
+        "departements": {
+          "bytes": 3125332,
+          "gzip_bytes": 1027577
+        },
+        "regions": {
+          "bytes": 1465777,
+          "gzip_bytes": 481885
+        },
+        "ctra": {
+          "bytes": 959803,
+          "gzip_bytes": 315279
+        },
+        "total": {
+          "bytes": 5550912,
+          "gzip_bytes": 1824741
+        }
+      }
+    },
+    "budgets_proposes_octets": {
+      "departements": 3200000,
+      "regions": 1500000,
+      "ctra": 1050000
+    },
+    "samples": [
+      {
+        "variant": "actuel",
+        "viewport": 1400,
+        "rep": 1,
+        "region_ms": 86.9,
+        "departement_ms": 147.1,
+        "ctra_ms": 99.7
+      },
+      {
+        "variant": "g11",
+        "viewport": 1400,
+        "rep": 1,
+        "region_ms": 70.7,
+        "departement_ms": 147.6,
+        "ctra_ms": 116.6
+      },
+      {
+        "variant": "g11",
+        "viewport": 1400,
+        "rep": 2,
+        "region_ms": 67.5,
+        "departement_ms": 130.8,
+        "ctra_ms": 116.8
+      },
+      {
+        "variant": "actuel",
+        "viewport": 1400,
+        "rep": 2,
+        "region_ms": 72.2,
+        "departement_ms": 148.1,
+        "ctra_ms": 99.5
+      },
+      {
+        "variant": "actuel",
+        "viewport": 1400,
+        "rep": 3,
+        "region_ms": 82.3,
+        "departement_ms": 147.3,
+        "ctra_ms": 99.9
+      },
+      {
+        "variant": "g11",
+        "viewport": 1400,
+        "rep": 3,
+        "region_ms": 76.1,
+        "departement_ms": 132.6,
+        "ctra_ms": 115.3
+      },
+      {
+        "variant": "actuel",
+        "viewport": 390,
+        "rep": 1,
+        "region_ms": 67.2,
+        "departement_ms": 147.3,
+        "ctra_ms": 100.1
+      },
+      {
+        "variant": "g11",
+        "viewport": 390,
+        "rep": 1,
+        "region_ms": 68.7,
+        "departement_ms": 148.8,
+        "ctra_ms": 99.5
+      },
+      {
+        "variant": "g11",
+        "viewport": 390,
+        "rep": 2,
+        "region_ms": 70.2,
+        "departement_ms": 148.6,
+        "ctra_ms": 116.3
+      },
+      {
+        "variant": "actuel",
+        "viewport": 390,
+        "rep": 2,
+        "region_ms": 66.9,
+        "departement_ms": 148.7,
+        "ctra_ms": 99.1
+      },
+      {
+        "variant": "actuel",
+        "viewport": 390,
+        "rep": 3,
+        "region_ms": 76,
+        "departement_ms": 131.3,
+        "ctra_ms": 100.4
+      },
+      {
+        "variant": "g11",
+        "viewport": 390,
+        "rep": 3,
+        "region_ms": 63.8,
+        "departement_ms": 144.8,
+        "ctra_ms": 100
+      }
+    ],
+    "medians_ms": [
+      {
+        "variant": "actuel",
+        "viewport": 1400,
+        "region_ms": 82.3,
+        "departement_ms": 147.3,
+        "ctra_ms": 99.7
+      },
+      {
+        "variant": "actuel",
+        "viewport": 390,
+        "region_ms": 67.2,
+        "departement_ms": 147.3,
+        "ctra_ms": 100.1
+      },
+      {
+        "variant": "g11",
+        "viewport": 1400,
+        "region_ms": 70.7,
+        "departement_ms": 132.6,
+        "ctra_ms": 116.6
+      },
+      {
+        "variant": "g11",
+        "viewport": 390,
+        "region_ms": 68.7,
+        "departement_ms": 148.6,
+        "ctra_ms": 100
+      }
+    ],
+    "limits": "Chromium headless, deux serveurs locaux identiques, trois répétitions par variante et viewport ; ordre alterné, caches neufs, tuiles OSM bloquées. CTRA actuelles = repère 2026 ; CTRA G11 = contours 2020. Gzip simulé, pas débit réseau réel ni appareil mobile physique."
+  },
+  "decision": {
+    "precision_decimales_nouvelles_geometries": 5,
+    "budgets_2020_octets": {
+      "departements": 3200000,
+      "regions": 1500000,
+      "ctra": 1050000
+    }
+  }
+}

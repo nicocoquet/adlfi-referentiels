@@ -54,10 +54,11 @@ def main():
         page.locator("#reference").check();ready(2025,6,6)
         assert rows.locator(".is-reference").count()==1
         year(2020);ready(2020,6,6)
-        assert rows.locator(".is-reference").count()==6
-        assert all(r.get_attribute("data-geometry-year")=="2026" for r in rows.all())
-        page.locator("#reference").uncheck();ready(2020,6,0)
-        assert page.locator("#territoires-map-pane canvas").count()==0
+        assert rows.locator(".is-reference").count()==1
+        assert rows.filter(has_text="CTRA Outre-mer").get_attribute("data-geometry-year")=="2026"
+        assert all(r.get_attribute("data-geometry-year")=="2020" and r.get_attribute("data-product")=="g11-ctra-2020" for r in rows.all() if "Outre-mer" not in r.inner_text())
+        page.locator("#reference").uncheck();ready(2020,6,5)
+        assert page.locator("#territoires-map-pane canvas").count()==1
         year(2015);ready(2015,7,6)
         year(2017);ready(2017,7,6)
         year(1994);ready(1994,0,0)

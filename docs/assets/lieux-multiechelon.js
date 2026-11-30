@@ -234,7 +234,7 @@ function validateAdminPonts(index){
 async function layerFor(y,l){
  const key=l+'s-'+y;
  if(!layerData.has(key)){
-   const path=ROOT+'lieux-historique/'+key+'.geojson'+(y===2015?'?v=20261129-g08':y===2016?'?v=20261130-g09':y===2017?'?v=20261130-g10':'');
+   const path=ROOT+'lieux-historique/'+key+'.geojson'+(y===2015?'?v=20261129-g08':y===2016?'?v=20261130-g09':y===2017?'?v=20261130-g10':y===2020?'?v=20261130-g11':'');
    layerData.set(key,loadJSON(path).then(fc=>{
      const contemporaine=y===2026;
      const annuelle=ANNEES_QUALIFIEES.includes(y);

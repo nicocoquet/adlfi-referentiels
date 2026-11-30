@@ -93,7 +93,7 @@ function attach(map,L,options){
    panel.dataset.year=String(year);panel.dataset.state='loading';panel.dataset.active='0';panel.dataset.drawn='0';
    status.textContent='Chargement des ressorts…';
    try{
-     source=await fetchJSON(options.root+'registre.json?v=20261130-g10');
+     source=await fetchJSON(options.root+'registre.json?v=20261130-g11');
      if(token!==sequence)return;
      const rows=selection(source,year,reference);
      let inactiveRequest=false;
