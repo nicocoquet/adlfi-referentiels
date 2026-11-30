@@ -1,0 +1,1090 @@
+{
+  "commit": "c87325e0ae93f4745f73abb7823e18c2440538f4",
+  "run": 46395918296,
+  "job": 141769767086,
+  "report": {
+    "schema": "adlfi.recette.territoires.g10.diagnostic.v1",
+    "status": "DIAGNOSTIC_ACHEVE_NON_PUBLIABLE",
+    "base_commit": "a4771f116a56c43c8aedf331660c89fc52b0db02",
+    "archive_sha256": "222c420c4edbbf6fac76a7426ff74f075feed337103794b5048ede92abcb0133",
+    "edition_IGN": "2017-06-19",
+    "cog_reference": "2017-01-01",
+    "composition_cira_cog": 2015,
+    "transition_annexe": "2017-02-11",
+    "historical_boundary_certified": false,
+    "checks": {
+      "ADMIN-EXPRESS-COG_1-0__SHP__FRA_2017-06-19/ADMIN-EXPRESS-COG/1_DONNEES_LIVRAISON_2017-06-19/ADE-COG_1-0_SHP_LAMB93_FR/DEPARTEMENT.shp": {
+        "crs": "PROJCS[\"RGF93_Lambert_93\",GEOGCS[\"GCS_RGF_1993\",DATUM[\"D_RGF_1993\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Lambert_Conformal_Conic\"],PARAMETER[\"False_Easting\",700000.0],PARAMETER[\"False_Northing\",6600000.0],PARAMETER[\"Central_Meridian\",3.0],PARAMETER[\"Standard_Parallel_1\",44.0],PARAMETER[\"Standard_Parallel_2\",49.0],PARAMETER[\"Latitude_Of_Origin\",46.5],UNIT[\"Meter\",1.0]]",
+        "shapefile_sha256": "c57f8310910ff865b50601d6889dc193c0bf74ac930c1de9e6854540a4362048",
+        "count": 96,
+        "invalid": {},
+        "coverage_edges_valid": true,
+        "overlaps": [],
+        "vertices": 688130
+      },
+      "ADMIN-EXPRESS-COG_1-0__SHP__FRA_2017-06-19/ADMIN-EXPRESS-COG/1_DONNEES_LIVRAISON_2017-06-19/ADE-COG_1-0_SHP_LAMB93_FR/REGION.shp": {
+        "crs": "PROJCS[\"RGF93_Lambert_93\",GEOGCS[\"GCS_RGF_1993\",DATUM[\"D_RGF_1993\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Lambert_Conformal_Conic\"],PARAMETER[\"False_Easting\",700000.0],PARAMETER[\"False_Northing\",6600000.0],PARAMETER[\"Central_Meridian\",3.0],PARAMETER[\"Standard_Parallel_1\",44.0],PARAMETER[\"Standard_Parallel_2\",49.0],PARAMETER[\"Latitude_Of_Origin\",46.5],UNIT[\"Meter\",1.0]]",
+        "shapefile_sha256": "aa6086b9c4509d71090861a4c7a742041ab22bfad315ae8511852e27f0e896d9",
+        "count": 13,
+        "invalid": {},
+        "coverage_edges_valid": true,
+        "overlaps": [],
+        "vertices": 308675
+      },
+      "ADMIN-EXPRESS-COG_1-0__SHP__FRA_2017-06-19/ADMIN-EXPRESS-COG/1_DONNEES_LIVRAISON_2017-06-19/ADE-COG_1-0_SHP_RGM04UTM38S_D976/DEPARTEMENT.shp": {
+        "crs": "PROJCS[\"RGM04\",GEOGCS[\"GCS_GRS_1980\",DATUM[\"D_GRS_1980\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",500000.0],PARAMETER[\"False_Northing\",10000000.0],PARAMETER[\"Central_Meridian\",45.0],PARAMETER[\"Scale_Factor\",0.9996],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0]]",
+        "shapefile_sha256": "39b7e991473d4835cf05dfa84d84293c0aba3def6f929cc0294ac1cc687c243b",
+        "count": 1,
+        "invalid": {
+          "976": "Self-intersection[513378 8595206]"
+        },
+        "coverage_edges_valid": false,
+        "overlaps": null,
+        "vertices": 26975
+      },
+      "ADMIN-EXPRESS-COG_1-0__SHP__FRA_2017-06-19/ADMIN-EXPRESS-COG/1_DONNEES_LIVRAISON_2017-06-19/ADE-COG_1-0_SHP_RGM04UTM38S_D976/REGION.shp": {
+        "crs": "PROJCS[\"RGM04\",GEOGCS[\"GCS_GRS_1980\",DATUM[\"D_GRS_1980\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",500000.0],PARAMETER[\"False_Northing\",10000000.0],PARAMETER[\"Central_Meridian\",45.0],PARAMETER[\"Scale_Factor\",0.9996],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0]]",
+        "shapefile_sha256": "39b7e991473d4835cf05dfa84d84293c0aba3def6f929cc0294ac1cc687c243b",
+        "count": 1,
+        "invalid": {
+          "06": "Self-intersection[513378 8595206]"
+        },
+        "coverage_edges_valid": false,
+        "overlaps": null,
+        "vertices": 26975
+      },
+      "ADMIN-EXPRESS-COG_1-0__SHP__FRA_2017-06-19/ADMIN-EXPRESS-COG/1_DONNEES_LIVRAISON_2017-06-19/ADE-COG_1-0_SHP_RGR92UTM40S_D974/DEPARTEMENT.shp": {
+        "crs": "PROJCS[\"RGR92_UTM_Zone_40S\",GEOGCS[\"GCS_RGR_1992\",DATUM[\"D_RGR_1992\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",500000.0],PARAMETER[\"False_Northing\",10000000.0],PARAMETER[\"Central_Meridian\",57.0],PARAMETER[\"Scale_Factor\",0.9996],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0]]",
+        "shapefile_sha256": "ef7ec10dacee09b163f4e9a395aa48d3ba929b272e1415328707b0d23ff438a0",
+        "count": 1,
+        "invalid": {},
+        "coverage_edges_valid": true,
+        "overlaps": [],
+        "vertices": 3497
+      },
+      "ADMIN-EXPRESS-COG_1-0__SHP__FRA_2017-06-19/ADMIN-EXPRESS-COG/1_DONNEES_LIVRAISON_2017-06-19/ADE-COG_1-0_SHP_RGR92UTM40S_D974/REGION.shp": {
+        "crs": "PROJCS[\"RGR92_UTM_Zone_40S\",GEOGCS[\"GCS_RGR_1992\",DATUM[\"D_RGR_1992\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",500000.0],PARAMETER[\"False_Northing\",10000000.0],PARAMETER[\"Central_Meridian\",57.0],PARAMETER[\"Scale_Factor\",0.9996],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0]]",
+        "shapefile_sha256": "ef7ec10dacee09b163f4e9a395aa48d3ba929b272e1415328707b0d23ff438a0",
+        "count": 1,
+        "invalid": {},
+        "coverage_edges_valid": true,
+        "overlaps": [],
+        "vertices": 3497
+      },
+      "ADMIN-EXPRESS-COG_1-0__SHP__FRA_2017-06-19/ADMIN-EXPRESS-COG/1_DONNEES_LIVRAISON_2017-06-19/ADE-COG_1-0_SHP_UTM20W84GUAD_D971/DEPARTEMENT.shp": {
+        "crs": "EPSG:32620",
+        "shapefile_sha256": "2ffb3338be020d1b6a31d29b51151d2f9a908857a9cda972ee4207f170bc3469",
+        "count": 1,
+        "invalid": {},
+        "coverage_edges_valid": true,
+        "overlaps": [],
+        "vertices": 9387
+      },
+      "ADMIN-EXPRESS-COG_1-0__SHP__FRA_2017-06-19/ADMIN-EXPRESS-COG/1_DONNEES_LIVRAISON_2017-06-19/ADE-COG_1-0_SHP_UTM20W84GUAD_D971/REGION.shp": {
+        "crs": "EPSG:32620",
+        "shapefile_sha256": "2ffb3338be020d1b6a31d29b51151d2f9a908857a9cda972ee4207f170bc3469",
+        "count": 1,
+        "invalid": {},
+        "coverage_edges_valid": true,
+        "overlaps": [],
+        "vertices": 9387
+      },
+      "ADMIN-EXPRESS-COG_1-0__SHP__FRA_2017-06-19/ADMIN-EXPRESS-COG/1_DONNEES_LIVRAISON_2017-06-19/ADE-COG_1-0_SHP_UTM20W84MART_D972/DEPARTEMENT.shp": {
+        "crs": "EPSG:32620",
+        "shapefile_sha256": "7ed19ecb617c2a707783f2aa9810cb984b88d2a35c9fbb2debf86e832a315886",
+        "count": 1,
+        "invalid": {},
+        "coverage_edges_valid": true,
+        "overlaps": [],
+        "vertices": 9217
+      },
+      "ADMIN-EXPRESS-COG_1-0__SHP__FRA_2017-06-19/ADMIN-EXPRESS-COG/1_DONNEES_LIVRAISON_2017-06-19/ADE-COG_1-0_SHP_UTM20W84MART_D972/REGION.shp": {
+        "crs": "EPSG:32620",
+        "shapefile_sha256": "7ed19ecb617c2a707783f2aa9810cb984b88d2a35c9fbb2debf86e832a315886",
+        "count": 1,
+        "invalid": {},
+        "coverage_edges_valid": true,
+        "overlaps": [],
+        "vertices": 9217
+      },
+      "ADMIN-EXPRESS-COG_1-0__SHP__FRA_2017-06-19/ADMIN-EXPRESS-COG/1_DONNEES_LIVRAISON_2017-06-19/ADE-COG_1-0_SHP_UTM22RGFG95_D973/DEPARTEMENT.shp": {
+        "crs": "PROJCS[\"RGFG95_UTM_Zone_22N\",GEOGCS[\"GCS_RGFG95\",DATUM[\"D_GRS_1980\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",500000.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",-51.0],PARAMETER[\"Scale_Factor\",0.9996],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0]]",
+        "shapefile_sha256": "59de986e8a39e8523b44eff5c372c89a724f232219fff6f37403d132daa2ded1",
+        "count": 1,
+        "invalid": {},
+        "coverage_edges_valid": true,
+        "overlaps": [],
+        "vertices": 7314
+      },
+      "ADMIN-EXPRESS-COG_1-0__SHP__FRA_2017-06-19/ADMIN-EXPRESS-COG/1_DONNEES_LIVRAISON_2017-06-19/ADE-COG_1-0_SHP_UTM22RGFG95_D973/REGION.shp": {
+        "crs": "PROJCS[\"RGFG95_UTM_Zone_22N\",GEOGCS[\"GCS_RGFG95\",DATUM[\"D_GRS_1980\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",500000.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",-51.0],PARAMETER[\"Scale_Factor\",0.9996],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0]]",
+        "shapefile_sha256": "59de986e8a39e8523b44eff5c372c89a724f232219fff6f37403d132daa2ded1",
+        "count": 1,
+        "invalid": {},
+        "coverage_edges_valid": true,
+        "overlaps": [],
+        "vertices": 7314
+      },
+      "rattachements_IGN_COG": {
+        "departements": 101,
+        "regions": 18,
+        "divergences": 0
+      }
+    },
+    "territories": {
+      "971": {
+        "native_crs": "EPSG:32620",
+        "departements": {
+          "count": 1,
+          "invalid": {},
+          "coverage_edges_valid": true,
+          "overlaps": [],
+          "vertices": 9387
+        },
+        "regions": {
+          "count": 1,
+          "invalid": {},
+          "coverage_edges_valid": true,
+          "overlaps": [],
+          "vertices": 9387
+        },
+        "native_region_vs_department_union": {
+          "01": {
+            "status": "MESURE",
+            "equals": true,
+            "difference_symetrique_m2": 0,
+            "difference_relative": 0,
+            "hausdorff_bords_m": 0
+          }
+        }
+      },
+      "972": {
+        "native_crs": "EPSG:32620",
+        "departements": {
+          "count": 1,
+          "invalid": {},
+          "coverage_edges_valid": true,
+          "overlaps": [],
+          "vertices": 9217
+        },
+        "regions": {
+          "count": 1,
+          "invalid": {},
+          "coverage_edges_valid": true,
+          "overlaps": [],
+          "vertices": 9217
+        },
+        "native_region_vs_department_union": {
+          "02": {
+            "status": "MESURE",
+            "equals": true,
+            "difference_symetrique_m2": 0,
+            "difference_relative": 0,
+            "hausdorff_bords_m": 0
+          }
+        }
+      },
+      "973": {
+        "native_crs": "PROJCS[\"RGFG95_UTM_Zone_22N\",GEOGCS[\"GCS_RGFG95\",DATUM[\"D_GRS_1980\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",500000.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",-51.0],PARAMETER[\"Scale_Factor\",0.9996],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0]]",
+        "departements": {
+          "count": 1,
+          "invalid": {},
+          "coverage_edges_valid": true,
+          "overlaps": [],
+          "vertices": 7314
+        },
+        "regions": {
+          "count": 1,
+          "invalid": {},
+          "coverage_edges_valid": true,
+          "overlaps": [],
+          "vertices": 7314
+        },
+        "native_region_vs_department_union": {
+          "03": {
+            "status": "MESURE",
+            "equals": true,
+            "difference_symetrique_m2": 0,
+            "difference_relative": 0,
+            "hausdorff_bords_m": 0
+          }
+        }
+      },
+      "974": {
+        "native_crs": "PROJCS[\"RGR92_UTM_Zone_40S\",GEOGCS[\"GCS_RGR_1992\",DATUM[\"D_RGR_1992\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",500000.0],PARAMETER[\"False_Northing\",10000000.0],PARAMETER[\"Central_Meridian\",57.0],PARAMETER[\"Scale_Factor\",0.9996],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0]]",
+        "departements": {
+          "count": 1,
+          "invalid": {},
+          "coverage_edges_valid": true,
+          "overlaps": [],
+          "vertices": 3497
+        },
+        "regions": {
+          "count": 1,
+          "invalid": {},
+          "coverage_edges_valid": true,
+          "overlaps": [],
+          "vertices": 3497
+        },
+        "native_region_vs_department_union": {
+          "04": {
+            "status": "MESURE",
+            "equals": true,
+            "difference_symetrique_m2": 0,
+            "difference_relative": 0,
+            "hausdorff_bords_m": 0
+          }
+        }
+      },
+      "976": {
+        "native_crs": "PROJCS[\"RGM04\",GEOGCS[\"GCS_GRS_1980\",DATUM[\"D_GRS_1980\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",500000.0],PARAMETER[\"False_Northing\",10000000.0],PARAMETER[\"Central_Meridian\",45.0],PARAMETER[\"Scale_Factor\",0.9996],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0]]",
+        "departements": {
+          "count": 1,
+          "invalid": {
+            "976": "Self-intersection[513378 8595206]"
+          },
+          "coverage_edges_valid": false,
+          "overlaps": null,
+          "vertices": 26975
+        },
+        "regions": {
+          "count": 1,
+          "invalid": {
+            "06": "Self-intersection[513378 8595206]"
+          },
+          "coverage_edges_valid": false,
+          "overlaps": null,
+          "vertices": 26975
+        },
+        "native_region_vs_department_union": {
+          "06": {
+            "status": "NON_COMPARABLE_INVALIDITE_DEPARTEMENTALE"
+          }
+        }
+      },
+      "metropole": {
+        "native_crs": "PROJCS[\"RGF93_Lambert_93\",GEOGCS[\"GCS_RGF_1993\",DATUM[\"D_RGF_1993\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Lambert_Conformal_Conic\"],PARAMETER[\"False_Easting\",700000.0],PARAMETER[\"False_Northing\",6600000.0],PARAMETER[\"Central_Meridian\",3.0],PARAMETER[\"Standard_Parallel_1\",44.0],PARAMETER[\"Standard_Parallel_2\",49.0],PARAMETER[\"Latitude_Of_Origin\",46.5],UNIT[\"Meter\",1.0]]",
+        "departements": {
+          "count": 96,
+          "invalid": {},
+          "coverage_edges_valid": true,
+          "overlaps": [],
+          "vertices": 688130
+        },
+        "regions": {
+          "count": 13,
+          "invalid": {},
+          "coverage_edges_valid": true,
+          "overlaps": [],
+          "vertices": 308675
+        },
+        "native_region_vs_department_union": {
+          "11": {
+            "status": "MESURE",
+            "equals": true,
+            "difference_symetrique_m2": 0,
+            "difference_relative": 0,
+            "hausdorff_bords_m": 0
+          },
+          "24": {
+            "status": "MESURE",
+            "equals": true,
+            "difference_symetrique_m2": 0,
+            "difference_relative": 0,
+            "hausdorff_bords_m": 0
+          },
+          "27": {
+            "status": "MESURE",
+            "equals": true,
+            "difference_symetrique_m2": 0,
+            "difference_relative": 0,
+            "hausdorff_bords_m": 0
+          },
+          "28": {
+            "status": "MESURE",
+            "equals": true,
+            "difference_symetrique_m2": 0,
+            "difference_relative": 0,
+            "hausdorff_bords_m": 0
+          },
+          "32": {
+            "status": "MESURE",
+            "equals": true,
+            "difference_symetrique_m2": 0,
+            "difference_relative": 0,
+            "hausdorff_bords_m": 0
+          },
+          "44": {
+            "status": "MESURE",
+            "equals": true,
+            "difference_symetrique_m2": 0,
+            "difference_relative": 0,
+            "hausdorff_bords_m": 0
+          },
+          "52": {
+            "status": "MESURE",
+            "equals": true,
+            "difference_symetrique_m2": 0,
+            "difference_relative": 0,
+            "hausdorff_bords_m": 0
+          },
+          "53": {
+            "status": "MESURE",
+            "equals": true,
+            "difference_symetrique_m2": 0,
+            "difference_relative": 0,
+            "hausdorff_bords_m": 0
+          },
+          "75": {
+            "status": "MESURE",
+            "equals": true,
+            "difference_symetrique_m2": 0,
+            "difference_relative": 0,
+            "hausdorff_bords_m": 0
+          },
+          "76": {
+            "status": "MESURE",
+            "equals": true,
+            "difference_symetrique_m2": 0,
+            "difference_relative": 0,
+            "hausdorff_bords_m": 0
+          },
+          "84": {
+            "status": "MESURE",
+            "equals": true,
+            "difference_symetrique_m2": 0,
+            "difference_relative": 0,
+            "hausdorff_bords_m": 0
+          },
+          "93": {
+            "status": "MESURE",
+            "equals": true,
+            "difference_symetrique_m2": 0,
+            "difference_relative": 0,
+            "hausdorff_bords_m": 0
+          },
+          "94": {
+            "status": "MESURE",
+            "equals": true,
+            "difference_symetrique_m2": 0,
+            "difference_relative": 0,
+            "hausdorff_bords_m": 0
+          }
+        }
+      }
+    },
+    "crosswalk": {
+      "active_versions": [
+        "cira-centre-nord-v1",
+        "cira-est-v1",
+        "cira-centre-est-v1",
+        "cira-sud-est-v1",
+        "cira-sud-ouest-v1",
+        "cira-ouest-v1",
+        "cira-outre-mer-v2"
+      ],
+      "cira_departments": {
+        "cira-centre-nord-v1": [
+          "02",
+          "18",
+          "28",
+          "36",
+          "37",
+          "41",
+          "45",
+          "59",
+          "60",
+          "62",
+          "75",
+          "77",
+          "78",
+          "80",
+          "91",
+          "92",
+          "93",
+          "94",
+          "95"
+        ],
+        "cira-est-v1": [
+          "08",
+          "10",
+          "21",
+          "25",
+          "39",
+          "51",
+          "52",
+          "54",
+          "55",
+          "57",
+          "58",
+          "67",
+          "68",
+          "70",
+          "71",
+          "88",
+          "89",
+          "90"
+        ],
+        "cira-centre-est-v1": [
+          "01",
+          "03",
+          "07",
+          "15",
+          "26",
+          "38",
+          "42",
+          "43",
+          "63",
+          "69",
+          "73",
+          "74"
+        ],
+        "cira-sud-est-v1": [
+          "04",
+          "05",
+          "06",
+          "11",
+          "13",
+          "2A",
+          "2B",
+          "30",
+          "34",
+          "48",
+          "66",
+          "83",
+          "84"
+        ],
+        "cira-sud-ouest-v1": [
+          "09",
+          "12",
+          "16",
+          "17",
+          "19",
+          "23",
+          "24",
+          "31",
+          "32",
+          "33",
+          "40",
+          "46",
+          "47",
+          "64",
+          "65",
+          "79",
+          "81",
+          "82",
+          "86",
+          "87"
+        ],
+        "cira-ouest-v1": [
+          "14",
+          "22",
+          "27",
+          "29",
+          "35",
+          "44",
+          "49",
+          "50",
+          "53",
+          "56",
+          "61",
+          "72",
+          "76",
+          "85"
+        ]
+      },
+      "split_regions": {
+        "76": [
+          "cira-sud-est-v1",
+          "cira-sud-ouest-v1"
+        ]
+      },
+      "departments": [
+        {
+          "code": "01",
+          "region_2015": "82",
+          "region_2017": "84",
+          "cira_version": "cira-centre-est-v1"
+        },
+        {
+          "code": "02",
+          "region_2015": "22",
+          "region_2017": "32",
+          "cira_version": "cira-centre-nord-v1"
+        },
+        {
+          "code": "03",
+          "region_2015": "83",
+          "region_2017": "84",
+          "cira_version": "cira-centre-est-v1"
+        },
+        {
+          "code": "04",
+          "region_2015": "93",
+          "region_2017": "93",
+          "cira_version": "cira-sud-est-v1"
+        },
+        {
+          "code": "05",
+          "region_2015": "93",
+          "region_2017": "93",
+          "cira_version": "cira-sud-est-v1"
+        },
+        {
+          "code": "06",
+          "region_2015": "93",
+          "region_2017": "93",
+          "cira_version": "cira-sud-est-v1"
+        },
+        {
+          "code": "07",
+          "region_2015": "82",
+          "region_2017": "84",
+          "cira_version": "cira-centre-est-v1"
+        },
+        {
+          "code": "08",
+          "region_2015": "21",
+          "region_2017": "44",
+          "cira_version": "cira-est-v1"
+        },
+        {
+          "code": "09",
+          "region_2015": "73",
+          "region_2017": "76",
+          "cira_version": "cira-sud-ouest-v1"
+        },
+        {
+          "code": "10",
+          "region_2015": "21",
+          "region_2017": "44",
+          "cira_version": "cira-est-v1"
+        },
+        {
+          "code": "11",
+          "region_2015": "91",
+          "region_2017": "76",
+          "cira_version": "cira-sud-est-v1"
+        },
+        {
+          "code": "12",
+          "region_2015": "73",
+          "region_2017": "76",
+          "cira_version": "cira-sud-ouest-v1"
+        },
+        {
+          "code": "13",
+          "region_2015": "93",
+          "region_2017": "93",
+          "cira_version": "cira-sud-est-v1"
+        },
+        {
+          "code": "14",
+          "region_2015": "25",
+          "region_2017": "28",
+          "cira_version": "cira-ouest-v1"
+        },
+        {
+          "code": "15",
+          "region_2015": "83",
+          "region_2017": "84",
+          "cira_version": "cira-centre-est-v1"
+        },
+        {
+          "code": "16",
+          "region_2015": "54",
+          "region_2017": "75",
+          "cira_version": "cira-sud-ouest-v1"
+        },
+        {
+          "code": "17",
+          "region_2015": "54",
+          "region_2017": "75",
+          "cira_version": "cira-sud-ouest-v1"
+        },
+        {
+          "code": "18",
+          "region_2015": "24",
+          "region_2017": "24",
+          "cira_version": "cira-centre-nord-v1"
+        },
+        {
+          "code": "19",
+          "region_2015": "74",
+          "region_2017": "75",
+          "cira_version": "cira-sud-ouest-v1"
+        },
+        {
+          "code": "21",
+          "region_2015": "26",
+          "region_2017": "27",
+          "cira_version": "cira-est-v1"
+        },
+        {
+          "code": "22",
+          "region_2015": "53",
+          "region_2017": "53",
+          "cira_version": "cira-ouest-v1"
+        },
+        {
+          "code": "23",
+          "region_2015": "74",
+          "region_2017": "75",
+          "cira_version": "cira-sud-ouest-v1"
+        },
+        {
+          "code": "24",
+          "region_2015": "72",
+          "region_2017": "75",
+          "cira_version": "cira-sud-ouest-v1"
+        },
+        {
+          "code": "25",
+          "region_2015": "43",
+          "region_2017": "27",
+          "cira_version": "cira-est-v1"
+        },
+        {
+          "code": "26",
+          "region_2015": "82",
+          "region_2017": "84",
+          "cira_version": "cira-centre-est-v1"
+        },
+        {
+          "code": "27",
+          "region_2015": "23",
+          "region_2017": "28",
+          "cira_version": "cira-ouest-v1"
+        },
+        {
+          "code": "28",
+          "region_2015": "24",
+          "region_2017": "24",
+          "cira_version": "cira-centre-nord-v1"
+        },
+        {
+          "code": "29",
+          "region_2015": "53",
+          "region_2017": "53",
+          "cira_version": "cira-ouest-v1"
+        },
+        {
+          "code": "2A",
+          "region_2015": "94",
+          "region_2017": "94",
+          "cira_version": "cira-sud-est-v1"
+        },
+        {
+          "code": "2B",
+          "region_2015": "94",
+          "region_2017": "94",
+          "cira_version": "cira-sud-est-v1"
+        },
+        {
+          "code": "30",
+          "region_2015": "91",
+          "region_2017": "76",
+          "cira_version": "cira-sud-est-v1"
+        },
+        {
+          "code": "31",
+          "region_2015": "73",
+          "region_2017": "76",
+          "cira_version": "cira-sud-ouest-v1"
+        },
+        {
+          "code": "32",
+          "region_2015": "73",
+          "region_2017": "76",
+          "cira_version": "cira-sud-ouest-v1"
+        },
+        {
+          "code": "33",
+          "region_2015": "72",
+          "region_2017": "75",
+          "cira_version": "cira-sud-ouest-v1"
+        },
+        {
+          "code": "34",
+          "region_2015": "91",
+          "region_2017": "76",
+          "cira_version": "cira-sud-est-v1"
+        },
+        {
+          "code": "35",
+          "region_2015": "53",
+          "region_2017": "53",
+          "cira_version": "cira-ouest-v1"
+        },
+        {
+          "code": "36",
+          "region_2015": "24",
+          "region_2017": "24",
+          "cira_version": "cira-centre-nord-v1"
+        },
+        {
+          "code": "37",
+          "region_2015": "24",
+          "region_2017": "24",
+          "cira_version": "cira-centre-nord-v1"
+        },
+        {
+          "code": "38",
+          "region_2015": "82",
+          "region_2017": "84",
+          "cira_version": "cira-centre-est-v1"
+        },
+        {
+          "code": "39",
+          "region_2015": "43",
+          "region_2017": "27",
+          "cira_version": "cira-est-v1"
+        },
+        {
+          "code": "40",
+          "region_2015": "72",
+          "region_2017": "75",
+          "cira_version": "cira-sud-ouest-v1"
+        },
+        {
+          "code": "41",
+          "region_2015": "24",
+          "region_2017": "24",
+          "cira_version": "cira-centre-nord-v1"
+        },
+        {
+          "code": "42",
+          "region_2015": "82",
+          "region_2017": "84",
+          "cira_version": "cira-centre-est-v1"
+        },
+        {
+          "code": "43",
+          "region_2015": "83",
+          "region_2017": "84",
+          "cira_version": "cira-centre-est-v1"
+        },
+        {
+          "code": "44",
+          "region_2015": "52",
+          "region_2017": "52",
+          "cira_version": "cira-ouest-v1"
+        },
+        {
+          "code": "45",
+          "region_2015": "24",
+          "region_2017": "24",
+          "cira_version": "cira-centre-nord-v1"
+        },
+        {
+          "code": "46",
+          "region_2015": "73",
+          "region_2017": "76",
+          "cira_version": "cira-sud-ouest-v1"
+        },
+        {
+          "code": "47",
+          "region_2015": "72",
+          "region_2017": "75",
+          "cira_version": "cira-sud-ouest-v1"
+        },
+        {
+          "code": "48",
+          "region_2015": "91",
+          "region_2017": "76",
+          "cira_version": "cira-sud-est-v1"
+        },
+        {
+          "code": "49",
+          "region_2015": "52",
+          "region_2017": "52",
+          "cira_version": "cira-ouest-v1"
+        },
+        {
+          "code": "50",
+          "region_2015": "25",
+          "region_2017": "28",
+          "cira_version": "cira-ouest-v1"
+        },
+        {
+          "code": "51",
+          "region_2015": "21",
+          "region_2017": "44",
+          "cira_version": "cira-est-v1"
+        },
+        {
+          "code": "52",
+          "region_2015": "21",
+          "region_2017": "44",
+          "cira_version": "cira-est-v1"
+        },
+        {
+          "code": "53",
+          "region_2015": "52",
+          "region_2017": "52",
+          "cira_version": "cira-ouest-v1"
+        },
+        {
+          "code": "54",
+          "region_2015": "41",
+          "region_2017": "44",
+          "cira_version": "cira-est-v1"
+        },
+        {
+          "code": "55",
+          "region_2015": "41",
+          "region_2017": "44",
+          "cira_version": "cira-est-v1"
+        },
+        {
+          "code": "56",
+          "region_2015": "53",
+          "region_2017": "53",
+          "cira_version": "cira-ouest-v1"
+        },
+        {
+          "code": "57",
+          "region_2015": "41",
+          "region_2017": "44",
+          "cira_version": "cira-est-v1"
+        },
+        {
+          "code": "58",
+          "region_2015": "26",
+          "region_2017": "27",
+          "cira_version": "cira-est-v1"
+        },
+        {
+          "code": "59",
+          "region_2015": "31",
+          "region_2017": "32",
+          "cira_version": "cira-centre-nord-v1"
+        },
+        {
+          "code": "60",
+          "region_2015": "22",
+          "region_2017": "32",
+          "cira_version": "cira-centre-nord-v1"
+        },
+        {
+          "code": "61",
+          "region_2015": "25",
+          "region_2017": "28",
+          "cira_version": "cira-ouest-v1"
+        },
+        {
+          "code": "62",
+          "region_2015": "31",
+          "region_2017": "32",
+          "cira_version": "cira-centre-nord-v1"
+        },
+        {
+          "code": "63",
+          "region_2015": "83",
+          "region_2017": "84",
+          "cira_version": "cira-centre-est-v1"
+        },
+        {
+          "code": "64",
+          "region_2015": "72",
+          "region_2017": "75",
+          "cira_version": "cira-sud-ouest-v1"
+        },
+        {
+          "code": "65",
+          "region_2015": "73",
+          "region_2017": "76",
+          "cira_version": "cira-sud-ouest-v1"
+        },
+        {
+          "code": "66",
+          "region_2015": "91",
+          "region_2017": "76",
+          "cira_version": "cira-sud-est-v1"
+        },
+        {
+          "code": "67",
+          "region_2015": "42",
+          "region_2017": "44",
+          "cira_version": "cira-est-v1"
+        },
+        {
+          "code": "68",
+          "region_2015": "42",
+          "region_2017": "44",
+          "cira_version": "cira-est-v1"
+        },
+        {
+          "code": "69",
+          "region_2015": "82",
+          "region_2017": "84",
+          "cira_version": "cira-centre-est-v1"
+        },
+        {
+          "code": "70",
+          "region_2015": "43",
+          "region_2017": "27",
+          "cira_version": "cira-est-v1"
+        },
+        {
+          "code": "71",
+          "region_2015": "26",
+          "region_2017": "27",
+          "cira_version": "cira-est-v1"
+        },
+        {
+          "code": "72",
+          "region_2015": "52",
+          "region_2017": "52",
+          "cira_version": "cira-ouest-v1"
+        },
+        {
+          "code": "73",
+          "region_2015": "82",
+          "region_2017": "84",
+          "cira_version": "cira-centre-est-v1"
+        },
+        {
+          "code": "74",
+          "region_2015": "82",
+          "region_2017": "84",
+          "cira_version": "cira-centre-est-v1"
+        },
+        {
+          "code": "75",
+          "region_2015": "11",
+          "region_2017": "11",
+          "cira_version": "cira-centre-nord-v1"
+        },
+        {
+          "code": "76",
+          "region_2015": "23",
+          "region_2017": "28",
+          "cira_version": "cira-ouest-v1"
+        },
+        {
+          "code": "77",
+          "region_2015": "11",
+          "region_2017": "11",
+          "cira_version": "cira-centre-nord-v1"
+        },
+        {
+          "code": "78",
+          "region_2015": "11",
+          "region_2017": "11",
+          "cira_version": "cira-centre-nord-v1"
+        },
+        {
+          "code": "79",
+          "region_2015": "54",
+          "region_2017": "75",
+          "cira_version": "cira-sud-ouest-v1"
+        },
+        {
+          "code": "80",
+          "region_2015": "22",
+          "region_2017": "32",
+          "cira_version": "cira-centre-nord-v1"
+        },
+        {
+          "code": "81",
+          "region_2015": "73",
+          "region_2017": "76",
+          "cira_version": "cira-sud-ouest-v1"
+        },
+        {
+          "code": "82",
+          "region_2015": "73",
+          "region_2017": "76",
+          "cira_version": "cira-sud-ouest-v1"
+        },
+        {
+          "code": "83",
+          "region_2015": "93",
+          "region_2017": "93",
+          "cira_version": "cira-sud-est-v1"
+        },
+        {
+          "code": "84",
+          "region_2015": "93",
+          "region_2017": "93",
+          "cira_version": "cira-sud-est-v1"
+        },
+        {
+          "code": "85",
+          "region_2015": "52",
+          "region_2017": "52",
+          "cira_version": "cira-ouest-v1"
+        },
+        {
+          "code": "86",
+          "region_2015": "54",
+          "region_2017": "75",
+          "cira_version": "cira-sud-ouest-v1"
+        },
+        {
+          "code": "87",
+          "region_2015": "74",
+          "region_2017": "75",
+          "cira_version": "cira-sud-ouest-v1"
+        },
+        {
+          "code": "88",
+          "region_2015": "41",
+          "region_2017": "44",
+          "cira_version": "cira-est-v1"
+        },
+        {
+          "code": "89",
+          "region_2015": "26",
+          "region_2017": "27",
+          "cira_version": "cira-est-v1"
+        },
+        {
+          "code": "90",
+          "region_2015": "43",
+          "region_2017": "27",
+          "cira_version": "cira-est-v1"
+        },
+        {
+          "code": "91",
+          "region_2015": "11",
+          "region_2017": "11",
+          "cira_version": "cira-centre-nord-v1"
+        },
+        {
+          "code": "92",
+          "region_2015": "11",
+          "region_2017": "11",
+          "cira_version": "cira-centre-nord-v1"
+        },
+        {
+          "code": "93",
+          "region_2015": "11",
+          "region_2017": "11",
+          "cira_version": "cira-centre-nord-v1"
+        },
+        {
+          "code": "94",
+          "region_2015": "11",
+          "region_2017": "11",
+          "cira_version": "cira-centre-nord-v1"
+        },
+        {
+          "code": "95",
+          "region_2015": "11",
+          "region_2017": "11",
+          "cira_version": "cira-centre-nord-v1"
+        }
+      ],
+      "outre_mer": "Les cinq DROM ne constituent pas à eux seuls le ressort ultramarin complet ; aucune association millésimée créée."
+    },
+    "decision": {
+      "reconstruction_metropole_possible_sans_reparation": true,
+      "drom_a_instruire": [
+        "976"
+      ],
+      "publication_autorisee": false
+    }
+  }
+}
