@@ -104,11 +104,11 @@ def main():
         s=replace(s,'    require(r==make_registry(files),','    require(len(r["bindings"])==72 and len(r["products"])==14,"Effectifs G14")\n    require(all(b["product_key"]=="g14-cira-2013" and b["reference_date"]=="2013-01-01" for b in r["bindings"][66:]),"Nouvelles associations G14")\n    r["bindings"]=r["bindings"][:66];r["products"]=r["products"][:13]\n    require(r==make_registry(files),')
         return replace(s,'    require(json.loads((ROOT/MAN).read_bytes())==make_manifest(files),"Manifeste")','    m=json.loads((ROOT/MAN).read_bytes());e=m["modules"]["lieux"]["ressorts_archeologiques"]\n    e.pop("reconstruction_2013");e["associations_geometriques"]=66\n    e["millesimes_geometriques"].remove(2013);e["geometries"].remove("data/territoires/cira-metropole-reference-2013.geojson")\n    require(m==make_manifest(files),"Manifeste G11")')
     change("recette/territoires/verifier_g11_publication.py",g11)
-    def historical(s):
+    def historical(s,n):
         s=replace(s,'[2015,2016,2017,2026].includes(y)','[2013,2015,2016,2017,2026].includes(y)')
         s=replace(s,'assert.equal(total,202);assert.equal(exact,64);','assert.equal(total,202);assert.equal(exact,70);')
-        return replace(s,'64/202 concordances de millésime','70/202 concordances de millésime')
-    for n in ("09","10","11"):change(f".github/workflows/territoires-g{n}.yml",historical)
+        return replace(s,f'G{n} projection : 84 états, 64/202',f'G{n} projection : 84 états, 70/202')
+    for n in ("09","10","11"):change(f".github/workflows/territoires-g{n}.yml",lambda s:historical(s,n))
     def ci(s):
         s=replace(s,"python3 recette/territoires/verifier_g11_publication.py","python3 recette/territoires/verifier_g11_publication.py\n          python3 recette/territoires/verifier_g14_publication.py")
         s=replace(s,"y===2015||y===2016||y===2017||y===2026?6","y===2013||y===2015||y===2016||y===2017||y===2026?6")
