@@ -1,0 +1,361 @@
+{
+  "commit": "eab65f7f6563bf981c174ca06bf2efc533fd149c",
+  "source_commit": "f5f1ed8be1642e3ccae2cb99a09a681509e2b0a4",
+  "run": 46470853767,
+  "job": 142034571047,
+  "artifact": 15403646706,
+  "artifact_sha256": "2ee5352794ca78c51fa65e53d944841ec20cc5c50422488efb11cb4ec812d5f0",
+  "report": {
+    "status": "RECETTE_NON_PUBLIABLE_OK",
+    "samples": [
+      {
+        "variant": "geojson",
+        "viewport": 1400,
+        "rep": 1,
+        "initial_ms": 491.8,
+        "department_ms": 81.6,
+        "commission_ms": 209.4,
+        "to_2021_ms": 199.8,
+        "to_2022_ms": 183.6,
+        "return_2021_ms": 166.3
+      },
+      {
+        "variant": "collection",
+        "viewport": 1400,
+        "rep": 1,
+        "initial_ms": 504.8,
+        "department_ms": 86.5,
+        "commission_ms": 192.6,
+        "to_2021_ms": 200.1,
+        "to_2022_ms": 182.7,
+        "return_2021_ms": 184.1
+      },
+      {
+        "variant": "millesime",
+        "viewport": 1400,
+        "rep": 1,
+        "initial_ms": 465,
+        "department_ms": 68.6,
+        "commission_ms": 142.5,
+        "to_2021_ms": 150.5,
+        "to_2022_ms": 132.5,
+        "return_2021_ms": 133.5
+      },
+      {
+        "variant": "partage",
+        "viewport": 1400,
+        "rep": 1,
+        "initial_ms": 497.1,
+        "department_ms": 84.4,
+        "commission_ms": 177.2,
+        "to_2021_ms": 182.3,
+        "to_2022_ms": 116.1,
+        "return_2021_ms": 166.9
+      },
+      {
+        "variant": "collection",
+        "viewport": 1400,
+        "rep": 2,
+        "initial_ms": 466.6,
+        "department_ms": 85,
+        "commission_ms": 176.4,
+        "to_2021_ms": 167.1,
+        "to_2022_ms": 148.8,
+        "return_2021_ms": 133.9
+      },
+      {
+        "variant": "millesime",
+        "viewport": 1400,
+        "rep": 2,
+        "initial_ms": 453.5,
+        "department_ms": 85.5,
+        "commission_ms": 176.8,
+        "to_2021_ms": 166,
+        "to_2022_ms": 131.5,
+        "return_2021_ms": 151
+      },
+      {
+        "variant": "partage",
+        "viewport": 1400,
+        "rep": 2,
+        "initial_ms": 471.7,
+        "department_ms": 84.9,
+        "commission_ms": 142.2,
+        "to_2021_ms": 167.4,
+        "to_2022_ms": 132.1,
+        "return_2021_ms": 134.1
+      },
+      {
+        "variant": "geojson",
+        "viewport": 1400,
+        "rep": 2,
+        "initial_ms": 443.8,
+        "department_ms": 82.3,
+        "commission_ms": 175.7,
+        "to_2021_ms": 167.3,
+        "to_2022_ms": 183.6,
+        "return_2021_ms": 131.9
+      },
+      {
+        "variant": "millesime",
+        "viewport": 1400,
+        "rep": 3,
+        "initial_ms": 408.2,
+        "department_ms": 68.7,
+        "commission_ms": 177.2,
+        "to_2021_ms": 166.3,
+        "to_2022_ms": 132.1,
+        "return_2021_ms": 167.7
+      },
+      {
+        "variant": "partage",
+        "viewport": 1400,
+        "rep": 3,
+        "initial_ms": 441,
+        "department_ms": 68.6,
+        "commission_ms": 176.2,
+        "to_2021_ms": 149.2,
+        "to_2022_ms": 116.3,
+        "return_2021_ms": 151.5
+      },
+      {
+        "variant": "geojson",
+        "viewport": 1400,
+        "rep": 3,
+        "initial_ms": 391.5,
+        "department_ms": 84.6,
+        "commission_ms": 176,
+        "to_2021_ms": 165.9,
+        "to_2022_ms": 200.6,
+        "return_2021_ms": 176.2
+      },
+      {
+        "variant": "collection",
+        "viewport": 1400,
+        "rep": 3,
+        "initial_ms": 400.1,
+        "department_ms": 68,
+        "commission_ms": 189.4,
+        "to_2021_ms": 150.1,
+        "to_2022_ms": 132,
+        "return_2021_ms": 116.4
+      },
+      {
+        "variant": "geojson",
+        "viewport": 390,
+        "rep": 1,
+        "initial_ms": 392.2,
+        "department_ms": 85.1,
+        "commission_ms": 188.9,
+        "to_2021_ms": 149.3,
+        "to_2022_ms": 149.8,
+        "return_2021_ms": 116.2
+      },
+      {
+        "variant": "collection",
+        "viewport": 390,
+        "rep": 1,
+        "initial_ms": 396.5,
+        "department_ms": 69.3,
+        "commission_ms": 188,
+        "to_2021_ms": 132.5,
+        "to_2022_ms": 133.2,
+        "return_2021_ms": 151.2
+      },
+      {
+        "variant": "millesime",
+        "viewport": 390,
+        "rep": 1,
+        "initial_ms": 397,
+        "department_ms": 69.4,
+        "commission_ms": 153.4,
+        "to_2021_ms": 150.8,
+        "to_2022_ms": 116.1,
+        "return_2021_ms": 149.7
+      },
+      {
+        "variant": "partage",
+        "viewport": 390,
+        "rep": 1,
+        "initial_ms": 413.9,
+        "department_ms": 68.4,
+        "commission_ms": 155.1,
+        "to_2021_ms": 149.3,
+        "to_2022_ms": 115.2,
+        "return_2021_ms": 116.6
+      },
+      {
+        "variant": "collection",
+        "viewport": 390,
+        "rep": 2,
+        "initial_ms": 383.5,
+        "department_ms": 68.9,
+        "commission_ms": 189,
+        "to_2021_ms": 132.8,
+        "to_2022_ms": 132,
+        "return_2021_ms": 116.6
+      },
+      {
+        "variant": "millesime",
+        "viewport": 390,
+        "rep": 2,
+        "initial_ms": 397.3,
+        "department_ms": 68.6,
+        "commission_ms": 154.4,
+        "to_2021_ms": 115.4,
+        "to_2022_ms": 116.8,
+        "return_2021_ms": 150.9
+      },
+      {
+        "variant": "partage",
+        "viewport": 390,
+        "rep": 2,
+        "initial_ms": 414.5,
+        "department_ms": 68.1,
+        "commission_ms": 155.4,
+        "to_2021_ms": 147.8,
+        "to_2022_ms": 100.3,
+        "return_2021_ms": 116.9
+      },
+      {
+        "variant": "geojson",
+        "viewport": 390,
+        "rep": 2,
+        "initial_ms": 396.8,
+        "department_ms": 84.8,
+        "commission_ms": 189.3,
+        "to_2021_ms": 147.6,
+        "to_2022_ms": 150.5,
+        "return_2021_ms": 115.8
+      },
+      {
+        "variant": "millesime",
+        "viewport": 390,
+        "rep": 3,
+        "initial_ms": 415.9,
+        "department_ms": 68.6,
+        "commission_ms": 154.4,
+        "to_2021_ms": 150.1,
+        "to_2022_ms": 115.9,
+        "return_2021_ms": 150.5
+      },
+      {
+        "variant": "partage",
+        "viewport": 390,
+        "rep": 3,
+        "initial_ms": 408,
+        "department_ms": 68.7,
+        "commission_ms": 156.2,
+        "to_2021_ms": 148,
+        "to_2022_ms": 117.1,
+        "return_2021_ms": 115.5
+      },
+      {
+        "variant": "geojson",
+        "viewport": 390,
+        "rep": 3,
+        "initial_ms": 400,
+        "department_ms": 85.3,
+        "commission_ms": 188.6,
+        "to_2021_ms": 165.3,
+        "to_2022_ms": 149.8,
+        "return_2021_ms": 116.9
+      },
+      {
+        "variant": "collection",
+        "viewport": 390,
+        "rep": 3,
+        "initial_ms": 400,
+        "department_ms": 69.8,
+        "commission_ms": 136.6,
+        "to_2021_ms": 133.2,
+        "to_2022_ms": 133.2,
+        "return_2021_ms": 116.6
+      }
+    ],
+    "medians_ms": [
+      {
+        "variant": "geojson",
+        "viewport": 1400,
+        "initial_ms": 443.8,
+        "department_ms": 82.3,
+        "commission_ms": 176,
+        "to_2021_ms": 167.3,
+        "to_2022_ms": 183.6,
+        "return_2021_ms": 166.3
+      },
+      {
+        "variant": "geojson",
+        "viewport": 390,
+        "initial_ms": 396.8,
+        "department_ms": 85.1,
+        "commission_ms": 188.9,
+        "to_2021_ms": 149.3,
+        "to_2022_ms": 149.8,
+        "return_2021_ms": 116.2
+      },
+      {
+        "variant": "collection",
+        "viewport": 1400,
+        "initial_ms": 466.6,
+        "department_ms": 85,
+        "commission_ms": 189.4,
+        "to_2021_ms": 167.1,
+        "to_2022_ms": 148.8,
+        "return_2021_ms": 133.9
+      },
+      {
+        "variant": "collection",
+        "viewport": 390,
+        "initial_ms": 396.5,
+        "department_ms": 69.3,
+        "commission_ms": 188,
+        "to_2021_ms": 132.8,
+        "to_2022_ms": 133.2,
+        "return_2021_ms": 116.6
+      },
+      {
+        "variant": "millesime",
+        "viewport": 1400,
+        "initial_ms": 453.5,
+        "department_ms": 68.7,
+        "commission_ms": 176.8,
+        "to_2021_ms": 166,
+        "to_2022_ms": 132.1,
+        "return_2021_ms": 151
+      },
+      {
+        "variant": "millesime",
+        "viewport": 390,
+        "initial_ms": 397.3,
+        "department_ms": 68.6,
+        "commission_ms": 154.4,
+        "to_2021_ms": 150.1,
+        "to_2022_ms": 116.1,
+        "return_2021_ms": 150.5
+      },
+      {
+        "variant": "partage",
+        "viewport": 1400,
+        "initial_ms": 471.7,
+        "department_ms": 84.4,
+        "commission_ms": 176.2,
+        "to_2021_ms": 167.4,
+        "to_2022_ms": 116.3,
+        "return_2021_ms": 151.5
+      },
+      {
+        "variant": "partage",
+        "viewport": 390,
+        "initial_ms": 413.9,
+        "department_ms": 68.4,
+        "commission_ms": 155.4,
+        "to_2021_ms": 148,
+        "to_2022_ms": 115.2,
+        "return_2021_ms": 116.6
+      }
+    ],
+    "functional_year_checks": 104,
+    "limits": "Chromium headless, serveurs HTTP locaux sans gzip, tuiles OSM bloquées, trois répétitions par variante et viewport ; ordre alterné et contextes neufs. Premier affichage inclut les ressources communes du site ; transitions mesurent rendu et contrôles UI. Pas de débit réseau réel ni appareil physique."
+  }
+}

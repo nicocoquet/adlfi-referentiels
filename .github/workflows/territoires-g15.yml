@@ -1,0 +1,133 @@
+name: Territoires — G15.1 audit de mutualisation
+on:
+  pull_request:
+    paths:
+      - 'recette/territoires/auditer_g15_mutualisation.py'
+      - 'recette/territoires/prototyper_g15_blocs.py'
+      - 'recette/territoires/rapport-g15-audit-synthese.json'
+      - 'recette/territoires/rapport-g15-blocs-synthese.json'
+      - 'recette/territoires/prototyper_g15_topojson.cjs'
+      - 'recette/territoires/verifier_g15_topojson.py'
+      - 'recette/territoires/rapport-g15-topojson-synthese.json'
+      - 'recette/territoires/assembler_g15_topo_sites.py'
+      - 'recette/territoires/test_g15_navigateur.py'
+      - 'recette/territoires/decoder_g15_topologies_partagees.cjs'
+      - 'recette/territoires/prototyper_g15_topologies_partagees.py'
+      - 'recette/territoires/rapport-g15-partage-synthese.json'
+      - '.github/workflows/territoires-g15.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: f5f1ed8be1642e3ccae2cb99a09a681509e2b0a4
+          path: corpus-g14
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -m pip install --disable-pip-version-check 'shapely==2.1.2' 'pyproj==3.7.2'
+      - name: Auditer les géométries publiables sans écrire dans le corpus
+        run: |
+          python3 recette/territoires/auditer_g15_mutualisation.py --source corpus-g14 --output "$RUNNER_TEMP/g15"
+          git -C corpus-g14 diff --exit-code
+          git diff --exit-code -- docs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: territoires-g15-audit-NON-PUBLIABLE
+          path: ${{ runner.temp }}/g15/
+          if-no-files-found: error
+          retention-days: 30
+  prototype:
+    needs: audit
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: f5f1ed8be1642e3ccae2cb99a09a681509e2b0a4
+          path: corpus-g14
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Construire deux magasins exacts et mesurer leurs coûts de transfert
+        run: |
+          python3 recette/territoires/prototyper_g15_blocs.py --source corpus-g14 --output "$RUNNER_TEMP/g15-blocs"
+          git -C corpus-g14 diff --exit-code
+          git diff --exit-code -- docs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: territoires-g15-blocs-rapport-NON-PUBLIABLE
+          path: ${{ runner.temp }}/g15-blocs/rapport-g15-blocs.json
+          if-no-files-found: error
+          retention-days: 30
+  topojson:
+    needs: prototype
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: f5f1ed8be1642e3ccae2cb99a09a681509e2b0a4
+          path: corpus-g14
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          npm install --prefix "$RUNNER_TEMP/g15-node" --ignore-scripts --no-audit --no-fund --save-exact topojson-server@3.0.1 topojson-client@3.1.0
+          python3 -m pip install --disable-pip-version-check 'shapely==2.1.2'
+      - name: Construire et décoder sans quantification
+        run: |
+          NODE_PATH="$RUNNER_TEMP/g15-node/node_modules" node --max-old-space-size=5120 recette/territoires/prototyper_g15_topojson.cjs corpus-g14 "$RUNNER_TEMP/g15-topologies"
+      - name: Vérifier les surfaces exactes et comparer les transferts
+        run: |
+          mkdir -p "$RUNNER_TEMP/g15-topo-rapport"
+          python3 recette/territoires/verifier_g15_topojson.py --source corpus-g14 --prototype "$RUNNER_TEMP/g15-topologies" --output "$RUNNER_TEMP/g15-topo-rapport/rapport-g15-topojson.json"
+          cp "$RUNNER_TEMP/g15-node/package-lock.json" "$RUNNER_TEMP/g15-topo-rapport/"
+          git -C corpus-g14 diff --exit-code
+          git diff --exit-code -- docs
+      - name: Mutualiser strictement les topologies entre millésimes
+        run: |
+          NODE_PATH="$RUNNER_TEMP/g15-node/node_modules" python3 recette/territoires/prototyper_g15_topologies_partagees.py --source corpus-g14 --prototype "$RUNNER_TEMP/g15-topologies" --output "$RUNNER_TEMP/g15-partage" --report "$RUNNER_TEMP/g15-partage-rapport/rapport-g15-partage.json"
+          git -C corpus-g14 diff --exit-code
+          git diff --exit-code -- docs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: territoires-g15-partage-rapport-NON-PUBLIABLE
+          path: ${{ runner.temp }}/g15-partage-rapport/
+          if-no-files-found: error
+          retention-days: 30
+      - name: Assembler trois sites de recette et comparer Chromium
+        run: |
+          python3 -m pip install --disable-pip-version-check 'playwright==1.58.0'
+          python3 -m playwright install chromium
+          python3 recette/territoires/assembler_g15_topo_sites.py --source corpus-g14 --prototype "$RUNNER_TEMP/g15-topologies" --shared "$RUNNER_TEMP/g15-partage" --client "$RUNNER_TEMP/g15-node/node_modules/topojson-client/dist/topojson-client.min.js" --output "$RUNNER_TEMP/g15-sites"
+          python3 recette/territoires/test_g15_navigateur.py --source corpus-g14 --sites "$RUNNER_TEMP/g15-sites" --output "$RUNNER_TEMP/g15-navigateur"
+          git -C corpus-g14 diff --exit-code
+          git diff --exit-code -- docs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: territoires-g15-navigateur-NON-PUBLIABLE
+          path: ${{ runner.temp }}/g15-navigateur/
+          if-no-files-found: warn
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        with:
+          name: territoires-g15-topojson-rapport-NON-PUBLIABLE
+          path: ${{ runner.temp }}/g15-topo-rapport/
+          if-no-files-found: error
+          retention-days: 30

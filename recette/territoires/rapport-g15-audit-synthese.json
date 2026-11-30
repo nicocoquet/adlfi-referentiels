@@ -1,0 +1,70 @@
+{
+  "commit": "ea51383e66710dd85a73ea9c79ae0d145898a4ad",
+  "source_commit": "f5f1ed8be1642e3ccae2cb99a09a681509e2b0a4",
+  "run": 46453352232,
+  "job": 141969541292,
+  "artifact": 15395116852,
+  "artifact_sha256": "a00ea6ab2c1b94bdc8fd7a6d74f43575730c3127ac572702c763359a376891d0",
+  "summary": {
+    "files": 40,
+    "groups": {
+      "departements": {
+        "occurrences": 1298,
+        "raw_hash": 1000,
+        "normalized_hash": 994,
+        "topological_hash": 994
+      },
+      "regions": {
+        "occurrences": 237,
+        "raw_hash": 203,
+        "normalized_hash": 202,
+        "topological_hash": 202
+      },
+      "commissions": {
+        "occurrences": 72,
+        "raw_hash": 64,
+        "normalized_hash": 63,
+        "topological_hash": 63
+      },
+      "all": {
+        "occurrences": 1607,
+        "raw_hash": 1224,
+        "normalized_hash": 1217,
+        "topological_hash": 1217
+      }
+    },
+    "storage": {
+      "source_geojson": {
+        "bytes": 49920932,
+        "gzip_bytes": 15927542
+      },
+      "exact_geometry_store": {
+        "bytes": 39528795,
+        "gzip_bytes": 12935110
+      },
+      "annual_indexes": {
+        "bytes": 689065,
+        "gzip_bytes": 129979
+      },
+      "store_plus_indexes": {
+        "bytes": 40217860,
+        "gzip_bytes": 13065089
+      }
+    },
+    "topological_comparisons": 392,
+    "metropolitan_difference_pairs": 1041
+  },
+  "observations": {
+    "identical_2021_2022": {
+      "departements": 101,
+      "regions": 18,
+      "commissions": 5
+    },
+    "all_common_keys_different_2013_2015_to_2020_2021": true,
+    "shared_segment_redundancy_percent_range": [
+      65.1,
+      68.8
+    ]
+  },
+  "limitations": "Les segments identiques sont un indicateur de répétition des coordonnées, pas un taux de compression TopoJSON. Le magasin monolithique est une simulation de stockage, non de transfert à froid."
+}

@@ -1,0 +1,288 @@
+{
+  "commit": "ed0170bd22655252873e4293795d1a77d38decf2",
+  "run": 46467534020,
+  "job": 142022841401,
+  "artifact": 15400674552,
+  "artifact_sha256": "da2e5c74b918a801257f873a01e7cfad8b3d0f143baa0ba47f4c6a8da9cd16a3",
+  "summary": {
+    "status": "PROTOTYPE_NON_PUBLIABLE",
+    "source_commit": "f5f1ed8be1642e3ccae2cb99a09a681509e2b0a4",
+    "topologies": 13,
+    "metadata_files": 14,
+    "groups": {
+      "topologies/bf4aa6b13d7e24bdcd917ad1bd1da27c4a9cf63216437df692ce1acc0880d0ab.json": [
+        "2013.topojson"
+      ],
+      "topologies/5078ecaa27c6b49c3384d41ed3fee58faac3393f41f754ac879f928f7eb8ac11.json": [
+        "2015.topojson"
+      ],
+      "topologies/9c9f21441bca704630e1a5f94a95f1431df71c6f9faebf1dbfa10cc3901cd2a4.json": [
+        "2016.topojson"
+      ],
+      "topologies/04236e16fa87c8af7c21b37b6f9bef130beefe022bb57d7d02d5dd253bf2258d.json": [
+        "2017.topojson"
+      ],
+      "topologies/7168419320f693fc1d0d65b27df94e625202d9f1a74609ef8e43dd29b4a99111.json": [
+        "2018.topojson"
+      ],
+      "topologies/15cc2e727768843a7ee38c3278f89db340eaca0d19aa9307be442e8c7787f01b.json": [
+        "2019.topojson"
+      ],
+      "topologies/21e893c5b40678a517081cbbf5c056b1278780d6a4125c347dee3aec3a77d3c0.json": [
+        "2020.topojson"
+      ],
+      "topologies/50ecbf8abe589885fa314bd402f5330655c43af62ea06699c1e4eb5f6bd77f39.json": [
+        "2021.topojson",
+        "2022.topojson"
+      ],
+      "topologies/0be90f62a14dde87d1360b3d2c81addf048e9441701ba52557f9788869ee8613.json": [
+        "2023.topojson"
+      ],
+      "topologies/5ef0707e88c550f909b264bfb5c2d4f6e62ce6a4c20e75d5ce3ec7e0e85f8210.json": [
+        "2024.topojson"
+      ],
+      "topologies/c735754b834234a87dad971003c74432eba3d43f439881ec25c91fefd8f4a870.json": [
+        "2025.topojson"
+      ],
+      "topologies/1927efe8c0960c03a8a739d1581127c4e6277b945a027d74e46f0ac42ceee251.json": [
+        "2026.topojson"
+      ],
+      "topologies/b8029722f4805118401d520aa00d27108ff7acc3f8f76e0a490df473ae693195.json": [
+        "outre-mer.topojson"
+      ]
+    },
+    "validation": {
+      "equal_topology": 1607,
+      "equal_normalized_wkb": 1607,
+      "identical_json_coordinates": 200
+    },
+    "limits": [
+      "Comparaison stricte des clés par échelon et WKB normalisés complets, égalité GEOS confirmée sur toutes les restitutions. Aucun seuil, aucune quantification, ni déduction d'identité juridique.",
+      "Les ordres et points de départ des anneaux peuvent changer ; la restitution octet pour octet des GeoJSON n'est pas revendiquée.",
+      "Métadonnées de collection et de chaque feature conservées dans l'ordre original, index de correspondance indépendant de l'ordre des géométries partagées.",
+      "Manifeste, topologies et métadonnées comptés, client commun exclu. Gzip simulé et cache parfait sur les scénarios G15.3 ; pas de benchmark navigateur pour cette variante.",
+      "Registre et autres ressources communs exclus."
+    ],
+    "variants": {
+      "geojson": {
+        "storage": {
+          "files": 40,
+          "bytes": 49920932,
+          "gzip_bytes": 15927542
+        },
+        "cold_medians": {
+          "region": {
+            "requests": 1,
+            "bytes": 967124,
+            "gzip_bytes": 296959
+          },
+          "full": {
+            "requests": 4,
+            "bytes": 4139805,
+            "gzip_bytes": 1249213
+          }
+        },
+        "cold_maxima": {
+          "region": {
+            "requests": 1,
+            "bytes": 1466005,
+            "gzip_bytes": 481997
+          },
+          "full": {
+            "requests": 4,
+            "bytes": 5935091,
+            "gzip_bytes": 1937974
+          }
+        },
+        "journeys": {
+          "region_forward": {
+            "requests": 13,
+            "bytes": 12837967,
+            "gzip_bytes": 4137194
+          },
+          "region_reverse": {
+            "requests": 13,
+            "bytes": 12837967,
+            "gzip_bytes": 4137194
+          },
+          "region_2026_2021_2022": {
+            "requests": 3,
+            "bytes": 2900448,
+            "gzip_bytes": 890402
+          },
+          "region_2013_2015_2013": {
+            "requests": 2,
+            "bytes": 1297718,
+            "gzip_bytes": 441432
+          },
+          "full_forward": {
+            "requests": 40,
+            "bytes": 49920932,
+            "gzip_bytes": 15927542
+          },
+          "full_reverse": {
+            "requests": 40,
+            "bytes": 49920932,
+            "gzip_bytes": 15927542
+          },
+          "full_2026_2021_2022": {
+            "requests": 10,
+            "bytes": 11651652,
+            "gzip_bytes": 3520941
+          },
+          "full_2013_2015_2013": {
+            "requests": 7,
+            "bytes": 4968635,
+            "gzip_bytes": 1670721
+          }
+        }
+      },
+      "millesime": {
+        "storage": {
+          "files": 15,
+          "bytes": 17745917,
+          "gzip_bytes": 5592094
+        },
+        "cold_medians": {
+          "region": {
+            "requests": 2,
+            "bytes": 1356754,
+            "gzip_bytes": 405329
+          },
+          "full": {
+            "requests": 3,
+            "bytes": 1494791,
+            "gzip_bytes": 446018
+          }
+        },
+        "cold_maxima": {
+          "region": {
+            "requests": 2,
+            "bytes": 2009002,
+            "gzip_bytes": 648474
+          },
+          "full": {
+            "requests": 3,
+            "bytes": 2147039,
+            "gzip_bytes": 689163
+          }
+        },
+        "journeys": {
+          "region_forward": {
+            "requests": 14,
+            "bytes": 17607880,
+            "gzip_bytes": 5551405
+          },
+          "region_reverse": {
+            "requests": 14,
+            "bytes": 17607880,
+            "gzip_bytes": 5551405
+          },
+          "region_2026_2021_2022": {
+            "requests": 4,
+            "bytes": 4065944,
+            "gzip_bytes": 1215200
+          },
+          "region_2013_2015_2013": {
+            "requests": 3,
+            "bytes": 1514755,
+            "gzip_bytes": 509794
+          },
+          "full_forward": {
+            "requests": 15,
+            "bytes": 17745917,
+            "gzip_bytes": 5592094
+          },
+          "full_reverse": {
+            "requests": 15,
+            "bytes": 17745917,
+            "gzip_bytes": 5592094
+          },
+          "full_2026_2021_2022": {
+            "requests": 5,
+            "bytes": 4203981,
+            "gzip_bytes": 1255889
+          },
+          "full_2013_2015_2013": {
+            "requests": 4,
+            "bytes": 1652792,
+            "gzip_bytes": 550483
+          }
+        }
+      },
+      "partage": {
+        "storage": {
+          "files": 28,
+          "bytes": 16506624,
+          "gzip_bytes": 5181659
+        },
+        "cold_medians": {
+          "region": {
+            "requests": 3,
+            "bytes": 1368563,
+            "gzip_bytes": 405851
+          },
+          "full": {
+            "requests": 5,
+            "bytes": 1506779,
+            "gzip_bytes": 446162
+          }
+        },
+        "cold_maxima": {
+          "region": {
+            "requests": 3,
+            "bytes": 2020801,
+            "gzip_bytes": 646294
+          },
+          "full": {
+            "requests": 5,
+            "bytes": 2159017,
+            "gzip_bytes": 686605
+          }
+        },
+        "journeys": {
+          "region_forward": {
+            "requests": 26,
+            "bytes": 16368408,
+            "gzip_bytes": 5141348
+          },
+          "region_reverse": {
+            "requests": 26,
+            "bytes": 16368408,
+            "gzip_bytes": 5141348
+          },
+          "region_2026_2021_2022": {
+            "requests": 6,
+            "bytes": 2776118,
+            "gzip_bytes": 814585
+          },
+          "region_2013_2015_2013": {
+            "requests": 5,
+            "bytes": 1531613,
+            "gzip_bytes": 510080
+          },
+          "full_forward": {
+            "requests": 28,
+            "bytes": 16506624,
+            "gzip_bytes": 5181659
+          },
+          "full_reverse": {
+            "requests": 28,
+            "bytes": 16506624,
+            "gzip_bytes": 5181659
+          },
+          "full_2026_2021_2022": {
+            "requests": 8,
+            "bytes": 2914334,
+            "gzip_bytes": 854896
+          },
+          "full_2013_2015_2013": {
+            "requests": 7,
+            "bytes": 1669829,
+            "gzip_bytes": 550391
+          }
+        }
+      }
+    }
+  }
+}

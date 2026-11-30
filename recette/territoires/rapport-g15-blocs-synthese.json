@@ -1,0 +1,242 @@
+{
+  "commit": "0d96ede177646e957ccc700fc76ec3905d84d7c9",
+  "source_commit": "f5f1ed8be1642e3ccae2cb99a09a681509e2b0a4",
+  "run": 46455565048,
+  "job": 141980273868,
+  "artifact": 15395657581,
+  "artifact_sha256": "b1537226b7e56ebcb9afb6a21ff9ac2d1d14bffea9f5f62b2b702ee2ac73c41b",
+  "summary": {
+    "geojson": {
+      "storage": {
+        "files": 40,
+        "bytes": 49920932,
+        "gzip_bytes": 15927542
+      },
+      "cold_medians": {
+        "region": {
+          "requests": 1,
+          "bytes": 967124,
+          "gzip_bytes": 296959
+        },
+        "full": {
+          "requests": 4,
+          "bytes": 4139805,
+          "gzip_bytes": 1249213
+        }
+      },
+      "cold_maxima": {
+        "region": {
+          "requests": 1,
+          "bytes": 1466005,
+          "gzip_bytes": 481997
+        },
+        "full": {
+          "requests": 4,
+          "bytes": 5935091,
+          "gzip_bytes": 1937974
+        }
+      },
+      "partition": null,
+      "journeys": {
+        "region_forward": {
+          "requests": 13,
+          "bytes": 12837967,
+          "gzip_bytes": 4137194
+        },
+        "region_reverse": {
+          "requests": 13,
+          "bytes": 12837967,
+          "gzip_bytes": 4137194
+        },
+        "region_2026_2021_2022": {
+          "requests": 3,
+          "bytes": 2900448,
+          "gzip_bytes": 890402
+        },
+        "region_2013_2015_2013": {
+          "requests": 2,
+          "bytes": 1297718,
+          "gzip_bytes": 441432
+        },
+        "full_forward": {
+          "requests": 40,
+          "bytes": 49920932,
+          "gzip_bytes": 15927542
+        },
+        "full_reverse": {
+          "requests": 40,
+          "bytes": 49920932,
+          "gzip_bytes": 15927542
+        },
+        "full_2026_2021_2022": {
+          "requests": 10,
+          "bytes": 11651652,
+          "gzip_bytes": 3520941
+        },
+        "full_2013_2015_2013": {
+          "requests": 7,
+          "bytes": 4968635,
+          "gzip_bytes": 1670721
+        }
+      }
+    },
+    "first_use": {
+      "storage": {
+        "files": 133,
+        "bytes": 40231700,
+        "gzip_bytes": 13015781
+      },
+      "cold_medians": {
+        "region": {
+          "requests": 4,
+          "bytes": 1180945,
+          "gzip_bytes": 423658
+        },
+        "full": {
+          "requests": 15,
+          "bytes": 4751799,
+          "gzip_bytes": 1680414
+        }
+      },
+      "cold_maxima": {
+        "region": {
+          "requests": 6,
+          "bytes": 2282061,
+          "gzip_bytes": 694551
+        },
+        "full": {
+          "requests": 25,
+          "bytes": 9379507,
+          "gzip_bytes": 2852023
+        }
+      },
+      "partition": {
+        "blocks": 93,
+        "oversize_singletons": 0,
+        "largest_block_bytes": 524057,
+        "max_blocks_per_collection": 15
+      },
+      "journeys": {
+        "region_forward": {
+          "requests": 39,
+          "bytes": 11218832,
+          "gzip_bytes": 3624967
+        },
+        "region_reverse": {
+          "requests": 39,
+          "bytes": 11218832,
+          "gzip_bytes": 3624967
+        },
+        "region_2026_2021_2022": {
+          "requests": 9,
+          "bytes": 2741432,
+          "gzip_bytes": 833107
+        },
+        "region_2013_2015_2013": {
+          "requests": 5,
+          "bytes": 1304130,
+          "gzip_bytes": 449057
+        },
+        "full_forward": {
+          "requests": 133,
+          "bytes": 40231700,
+          "gzip_bytes": 13015781
+        },
+        "full_reverse": {
+          "requests": 133,
+          "bytes": 40231700,
+          "gzip_bytes": 13015781
+        },
+        "full_2026_2021_2022": {
+          "requests": 34,
+          "bytes": 10538286,
+          "gzip_bytes": 3192249
+        },
+        "full_2013_2015_2013": {
+          "requests": 20,
+          "bytes": 4870247,
+          "gzip_bytes": 1660753
+        }
+      }
+    },
+    "same_usage": {
+      "storage": {
+        "files": 161,
+        "bytes": 40233470,
+        "gzip_bytes": 13011564
+      },
+      "cold_medians": {
+        "region": {
+          "requests": 6,
+          "bytes": 970084,
+          "gzip_bytes": 294892
+        },
+        "full": {
+          "requests": 18,
+          "bytes": 3902071,
+          "gzip_bytes": 1180620
+        }
+      },
+      "cold_maxima": {
+        "region": {
+          "requests": 9,
+          "bytes": 1468829,
+          "gzip_bytes": 479963
+        },
+        "full": {
+          "requests": 25,
+          "bytes": 5632777,
+          "gzip_bytes": 1844622
+        }
+      },
+      "partition": {
+        "blocks": 121,
+        "oversize_singletons": 0,
+        "largest_block_bytes": 524202,
+        "max_blocks_per_collection": 13
+      },
+      "journeys": {
+        "region_forward": {
+          "requests": 57,
+          "bytes": 11220458,
+          "gzip_bytes": 3622603
+        },
+        "region_reverse": {
+          "requests": 57,
+          "bytes": 11220458,
+          "gzip_bytes": 3622603
+        },
+        "region_2026_2021_2022": {
+          "requests": 14,
+          "bytes": 1919448,
+          "gzip_bytes": 582489
+        },
+        "region_2013_2015_2013": {
+          "requests": 5,
+          "bytes": 1304130,
+          "gzip_bytes": 449057
+        },
+        "full_forward": {
+          "requests": 161,
+          "bytes": 40233470,
+          "gzip_bytes": 13011564
+        },
+        "full_reverse": {
+          "requests": 161,
+          "bytes": 40233470,
+          "gzip_bytes": 13011564
+        },
+        "full_2026_2021_2022": {
+          "requests": 40,
+          "bytes": 7350772,
+          "gzip_bytes": 2221122
+        },
+        "full_2013_2015_2013": {
+          "requests": 20,
+          "bytes": 4870247,
+          "gzip_bytes": 1660753
+        }
+      }
+    }
+  }
+}
