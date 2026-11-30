@@ -79,6 +79,9 @@ def main():
         for path in UI:
             s=(site/path.removeprefix("docs/")).read_text()
             if "g14-recette" in s:s=s.replace("g14-recette","20261130-g14")
+            if path=="docs/assets/lieux-multiechelon.js":
+                s=replace(s,"loadJSON(ROOT+'lieux-historique/index-geofla-anciens.json')","loadJSON(ROOT+'lieux-historique/index-geofla-anciens.json?v=20261130-g14')")
+                s=replace(s,"(y===2015?'?v=20261129-g08'","(y===2013?'?v=20261130-g14':y===2015?'?v=20261129-g08'")
             files[path]=s.encode()
     files[REG]=serial(make_registry(files))
     files[MAN]=(json.dumps(make_manifest(files),ensure_ascii=False,indent=2)+"\n").encode()
