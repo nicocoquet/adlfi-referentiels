@@ -1,0 +1,38 @@
+name: Territoires — G11.1 diagnostic des fonds 2020
+on:
+  pull_request:
+    paths:
+      - 'recette/territoires/diagnostiquer_g11_fonds_2020.py'
+      - '.github/workflows/territoires-g11.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  diagnostic:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -m pip install --disable-pip-version-check 'shapely==2.1.2' 'py7zr==1.0.0' 'pyshp==2.3.1' 'geopandas==1.1.2' 'pyproj==3.7.2'
+      - name: Acquérir et authentifier l'archive IGN 2020
+        shell: bash
+        run: |
+          set -euo pipefail
+          paquet=ADMIN-EXPRESS-COG_2-1__SHP__FRA_2020-11-20
+          curl -fL --retry 8 --retry-all-errors --retry-delay 4 --connect-timeout 30 --max-time 1200 "https://data.geopf.fr/telechargement/download/ADMIN-EXPRESS-COG/$paquet/$paquet.7z" -o "$RUNNER_TEMP/$paquet.7z"
+          echo "ff7a732872a069cbc31f426b613a751cf990e80f4a98e984ecd81d9adbf0fd08  $RUNNER_TEMP/$paquet.7z" | sha256sum --check
+      - name: Contrôler WGS84 et les six zones en projections métriques
+        run: |
+          set -euo pipefail
+          python3 recette/territoires/diagnostiquer_g11_fonds_2020.py --archive "$RUNNER_TEMP/ADMIN-EXPRESS-COG_2-1__SHP__FRA_2020-11-20.7z" --output "$RUNNER_TEMP/g11-diagnostic"
+          git diff --exit-code -- docs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: territoires-g11-diagnostic-2020
+          path: ${{ runner.temp }}/g11-diagnostic/
+          if-no-files-found: warn
+          retention-days: 30
