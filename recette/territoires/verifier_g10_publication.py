@@ -1,0 +1,44 @@
+#!/usr/bin/env python3
+"""G10 : parité publique, conservation des témoins Mayotte et non-régression."""
+import json
+from preparer_g10_publication import ROOT, PATHS, SHA, BUDGET, REG, MAN, projection, make_manifest, make_registry, require, serial, sha, original
+
+def main():
+    files={}
+    for level,path in PATHS.items():
+        raw=(ROOT/path).read_bytes();files[path]=raw
+        require(len(raw)<BUDGET[level],"Budget "+level)
+        fc=json.loads(raw);p=fc["provenance"]
+        require(p.pop("status")=="contours_cartographiques_de_reference","Statut")
+        p["status"]="CANDIDAT_NON_PUBLIABLE"
+        p.pop("reconstruction_g10")
+        if level=="cira":
+            require(p["schema"]=="adlfi.lieux.ressorts.geometries.v2","Schéma")
+            p["schema"]="adlfi.recette.territoires.g10.v1"
+        candidate=serial(fc)
+        require(sha(candidate)==SHA[level] and projection(level,candidate)==raw,"Parité intégrale "+level)
+        require(len(fc["features"])=={"departements":101,"regions":18,"cira":6}[level],"Effectifs")
+        if level!="cira":
+            def props(obj):return {f["properties"]["code"]:f["properties"] for f in obj["features"]}
+            old=json.loads(original(path))
+            require(props(fc)==props(old),"Propriétés "+level)
+            code="976" if level=="departements" else "06"
+            def witness(obj):return next(f for f in obj["features"] if f["properties"]["code"]==code)
+            require(witness(fc)==witness(old),"Mayotte modifiée "+level)
+            require(sha(serial(witness(fc)["geometry"]))=="b4bffbfe9d9d08f4ec96667f9af30828f76b62282ebd2e521eb726f96ec947a5","Empreinte Mayotte")
+    r=json.loads((ROOT/REG).read_bytes())
+    require(r==make_registry(files),"Registre : seules les six associations et leur produit sont ajoutés")
+    require(json.loads((ROOT/MAN).read_bytes())==make_manifest(files),"Manifeste")
+    require(len({(b["version_key"],b["reference_date"]) for b in r["bindings"]})==61,"Associations uniques")
+    for p in r["products"][:-1]:
+        path="docs/data/territoires/"+p["file"]
+        require((ROOT/path).read_bytes()==original(path),"Ancien produit "+path)
+    for path in ["docs/data/lieux-historique/index.json","docs/data/lieux-historique/index-ponts.json","docs/data/lieux-historique/rapport-2017.json","docs/data/organismes.json","docs/data/personnes.json","docs/data/personnes-articles.json"]:
+        require((ROOT/path).read_bytes()==original(path),"Non-régression "+path)
+    for year in range(2015,2027):
+        if year!=2017:
+            for level in ("regions","departements"):
+                path=f"docs/data/lieux-historique/{level}-{year}.geojson"
+                require((ROOT/path).read_bytes()==original(path),"Non-régression "+path)
+    print("G10 publication OK : 125 géométries, 61 associations, 12 produits ; Mayotte conservée, registre institutionnel et autres millésimes inchangés.")
+if __name__=="__main__":main()
