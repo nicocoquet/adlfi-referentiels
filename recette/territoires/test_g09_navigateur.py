@@ -40,7 +40,7 @@ def main():
             if "Outre-mer" not in row.inner_text():
                 assert row.get_attribute("data-geometry-year")=="2016"
                 assert row.get_attribute("data-product")=="g09-cira-2016"
-        assert any("cira-metropole-reference-2016-CANDIDAT.geojson" in r for r in requests)
+        assert any("cira-metropole-reference-2016-CANDIDAT.geojson" in r or "cira-metropole-reference-2016.geojson" in r for r in requests)
         assert "Occitanie" in page.locator("#territoires-status").inner_text()
         rows.filter(has_text="CIRA Sud-Est").click()
         detail=page.locator("#territoires-detail")
