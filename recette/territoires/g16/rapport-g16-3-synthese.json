@@ -1,0 +1,145 @@
+{
+  "commit": "69e2df1da5ea62b32c68ec69c548029d2bfee936",
+  "run": 46489235928,
+  "job": 142097003443,
+  "artifact": 15412270280,
+  "artifact_sha256": "9e4ea205e92b05d0c2a966777b5956d1f447b4462d1112128e0deacc18f62785",
+  "vendor": {
+    "topojson-client.min.js": "25cd02ae486cc5063e0215a4e4cfb15de83700c87ac48bac4d57dc6aaf3ebb89",
+    "LICENSE": "4c4d15b635e04e691825a76db7d33f7f2033b55669a7430011694f31e6c65999"
+  },
+  "report": {
+    "status": "RECETTE_G16_3_OK_NON_PUBLIE",
+    "checks": [
+      {
+        "year": 2013,
+        "viewport": 1400
+      },
+      {
+        "year": 2015,
+        "viewport": 1400
+      },
+      {
+        "year": 2016,
+        "viewport": 1400
+      },
+      {
+        "year": 2017,
+        "viewport": 1400
+      },
+      {
+        "year": 2018,
+        "viewport": 1400
+      },
+      {
+        "year": 2019,
+        "viewport": 1400
+      },
+      {
+        "year": 2020,
+        "viewport": 1400
+      },
+      {
+        "year": 2021,
+        "viewport": 1400
+      },
+      {
+        "year": 2022,
+        "viewport": 1400
+      },
+      {
+        "year": 2023,
+        "viewport": 1400
+      },
+      {
+        "year": 2024,
+        "viewport": 1400
+      },
+      {
+        "year": 2025,
+        "viewport": 1400
+      },
+      {
+        "year": 2026,
+        "viewport": 1400
+      },
+      {
+        "year": 2013,
+        "viewport": 390
+      },
+      {
+        "year": 2015,
+        "viewport": 390
+      },
+      {
+        "year": 2016,
+        "viewport": 390
+      },
+      {
+        "year": 2017,
+        "viewport": 390
+      },
+      {
+        "year": 2018,
+        "viewport": 390
+      },
+      {
+        "year": 2019,
+        "viewport": 390
+      },
+      {
+        "year": 2020,
+        "viewport": 390
+      },
+      {
+        "year": 2021,
+        "viewport": 390
+      },
+      {
+        "year": 2022,
+        "viewport": 390
+      },
+      {
+        "year": 2023,
+        "viewport": 390
+      },
+      {
+        "year": 2024,
+        "viewport": 390
+      },
+      {
+        "year": 2025,
+        "viewport": 390
+      },
+      {
+        "year": 2026,
+        "viewport": 390
+      }
+    ],
+    "faults": [
+      {
+        "fault": "manifest",
+        "rejected": true,
+        "retry_features": 18
+      },
+      {
+        "fault": "topology",
+        "rejected": true,
+        "retry_features": 18
+      },
+      {
+        "fault": "metadata",
+        "rejected": true,
+        "retry_features": 18
+      },
+      {
+        "fault": "network",
+        "rejected": true,
+        "retry_features": 18
+      }
+    ],
+    "prefix": "/adlfi-referentiels/",
+    "source_geojson_requested": false,
+    "limits": "Chromium local, viewport mobile simulé, tuiles OSM bloquées ; captures à relire."
+  }
+}
