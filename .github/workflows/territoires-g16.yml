@@ -31,6 +31,18 @@ jobs:
           npm ci --prefix recette/territoires/g16 --ignore-scripts --no-audit --no-fund
           python3 -c 'import sys, numpy, shapely; print(sys.version, numpy.__version__, shapely.__version__, shapely.geos_version_string)'
           node --version
+      - name: Exporter le client local qualifié et sa licence
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, pathlib
+          root=pathlib.Path("recette/territoires/g16")
+          proof=json.loads((root/"rapport-g16-3-synthese.json").read_bytes())["vendor"]
+          vendor=root/"node_modules/topojson-client"
+          for name,src in (("topojson-client.min.js",vendor/"dist/topojson-client.min.js"),("LICENSE",vendor/"LICENSE")):
+              raw=src.read_bytes()
+              assert hashlib.sha256(raw).hexdigest()==proof[name],name
+              print("G16 vendor export "+json.dumps({"name":name,"sha256":proof[name],"content":raw.decode("utf-8")},ensure_ascii=True))
+          PY
       - name: Deux générations indépendantes, mêmes octets
         run: |
           mkdir -p "$RUNNER_TEMP/g16/rapports"
