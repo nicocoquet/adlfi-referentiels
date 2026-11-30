@@ -6,6 +6,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 sys.path.insert(0,str(Path(__file__).resolve().parent/"g05"))
 from test_prototype_navigateur import serve
+from controle_requetes_diffusion import product_requested, no_original_requests
 
 def main():
     p=argparse.ArgumentParser()
@@ -40,7 +41,8 @@ def main():
             if "Outre-mer" not in row.inner_text():
                 assert row.get_attribute("data-geometry-year")=="2016"
                 assert row.get_attribute("data-product")=="g09-cira-2016"
-        assert any("cira-metropole-reference-2016-CANDIDAT.geojson" in r or "cira-metropole-reference-2016.geojson" in r for r in requests)
+        assert product_requested(a.site,requests,"cira-metropole-reference-2016-CANDIDAT.geojson","cira-metropole-reference-2016.geojson")
+        assert no_original_requests(a.site,requests)
         assert "Occitanie" in page.locator("#territoires-status").inner_text()
         rows.filter(has_text="CIRA Sud-Est").click()
         detail=page.locator("#territoires-detail")

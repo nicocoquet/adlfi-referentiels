@@ -1,0 +1,39 @@
+name: Territoires — G16.4 performances
+on:
+  pull_request:
+    paths:
+      - 'recette/territoires/g16/**'
+      - 'docs/data/territoires-diffusion/**'
+      - 'docs/assets/territoires-diffusion.js'
+      - 'docs/assets/topojson-client-3.1.0.*'
+      - 'docs/assets/lieux-multiechelon.js'
+      - 'docs/assets/territoires.js'
+      - 'docs/lieux/index.html'
+      - '.github/workflows/territoires-g16-performances.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12.16'
+      - name: Installer Chromium et Playwright
+        run: |
+          python3 -m pip install --disable-pip-version-check 'playwright==1.58.0'
+          python3 -m playwright install --with-deps chromium
+      - name: Mesurer et vérifier les invariants de cache
+        run: |
+          python3 recette/territoires/g16/benchmark.py --docs docs --output "$RUNNER_TEMP/g16-performances"
+          git diff --exit-code -- docs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: territoires-g16-4-performances-NON-PUBLIE
+          path: ${{ runner.temp }}/g16-performances/
+          if-no-files-found: warn
+          retention-days: 30

@@ -6,6 +6,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 sys.path.insert(0,str(Path(__file__).resolve().parent/"g05"))
 from test_prototype_navigateur import serve
+from controle_requetes_diffusion import product_requested, no_original_requests
 
 YEARS={2018,2019,2021,2022,2023,2024,2025}
 
@@ -33,7 +34,7 @@ def main():
         def year(y):
             page.locator("#year").evaluate("(el,y)=>{el.value=String(y);el.dispatchEvent(new Event('change',{bubbles:true}))}",y)
         page.locator("#territoires-toggle").check();ready(2026,6,6)
-        assert not any(any(r.endswith(f"/ctra-metropole-reference-{y}.geojson") or r.endswith(f"/ctra-metropole-{y}-CANDIDAT.geojson") for y in YEARS) for r in requests)
+        assert not any(product_requested(a.site,requests,f"ctra-metropole-reference-{y}.geojson",f"ctra-metropole-{y}-CANDIDAT.geojson") for y in YEARS)
         page.locator("#reference").uncheck();ready(2026,6,6)
         selected=rows.filter(has_text="CTRA Ouest")
         selected.click()
@@ -49,7 +50,8 @@ def main():
             assert f"Contour de référence : {y}" in page.locator("#territoires-detail").inner_text()
             assert panel.get_attribute("data-selected")=="ctra-ouest-v1"
             filename=f"ctra-metropole-reference-{y}.geojson" if a.public else f"ctra-metropole-{y}-CANDIDAT.geojson"
-            assert any(r.endswith("/"+filename) for r in requests)
+            assert product_requested(a.site,requests,filename)
+            assert no_original_requests(a.site,requests)
         page.screenshot(path=str(a.captures/"g07-2025-sans-reperes.png"),full_page=True)
         page.locator("#reference").check();ready(2025,6,6)
         assert rows.locator(".is-reference").count()==1

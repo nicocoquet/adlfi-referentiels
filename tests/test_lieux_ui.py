@@ -354,8 +354,10 @@ class LieuxUITests(unittest.TestCase):
                 "../assets/lieux-nc-contours.js",
                 "../assets/lieux-pf-contours.js",
                 "../assets/lieux-communes-vue.js?v=20261120-v1",
-                "../assets/territoires.js?v=20261130-g14",
-                "../assets/lieux-multiechelon.js?v=20261130-g14",
+                "../assets/topojson-client-3.1.0.min.js",
+                "../assets/territoires-diffusion.js?v=65bc5781d81d24952410ff51dc540f08103f3637249428b8d6749c62c3f850d1",
+                "../assets/territoires.js?v=20261130-g16",
+                "../assets/lieux-multiechelon.js?v=20261130-g16",
             ],
         )
         for path in (
@@ -371,6 +373,9 @@ class LieuxUITests(unittest.TestCase):
             "docs/assets/lieux-wallis-futuna-historique.js",
             "docs/assets/lieux-polynesie-historique.js",
             "docs/assets/lieux-polynesie-associees.js",
+            "docs/assets/topojson-client-3.1.0.min.js",
+            "docs/assets/topojson-client-3.1.0.LICENSE",
+            "docs/assets/territoires-diffusion.js",
             "docs/assets/territoires.js", "docs/assets/territoires.css",
             "docs/assets/lieux-multiechelon.css",
             "docs/assets/lieux.css",

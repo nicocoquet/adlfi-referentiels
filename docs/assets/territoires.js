@@ -52,6 +52,7 @@ function attach(map,L,options){
  function featureStyle(r){const active=selected===r.v.key;return {color:r.color,fillColor:r.color,weight:active?4.5:3.1,opacity:active?1:.95,fillOpacity:active?.30:.12,dashArray:r.isReference?'8,5':null};}
  function highlight(){for(const [k,l] of drawnByKey){l.setStyle(featureStyle(rowsByKey.get(k)));if(k===selected)l.bringToFront();}panel.dataset.selected=selected||'';}
  function fetchJSON(url){
+   if(window.AdlfiTerritoiresDiffusion.handles(url))return window.AdlfiTerritoiresDiffusion.load(url);
    if(!cache.has(url))cache.set(url,fetch(url,{cache:'force-cache'}).then(r=>{if(!r.ok)throw Error('Source indisponible '+url);return r.json();}).catch(e=>{cache.delete(url);throw e;}));
    return cache.get(url);
  }

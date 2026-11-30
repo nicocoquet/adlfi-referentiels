@@ -29,7 +29,7 @@ def main():
         page.wait_for_function("document.querySelector('#map-status').textContent.includes('18 contours régionaux')",timeout=60000)
         assert not page.locator("#territoires-toggle").is_checked()
         assert page.locator("#territoires-panel").is_hidden()
-        assert not any("/data/territoires" in r for r in requests)
+        assert not any("/data/territoires/" in r for r in requests)
         def toolbar_check():
             if page.locator(".territoires-layer").count():
                 assert page.locator(".controls #territoires-toggle").count()==1

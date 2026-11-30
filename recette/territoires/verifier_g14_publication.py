@@ -41,7 +41,32 @@ def main():
     # sauf registre, manifeste et trois fichiers d'interface explicitement modifiés.
     changed=set(subprocess.check_output(["git","diff","--name-only",BASE,"--","docs"],cwd=ROOT,text=True).splitlines())
     allowed={REG,MAN,INDEX,*UI,*PATHS.values()}
+    # G16.2 : autorisation limitée à la livraison qualifiée, jamais à un préfixe ouvert.
+    # Les 28 fichiers sont de plus vérifiés intégralement par la CI G16.
+    dist="docs/data/territoires-diffusion/"
+    if any(p.startswith(dist) for p in changed):
+        proof=json.loads((ROOT/"recette/territoires/g16/rapport-g16-1-synthese.json").read_bytes())["report"]
+        raw=(ROOT/(dist+"manifest.json")).read_bytes()
+        require(sha(raw)==proof["manifest_sha256"],"Manifeste G16 non qualifié")
+        manifest=json.loads(raw)
+        resources=manifest["resources"]
+        expected={dist+"manifest.json",*(dist+p for p in resources)}
+        require(len(expected)==proof["distribution"]["files"]==28,"Périmètre G16")
+        require({p for p in changed if p.startswith(dist)}==expected,"Dépôt G16 incomplet ou surnuméraire")
+        for p,m in resources.items():
+            raw=(ROOT/(dist+p)).read_bytes()
+            require(sha(raw)==m["sha256"] and len(raw)==m["bytes"],"Ressource G16 "+p)
+        allowed.update(expected)
+    # G16.3b : seules les trois ressources client qualifiées sont ajoutées.
+    client_assets={"docs/assets/topojson-client-3.1.0.min.js":"topojson-client.min.js","docs/assets/topojson-client-3.1.0.LICENSE":"LICENSE"}
+    reader="docs/assets/territoires-diffusion.js"
+    if reader in changed:
+        vendor=json.loads((ROOT/"recette/territoires/g16/rapport-g16-3-synthese.json").read_bytes())["vendor"]
+        for p,k in client_assets.items():
+            require(sha((ROOT/p).read_bytes())==vendor[k],"Client G16 "+p)
+        require((ROOT/reader).read_bytes()==(ROOT/"recette/territoires/g16/territoires-diffusion.js").read_bytes(),"Lecteur G16")
+        allowed.update({reader,*client_assets})
     require(changed<=allowed,"Autres fichiers publics modifiés : "+str(sorted(changed-allowed)))
-    for path in UI:require("20261130-g14" in (ROOT/path).read_text(),"Cache "+path)
+    for path in UI:require(("20261130-g16" if path.endswith("index.html") and reader in changed else "20261130-g14") in (ROOT/path).read_text(),"Cache "+path)
     print("G14 publication OK : 124 géométries, 118 entrées administratives, 72 associations, 14 produits ; parité exacte et fonds antérieurs inchangés.")
 if __name__=="__main__":main()
