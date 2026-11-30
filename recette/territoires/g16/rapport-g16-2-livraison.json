@@ -1,0 +1,38 @@
+{
+  "commit": "b6c7caaa51e1f8078e64d6f05f0892a58d3b52ef",
+  "run": 46483950334,
+  "job": 142078381575,
+  "artifact": 15409356705,
+  "artifact_sha256": "f6019028efeb7288d940f333bc19c3a61c36cbfe88b91b40c9c60a7c8e8b483b",
+  "receipt": {
+    "status": "CANDIDAT_NON_PUBLIE",
+    "archive": "AdlFI_G16-2_diffusion_CANDIDAT.zip",
+    "archive_sha256": "80ca624d853773317216cfc723ceac4b16bb8719b73ad227209ad97f6e403550",
+    "archive_bytes": 5188977,
+    "qualification": {
+      "counts": {
+        "collections": 40,
+        "features": 1607,
+        "groups": 14,
+        "metadata": 14,
+        "topologies": 13
+      },
+      "distribution": {
+        "bytes": 16519950,
+        "files": 28,
+        "gzip_bytes": 5183041
+      },
+      "equal_normalized_wkb": 1607,
+      "equal_topology": 1607,
+      "manifest_sha256": "65bc5781d81d24952410ff51dc540f08103f3637249428b8d6749c62c3f850d1",
+      "shared_years": [
+        [
+          2021,
+          2022
+        ]
+      ],
+      "source_commit": "62b655dd29538c0a0e8e438aeb194d0f73c1ea57",
+      "status": "RECETTE_G16_OK_NON_PUBLIE"
+    }
+  }
+}
