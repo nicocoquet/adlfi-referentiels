@@ -191,10 +191,10 @@ jobs:
             const rows=api.selection(r,y,true);
             total+=rows.length;exact+=rows.filter(x=>!x.isReference).length;
             assert.equal(rows.length,y<=1994?0:y<=2007?6:y<=2017?7:6);
-            assert.equal(api.selection(r,y,false).filter(x=>x.visible).length,[2015,2016,2017,2026].includes(y)?6:[2018,2019,2020,2021,2022,2023,2024,2025].includes(y)?5:0);
+            assert.equal(api.selection(r,y,false).filter(x=>x.visible).length,[2013,2015,2016,2017,2026].includes(y)?6:[2018,2019,2020,2021,2022,2023,2024,2025].includes(y)?5:0);
           }
-          assert.equal(total,202);assert.equal(exact,64);
-          console.log('G11 projection : 84 états, 64/202 concordances de millésime');
+          assert.equal(total,202);assert.equal(exact,70);
+          console.log('G11 projection : 84 états, 70/202 concordances de millésime');
           JS
       - name: Tester Chromium sur la projection publique
         run: |

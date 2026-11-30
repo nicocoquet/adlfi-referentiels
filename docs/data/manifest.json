@@ -622,6 +622,7 @@
         ],
         "convention_date": "1er janvier",
         "millesimes_geometriques": [
+          2013,
           2015,
           2016,
           2017,
@@ -648,12 +649,13 @@
           "data/territoires/ctra-metropole-reference-2025.geojson",
           "data/territoires/cira-metropole-reference-2016.geojson",
           "data/territoires/cira-metropole-reference-2017.geojson",
-          "data/territoires/ctra-metropole-reference-2020.geojson"
+          "data/territoires/ctra-metropole-reference-2020.geojson",
+          "data/territoires/cira-metropole-reference-2013.geojson"
         ],
         "historical_boundary_certified": false,
         "source_organismes": "1.65",
         "reserve": "transition 2017 ; contours de référence non homologués ; millésime exact si disponible, sinon repère initial ; pas de compétence opérationnelle inférée",
-        "associations_geometriques": 66,
+        "associations_geometriques": 72,
         "reconstruction_2015": {
           "qualification_commit": "35e0e34f080c7079947c833910aabe85f10ab1b4",
           "precision_coordonnees_degres": 1e-05,
@@ -755,6 +757,39 @@
               "sha256": "7d91a1243f734d08a5a3c31060461266dd941ae4384e527ed705156df02b90d5",
               "bytes": 960033,
               "candidate_sha256": "1d9e72357de8965629d057d92efadf48157f716843cf5d1a52a1324cf2e57696"
+            }
+          }
+        },
+        "reconstruction_2013": {
+          "qualification_commit": "7e7343f69a42c61fb0d448d46b608646e225796e",
+          "precision_coordonnees_degres_nouvelles_geometries": 1e-05,
+          "historical_boundary_certified": false,
+          "composition_cira_cog": 2013,
+          "perimetre": "France métropolitaine exclusivement",
+          "index_administratif": {
+            "file": "data/lieux-historique/index-geofla-anciens.json",
+            "sha256": "43622a66012d2c77963f0cbb98f5bf51ff565b5b37bf4f2c0fb62db91d6b16c7",
+            "bytes": 14103,
+            "entries": 118
+          },
+          "products": {
+            "departements": {
+              "file": "data/lieux-historique/departements-2013.geojson",
+              "sha256": "48740c9c686d22953da81e3ad8c836f8a85708082ac6e1be8e35b2b5edc0ed71",
+              "bytes": 750495,
+              "candidate_sha256": "7d508c3654bdffe3b9791a451d65a608a899fdc2b2582c0510b940eecb071cc1"
+            },
+            "regions": {
+              "file": "data/lieux-historique/regions-2013.geojson",
+              "sha256": "bd1a851e8a0409adfed69267fa3e2655157b81600ac5a705a0335d918e828780",
+              "bytes": 381957,
+              "candidate_sha256": "d66e452851500c39114da8ef4a3276895408b7ebeb2d8c8c2773ee38a0b3c185"
+            },
+            "cira": {
+              "file": "data/territoires/cira-metropole-reference-2013.geojson",
+              "sha256": "b649d83d99a93f477a7b028cfad6db341aa1aa2bd4915391e6ac0c13b89069a5",
+              "bytes": 237575,
+              "candidate_sha256": "4cb8813a41b4561c7b6fafd596d5dee5e19d371b59bce5d6cdd2ac0f7e2e4753"
             }
           }
         }
