@@ -1,0 +1,1439 @@
+{
+  "schema": "adlfi.recette.territoires.g13.qualification.v1",
+  "status": "PROPOSITION_DE_QUALIFICATION_DES_SOURCES_NON_PUBLIABLE",
+  "proof": {
+    "commit": "781b9b738a79d40d813ef64288aa2731b0948f30",
+    "run": 46435523093,
+    "job": 141906353059,
+    "artifact": 15385299252,
+    "artifact_sha256": "b873e113feb6344b559ed747a3c3cd3480190f0f905920fd34664b0579e30a42",
+    "report_sha256": "92cdcadeee9354fee496935f59d816655b024fb3f80d6e449fa4dc66c0d8d4b2"
+  },
+  "cog_sources": [
+    {
+      "year": 1999,
+      "departements": {
+        "url": "https://www.insee.fr/fr/statistiques/fichier/2560686/depts1999-txt.zip",
+        "sha256": "689a9a61f492e7df7279d631a72eb9d9e5f082c5e67722351b458b2bffdf734e"
+      },
+      "regions": {
+        "url": "https://www.insee.fr/fr/statistiques/fichier/2560686/reg1999-txt.zip",
+        "sha256": "db2ba1451dd6c12494f04dd9cbcfcd9d792708f1f7d48f79c0ed81a1a98b3233"
+      }
+    },
+    {
+      "year": 2000,
+      "departements": {
+        "url": "https://www.insee.fr/fr/statistiques/fichier/2560681/depts2000-txt.zip",
+        "sha256": "5575e91c4288d0133f8ae70eee0f027e841171aed382f7782d7715b99433ee1f"
+      },
+      "regions": {
+        "url": "https://www.insee.fr/fr/statistiques/fichier/2560681/reg2000-txt.zip",
+        "sha256": "2f3df3e33b5d4bf8b2fc47168781ced522bedfecce0517d59009aa61d5f06dda"
+      }
+    },
+    {
+      "year": 2001,
+      "departements": {
+        "url": "https://www.insee.fr/fr/statistiques/fichier/2560676/depts2001-txt.zip",
+        "sha256": "0b0d4090bcd21ab5fdb3e2bd8f8be33e3173bed5f3842c0b0a250c3a4d92a6f9"
+      },
+      "regions": {
+        "url": "https://www.insee.fr/fr/statistiques/fichier/2560676/reg2001-txt.zip",
+        "sha256": "cffe3ae410b89f3fa275baa303d38f223a03baf09d8e41a4d71388c69d880f25"
+      }
+    },
+    {
+      "year": 2002,
+      "departements": {
+        "url": "https://www.insee.fr/fr/statistiques/fichier/2560671/depts2002-txt.zip",
+        "sha256": "545bc102c00b65a1386ff4e1efc31b090f9ac0798b10bfb9242d7e8a2cc38fa1"
+      },
+      "regions": {
+        "url": "https://www.insee.fr/fr/statistiques/fichier/2560671/reg2002-txt.zip",
+        "sha256": "ed4f00ab334fdb32e121725a452a46fb41347737445e5b3625591515ed861c78"
+      }
+    },
+    {
+      "year": 2003,
+      "departements": {
+        "url": "https://www.insee.fr/fr/statistiques/fichier/2560666/depts2003-txt.zip",
+        "sha256": "b46c25e96c3726f12e747f4f0d2c8b9d9982dfe9944f0901521fce2d1079dbb5"
+      },
+      "regions": {
+        "url": "https://www.insee.fr/fr/statistiques/fichier/2560666/reg2003-txt.zip",
+        "sha256": "800df41e0b795e4b7d55519f05911e8758edd99c3f91e0e62795350b7d9a8204"
+      }
+    },
+    {
+      "year": 2004,
+      "departements": {
+        "url": "https://www.insee.fr/fr/statistiques/fichier/2560661/depts2004-txt.zip",
+        "sha256": "1b32dfe2c1f729556bac0f440c0d16201c2c2ffb04ef1de5074175158ce20e44"
+      },
+      "regions": {
+        "url": "https://www.insee.fr/fr/statistiques/fichier/2560661/reg2004-txt.zip",
+        "sha256": "b25a6d98c2a5941e76afb613f9f3c5d14bb19ca6731f979ebf5eafbf74b12a78"
+      }
+    },
+    {
+      "year": 2005,
+      "departements": {
+        "url": "https://www.insee.fr/fr/statistiques/fichier/2560656/depts2005-txt.zip",
+        "sha256": "f30b662f7491cbeb61b832d66423cd80005b9de4d794d1cc679164071053a713"
+      },
+      "regions": {
+        "url": "https://www.insee.fr/fr/statistiques/fichier/2560656/reg2005-txt.zip",
+        "sha256": "3e7c8ad89c80057225fb3b980ecab2601538ea13fe20fe564bea935254bbd7b2"
+      }
+    },
+    {
+      "year": 2006,
+      "departements": {
+        "url": "https://www.insee.fr/fr/statistiques/fichier/2560651/depts2006-txt.zip",
+        "sha256": "45fe8f55568e4e5b1b32e3926c1a2720d1a7f060e54e0fd8e976ad2268265344"
+      },
+      "regions": {
+        "url": "https://www.insee.fr/fr/statistiques/fichier/2560651/reg2006-txt.zip",
+        "sha256": "db367b7f8c3808c9c7aa7e40b0738b1a0c8087664962bbc079a5b3a70ae8d7c6"
+      }
+    },
+    {
+      "year": 2007,
+      "departements": {
+        "url": "https://www.insee.fr/fr/statistiques/fichier/2560646/depts2007-txt.zip",
+        "sha256": "3bc2e6fe0f938701e71e6017725496e9236e4c258e9eca0ecf0be1e213abeb9d"
+      },
+      "regions": {
+        "url": "https://www.insee.fr/fr/statistiques/fichier/2560646/reg2007-txt.zip",
+        "sha256": "ef74a004bc66059cde019f9cded007a5c14e168ba7cebc9bc27362c233250ec8"
+      }
+    },
+    {
+      "year": 2008,
+      "departements": {
+        "url": "https://www.insee.fr/fr/statistiques/fichier/2560640/depts2008-txt.zip",
+        "sha256": "73b395f275076f1b027ac8a1eb026743cd098dec037d2b22dc979a36cf680510"
+      },
+      "regions": {
+        "url": "https://www.insee.fr/fr/statistiques/fichier/2560640/reg2008-txt.zip",
+        "sha256": "b584130564efe99996fdf6bde3e0e3deba3021f122304b35ff2db315f2039b7c"
+      }
+    },
+    {
+      "year": 2009,
+      "departements": {
+        "url": "https://www.insee.fr/fr/statistiques/fichier/2560635/depts2009-txt.zip",
+        "sha256": "1bead62bf1d308e48c08a433bb39c4f34f3807bb528582963c0cfe5f87008812"
+      },
+      "regions": {
+        "url": "https://www.insee.fr/fr/statistiques/fichier/2560635/reg2009-txt.zip",
+        "sha256": "3f11228df3d1abb5fda7ddcf0b5bdd7951a757f9a155961759b15ba998f5e30c"
+      }
+    },
+    {
+      "year": 2010,
+      "departements": {
+        "url": "https://www.insee.fr/fr/statistiques/fichier/2560630/depts2010-txt.zip",
+        "sha256": "69fed431b2975abfd90b4942652557f6812dd33ad65dc6e08bb53f2d27d357aa"
+      },
+      "regions": {
+        "url": "https://www.insee.fr/fr/statistiques/fichier/2560630/reg2010-txt.zip",
+        "sha256": "8729f7e08b7d9898fb88cd040fd909440f0af7b43511db76dc580ad5f69f5124"
+      }
+    },
+    {
+      "year": 2011,
+      "departements": {
+        "url": "https://www.insee.fr/fr/statistiques/fichier/2560625/depts2011-txt.zip",
+        "sha256": "c10af3517ed5a1dca97531cde71bdcf92e59a44a035b2b9e10063909ea4e110d"
+      },
+      "regions": {
+        "url": "https://www.insee.fr/fr/statistiques/fichier/2560625/reg2011-txt.zip",
+        "sha256": "2cbac8e2409a0ab5450129f67a76d986642bd6acb513370f36855a1e9d2fe97b"
+      }
+    },
+    {
+      "year": 2012,
+      "departements": {
+        "url": "https://www.insee.fr/fr/statistiques/fichier/2560620/depts2012-txt.zip",
+        "sha256": "0ba6defd2e292c328850bbf393a3d2de61a02d257ac9c6005372ee84a9e2caff"
+      },
+      "regions": {
+        "url": "https://www.insee.fr/fr/statistiques/fichier/2560620/reg2012-txt.zip",
+        "sha256": "57c33456da1f1a3efe5ed8924e19ada09b8ef9add9261efd2a0893f57227ec89"
+      }
+    },
+    {
+      "year": 2013,
+      "departements": {
+        "url": "https://www.insee.fr/fr/statistiques/fichier/2560615/depts2013-txt.zip",
+        "sha256": "9c78f94fdb082bbe89f89f9a6212b253c119631541c281b8b22a8020d508d0fa"
+      },
+      "regions": {
+        "url": "https://www.insee.fr/fr/statistiques/fichier/2560615/reg2013-txt.zip",
+        "sha256": "f8302c114363520614bbd5e41e30cbc49d812f6995fd9da8e9eaba26e3e6ff0c"
+      }
+    }
+  ],
+  "summary": {
+    "cog_concordant": [
+      1999,
+      2000,
+      2001,
+      2002,
+      2003,
+      2004,
+      2005,
+      2006,
+      2007,
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013
+    ],
+    "crs_missing": [
+      2001,
+      2002,
+      2003
+    ],
+    "cog_unavailable": [
+      1997,
+      1998
+    ],
+    "errors": []
+  },
+  "projection_hypotheses": [
+    {
+      "year": 2001,
+      "hypothesis_epsg": 2154,
+      "comparison_year": 2000,
+      "count": 96,
+      "median_centroid_distance_m": 4433630.282962897,
+      "max_centroid_distance_m": 4437573.11227884,
+      "status": "HYPOTHESE_NON_VALIDEE"
+    },
+    {
+      "year": 2001,
+      "hypothesis_epsg": 2154,
+      "comparison_year": 2004,
+      "count": 96,
+      "median_centroid_distance_m": 4433630.819306121,
+      "max_centroid_distance_m": 4437572.626784347,
+      "status": "HYPOTHESE_NON_VALIDEE"
+    },
+    {
+      "year": 2001,
+      "hypothesis_epsg": 27572,
+      "comparison_year": 2000,
+      "count": 96,
+      "median_centroid_distance_m": 1.3015456515927346,
+      "max_centroid_distance_m": 5.359768929798592,
+      "status": "HYPOTHESE_NON_VALIDEE"
+    },
+    {
+      "year": 2001,
+      "hypothesis_epsg": 27572,
+      "comparison_year": 2004,
+      "count": 96,
+      "median_centroid_distance_m": 1.3440593671522536,
+      "max_centroid_distance_m": 7.757535925038209,
+      "status": "HYPOTHESE_NON_VALIDEE"
+    },
+    {
+      "year": 2002,
+      "hypothesis_epsg": 2154,
+      "comparison_year": 2000,
+      "count": 96,
+      "median_centroid_distance_m": 0.09057807465960269,
+      "max_centroid_distance_m": 6.33211646399347,
+      "status": "HYPOTHESE_NON_VALIDEE"
+    },
+    {
+      "year": 2002,
+      "hypothesis_epsg": 2154,
+      "comparison_year": 2004,
+      "count": 96,
+      "median_centroid_distance_m": 0.13478032769186554,
+      "max_centroid_distance_m": 5.107937663698969,
+      "status": "HYPOTHESE_NON_VALIDEE"
+    },
+    {
+      "year": 2002,
+      "hypothesis_epsg": 27572,
+      "comparison_year": 2000,
+      "count": 96,
+      "median_centroid_distance_m": 4440613.004813561,
+      "max_centroid_distance_m": 4445662.093276413,
+      "status": "HYPOTHESE_NON_VALIDEE"
+    },
+    {
+      "year": 2002,
+      "hypothesis_epsg": 27572,
+      "comparison_year": 2004,
+      "count": 96,
+      "median_centroid_distance_m": 4440612.9375956645,
+      "max_centroid_distance_m": 4445662.56418861,
+      "status": "HYPOTHESE_NON_VALIDEE"
+    },
+    {
+      "year": 2003,
+      "hypothesis_epsg": 2154,
+      "comparison_year": 2000,
+      "count": 96,
+      "median_centroid_distance_m": 0.09653409170337302,
+      "max_centroid_distance_m": 6.33211646399347,
+      "status": "HYPOTHESE_NON_VALIDEE"
+    },
+    {
+      "year": 2003,
+      "hypothesis_epsg": 2154,
+      "comparison_year": 2004,
+      "count": 96,
+      "median_centroid_distance_m": 0.11676198562958667,
+      "max_centroid_distance_m": 4.99967474480956,
+      "status": "HYPOTHESE_NON_VALIDEE"
+    },
+    {
+      "year": 2003,
+      "hypothesis_epsg": 27572,
+      "comparison_year": 2000,
+      "count": 96,
+      "median_centroid_distance_m": 4440613.004813561,
+      "max_centroid_distance_m": 4445661.912027049,
+      "status": "HYPOTHESE_NON_VALIDEE"
+    },
+    {
+      "year": 2003,
+      "hypothesis_epsg": 27572,
+      "comparison_year": 2004,
+      "count": 96,
+      "median_centroid_distance_m": 4440612.9375956645,
+      "max_centroid_distance_m": 4445662.3829393,
+      "status": "HYPOTHESE_NON_VALIDEE"
+    }
+  ],
+  "years": [
+    {
+      "year": 1997,
+      "cog_status": "COG_ANNUEL_NON_DISPONIBLE",
+      "epsg_declared_read": 2154,
+      "department_codes_match": null,
+      "department_parent_match": null,
+      "normalized_department_names_match": null,
+      "region_name_differences": null,
+      "decision": "RESERVE_COG"
+    },
+    {
+      "year": 1998,
+      "cog_status": "COG_ANNUEL_NON_DISPONIBLE",
+      "epsg_declared_read": 2154,
+      "department_codes_match": null,
+      "department_parent_match": null,
+      "normalized_department_names_match": null,
+      "region_name_differences": null,
+      "decision": "RESERVE_COG"
+    },
+    {
+      "year": 1999,
+      "cog_status": "COG_CONCORDANT",
+      "epsg_declared_read": 2154,
+      "department_codes_match": true,
+      "department_parent_match": true,
+      "normalized_department_names_match": true,
+      "region_name_differences": [
+        {
+          "code": "11",
+          "ign": [
+            "ILE-DE-FRANCE",
+            "nan"
+          ],
+          "cog": "Île-de-France"
+        },
+        {
+          "code": "21",
+          "ign": [
+            "CHAMPAGNE-ARDENNE",
+            "nan"
+          ],
+          "cog": "Champagne-Ardenne"
+        },
+        {
+          "code": "22",
+          "ign": [
+            "PICARDIE",
+            "nan"
+          ],
+          "cog": "Picardie"
+        },
+        {
+          "code": "23",
+          "ign": [
+            "HAUTE-NORMANDIE",
+            "nan"
+          ],
+          "cog": "Haute-Normandie"
+        },
+        {
+          "code": "24",
+          "ign": [
+            "CENTRE",
+            "nan"
+          ],
+          "cog": "Centre"
+        },
+        {
+          "code": "25",
+          "ign": [
+            "BASSE-NORMANDIE",
+            "nan"
+          ],
+          "cog": "Basse-Normandie"
+        },
+        {
+          "code": "26",
+          "ign": [
+            "BOURGOGNE",
+            "nan"
+          ],
+          "cog": "Bourgogne"
+        },
+        {
+          "code": "31",
+          "ign": [
+            "NORD-PAS-DE-CALAIS",
+            "nan"
+          ],
+          "cog": "Nord-Pas-de-Calais"
+        },
+        {
+          "code": "41",
+          "ign": [
+            "LORRAINE",
+            "nan"
+          ],
+          "cog": "Lorraine"
+        },
+        {
+          "code": "42",
+          "ign": [
+            "ALSACE",
+            "nan"
+          ],
+          "cog": "Alsace"
+        },
+        {
+          "code": "43",
+          "ign": [
+            "FRANCHE-COMTE",
+            "nan"
+          ],
+          "cog": "Franche-Comté"
+        },
+        {
+          "code": "52",
+          "ign": [
+            "PAYS-DE-LA-LOIRE",
+            "nan"
+          ],
+          "cog": "Pays de la Loire"
+        },
+        {
+          "code": "53",
+          "ign": [
+            "BRETAGNE",
+            "nan"
+          ],
+          "cog": "Bretagne"
+        },
+        {
+          "code": "54",
+          "ign": [
+            "POITOU-CHARENTE",
+            "nan"
+          ],
+          "cog": "Poitou-Charentes"
+        },
+        {
+          "code": "72",
+          "ign": [
+            "AQUITAINE",
+            "nan"
+          ],
+          "cog": "Aquitaine"
+        },
+        {
+          "code": "73",
+          "ign": [
+            "MIDI-PYRENEES",
+            "nan"
+          ],
+          "cog": "Midi-Pyrénées"
+        },
+        {
+          "code": "74",
+          "ign": [
+            "LIMOUSIN",
+            "nan"
+          ],
+          "cog": "Limousin"
+        },
+        {
+          "code": "82",
+          "ign": [
+            "RHONE-ALPES",
+            "nan"
+          ],
+          "cog": "Rhône-Alpes"
+        },
+        {
+          "code": "83",
+          "ign": [
+            "AUVERGNE",
+            "nan"
+          ],
+          "cog": "Auvergne"
+        },
+        {
+          "code": "91",
+          "ign": [
+            "LANGUEDOC-ROUSSILLON",
+            "nan"
+          ],
+          "cog": "Languedoc-Roussillon"
+        },
+        {
+          "code": "93",
+          "ign": [
+            "PROVENCE-ALPES-COTE-D'AZUR",
+            "nan"
+          ],
+          "cog": "Provence-Alpes-Côte d'Azur"
+        },
+        {
+          "code": "94",
+          "ign": [
+            "CORSE",
+            "nan"
+          ],
+          "cog": "Corse"
+        }
+      ],
+      "decision": "ELIGIBLE_RECONSTRUCTION_CANDIDATE"
+    },
+    {
+      "year": 2000,
+      "cog_status": "COG_CONCORDANT",
+      "epsg_declared_read": 2154,
+      "department_codes_match": true,
+      "department_parent_match": true,
+      "normalized_department_names_match": true,
+      "region_name_differences": [
+        {
+          "code": "11",
+          "ign": [
+            "ILE-DE-FRANCE",
+            "nan"
+          ],
+          "cog": "Île-de-France"
+        },
+        {
+          "code": "21",
+          "ign": [
+            "CHAMPAGNE-ARDENNE",
+            "nan"
+          ],
+          "cog": "Champagne-Ardenne"
+        },
+        {
+          "code": "22",
+          "ign": [
+            "PICARDIE",
+            "nan"
+          ],
+          "cog": "Picardie"
+        },
+        {
+          "code": "23",
+          "ign": [
+            "HAUTE-NORMANDIE",
+            "nan"
+          ],
+          "cog": "Haute-Normandie"
+        },
+        {
+          "code": "24",
+          "ign": [
+            "CENTRE",
+            "nan"
+          ],
+          "cog": "Centre"
+        },
+        {
+          "code": "25",
+          "ign": [
+            "BASSE-NORMANDIE",
+            "nan"
+          ],
+          "cog": "Basse-Normandie"
+        },
+        {
+          "code": "26",
+          "ign": [
+            "BOURGOGNE",
+            "nan"
+          ],
+          "cog": "Bourgogne"
+        },
+        {
+          "code": "31",
+          "ign": [
+            "NORD-PAS-DE-CALAIS",
+            "nan"
+          ],
+          "cog": "Nord-Pas-de-Calais"
+        },
+        {
+          "code": "41",
+          "ign": [
+            "LORRAINE",
+            "nan"
+          ],
+          "cog": "Lorraine"
+        },
+        {
+          "code": "42",
+          "ign": [
+            "ALSACE",
+            "nan"
+          ],
+          "cog": "Alsace"
+        },
+        {
+          "code": "43",
+          "ign": [
+            "FRANCHE-COMTE",
+            "nan"
+          ],
+          "cog": "Franche-Comté"
+        },
+        {
+          "code": "52",
+          "ign": [
+            "PAYS-DE-LA-LOIRE",
+            "nan"
+          ],
+          "cog": "Pays de la Loire"
+        },
+        {
+          "code": "53",
+          "ign": [
+            "BRETAGNE",
+            "nan"
+          ],
+          "cog": "Bretagne"
+        },
+        {
+          "code": "54",
+          "ign": [
+            "POITOU-CHARENTE",
+            "nan"
+          ],
+          "cog": "Poitou-Charentes"
+        },
+        {
+          "code": "72",
+          "ign": [
+            "AQUITAINE",
+            "nan"
+          ],
+          "cog": "Aquitaine"
+        },
+        {
+          "code": "73",
+          "ign": [
+            "MIDI-PYRENEES",
+            "nan"
+          ],
+          "cog": "Midi-Pyrénées"
+        },
+        {
+          "code": "74",
+          "ign": [
+            "LIMOUSIN",
+            "nan"
+          ],
+          "cog": "Limousin"
+        },
+        {
+          "code": "82",
+          "ign": [
+            "RHONE-ALPES",
+            "nan"
+          ],
+          "cog": "Rhône-Alpes"
+        },
+        {
+          "code": "83",
+          "ign": [
+            "AUVERGNE",
+            "nan"
+          ],
+          "cog": "Auvergne"
+        },
+        {
+          "code": "91",
+          "ign": [
+            "LANGUEDOC-ROUSSILLON",
+            "nan"
+          ],
+          "cog": "Languedoc-Roussillon"
+        },
+        {
+          "code": "93",
+          "ign": [
+            "PROVENCE-ALPES-COTE-D'AZUR",
+            "nan"
+          ],
+          "cog": "Provence-Alpes-Côte d'Azur"
+        },
+        {
+          "code": "94",
+          "ign": [
+            "CORSE",
+            "nan"
+          ],
+          "cog": "Corse"
+        }
+      ],
+      "decision": "ELIGIBLE_RECONSTRUCTION_CANDIDATE"
+    },
+    {
+      "year": 2001,
+      "cog_status": "COG_CONCORDANT",
+      "epsg_declared_read": null,
+      "department_codes_match": true,
+      "department_parent_match": true,
+      "normalized_department_names_match": true,
+      "region_name_differences": [
+        {
+          "code": "11",
+          "ign": [
+            "ILE-DE-FRANCE",
+            "nan"
+          ],
+          "cog": "Île-de-France"
+        },
+        {
+          "code": "21",
+          "ign": [
+            "CHAMPAGNE-ARDENNE",
+            "nan"
+          ],
+          "cog": "Champagne-Ardenne"
+        },
+        {
+          "code": "22",
+          "ign": [
+            "PICARDIE",
+            "nan"
+          ],
+          "cog": "Picardie"
+        },
+        {
+          "code": "23",
+          "ign": [
+            "HAUTE-NORMANDIE",
+            "nan"
+          ],
+          "cog": "Haute-Normandie"
+        },
+        {
+          "code": "24",
+          "ign": [
+            "CENTRE",
+            "nan"
+          ],
+          "cog": "Centre"
+        },
+        {
+          "code": "25",
+          "ign": [
+            "BASSE-NORMANDIE",
+            "nan"
+          ],
+          "cog": "Basse-Normandie"
+        },
+        {
+          "code": "26",
+          "ign": [
+            "BOURGOGNE",
+            "nan"
+          ],
+          "cog": "Bourgogne"
+        },
+        {
+          "code": "31",
+          "ign": [
+            "NORD-PAS-DE-CALAIS",
+            "nan"
+          ],
+          "cog": "Nord-Pas-de-Calais"
+        },
+        {
+          "code": "41",
+          "ign": [
+            "LORRAINE",
+            "nan"
+          ],
+          "cog": "Lorraine"
+        },
+        {
+          "code": "42",
+          "ign": [
+            "ALSACE",
+            "nan"
+          ],
+          "cog": "Alsace"
+        },
+        {
+          "code": "43",
+          "ign": [
+            "FRANCHE-COMTE",
+            "nan"
+          ],
+          "cog": "Franche-Comté"
+        },
+        {
+          "code": "52",
+          "ign": [
+            "PAYS-DE-LA-LOIRE",
+            "nan"
+          ],
+          "cog": "Pays de la Loire"
+        },
+        {
+          "code": "53",
+          "ign": [
+            "BRETAGNE",
+            "nan"
+          ],
+          "cog": "Bretagne"
+        },
+        {
+          "code": "54",
+          "ign": [
+            "POITOU-CHARENTE",
+            "nan"
+          ],
+          "cog": "Poitou-Charentes"
+        },
+        {
+          "code": "72",
+          "ign": [
+            "AQUITAINE",
+            "nan"
+          ],
+          "cog": "Aquitaine"
+        },
+        {
+          "code": "73",
+          "ign": [
+            "MIDI-PYRENEES",
+            "nan"
+          ],
+          "cog": "Midi-Pyrénées"
+        },
+        {
+          "code": "74",
+          "ign": [
+            "LIMOUSIN",
+            "nan"
+          ],
+          "cog": "Limousin"
+        },
+        {
+          "code": "82",
+          "ign": [
+            "RHONE-ALPES",
+            "nan"
+          ],
+          "cog": "Rhône-Alpes"
+        },
+        {
+          "code": "83",
+          "ign": [
+            "AUVERGNE",
+            "nan"
+          ],
+          "cog": "Auvergne"
+        },
+        {
+          "code": "91",
+          "ign": [
+            "LANGUEDOC-ROUSSILLON",
+            "nan"
+          ],
+          "cog": "Languedoc-Roussillon"
+        },
+        {
+          "code": "93",
+          "ign": [
+            "PROVENCE-ALPES-COTE-D'AZUR",
+            "nan"
+          ],
+          "cog": "Provence-Alpes-Côte d'Azur"
+        },
+        {
+          "code": "94",
+          "ign": [
+            "CORSE",
+            "nan"
+          ],
+          "cog": "Corse"
+        }
+      ],
+      "decision": "RESERVE_CRS"
+    },
+    {
+      "year": 2002,
+      "cog_status": "COG_CONCORDANT",
+      "epsg_declared_read": null,
+      "department_codes_match": true,
+      "department_parent_match": true,
+      "normalized_department_names_match": true,
+      "region_name_differences": [
+        {
+          "code": "11",
+          "ign": [
+            "ILE-DE-FRANCE",
+            "nan"
+          ],
+          "cog": "Île-de-France"
+        },
+        {
+          "code": "21",
+          "ign": [
+            "CHAMPAGNE-ARDENNE",
+            "nan"
+          ],
+          "cog": "Champagne-Ardenne"
+        },
+        {
+          "code": "22",
+          "ign": [
+            "PICARDIE",
+            "nan"
+          ],
+          "cog": "Picardie"
+        },
+        {
+          "code": "23",
+          "ign": [
+            "HAUTE-NORMANDIE",
+            "nan"
+          ],
+          "cog": "Haute-Normandie"
+        },
+        {
+          "code": "24",
+          "ign": [
+            "CENTRE",
+            "nan"
+          ],
+          "cog": "Centre"
+        },
+        {
+          "code": "25",
+          "ign": [
+            "BASSE-NORMANDIE",
+            "nan"
+          ],
+          "cog": "Basse-Normandie"
+        },
+        {
+          "code": "26",
+          "ign": [
+            "BOURGOGNE",
+            "nan"
+          ],
+          "cog": "Bourgogne"
+        },
+        {
+          "code": "31",
+          "ign": [
+            "NORD-PAS-DE-CALAIS",
+            "nan"
+          ],
+          "cog": "Nord-Pas-de-Calais"
+        },
+        {
+          "code": "41",
+          "ign": [
+            "LORRAINE",
+            "nan"
+          ],
+          "cog": "Lorraine"
+        },
+        {
+          "code": "42",
+          "ign": [
+            "ALSACE",
+            "nan"
+          ],
+          "cog": "Alsace"
+        },
+        {
+          "code": "43",
+          "ign": [
+            "FRANCHE-COMTE",
+            "nan"
+          ],
+          "cog": "Franche-Comté"
+        },
+        {
+          "code": "52",
+          "ign": [
+            "PAYS-DE-LA-LOIRE",
+            "nan"
+          ],
+          "cog": "Pays de la Loire"
+        },
+        {
+          "code": "53",
+          "ign": [
+            "BRETAGNE",
+            "nan"
+          ],
+          "cog": "Bretagne"
+        },
+        {
+          "code": "54",
+          "ign": [
+            "POITOU-CHARENTE",
+            "nan"
+          ],
+          "cog": "Poitou-Charentes"
+        },
+        {
+          "code": "72",
+          "ign": [
+            "AQUITAINE",
+            "nan"
+          ],
+          "cog": "Aquitaine"
+        },
+        {
+          "code": "73",
+          "ign": [
+            "MIDI-PYRENEES",
+            "nan"
+          ],
+          "cog": "Midi-Pyrénées"
+        },
+        {
+          "code": "74",
+          "ign": [
+            "LIMOUSIN",
+            "nan"
+          ],
+          "cog": "Limousin"
+        },
+        {
+          "code": "82",
+          "ign": [
+            "RHONE-ALPES",
+            "nan"
+          ],
+          "cog": "Rhône-Alpes"
+        },
+        {
+          "code": "83",
+          "ign": [
+            "AUVERGNE",
+            "nan"
+          ],
+          "cog": "Auvergne"
+        },
+        {
+          "code": "91",
+          "ign": [
+            "LANGUEDOC-ROUSSILLON",
+            "nan"
+          ],
+          "cog": "Languedoc-Roussillon"
+        },
+        {
+          "code": "93",
+          "ign": [
+            "PROVENCE-ALPES-COTE-D'AZUR",
+            "nan"
+          ],
+          "cog": "Provence-Alpes-Côte d'Azur"
+        },
+        {
+          "code": "94",
+          "ign": [
+            "CORSE",
+            "nan"
+          ],
+          "cog": "Corse"
+        }
+      ],
+      "decision": "RESERVE_CRS"
+    },
+    {
+      "year": 2003,
+      "cog_status": "COG_CONCORDANT",
+      "epsg_declared_read": null,
+      "department_codes_match": true,
+      "department_parent_match": true,
+      "normalized_department_names_match": true,
+      "region_name_differences": [
+        {
+          "code": "11",
+          "ign": [
+            "ILE-DE-FRANCE",
+            "nan"
+          ],
+          "cog": "Île-de-France"
+        },
+        {
+          "code": "21",
+          "ign": [
+            "CHAMPAGNE-ARDENNE",
+            "nan"
+          ],
+          "cog": "Champagne-Ardenne"
+        },
+        {
+          "code": "22",
+          "ign": [
+            "PICARDIE",
+            "nan"
+          ],
+          "cog": "Picardie"
+        },
+        {
+          "code": "23",
+          "ign": [
+            "HAUTE-NORMANDIE",
+            "nan"
+          ],
+          "cog": "Haute-Normandie"
+        },
+        {
+          "code": "24",
+          "ign": [
+            "CENTRE",
+            "nan"
+          ],
+          "cog": "Centre"
+        },
+        {
+          "code": "25",
+          "ign": [
+            "BASSE-NORMANDIE",
+            "nan"
+          ],
+          "cog": "Basse-Normandie"
+        },
+        {
+          "code": "26",
+          "ign": [
+            "BOURGOGNE",
+            "nan"
+          ],
+          "cog": "Bourgogne"
+        },
+        {
+          "code": "31",
+          "ign": [
+            "NORD-PAS-DE-CALAIS",
+            "nan"
+          ],
+          "cog": "Nord-Pas-de-Calais"
+        },
+        {
+          "code": "41",
+          "ign": [
+            "LORRAINE",
+            "nan"
+          ],
+          "cog": "Lorraine"
+        },
+        {
+          "code": "42",
+          "ign": [
+            "ALSACE",
+            "nan"
+          ],
+          "cog": "Alsace"
+        },
+        {
+          "code": "43",
+          "ign": [
+            "FRANCHE-COMTE",
+            "nan"
+          ],
+          "cog": "Franche-Comté"
+        },
+        {
+          "code": "52",
+          "ign": [
+            "PAYS-DE-LA-LOIRE",
+            "nan"
+          ],
+          "cog": "Pays de la Loire"
+        },
+        {
+          "code": "53",
+          "ign": [
+            "BRETAGNE",
+            "nan"
+          ],
+          "cog": "Bretagne"
+        },
+        {
+          "code": "54",
+          "ign": [
+            "POITOU-CHARENTE",
+            "nan"
+          ],
+          "cog": "Poitou-Charentes"
+        },
+        {
+          "code": "72",
+          "ign": [
+            "AQUITAINE",
+            "nan"
+          ],
+          "cog": "Aquitaine"
+        },
+        {
+          "code": "73",
+          "ign": [
+            "MIDI-PYRENEES",
+            "nan"
+          ],
+          "cog": "Midi-Pyrénées"
+        },
+        {
+          "code": "74",
+          "ign": [
+            "LIMOUSIN",
+            "nan"
+          ],
+          "cog": "Limousin"
+        },
+        {
+          "code": "82",
+          "ign": [
+            "RHONE-ALPES",
+            "nan"
+          ],
+          "cog": "Rhône-Alpes"
+        },
+        {
+          "code": "83",
+          "ign": [
+            "AUVERGNE",
+            "nan"
+          ],
+          "cog": "Auvergne"
+        },
+        {
+          "code": "91",
+          "ign": [
+            "LANGUEDOC-ROUSSILLON",
+            "nan"
+          ],
+          "cog": "Languedoc-Roussillon"
+        },
+        {
+          "code": "93",
+          "ign": [
+            "PROVENCE-ALPES-COTE-D'AZUR",
+            "nan"
+          ],
+          "cog": "Provence-Alpes-Côte d'Azur"
+        },
+        {
+          "code": "94",
+          "ign": [
+            "CORSE",
+            "nan"
+          ],
+          "cog": "Corse"
+        }
+      ],
+      "decision": "RESERVE_CRS"
+    },
+    {
+      "year": 2004,
+      "cog_status": "COG_CONCORDANT",
+      "epsg_declared_read": 2154,
+      "department_codes_match": true,
+      "department_parent_match": true,
+      "normalized_department_names_match": true,
+      "region_name_differences": [
+        {
+          "code": "54",
+          "ign": [
+            "POITOU-CHARENTE"
+          ],
+          "cog": "Poitou-Charentes"
+        }
+      ],
+      "decision": "ELIGIBLE_RECONSTRUCTION_CANDIDATE"
+    },
+    {
+      "year": 2005,
+      "cog_status": "COG_CONCORDANT",
+      "epsg_declared_read": 2154,
+      "department_codes_match": true,
+      "department_parent_match": true,
+      "normalized_department_names_match": true,
+      "region_name_differences": [
+        {
+          "code": "54",
+          "ign": [
+            "POITOU-CHARENTE"
+          ],
+          "cog": "Poitou-Charentes"
+        }
+      ],
+      "decision": "ELIGIBLE_RECONSTRUCTION_CANDIDATE"
+    },
+    {
+      "year": 2006,
+      "cog_status": "COG_CONCORDANT",
+      "epsg_declared_read": 2154,
+      "department_codes_match": true,
+      "department_parent_match": true,
+      "normalized_department_names_match": true,
+      "region_name_differences": [
+        {
+          "code": "54",
+          "ign": [
+            "POITOU-CHARENTE"
+          ],
+          "cog": "Poitou-Charentes"
+        }
+      ],
+      "decision": "ELIGIBLE_RECONSTRUCTION_CANDIDATE"
+    },
+    {
+      "year": 2007,
+      "cog_status": "COG_CONCORDANT",
+      "epsg_declared_read": 2154,
+      "department_codes_match": true,
+      "department_parent_match": true,
+      "normalized_department_names_match": true,
+      "region_name_differences": [],
+      "decision": "ELIGIBLE_RECONSTRUCTION_CANDIDATE"
+    },
+    {
+      "year": 2008,
+      "cog_status": "COG_CONCORDANT",
+      "epsg_declared_read": 2154,
+      "department_codes_match": true,
+      "department_parent_match": true,
+      "normalized_department_names_match": true,
+      "region_name_differences": [],
+      "decision": "ELIGIBLE_RECONSTRUCTION_CANDIDATE"
+    },
+    {
+      "year": 2009,
+      "cog_status": "COG_CONCORDANT",
+      "epsg_declared_read": 2154,
+      "department_codes_match": true,
+      "department_parent_match": true,
+      "normalized_department_names_match": true,
+      "region_name_differences": [],
+      "decision": "ELIGIBLE_RECONSTRUCTION_CANDIDATE"
+    },
+    {
+      "year": 2010,
+      "cog_status": "COG_CONCORDANT",
+      "epsg_declared_read": 2154,
+      "department_codes_match": true,
+      "department_parent_match": true,
+      "normalized_department_names_match": true,
+      "region_name_differences": [],
+      "decision": "ELIGIBLE_RECONSTRUCTION_CANDIDATE"
+    },
+    {
+      "year": 2011,
+      "cog_status": "COG_CONCORDANT",
+      "epsg_declared_read": 2154,
+      "department_codes_match": true,
+      "department_parent_match": true,
+      "normalized_department_names_match": true,
+      "region_name_differences": [],
+      "decision": "ELIGIBLE_RECONSTRUCTION_CANDIDATE"
+    },
+    {
+      "year": 2012,
+      "cog_status": "COG_CONCORDANT",
+      "epsg_declared_read": 2154,
+      "department_codes_match": true,
+      "department_parent_match": true,
+      "normalized_department_names_match": true,
+      "region_name_differences": [],
+      "decision": "ELIGIBLE_RECONSTRUCTION_CANDIDATE"
+    },
+    {
+      "year": 2013,
+      "cog_status": "COG_CONCORDANT",
+      "epsg_declared_read": 2154,
+      "department_codes_match": true,
+      "department_parent_match": true,
+      "normalized_department_names_match": true,
+      "region_name_differences": [],
+      "decision": "ELIGIBLE_RECONSTRUCTION_CANDIDATE"
+    }
+  ],
+  "observations": {
+    "same_cira_department_partition_1999_2013": true,
+    "ign_missing_region_labels_per_year_1997_2003": 74,
+    "ign_missing_region_labels_per_year_2004_2013": 0,
+    "poitou_charente_variant_years_1999_2006": true,
+    "comparison_1997_1998_to_cog_1999": {
+      "code_differences": 0,
+      "parent_differences": 0,
+      "status": "INDICE_NON_PREUVE_ANNUELLE"
+    },
+    "crs_metadata_2001_2003": {
+      "projection_sidecars": 0,
+      "matching_documentary_excerpts": 0,
+      "warning": "2001 : nom de paquet LAMB93 contredit les coordonnées ; aucune attribution autorisée à ce stade."
+    }
+  },
+  "eligible_years": [
+    1999,
+    2000,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013
+  ],
+  "reserved_crs_years": [
+    2001,
+    2002,
+    2003
+  ],
+  "reserved_cog_years": [
+    1997,
+    1998
+  ],
+  "historical_boundary_certified": false
+}
