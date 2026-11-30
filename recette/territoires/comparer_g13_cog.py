@@ -10,6 +10,8 @@ import json
 import re
 import statistics
 import tempfile
+import time
+from urllib.error import HTTPError, URLError
 import unicodedata
 import zipfile
 from pathlib import Path, PurePosixPath
@@ -25,40 +27,50 @@ INDEX="https://www.insee.fr/fr/information/2560452"
 METRO_EXCLUDE={"971","972","973","974","975","976","977","978"}
 MISSING={2001,2002,2003}
 
+# Liens individuels vérifiés sur l'index officiel Insee le 30 novembre 2026.
+# Ne pas dépendre du téléchargement de la page HTML générale pour lancer la recette.
+COG_PAGE_IDS={1999:2560686,2000:2560681,2001:2560676,2002:2560671,
+              2003:2560666,2004:2560661,2005:2560656,2006:2560651,
+              2007:2560646,2008:2560640,2009:2560635,2010:2560630,
+              2011:2560625,2012:2560620,2013:2560615}
+
 def fetch(url,max_bytes=5_000_000):
     require(urlsplit(url).hostname=="www.insee.fr" and urlsplit(url).scheme=="https","URL Insee")
-    with urlopen(Request(url,headers={"User-Agent":"AdlFI-inventaire-GEOFLA/1.0"}),timeout=90) as r:
-        raw=r.read(max_bytes+1)
-        require(len(raw)<=max_bytes,"Budget Insee")
-        return raw,r.geturl()
+    error=None
+    for attempt in range(4):
+        try:
+            with urlopen(Request(url,headers={"User-Agent":"Mozilla/5.0 (compatible; AdlFI-GEOFLA/1.0)","Accept":"*/*"}),timeout=45) as r:
+                raw=r.read(max_bytes+1)
+                require(len(raw)<=max_bytes,"Budget Insee")
+                return raw,r.geturl()
+        except (HTTPError,URLError,TimeoutError) as e:
+            error=e
+            if isinstance(e,HTTPError) and e.code in (400,401,403,404,410):break
+            if attempt<3:time.sleep(2**attempt)
+    raise error
 
 def catalogue():
-    raw,url=fetch(INDEX)
-    soup=BeautifulSoup(raw,"html.parser")
-    result={}
-    for a in soup.find_all("a",href=True):
-        if "Téléchargement des fichiers" not in a.get_text(" ",strip=True):continue
-        for parent in list(a.parents)[:5]:
-            years=re.findall(r"Millésime\s+(\d{4})",parent.get_text(" ",strip=True))
-            if len(years)!=1:continue
-            y=int(years[0])
-            if 1999<=y<=2013:
-                u=urljoin(url,a["href"])
-                require(urlsplit(u).hostname=="www.insee.fr" and re.fullmatch(r"/fr/information/\d+",urlsplit(u).path),"Lien COG")
-                require(y not in result or result[y]==u,"Page COG ambiguë")
-                result[y]=u
-            break
-    require(set(result)==set(range(1999,2014)),"Pages COG manquantes : "+str(sorted(set(range(1999,2014))-set(result))))
-    return result,raw
+    result={y:f"https://www.insee.fr/fr/information/{ident}" for y,ident in COG_PAGE_IDS.items()}
+    require(set(result)==set(range(1999,2014)),"Périmètre des pages COG")
+    return result
 
 def cog_table(page,y,kind,folder):
-    raw,final=fetch(page)
-    soup=BeautifulSoup(raw,"html.parser")
     name=("depts" if kind=="departements" else "reg")+str(y)+"-txt.zip"
-    links={urljoin(final,a["href"]) for a in soup.find_all("a",href=True) if Path(urlsplit(a["href"]).path).name.lower()==name}
-    require(len(links)==1,"Lien COG "+name)
-    url=links.pop()
-    data,_=fetch(url);(folder/name).write_bytes(data)
+    # Le chemin des ZIP suit la convention Insee attestée (dont les liens 2013).
+    # Télécharger d'abord le fichier, puis si nécessaire vérifier le lien sur la page annuelle.
+    url=f"https://www.insee.fr/fr/statistiques/fichier/{COG_PAGE_IDS[y]}/{name}"
+    try:
+        data,final=fetch(url)
+        require(zipfile.is_zipfile(io.BytesIO(data)),"Réponse non ZIP")
+    except (HTTPError,URLError,TimeoutError,ValueError):
+        raw,final=fetch(page)
+        soup=BeautifulSoup(raw,"html.parser")
+        links={urljoin(final,a["href"]) for a in soup.find_all("a",href=True) if Path(urlsplit(a["href"]).path).name.lower()==name}
+        require(len(links)==1,"Lien COG "+name)
+        url=links.pop()
+        data,final=fetch(url)
+        require(zipfile.is_zipfile(io.BytesIO(data)),"Réponse non ZIP")
+    (folder/name).write_bytes(data)
     with zipfile.ZipFile(io.BytesIO(data)) as z:
         members=[n for n in z.namelist() if Path(n).name.lower()==name.replace("-txt.zip",".txt")]
         require(len(members)==1,"Membre "+name)
@@ -115,13 +127,13 @@ def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument("--output",type=Path,required=True);a=p.parse_args()
     require(not a.output.exists() and not a.output.resolve().is_relative_to((ROOT/"docs").resolve()),"Sortie interdite")
     a.output.mkdir(parents=True);folder=a.output/"cog";folder.mkdir()
-    pages,html=catalogue();(folder/"index-insee.html").write_bytes(html)
+    pages=catalogue();dump(folder/"pages-cog-verifiees.json",pages)
     src=json.loads(SOURCES.read_bytes())
     registry=json.loads((ROOT/"docs/data/territoires/registre.json").read_bytes())
     versions=[v for v in registry["versions"] if v["territory_key"].startswith("cira-") and not v["territory_key"].endswith("outre-mer")]
     require(len(versions)==6,"Six CIRA")
     groups={v["key"]:{m["code"] for m in v["members"]} for v in versions}
-    report={"schema":"adlfi.recette.territoires.g13.cog.v1","status":"DIAGNOSTIC_NON_PUBLIABLE","cog_index":INDEX,"cog_index_sha256":hashlib.sha256(html).hexdigest(),"source_manifest_sha256":hashlib.sha256(SOURCES.read_bytes()).hexdigest(),"years":[],"projection_hypotheses":[]}
+    report={"schema":"adlfi.recette.territoires.g13.cog.v1","status":"DIAGNOSTIC_NON_PUBLIABLE","cog_index":INDEX,"cog_pages":pages,"source_manifest_sha256":hashlib.sha256(SOURCES.read_bytes()).hexdigest(),"years":[],"projection_hypotheses":[]}
     points={};crs_by_year={}
     with tempfile.TemporaryDirectory() as td:
         for s in src["archives"]:
