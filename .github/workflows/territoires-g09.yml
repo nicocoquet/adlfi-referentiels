@@ -5,6 +5,7 @@ on:
       - 'recette/territoires/reconstruire_g09_fonds_2016.py'
       - 'recette/territoires/assembler_g09_recette.py'
       - 'recette/territoires/test_g09_navigateur.py'
+      - 'recette/territoires/mesurer_g09_fonds_2016.py'
       - 'recette/territoires/rapport-g09-qualification-2016.json'
       - '.github/workflows/territoires-g09.yml'
   workflow_dispatch:
@@ -108,6 +109,15 @@ jobs:
           assert.equal(exact,53);
           console.log('G09 Node OK : 84 états, 53/202 concordances de millésime ; aucune autre année modifiée.');
           JS
+      - name: Comparer le poids et le rendu des fonds 2016
+        run: |
+          python3 recette/territoires/mesurer_g09_fonds_2016.py --current docs --candidate "$RUNNER_TEMP/g09-site" --output "$RUNNER_TEMP/performances-g09"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: territoires-g09-performances-2016
+          path: ${{ runner.temp }}/performances-g09/
+          if-no-files-found: error
+          retention-days: 30
       - name: Tester Chromium et les non-régressions
         run: |
           set -euo pipefail
