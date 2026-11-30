@@ -18,7 +18,8 @@ from pyproj import Transformer
 
 BASE="f5f1ed8be1642e3ccae2cb99a09a681509e2b0a4"
 YEARS=[2013,*range(2015,2027)]
-OM={"01","02","03","04","06","971","972","973","974","975","976","977","978"}
+OM_REG={"01","02","03","04","06"}
+OM_DEP={"971","972","973","974","975","976","977","978"}
 def require(ok,msg):
     if not ok:raise ValueError(msg)
 def serial(o):return json.dumps(o,ensure_ascii=False,sort_keys=True,separators=(",",":"),allow_nan=False).encode()
@@ -98,11 +99,13 @@ def main():
                 x,z=aa[k],bb[k]
                 category=next((label for field,label in (("raw_hash","json_identique"),("normalized_hash","normalise_identique"),("topological_hash","topologie_egale")) if x[field]==z[field]),"different")
                 counts[category]+=1
-                if category=="different" and k not in OM and "outre-mer" not in k:
+                metro=(k not in OM_DEP if level=="departements" else k not in OM_REG if level=="regions" else "outre-mer" not in k)
+                if category=="different" and metro:
                     g,h=transform(tx,x["geometry"]),transform(tx,z["geometry"])
                     require(g.is_valid and h.is_valid,"Projection Lambert93 "+k)
                     u=g.union(h).area
-                    details.append({"from":y1,"to":y2,"level":level,"key":k,"hausdorff_m":g.boundary.hausdorff_distance(h.boundary),"symmetric_difference_m2":g.symmetric_difference(h).area,"symmetric_difference_relative":g.symmetric_difference(h).area/u})
+                    d=g.symmetric_difference(h).area
+                    details.append({"from":y1,"to":y2,"level":level,"key":k,"hausdorff_discret_m":g.boundary.hausdorff_distance(h.boundary),"symmetric_difference_m2":d,"symmetric_difference_relative":d/u})
             temporal.append({"from":y1,"to":y2,"level":level,"common_keys":len(shared),"removed":sorted(set(aa)-set(bb)),"added":sorted(set(bb)-set(aa)),"categories":dict(counts)})
     # Segments de coordonnées strictement identiques, sans découpage ni snapping.
     # Ce décompte est une borne descriptive, pas une estimation TopoJSON.
@@ -117,7 +120,7 @@ def main():
     store=serial(pool);idx=[serial(i) for i in indexes.values()]
     storage={"source_geojson":source_sizes,"exact_geometry_store":sizes(store),"annual_indexes":{k:sum(sizes(b)[k] for b in idx) for k in ("bytes","gzip_bytes")}}
     storage["store_plus_indexes"]={k:storage["exact_geometry_store"][k]+storage["annual_indexes"][k] for k in ("bytes","gzip_bytes")}
-    report={"status":"DIAGNOSTIC_NON_PUBLIABLE","source_commit":BASE,"years":YEARS,"inventory":inventory,"groups":groups,"topological_comparisons":comparisons,"temporal":temporal,"metropolitan_difference_diagnostics":details,"boundary_segments":boundary,"storage":storage,"limits":["Comparaison entre éditions et états disponibles ; 2014 absent.","Clés COG/version pour comparaisons temporelles, pas d'inférence d'identité institutionnelle.","Hausdorff et différence surfacique en Lambert93, uniquement en métropole ; pas de seuil de fusion.","Segments égaux à coordonnées exactes, sans découpage des arcs, ne préjugent pas du gain TopoJSON.","Simulation de stockage JSON exact : un bloc unique de géométries + index par fichier ; gzip simulé, pas de mesure de réseau ni de coût de chargement initial.","Reconstruction sémantique JSON intégrale, pas reproduction de l'encodage original à l'octet.","La normalisation et l'égalité GEOS sont des diagnostics distincts du stockage JSON exact."]}
+    report={"status":"DIAGNOSTIC_NON_PUBLIABLE","source_commit":BASE,"years":YEARS,"inventory":inventory,"groups":groups,"topological_comparisons":comparisons,"temporal":temporal,"metropolitan_difference_diagnostics":details,"boundary_segments":boundary,"storage":storage,"limits":["Comparaison entre éditions et états disponibles ; 2014 absent.","Clés COG/version pour comparaisons temporelles, pas d'inférence d'identité institutionnelle.","Hausdorff discret GEOS et différence surfacique en Lambert93, uniquement en métropole ; pas de seuil de fusion.","Segments égaux à coordonnées exactes, sans découpage des arcs, ne préjugent pas du gain TopoJSON.","Simulation de stockage JSON exact : un bloc unique de géométries + index par fichier ; gzip simulé, pas de mesure de réseau ni de coût de chargement initial.","Reconstruction sémantique JSON intégrale, pas reproduction de l'encodage original à l'octet.","La normalisation et l'égalité GEOS sont des diagnostics distincts du stockage JSON exact."]}
     a.output.mkdir(parents=True)
     (a.output/"rapport-g15-audit.json").write_bytes(serial(report)+b"\n")
     print("G15 synthese",json.dumps({"files":len(paths),"groups":groups,"storage":storage,"topological_comparisons":comparisons,"metropolitan_difference_pairs":len(details)},ensure_ascii=False),flush=True)
