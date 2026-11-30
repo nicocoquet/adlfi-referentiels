@@ -3,6 +3,8 @@ on:
   pull_request:
     paths:
       - 'recette/territoires/diagnostiquer_g10_fonds_2017.py'
+      - 'recette/territoires/reconstruire_g10_fonds_2017.py'
+      - 'recette/territoires/rapport-g10-diagnostic-2017.json'
       - '.github/workflows/territoires-g10.yml'
   workflow_dispatch:
 permissions:
@@ -29,6 +31,21 @@ jobs:
           set -euo pipefail
           python3 recette/territoires/diagnostiquer_g10_fonds_2017.py --archive "$RUNNER_TEMP/ADMIN-EXPRESS-COG_1-0__SHP__FRA_2017-06-19.7z" --output "$RUNNER_TEMP/g10-diagnostic"
           git diff --exit-code -- docs
+      - name: Reconstruire et reproduire les trois fonds
+        run: |
+          set -euo pipefail
+          for nom in g10-reconstruction g10-reproduction; do
+            python3 recette/territoires/reconstruire_g10_fonds_2017.py --archive "$RUNNER_TEMP/ADMIN-EXPRESS-COG_1-0__SHP__FRA_2017-06-19.7z" --output "$RUNNER_TEMP/$nom"
+          done
+          diff -qr "$RUNNER_TEMP/g10-reconstruction" "$RUNNER_TEMP/g10-reproduction"
+          git diff --exit-code -- docs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: territoires-g10-2017-CANDIDATS
+          path: ${{ runner.temp }}/g10-reconstruction/
+          if-no-files-found: warn
+          retention-days: 30
       - uses: actions/upload-artifact@v4
         if: always()
         with:
