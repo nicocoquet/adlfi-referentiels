@@ -13,6 +13,7 @@ on:
       - 'recette/territoires/test_g15_navigateur.py'
       - 'recette/territoires/decoder_g15_topologies_partagees.cjs'
       - 'recette/territoires/prototyper_g15_topologies_partagees.py'
+      - 'recette/territoires/rapport-g15-partage-synthese.json'
       - '.github/workflows/territoires-g15.yml'
   workflow_dispatch:
 permissions:
@@ -109,11 +110,11 @@ jobs:
           path: ${{ runner.temp }}/g15-partage-rapport/
           if-no-files-found: error
           retention-days: 30
-      - name: Assembler deux sites de recette et comparer Chromium
+      - name: Assembler trois sites de recette et comparer Chromium
         run: |
           python3 -m pip install --disable-pip-version-check 'playwright==1.58.0'
           python3 -m playwright install chromium
-          python3 recette/territoires/assembler_g15_topo_sites.py --source corpus-g14 --prototype "$RUNNER_TEMP/g15-topologies" --client "$RUNNER_TEMP/g15-node/node_modules/topojson-client/dist/topojson-client.min.js" --output "$RUNNER_TEMP/g15-sites"
+          python3 recette/territoires/assembler_g15_topo_sites.py --source corpus-g14 --prototype "$RUNNER_TEMP/g15-topologies" --shared "$RUNNER_TEMP/g15-partage" --client "$RUNNER_TEMP/g15-node/node_modules/topojson-client/dist/topojson-client.min.js" --output "$RUNNER_TEMP/g15-sites"
           python3 recette/territoires/test_g15_navigateur.py --source corpus-g14 --sites "$RUNNER_TEMP/g15-sites" --output "$RUNNER_TEMP/g15-navigateur"
           git -C corpus-g14 diff --exit-code
           git diff --exit-code -- docs
