@@ -6,6 +6,7 @@ import hashlib
 import json
 import re
 import subprocess
+import sys
 import tempfile
 from pathlib import Path
 from shapely import normalize, to_wkb
@@ -111,7 +112,7 @@ def main():
         stage=Path(tmp)/"diffusion";stage.mkdir()
         manifest=build(source,read(a.config),stage,Path(tmp))
         # La sortie ne devient disponible qu'après contrôle indépendant.
-        subprocess.run(["python3",str(HERE/"verifier.py"),"--source",str(source),"--config",str(a.config.resolve()),"--distribution",str(stage),"--report",str(Path(tmp)/"rapport.json")],check=True)
+        subprocess.run([sys.executable,str(HERE/"verifier.py"),"--source",str(source),"--config",str(a.config.resolve()),"--distribution",str(stage),"--report",str(Path(tmp)/"rapport.json")],check=True)
         require(not git(source,"status","--porcelain","--untracked-files=all"),"Corpus modifié")
         stage.rename(output)
     print("G16 génération",json.dumps(manifest["counts"],sort_keys=True),flush=True)
