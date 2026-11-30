@@ -1,0 +1,35 @@
+name: Territoires — G15.1 audit de mutualisation
+on:
+  pull_request:
+    paths:
+      - 'recette/territoires/auditer_g15_mutualisation.py'
+      - '.github/workflows/territoires-g15.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: f5f1ed8be1642e3ccae2cb99a09a681509e2b0a4
+          path: corpus-g14
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -m pip install --disable-pip-version-check 'shapely==2.1.2' 'pyproj==3.7.2'
+      - name: Auditer les géométries publiables sans écrire dans le corpus
+        run: |
+          python3 recette/territoires/auditer_g15_mutualisation.py --source corpus-g14 --output "$RUNNER_TEMP/g15"
+          git -C corpus-g14 diff --exit-code
+          git diff --exit-code -- docs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: territoires-g15-audit-NON-PUBLIABLE
+          path: ${{ runner.temp }}/g15/
+          if-no-files-found: error
+          retention-days: 30
