@@ -23,16 +23,18 @@ def main():
     client=vendor/"dist/topojson-client.min.js"
     license=vendor/"LICENSE"
     require(client.is_file() and license.is_file(),"Client npm")
-    assets=site/"assets";shutil.copy2(client,assets/"topojson-client-3.1.0.min.js")
-    shutil.copy2(license,assets/"topojson-client-3.1.0.LICENSE")
-    shutil.copy2(HERE/"territoires-diffusion.js",assets/"territoires-diffusion.js")
+    assets=site/"assets"
     manifest=(site/"data/territoires-diffusion/manifest.json").read_bytes()
     h=hashlib.sha256(manifest).hexdigest()
+    proof=json.loads((HERE/"rapport-g16-3-synthese.json").read_bytes())["vendor"]
+    for original,name,key in ((client,"topojson-client-3.1.0.min.js","topojson-client.min.js"),(license,"topojson-client-3.1.0.LICENSE","LICENSE")):
+        require(hashlib.sha256(original.read_bytes()).hexdigest()==proof[key],"Vendor npm "+key)
+        require((assets/name).read_bytes()==original.read_bytes(),"Vendor public "+name)
+    require((assets/"territoires-diffusion.js").read_bytes()==(HERE/"territoires-diffusion.js").read_bytes(),"Lecteur public divergent")
     require(h in (assets/"territoires-diffusion.js").read_text(),"Manifeste non épinglé")
-    replace(assets/"lieux-multiechelon.js","async function loadJSON(url){","async function loadJSON(url){\n if(window.AdlfiTerritoiresDiffusion.handles(url))return window.AdlfiTerritoiresDiffusion.load(url);")
-    replace(assets/"territoires.js"," function fetchJSON(url){"," function fetchJSON(url){\n   if(window.AdlfiTerritoiresDiffusion.handles(url))return window.AdlfiTerritoiresDiffusion.load(url);")
-    replace(site/"lieux/index.html",'  <script src="../assets/territoires.js?v=20261130-g14" defer></script>','  <script src="../assets/topojson-client-3.1.0.min.js" defer></script>\n  <script src="../assets/territoires-diffusion.js?v='+h+'" defer></script>\n  <script src="../assets/territoires.js?v=20261130-g16" defer></script>')
-    replace(site/"lieux/index.html","lieux-multiechelon.js?v=20261130-g14","lieux-multiechelon.js?v=20261130-g16")
+    html=(site/"lieux/index.html").read_text()
+    require("territoires-diffusion.js?v="+h in html,"Lecteur non versionné")
+    require(html.index("topojson-client-3.1.0.min.js")<html.index("territoires-diffusion.js")<html.index("territoires.js?v=20261130-g16")<html.index("lieux-multiechelon.js?v=20261130-g16"),"Ordre scripts")
     # Les 40 sources restent dans docs ; seulement cette copie ne peut les servir.
     for rel in json.loads(manifest)["mapping"]:(site/"data"/rel).unlink()
     print("G16.3 site isolé",h,"40 GeoJSON retirés de la copie")
