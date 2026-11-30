@@ -46,7 +46,7 @@ def assess(gs):
     q=quality(gs)
     return {"count":len(gs),"invalid":{k:explain_validity(gs[k]) for k in q["invalid"]},
             "coverage_edges_valid":q["coverage_edges_valid"],"overlaps":q["overlaps"],
-            "vertices":sum(shapely.get_num_coordinates(g) for g in gs.values())}
+            "vertices":sum(int(shapely.get_num_coordinates(g)) for g in gs.values())}
 def valid(q):return not q["invalid"] and q["coverage_edges_valid"] and q["overlaps"]==[]
 def compare(a,b):
     if not(a.is_valid and b.is_valid) or a.is_empty or b.is_empty:return {"status":"NON_COMPARABLE_INVALIDITE"}
