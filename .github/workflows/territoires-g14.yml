@@ -5,6 +5,7 @@ on:
       - 'recette/territoires/reconstruire_g14_pilote_2013.py'
       - 'recette/territoires/assembler_g14_recette.py'
       - 'recette/territoires/test_g14_navigateur.py'
+      - 'recette/territoires/mesurer_g14_fonds_2013.py'
       - 'recette/territoires/rapport-g14-reconstruction-2013.json'
       - '.github/workflows/territoires-g14.yml'
   workflow_dispatch:
@@ -86,6 +87,10 @@ jobs:
         run: |
           python3 recette/territoires/test_g14_navigateur.py --site "$RUNNER_TEMP/g14-site" --captures "$RUNNER_TEMP/g14-captures"
           python3 recette/territoires/test_g12_navigateur.py --site "$RUNNER_TEMP/g14-site" --captures "$RUNNER_TEMP/g14-captures/g12"
+          git diff --exit-code -- docs
+      - name: Mesurer le coût local du nouveau millésime et du repère initial
+        run: |
+          python3 recette/territoires/mesurer_g14_fonds_2013.py --current docs --candidate "$RUNNER_TEMP/g14-site" --output "$RUNNER_TEMP/g14-captures/performances"
           git diff --exit-code -- docs
       - uses: actions/upload-artifact@v4
         if: always()
