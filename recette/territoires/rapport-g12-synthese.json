@@ -1,0 +1,232 @@
+{
+  "commit": "0fe6e405c00c42f07ee4ca1ff71354c8d3361746",
+  "run": 46421313671,
+  "audit_job": 141856922551,
+  "navigation_job": 141856922966,
+  "audit": {
+    "summary": {
+      "administrative_files": 24,
+      "commission_files": 13,
+      "administrative_features": 1417,
+      "commission_features": 66,
+      "findings": 0,
+      "annual_states": 84,
+      "active_pairs": 202,
+      "exact_pairs": 64
+    },
+    "coverage": {
+      "metro_avant2015_total": 120,
+      "outremer_avant2015_total": 7,
+      "metro_2015_2026_total": 63,
+      "metro_2015_2026_exact": 63,
+      "outremer_2015_2026_total": 12,
+      "outremer_2015_2026_exact": 1
+    },
+    "findings": []
+  },
+  "navigation": [
+    {
+      "year": 2015,
+      "viewport": 1400,
+      "regions": 22,
+      "departements": 96,
+      "active": 7,
+      "exact": 6
+    },
+    {
+      "year": 2016,
+      "viewport": 1400,
+      "regions": 13,
+      "departements": 96,
+      "active": 7,
+      "exact": 6
+    },
+    {
+      "year": 2017,
+      "viewport": 1400,
+      "regions": 18,
+      "departements": 101,
+      "active": 7,
+      "exact": 6
+    },
+    {
+      "year": 2018,
+      "viewport": 1400,
+      "regions": 18,
+      "departements": 101,
+      "active": 6,
+      "exact": 5
+    },
+    {
+      "year": 2019,
+      "viewport": 1400,
+      "regions": 18,
+      "departements": 101,
+      "active": 6,
+      "exact": 5
+    },
+    {
+      "year": 2020,
+      "viewport": 1400,
+      "regions": 18,
+      "departements": 101,
+      "active": 6,
+      "exact": 5
+    },
+    {
+      "year": 2021,
+      "viewport": 1400,
+      "regions": 18,
+      "departements": 101,
+      "active": 6,
+      "exact": 5
+    },
+    {
+      "year": 2022,
+      "viewport": 1400,
+      "regions": 18,
+      "departements": 101,
+      "active": 6,
+      "exact": 5
+    },
+    {
+      "year": 2023,
+      "viewport": 1400,
+      "regions": 18,
+      "departements": 101,
+      "active": 6,
+      "exact": 5
+    },
+    {
+      "year": 2024,
+      "viewport": 1400,
+      "regions": 18,
+      "departements": 101,
+      "active": 6,
+      "exact": 5
+    },
+    {
+      "year": 2025,
+      "viewport": 1400,
+      "regions": 18,
+      "departements": 101,
+      "active": 6,
+      "exact": 5
+    },
+    {
+      "year": 2026,
+      "viewport": 1400,
+      "regions": 18,
+      "departements": 101,
+      "active": 6,
+      "exact": 6
+    },
+    {
+      "year": 2015,
+      "viewport": 390,
+      "regions": 22,
+      "departements": 96,
+      "active": 7,
+      "exact": 6
+    },
+    {
+      "year": 2016,
+      "viewport": 390,
+      "regions": 13,
+      "departements": 96,
+      "active": 7,
+      "exact": 6
+    },
+    {
+      "year": 2017,
+      "viewport": 390,
+      "regions": 18,
+      "departements": 101,
+      "active": 7,
+      "exact": 6
+    },
+    {
+      "year": 2018,
+      "viewport": 390,
+      "regions": 18,
+      "departements": 101,
+      "active": 6,
+      "exact": 5
+    },
+    {
+      "year": 2019,
+      "viewport": 390,
+      "regions": 18,
+      "departements": 101,
+      "active": 6,
+      "exact": 5
+    },
+    {
+      "year": 2020,
+      "viewport": 390,
+      "regions": 18,
+      "departements": 101,
+      "active": 6,
+      "exact": 5
+    },
+    {
+      "year": 2021,
+      "viewport": 390,
+      "regions": 18,
+      "departements": 101,
+      "active": 6,
+      "exact": 5
+    },
+    {
+      "year": 2022,
+      "viewport": 390,
+      "regions": 18,
+      "departements": 101,
+      "active": 6,
+      "exact": 5
+    },
+    {
+      "year": 2023,
+      "viewport": 390,
+      "regions": 18,
+      "departements": 101,
+      "active": 6,
+      "exact": 5
+    },
+    {
+      "year": 2024,
+      "viewport": 390,
+      "regions": 18,
+      "departements": 101,
+      "active": 6,
+      "exact": 5
+    },
+    {
+      "year": 2025,
+      "viewport": 390,
+      "regions": 18,
+      "departements": 101,
+      "active": 6,
+      "exact": 5
+    },
+    {
+      "year": 2026,
+      "viewport": 390,
+      "regions": 18,
+      "departements": 101,
+      "active": 6,
+      "exact": 6
+    }
+  ],
+  "artifacts": {
+    "audit": {
+      "id": 15379276703,
+      "sha256": "d82f180eb8f19fed52235b506177e4d12a65c71f96e71928dc43893782b271d9"
+    },
+    "navigation": {
+      "id": 15379356625,
+      "sha256": "61d20fd127511ae7d9ddb7c3baf880fd607367677b7d5726f1191646b2f6c390"
+    }
+  },
+  "limits": "Rapport synthétique extrait des journaux ; captures et rapport exhaustif conservés comme artefacts, revue visuelle distincte."
+}
