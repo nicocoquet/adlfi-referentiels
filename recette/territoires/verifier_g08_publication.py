@@ -10,6 +10,9 @@ def main():
     reconstruction=m["modules"]["lieux"]["ressorts_archeologiques"].pop("reconstruction_2015")
     e=m["modules"]["lieux"]["ressorts_archeologiques"]
     e.pop("reconstruction_2016")
+    e.pop("reconstruction_2020")
+    e["millesimes_geometriques"].remove(2020)
+    e["geometries"].remove("data/territoires/ctra-metropole-reference-2020.geojson")
     e.pop("reconstruction_2017")
     e["associations_geometriques"]=49
     e["millesimes_geometriques"].remove(2016)

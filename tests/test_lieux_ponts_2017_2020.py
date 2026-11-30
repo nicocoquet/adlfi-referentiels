@@ -36,7 +36,7 @@ class PontsHistoriques(unittest.TestCase):
             for level,count in (("regions",18),("departements",101)):
                 path=DATA/f"{level}-{year}.geojson"
                 self.assertTrue(path.is_file(),path.name)
-                if year==2017:
+                if year in YEARS:
                     self.assertLess(path.stat().st_size,3200000 if level=="departements" else 1500000,path.name)
                 fc=json.loads(path.read_text(encoding="utf8"))
                 prov=fc["provenance"]

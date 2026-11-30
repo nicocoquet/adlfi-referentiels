@@ -37,6 +37,7 @@ jobs:
           python3 recette/territoires/verifier_g08_publication.py
           python3 recette/territoires/verifier_g09_publication.py
           python3 recette/territoires/verifier_g10_publication.py
+          python3 recette/territoires/verifier_g11_publication.py
           node --check docs/assets/territoires.js
           node --check docs/assets/organismes.js
           node --check docs/assets/lieux-multiechelon.js
@@ -49,7 +50,7 @@ jobs:
             const rows=c.selection(r,y,true);
             assert.equal(rows.length,expected);
             assert.equal(new Set(rows.map(x=>x.t.authority_id)).size,expected);
-            assert.equal(c.selection(r,y,false).filter(x=>x.visible).length,y===2015||y===2016||y===2017||y===2026?6:[2018,2019,2021,2022,2023,2024,2025].includes(y)?5:0);
+            assert.equal(c.selection(r,y,false).filter(x=>x.visible).length,y===2015||y===2016||y===2017||y===2026?6:[2018,2019,2020,2021,2022,2023,2024,2025].includes(y)?5:0);
           }
           console.log('Publication : 84 états et sélecteur de référence OK');
           JS
@@ -58,6 +59,7 @@ jobs:
           python3 -m playwright install chromium
       - name: Vérifier le rendu réel de docs et les 14 allers-retours
         run: |
+          python3 recette/territoires/test_g11_navigateur.py --site docs --captures "$RUNNER_TEMP/captures-publication/g11"
           python3 recette/territoires/test_g10_navigateur.py --site docs --captures "$RUNNER_TEMP/captures-publication/g10"
           python3 recette/territoires/test_g09_navigateur.py --site docs --captures "$RUNNER_TEMP/captures-publication/g09"
           python3 recette/territoires/test_g07_navigateur.py --public --site docs --captures "$RUNNER_TEMP/captures-publication/annuelles"
