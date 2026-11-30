@@ -11,6 +11,8 @@ on:
       - 'recette/territoires/rapport-g15-topojson-synthese.json'
       - 'recette/territoires/assembler_g15_topo_sites.py'
       - 'recette/territoires/test_g15_navigateur.py'
+      - 'recette/territoires/decoder_g15_topologies_partagees.cjs'
+      - 'recette/territoires/prototyper_g15_topologies_partagees.py'
       - '.github/workflows/territoires-g15.yml'
   workflow_dispatch:
 permissions:
@@ -96,6 +98,17 @@ jobs:
           cp "$RUNNER_TEMP/g15-node/package-lock.json" "$RUNNER_TEMP/g15-topo-rapport/"
           git -C corpus-g14 diff --exit-code
           git diff --exit-code -- docs
+      - name: Mutualiser strictement les topologies entre millésimes
+        run: |
+          NODE_PATH="$RUNNER_TEMP/g15-node/node_modules" python3 recette/territoires/prototyper_g15_topologies_partagees.py --source corpus-g14 --prototype "$RUNNER_TEMP/g15-topologies" --output "$RUNNER_TEMP/g15-partage" --report "$RUNNER_TEMP/g15-partage-rapport/rapport-g15-partage.json"
+          git -C corpus-g14 diff --exit-code
+          git diff --exit-code -- docs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: territoires-g15-partage-rapport-NON-PUBLIABLE
+          path: ${{ runner.temp }}/g15-partage-rapport/
+          if-no-files-found: error
+          retention-days: 30
       - name: Assembler deux sites de recette et comparer Chromium
         run: |
           python3 -m pip install --disable-pip-version-check 'playwright==1.58.0'
