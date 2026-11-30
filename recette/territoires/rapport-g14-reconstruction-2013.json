@@ -1,0 +1,38 @@
+{
+  "commit": "7e7343f69a42c61fb0d448d46b608646e225796e",
+  "run": 46440261996,
+  "job": 141923073681,
+  "artifact": 15389500906,
+  "artifact_sha256": "1e1f8b072ca1be6c9f49672a2ad8fcdcb0cae3bb6e64f79aa31f867d8f02286f",
+  "reproductions": 2,
+  "report": {
+    "status": "CANDIDATS_NON_PUBLIABLES_QUALIFIES",
+    "error": null,
+    "products": {
+      "departements": {
+        "file": "departements-2013-CANDIDAT.geojson",
+        "sha256": "7d508c3654bdffe3b9791a451d65a608a899fdc2b2582c0510b940eecb071cc1",
+        "bytes": 750267,
+        "count": 96,
+        "max_hausdorff_bords_m": 0.6798185106953789,
+        "max_difference_relative": 0.00008197203512780345
+      },
+      "regions": {
+        "file": "regions-2013-CANDIDAT.geojson",
+        "sha256": "d66e452851500c39114da8ef4a3276895408b7ebeb2d8c8c2773ee38a0b3c185",
+        "bytes": 381729,
+        "count": 22,
+        "max_hausdorff_bords_m": 0.6745857230037041,
+        "max_difference_relative": 0.000015061546537334893
+      },
+      "cira": {
+        "file": "cira-metropole-reference-2013-CANDIDAT.geojson",
+        "sha256": "4cb8813a41b4561c7b6fafd596d5dee5e19d371b59bce5d6cdd2ac0f7e2e4753",
+        "bytes": 237350,
+        "count": 6,
+        "max_hausdorff_bords_m": 0.6714866346026556,
+        "max_difference_relative": 0.00000914856422171828
+      }
+    }
+  }
+}
