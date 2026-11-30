@@ -1,0 +1,47 @@
+#!/usr/bin/env python3
+"""G14 : vérifier la projection publique et la conservation des témoins antérieurs."""
+import json
+import subprocess
+from preparer_g14_publication import ROOT,BASE,QUAL,PATHS,SHA,BUDGET,COUNTS,REG,MAN,INDEX,UI,KEY,projection,make_registry,make_manifest,require,serial,sha,original
+
+def main():
+    files={}
+    for level,path in PATHS.items():
+        raw=(ROOT/path).read_bytes();files[path]=raw
+        require(len(raw)<=BUDGET[level],"Budget "+level)
+        fc=json.loads(raw);p=fc["provenance"]
+        require(p.pop("status")=="contours_cartographiques_de_reference","Statut")
+        require(p.pop("reconstruction_g14")=={"qualification_commit":QUAL,"candidate_sha256":SHA[level],"historical_boundary_certified":False},"Provenance")
+        p["status"]="CANDIDAT_NON_PUBLIABLE"
+        if level=="cira":
+            require(p["schema"]=="adlfi.lieux.ressorts.geometries.v2","Schéma")
+            p["schema"]="adlfi.recette.territoires.g14.cira.v1"
+        candidate=serial(fc)
+        require(sha(candidate)==SHA[level] and projection(level,candidate)==raw,"Parité intégrale "+level)
+        require(len(fc["features"])==COUNTS[level],"Effectifs "+level)
+    files[INDEX]=(ROOT/INDEX).read_bytes()
+    idx=json.loads(files[INDEX])
+    require(idx["schema"]=="adlfi.lieux.admin.index_geofla_anciens.v1" and idx["annees"]==[2013] and idx["nouvelles_correspondances_pactols"]==0 and len(idx["entries"])==118,"Index")
+    expected={}
+    for level in ("regions","departements"):
+        for f in json.loads(files[PATHS[level]])["features"]:
+            p=f["properties"]
+            require(p["annee"]==2013 and p["pactols_valide"] is False,"État COG")
+            expected[(p["niveau"],p["code"])]=p["nom"]
+    actual={}
+    for e in idx["entries"]:
+        require(e["kind"]=="admin" and e["year"]==2013 and e["champs"] and e["code"].lower() in e["champs"],"Entrée")
+        k=(e["level"],e["code"]);require(k not in actual,"Entrée dupliquée");actual[k]=e["label"]
+    require(actual==expected,"Index et géométries")
+    r=json.loads((ROOT/REG).read_bytes())
+    require(r==make_registry(files),"Registre")
+    require(len({(b["version_key"],b["reference_date"]) for b in r["bindings"]})==72,"Associations uniques")
+    require(json.loads((ROOT/MAN).read_bytes())==make_manifest(files),"Manifeste")
+    # Tous les anciens fichiers publics sont conservés à l'octet,
+    # sauf registre, manifeste et trois fichiers d'interface explicitement modifiés.
+    changed=set(subprocess.check_output(["git","diff","--name-only",BASE,"--","docs"],cwd=ROOT,text=True).splitlines())
+    allowed={REG,MAN,INDEX,*UI,*PATHS.values()}
+    require(changed<=allowed,"Autres fichiers publics modifiés : "+str(sorted(changed-allowed)))
+    for path in UI:require("20261130-g14" in (ROOT/path).read_text(),"Cache "+path)
+    print("G14 publication OK : 124 géométries, 118 entrées administratives, 72 associations, 14 produits ; parité exacte et fonds antérieurs inchangés.")
+if __name__=="__main__":main()
