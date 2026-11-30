@@ -6,6 +6,16 @@ on:
       - 'recette/territoires/assembler_g14_recette.py'
       - 'recette/territoires/test_g14_navigateur.py'
       - 'recette/territoires/mesurer_g14_fonds_2013.py'
+      - 'recette/territoires/preparer_g14_publication.py'
+      - 'recette/territoires/verifier_g14_publication.py'
+      - 'recette/territoires/rapport-g14-performances-2013.json'
+      - 'docs/data/territoires/**'
+      - 'docs/data/lieux-historique/*2013*'
+      - 'docs/data/lieux-historique/index-geofla-anciens.json'
+      - 'docs/data/manifest.json'
+      - 'docs/assets/lieux-multiechelon.js'
+      - 'docs/assets/territoires.js'
+      - 'docs/lieux/index.html'
       - 'recette/territoires/rapport-g14-reconstruction-2013.json'
       - '.github/workflows/territoires-g14.yml'
   workflow_dispatch:
@@ -17,6 +27,8 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: 7041e70fec4fcbb1ec003d9142355382fa56fd9a
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -40,6 +52,8 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: 7041e70fec4fcbb1ec003d9142355382fa56fd9a
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -97,5 +111,77 @@ jobs:
         with:
           name: territoires-g14-integration-NON-PUBLIABLE
           path: ${{ runner.temp }}/g14-captures/
+          if-no-files-found: warn
+          retention-days: 30
+  projection:
+    needs: integration
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          python3 -m pip install --disable-pip-version-check 'shapely==2.1.2' 'py7zr==1.0.0' 'geopandas==1.1.2' 'pyproj==3.7.2' 'beautifulsoup4==4.13.4' 'playwright==1.58.0'
+          python3 -m playwright install chromium
+      - uses: actions/download-artifact@v4
+        with:
+          name: territoires-g14-2013-recette-NON-PUBLIABLE
+          path: ${{ runner.temp }}/g14-candidats
+      - name: Préparer ou vérifier la projection publique
+        run: |
+          if ! test -f docs/data/territoires/cira-metropole-reference-2013.geojson; then
+            python3 recette/territoires/preparer_g14_publication.py --ci --input "$RUNNER_TEMP/g14-candidats"
+          fi
+          python3 recette/territoires/verifier_g14_publication.py
+          for n in 07 08 09 10 11; do
+            python3 "recette/territoires/verifier_g${n}_publication.py"
+          done
+          for test in test_territoires_publication.py test_lieux_publication_multiechelon.py test_lieux_ui.py test_lieux_ponts_2017_2020.py; do
+            python3 -m unittest discover -s tests -p "$test" -v
+          done
+          node --check docs/assets/lieux-multiechelon.js
+          node --check docs/assets/territoires.js
+      - name: Vérifier les états publics et le maintien des repères
+        run: |
+          node - <<'JS'
+          const assert=require('node:assert/strict'),cp=require('node:child_process');
+          const a=JSON.parse(cp.execFileSync('git',['show','6e5707feecafa8ac33492576e77af3d7617a6061:docs/data/territoires/registre.json']));
+          const b=require('./docs/data/territoires/registre.json');
+          const api=require('./docs/assets/territoires.js');
+          let active=0,exact=0;
+          for(let y=1943;y<=2026;y++){
+            for(const ref of [false,true]){
+              const x=api.selection(a,y,ref),z=api.selection(b,y,ref);
+              if(y!==2013)assert.deepEqual(z,x);
+              else{
+                assert.equal(z.length,7);
+                assert.equal(z.filter(r=>!r.isReference).length,6);
+                assert.equal(z.filter(r=>r.visible).length,ref?7:6);
+                assert.deepEqual(z.find(r=>r.t.key.endsWith('-outre-mer')),x.find(r=>r.t.key.endsWith('-outre-mer')));
+              }
+              if(ref){active+=z.length;exact+=z.filter(r=>!r.isReference).length;}
+            }
+          }
+          assert.equal(active,202);assert.equal(exact,70);
+          console.log('G14 projection : 84 états, 70/202 concordances de millésime ; seul 2013 change.');
+          JS
+      - name: Recette Chromium sur les fichiers destinés à la publication
+        run: |
+          python3 recette/territoires/test_g14_navigateur.py --site docs --captures "$RUNNER_TEMP/g14-public/g14"
+          python3 recette/territoires/test_g12_navigateur.py --site docs --captures "$RUNNER_TEMP/g14-public/g12"
+          python3 recette/territoires/g05/test_prototype_navigateur.py --site docs --captures "$RUNNER_TEMP/g14-public/g05"
+          python3 recette/territoires/g06/test_navigation.py --site docs --captures "$RUNNER_TEMP/g14-public/g06"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: territoires-g14-projection-captures
+          path: ${{ runner.temp }}/g14-public/
           if-no-files-found: warn
           retention-days: 30
