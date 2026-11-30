@@ -74,9 +74,18 @@ def main():
                             year(y);admin(y,"departement");ready(y);painted()
                             level("region");admin(y,"region");ready(y)
                             panel=page.locator("#territoires-panel");rows=page.locator("#territoires-list button")
-                            row=rows.first;row.click()
+                            row=rows.first
+                            key=row.get_attribute("data-version")
+                            # La sélection est conservée entre millésimes lorsque
+                            # la version réglementaire reste active. Un second clic
+                            # sur la même ligne ferme la fiche : ne pas la fermer ici.
+                            if row.get_attribute("aria-pressed")!="true":row.click()
+                            assert panel.get_attribute("data-selected")==key,(variant,width,y,key)
                             detail=page.locator("#territoires-detail")
-                            assert detail.locator(".territoires-organisme-link").count()==1
+                            v=next(v for v in registry["versions"] if v["key"]==key)
+                            expected="../organismes/#"+ts[v["territory_key"]]["authority_id"]
+                            link=detail.locator(".territoires-organisme-link")
+                            assert link.count()==1 and link.get_attribute("href")==expected,(variant,width,y,key,detail.inner_text())
                             page.locator("#reference").uncheck();ready(y,False)
                             assert rows.locator(".is-hidden").count()==rows.locator(".is-reference").count()
                             page.locator("#reference").check();ready(y)
