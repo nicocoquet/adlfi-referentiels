@@ -41,6 +41,22 @@ def main():
     # sauf registre, manifeste et trois fichiers d'interface explicitement modifiés.
     changed=set(subprocess.check_output(["git","diff","--name-only",BASE,"--","docs"],cwd=ROOT,text=True).splitlines())
     allowed={REG,MAN,INDEX,*UI,*PATHS.values()}
+    # G16.2 : autorisation limitée à la livraison qualifiée, jamais à un préfixe ouvert.
+    # Les 28 fichiers sont de plus vérifiés intégralement par la CI G16.
+    dist="docs/data/territoires-diffusion/"
+    if any(p.startswith(dist) for p in changed):
+        proof=json.loads((ROOT/"recette/territoires/g16/rapport-g16-1-synthese.json").read_bytes())["report"]
+        raw=(ROOT/(dist+"manifest.json")).read_bytes()
+        require(sha(raw)==proof["manifest_sha256"],"Manifeste G16 non qualifié")
+        manifest=json.loads(raw)
+        resources=manifest["resources"]
+        expected={dist+"manifest.json",*(dist+p for p in resources)}
+        require(len(expected)==proof["distribution"]["files"]==28,"Périmètre G16")
+        require({p for p in changed if p.startswith(dist)}==expected,"Dépôt G16 incomplet ou surnuméraire")
+        for p,m in resources.items():
+            raw=(ROOT/(dist+p)).read_bytes()
+            require(sha(raw)==m["sha256"] and len(raw)==m["bytes"],"Ressource G16 "+p)
+        allowed.update(expected)
     require(changed<=allowed,"Autres fichiers publics modifiés : "+str(sorted(changed-allowed)))
     for path in UI:require("20261130-g14" in (ROOT/path).read_text(),"Cache "+path)
     print("G14 publication OK : 124 géométries, 118 entrées administratives, 72 associations, 14 produits ; parité exacte et fonds antérieurs inchangés.")
