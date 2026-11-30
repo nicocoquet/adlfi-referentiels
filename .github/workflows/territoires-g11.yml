@@ -3,6 +3,8 @@ on:
   pull_request:
     paths:
       - 'recette/territoires/diagnostiquer_g11_fonds_2020.py'
+      - 'recette/territoires/reconstruire_g11_fonds_2020.py'
+      - 'recette/territoires/rapport-g11-diagnostic-2020.json'
       - '.github/workflows/territoires-g11.yml'
   workflow_dispatch:
 permissions:
@@ -29,6 +31,21 @@ jobs:
           set -euo pipefail
           python3 recette/territoires/diagnostiquer_g11_fonds_2020.py --archive "$RUNNER_TEMP/ADMIN-EXPRESS-COG_2-1__SHP__FRA_2020-11-20.7z" --output "$RUNNER_TEMP/g11-diagnostic"
           git diff --exit-code -- docs
+      - name: Reconstruire et reproduire les trois fonds
+        run: |
+          set -euo pipefail
+          for nom in g11-reconstruction g11-reproduction; do
+            python3 recette/territoires/reconstruire_g11_fonds_2020.py --archive "$RUNNER_TEMP/ADMIN-EXPRESS-COG_2-1__SHP__FRA_2020-11-20.7z" --output "$RUNNER_TEMP/$nom"
+          done
+          diff -qr "$RUNNER_TEMP/g11-reconstruction" "$RUNNER_TEMP/g11-reproduction"
+          git diff --exit-code -- docs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: territoires-g11-2020-CANDIDATS
+          path: ${{ runner.temp }}/g11-reconstruction/
+          if-no-files-found: warn
+          retention-days: 30
       - uses: actions/upload-artifact@v4
         if: always()
         with:
