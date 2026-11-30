@@ -4,6 +4,10 @@ on:
     paths:
       - 'recette/territoires/diagnostiquer_g11_fonds_2020.py'
       - 'recette/territoires/reconstruire_g11_fonds_2020.py'
+      - 'recette/territoires/assembler_g11_recette.py'
+      - 'recette/territoires/test_g11_navigateur.py'
+      - 'recette/territoires/mesurer_g11_fonds_2020.py'
+      - 'recette/territoires/rapport-g11-reconstruction-2020.json'
       - 'recette/territoires/rapport-g11-diagnostic-2020.json'
       - '.github/workflows/territoires-g11.yml'
   workflow_dispatch:
@@ -52,4 +56,83 @@ jobs:
           name: territoires-g11-diagnostic-2020
           path: ${{ runner.temp }}/g11-diagnostic/
           if-no-files-found: warn
+          retention-days: 30
+  integration:
+    needs: diagnostic
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          python3 -m pip install --disable-pip-version-check 'shapely==2.1.2' 'playwright==1.58.0'
+          python3 -m playwright install chromium
+      - uses: actions/download-artifact@v4
+        with:
+          name: territoires-g11-2020-CANDIDATS
+          path: ${{ runner.temp }}/g11-produits
+      - name: Assembler et contrôler les unions régionales et CTRA sur une copie isolée
+        run: |
+          python3 recette/territoires/assembler_g11_recette.py --input "$RUNNER_TEMP/g11-produits" --site "$RUNNER_TEMP/g11-site"
+          git diff --exit-code -- docs
+      - name: Contrôler les 84 états et les associations 2020
+        run: |
+          node - <<'JS'
+          const assert=require('node:assert/strict');
+          const path=require('node:path');
+          const dir=path.join(process.env.RUNNER_TEMP,'g11-site');
+          const old=require('./docs/data/territoires/registre.json');
+          const reg=require(path.join(dir,'data/territoires/registre.json'));
+          const api=require(path.join(dir,'assets/territoires.js'));
+          assert.equal(reg.bindings.length,66);
+          assert.equal(reg.products.length,13);
+          assert.deepEqual(reg.bindings.slice(0,61),old.bindings);
+          assert.deepEqual(reg.products.slice(0,12),old.products);
+          for(const k of Object.keys(old))if(k!=='bindings'&&k!=='products')assert.deepEqual(reg[k],old[k],k);
+          let total=0,exact=0;
+          for(let y=1943;y<=2026;y++){
+            const a=api.selection(old,y,true), b=api.selection(reg,y,true);
+            total+=b.length;exact+=b.filter(x=>!x.isReference).length;
+            assert.equal(a.length,b.length);
+            if(y!==2020)assert.deepEqual(a,b);
+            else{
+              assert.equal(b.length,6);
+              assert.equal(b.filter(x=>!x.isReference).length,5);
+              for(const x of b)if(!x.isReference){
+                assert.equal(x.b.product_key,'g11-ctra-2020');
+                assert.equal(x.b.geometry_edition,'2020-11-20');
+                assert.equal(x.b.historical_boundary_certified,false);
+              }
+              assert.equal(api.selection(reg,y,false).filter(x=>x.visible).length,5);
+            }
+          }
+          assert.equal(total,202);
+          assert.equal(exact,64);
+          console.log('G11 Node OK : 84 états, 64/202 concordances de millésime ; aucune autre année modifiée.');
+          JS
+      - name: Comparer poids et rendu des fonds 2020
+        run: |
+          python3 recette/territoires/mesurer_g11_fonds_2020.py --current docs --candidate "$RUNNER_TEMP/g11-site" --output "$RUNNER_TEMP/performances-g11"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: territoires-g11-performances-2020
+          path: ${{ runner.temp }}/performances-g11/
+          if-no-files-found: error
+          retention-days: 30
+      - name: Tester la continuité annuelle et les liens dans Chromium
+        run: |
+          python3 recette/territoires/test_g11_navigateur.py --site "$RUNNER_TEMP/g11-site" --captures "$RUNNER_TEMP/captures-g11/g11"
+          python3 recette/territoires/g06/test_navigation.py --site "$RUNNER_TEMP/g11-site" --captures "$RUNNER_TEMP/captures-g11/g06"
+          git diff --exit-code -- docs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: territoires-g11-integration-captures
+          path: ${{ runner.temp }}/captures-g11/
+          if-no-files-found: ignore
           retention-days: 30
