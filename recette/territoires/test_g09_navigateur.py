@@ -60,9 +60,9 @@ def main():
         page.screenshot(path=str(a.captures/"g09-2016-departements.png"),full_page=True)
         year(2015);ready(2015,7,6)
         assert rows.filter(has_text="CIRA Sud-Ouest").get_attribute("data-geometry-year")=="2015"
-        year(2017);ready(2017,7,0)
+        year(2017);ready(2017,7,6)
         page.locator("#reference").check();ready(2017,7,7)
-        assert rows.filter(has_text="CIRA Sud-Ouest").get_attribute("data-geometry-year")=="2015"
+        assert rows.filter(has_text="CIRA Sud-Ouest").get_attribute("data-geometry-year")=="2017"
         assert "Transition" in page.locator("#territoires-status").inner_text()
         year(2026);ready(2026,6,6)
         page.set_viewport_size({"width":390,"height":844})

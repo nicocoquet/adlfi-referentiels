@@ -83,11 +83,11 @@ def main():
             if y==2017:
                 page.wait_for_function("document.querySelector(\'#map-status\').textContent.includes(\'édition 2017-06-19\')",timeout=30000)
                 assert "Transition" in page.locator("#territoires-status").inner_text()
-                assert page.locator("#territoires-list .is-reference").count()==7
+                assert page.locator("#territoires-list .is-reference").count()==1
                 capture("g05-transition-2017")
         year(2015);ready(2015,7,7)
         page.locator("#reference").uncheck();ready(2015,7,6)
-        year(2017);ready(2017,7,0)
+        year(2017);ready(2017,7,6)
         page.locator("#reference").check();ready(2017,7,7)
         page.locator("#territoires-list button").filter(has_text="CIRA Outre-mer").click()
         assert "Saint-Martin" in page.locator("#territoires-detail").inner_text()

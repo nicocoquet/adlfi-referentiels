@@ -10,9 +10,12 @@ def main():
     reconstruction=m["modules"]["lieux"]["ressorts_archeologiques"].pop("reconstruction_2015")
     e=m["modules"]["lieux"]["ressorts_archeologiques"]
     e.pop("reconstruction_2016")
+    e.pop("reconstruction_2017")
     e["associations_geometriques"]=49
     e["millesimes_geometriques"].remove(2016)
+    e["millesimes_geometriques"].remove(2017)
     e["geometries"].remove("data/territoires/cira-metropole-reference-2016.geojson")
+    e["geometries"].remove("data/territoires/cira-metropole-reference-2017.geojson")
     require(m==before,"Manifeste hors reconstructions 2015/2016")
     require(reconstruction["qualification_commit"]==QUAL and reconstruction["precision_coordonnees_degres"]==0.00001
             and reconstruction["historical_boundary_certified"] is False,"Métadonnées")
