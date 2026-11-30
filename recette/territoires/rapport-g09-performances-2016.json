@@ -1,0 +1,186 @@
+{
+  "schema": "adlfi.recette.territoires.g09.performances.v1",
+  "commit": "2795c00c97ea995c39af2e0981a97fa8989eb503",
+  "run": 46387745030,
+  "job": 141742678611,
+  "report": {
+    "status": "DIAGNOSTIC_NON_PUBLIABLE",
+    "sizes": {
+      "actuel": {
+        "departements": {
+          "bytes": 993804,
+          "gzip_bytes": 339521
+        },
+        "regions": {
+          "bytes": 408301,
+          "gzip_bytes": 137130
+        },
+        "cira": {
+          "bytes": 586170,
+          "gzip_bytes": 201350
+        },
+        "total": {
+          "bytes": 1988275,
+          "gzip_bytes": 678001
+        }
+      },
+      "g09": {
+        "departements": {
+          "bytes": 1718167,
+          "gzip_bytes": 574451
+        },
+        "regions": {
+          "bytes": 722155,
+          "gzip_bytes": 247631
+        },
+        "cira": {
+          "bytes": 589588,
+          "gzip_bytes": 202391
+        },
+        "total": {
+          "bytes": 3029910,
+          "gzip_bytes": 1024473
+        }
+      }
+    },
+    "budgets_proposes_octets": {
+      "departements": 2000000,
+      "regions": 1050000,
+      "cira": 1050000
+    },
+    "samples": [
+      {
+        "variant": "actuel",
+        "viewport": 1400,
+        "rep": 1,
+        "region_ms": 62.4,
+        "departement_ms": 64.2,
+        "cira_ms": 133
+      },
+      {
+        "variant": "g09",
+        "viewport": 1400,
+        "rep": 1,
+        "region_ms": 63.1,
+        "departement_ms": 98,
+        "cira_ms": 166.5
+      },
+      {
+        "variant": "g09",
+        "viewport": 1400,
+        "rep": 2,
+        "region_ms": 61.5,
+        "departement_ms": 97.9,
+        "cira_ms": 135.1
+      },
+      {
+        "variant": "actuel",
+        "viewport": 1400,
+        "rep": 2,
+        "region_ms": 64.7,
+        "departement_ms": 64.6,
+        "cira_ms": 150.4
+      },
+      {
+        "variant": "actuel",
+        "viewport": 1400,
+        "rep": 3,
+        "region_ms": 59.3,
+        "departement_ms": 64.9,
+        "cira_ms": 137
+      },
+      {
+        "variant": "g09",
+        "viewport": 1400,
+        "rep": 3,
+        "region_ms": 57.8,
+        "departement_ms": 97.9,
+        "cira_ms": 166.3
+      },
+      {
+        "variant": "actuel",
+        "viewport": 390,
+        "rep": 1,
+        "region_ms": 56.4,
+        "departement_ms": 64.2,
+        "cira_ms": 134.5
+      },
+      {
+        "variant": "g09",
+        "viewport": 390,
+        "rep": 1,
+        "region_ms": 65.7,
+        "departement_ms": 81,
+        "cira_ms": 133.4
+      },
+      {
+        "variant": "g09",
+        "viewport": 390,
+        "rep": 2,
+        "region_ms": 58.2,
+        "departement_ms": 80.4,
+        "cira_ms": 133.5
+      },
+      {
+        "variant": "actuel",
+        "viewport": 390,
+        "rep": 2,
+        "region_ms": 84.1,
+        "departement_ms": 64.8,
+        "cira_ms": 150
+      },
+      {
+        "variant": "actuel",
+        "viewport": 390,
+        "rep": 3,
+        "region_ms": 51.3,
+        "departement_ms": 64.5,
+        "cira_ms": 133.4
+      },
+      {
+        "variant": "g09",
+        "viewport": 390,
+        "rep": 3,
+        "region_ms": 59.1,
+        "departement_ms": 81.1,
+        "cira_ms": 150.3
+      }
+    ],
+    "medians_ms": [
+      {
+        "variant": "actuel",
+        "viewport": 1400,
+        "region_ms": 62.4,
+        "departement_ms": 64.6,
+        "cira_ms": 137
+      },
+      {
+        "variant": "actuel",
+        "viewport": 390,
+        "region_ms": 56.4,
+        "departement_ms": 64.5,
+        "cira_ms": 134.5
+      },
+      {
+        "variant": "g09",
+        "viewport": 1400,
+        "region_ms": 61.5,
+        "departement_ms": 97.9,
+        "cira_ms": 166.3
+      },
+      {
+        "variant": "g09",
+        "viewport": 390,
+        "region_ms": 59.1,
+        "departement_ms": 81,
+        "cira_ms": 133.5
+      }
+    ],
+    "limits": "Chromium headless, deux serveurs locaux identiques, trois répétitions par variante et viewport ; ordre alterné, caches neufs, tuiles OSM bloquées. CIRA actuelles = repère 2015 reconstruit ; CIRA G09 = contours 2016. Gzip simulé, pas débit réseau réel ni appareil mobile physique."
+  },
+  "decision": {
+    "precision_decimales": 5,
+    "budget_departement_2016_octets": 2000000,
+    "autres_budgets_inchanges": true
+  }
+}

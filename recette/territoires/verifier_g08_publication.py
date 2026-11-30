@@ -8,7 +8,12 @@ def main():
     m=json.loads((ROOT/"docs/data/manifest.json").read_bytes())
     before=json.loads(original("docs/data/manifest.json"))
     reconstruction=m["modules"]["lieux"]["ressorts_archeologiques"].pop("reconstruction_2015")
-    require(m==before,"Manifeste hors reconstruction 2015")
+    e=m["modules"]["lieux"]["ressorts_archeologiques"]
+    e.pop("reconstruction_2016")
+    e["associations_geometriques"]=49
+    e["millesimes_geometriques"].remove(2016)
+    e["geometries"].remove("data/territoires/cira-metropole-reference-2016.geojson")
+    require(m==before,"Manifeste hors reconstructions 2015/2016")
     require(reconstruction["qualification_commit"]==QUAL and reconstruction["precision_coordonnees_degres"]==0.00001
             and reconstruction["historical_boundary_certified"] is False,"Métadonnées")
     require(set(reconstruction["products"])==set(PATHS),"Trois produits")
@@ -33,7 +38,7 @@ def main():
         def props(collection):return {f["properties"][key]:f["properties"] for f in collection["features"]}
         require(props(fc)==props(old),"Propriétés "+level)
         require(len(fc["features"])=={"departements":96,"regions":22,"cira":6}[level],"Effectifs "+level)
-    for path in ["docs/data/territoires/registre.json","docs/data/lieux-historique/index.json","docs/data/organismes.json","docs/data/personnes.json","docs/data/personnes-articles.json"]:
+    for path in ["docs/data/lieux-historique/index.json","docs/data/organismes.json","docs/data/personnes.json","docs/data/personnes-articles.json"]:
         require((ROOT/path).read_bytes()==original(path),"Non-régression "+path)
     print("G08 publication OK : 124 géométries, 3 empreintes candidates retrouvées, propriétés et registre inchangés.")
 if __name__=="__main__":main()

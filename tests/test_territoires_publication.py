@@ -39,7 +39,7 @@ class TerritoiresPublication(unittest.TestCase):
             self.assertNotIn("authority_id_candidate",t)
         self.assertEqual(p["annual_states"],self.qual["annual_states"])
         self.assertEqual(p["bindings"][:14],self.qual["bindings"])
-        self.assertEqual(len(p["bindings"]),49)
+        self.assertEqual(len(p["bindings"]),55)
         self.assertEqual(p["sources"],self.reg["sources"])
         self.assertEqual(p["non_regulatory_evidence"],self.reg["non_regulatory_evidence"])
         self.assertEqual(p["documentary_reservations"],self.reg["open_questions"])
@@ -102,7 +102,7 @@ class TerritoiresPublication(unittest.TestCase):
         for year in range(2015,2027):
             for level in ("regions","departements"):
                 rel=f"docs/data/lieux-historique/{level}-{year}.geojson"
-                if year==2015:
+                if year in (2015,2016):
                     self.assertEqual(subprocess.check_output(["git","show","6b96c81e040f744732f697c96cb3408ea98d5ef6:"+rel],cwd=ROOT),git_original(rel))
                 else:
                     self.assertEqual((ROOT/rel).read_bytes(),git_original(rel))

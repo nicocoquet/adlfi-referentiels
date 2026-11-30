@@ -16,7 +16,7 @@ class PublicationLieuxMultiechelon(unittest.TestCase):
         parents = {}
         for (year, niveau), nombre in attendu.items():
             path = DATA / f"{niveau}-{year}.geojson"
-            self.assertLess(path.stat().st_size, 2_000_000 if (year, niveau)==(2015, "departements") else 1_050_000, path.name)
+            self.assertLess(path.stat().st_size, 2_000_000 if year in (2015, 2016) and niveau=="departements" else 1_050_000, path.name)
             geo = json.loads(path.read_text(encoding="utf8"))
             self.assertEqual(geo["type"], "FeatureCollection")
             source = geo["provenance"]

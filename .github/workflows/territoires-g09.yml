@@ -1,0 +1,205 @@
+name: Territoires — G09.1 reconstruction 2016
+on:
+  pull_request:
+    paths:
+      - 'recette/territoires/reconstruire_g09_fonds_2016.py'
+      - 'recette/territoires/assembler_g09_recette.py'
+      - 'recette/territoires/test_g09_navigateur.py'
+      - 'recette/territoires/mesurer_g09_fonds_2016.py'
+      - 'recette/territoires/preparer_g09_publication.py'
+      - 'recette/territoires/verifier_g09_publication.py'
+      - 'docs/data/lieux-historique/*-2016.geojson'
+      - 'docs/data/territoires/**'
+      - 'recette/territoires/rapport-g09-qualification-2016.json'
+      - '.github/workflows/territoires-g09.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  qualification:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: '2795c00c97ea995c39af2e0981a97fa8989eb503'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -m pip install --disable-pip-version-check 'shapely==2.1.2' 'py7zr==1.0.0' 'geopandas==1.1.2' 'pyproj==3.7.2'
+      - name: Récupérer et vérifier l'archive IGN déjà qualifiée
+        run: |
+          set -euo pipefail
+          curl -fSL --retry 3 --connect-timeout 20 --max-time 180 'https://data.geopf.fr/telechargement/download/GEOFLA/GEOFLA_2-2_DEPARTEMENT_SHP_LAMB93_FXX_2016-06-28/GEOFLA_2-2_DEPARTEMENT_SHP_LAMB93_FXX_2016-06-28.7z' -o "$RUNNER_TEMP/geofla2016.7z"
+          echo "8e1538791c12b7679ef0ffb638a0fc53f8e9dede359c170af6e15576826ea91a  $RUNNER_TEMP/geofla2016.7z" | sha256sum --check
+          python3 - <<'PY'
+          import os,py7zr
+          from pathlib import Path
+          root=Path(os.environ["RUNNER_TEMP"])
+          with py7zr.SevenZipFile(root/"geofla2016.7z") as a:
+              a.extractall(root/"geofla-extrait")
+          PY
+      - name: Reconstruire et reproduire les trois échelons
+        run: |
+          set -euo pipefail
+          mapfile -t fichiers < <(find "$RUNNER_TEMP/geofla-extrait" -iname departement.shp)
+          test "${#fichiers[@]}" -eq 1
+          for nom in g09 g09-reproduction; do
+            python3 recette/territoires/reconstruire_g09_fonds_2016.py --archive "$RUNNER_TEMP/geofla2016.7z" --shp "${fichiers[0]}" --output "$RUNNER_TEMP/$nom"
+          done
+          diff -qr "$RUNNER_TEMP/g09" "$RUNNER_TEMP/g09-reproduction"
+          git diff --exit-code -- docs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: territoires-g09-2016-CANDIDATS
+          path: ${{ runner.temp }}/g09/
+          if-no-files-found: warn
+          retention-days: 30
+  integration:
+    needs: qualification
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: '2795c00c97ea995c39af2e0981a97fa8989eb503'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          python3 -m pip install --disable-pip-version-check 'shapely==2.1.2' 'playwright==1.58.0'
+          python3 -m playwright install chromium
+      - uses: actions/download-artifact@v4
+        with:
+          name: territoires-g09-2016-CANDIDATS
+          path: ${{ runner.temp }}/g09-produits
+      - name: Assembler et vérifier les unions dans une copie isolée
+        run: |
+          python3 recette/territoires/assembler_g09_recette.py --input "$RUNNER_TEMP/g09-produits" --site "$RUNNER_TEMP/g09-site"
+          git diff --exit-code -- docs
+      - name: Contrôler les 84 états et les six nouvelles associations
+        run: |
+          node - <<'JS'
+          const assert=require('node:assert/strict');
+          const path=require('node:path');
+          const dir=path.join(process.env.RUNNER_TEMP,'g09-site');
+          const old=require('./docs/data/territoires/registre.json');
+          const reg=require(path.join(dir,'data/territoires/registre.json'));
+          const api=require(path.join(dir,'assets/territoires.js'));
+          assert.equal(reg.bindings.length,55);
+          assert.equal(reg.products.length,11);
+          assert.deepEqual(reg.bindings.slice(0,49),old.bindings);
+          assert.deepEqual(reg.products.slice(0,10),old.products);
+          for(const k of Object.keys(old))if(k!=='bindings'&&k!=='products')assert.deepEqual(reg[k],old[k],k);
+          let total=0,exact=0;
+          for(let y=1943;y<=2026;y++){
+            const a=api.selection(old,y,true), b=api.selection(reg,y,true);
+            total+=b.length;
+            exact+=b.filter(x=>!x.isReference).length;
+            assert.equal(a.length,b.length);
+            if(y!==2016)assert.deepEqual(a,b);
+            else{
+              assert.equal(b.length,7);
+              assert.equal(b.filter(x=>!x.isReference).length,6);
+              for(const x of b)if(!x.isReference){
+                assert.equal(x.b.product_key,'g09-cira-2016');
+                assert.equal(x.b.geometry_edition,'2016-06-28');
+                assert.equal(x.b.historical_boundary_certified,false);
+              }
+              assert.equal(api.selection(reg,y,false).filter(x=>x.visible).length,6);
+            }
+          }
+          assert.equal(total,202);
+          assert.equal(exact,53);
+          console.log('G09 Node OK : 84 états, 53/202 concordances de millésime ; aucune autre année modifiée.');
+          JS
+      - name: Comparer le poids et le rendu des fonds 2016
+        run: |
+          python3 recette/territoires/mesurer_g09_fonds_2016.py --current docs --candidate "$RUNNER_TEMP/g09-site" --output "$RUNNER_TEMP/performances-g09"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: territoires-g09-performances-2016
+          path: ${{ runner.temp }}/performances-g09/
+          if-no-files-found: error
+          retention-days: 30
+      - name: Tester Chromium et les non-régressions
+        run: |
+          set -euo pipefail
+          python3 recette/territoires/test_g09_navigateur.py --site "$RUNNER_TEMP/g09-site" --captures "$RUNNER_TEMP/captures-g09/g09"
+          python3 recette/territoires/test_g07_navigateur.py --public --site "$RUNNER_TEMP/g09-site" --captures "$RUNNER_TEMP/captures-g09/g07"
+          python3 recette/territoires/g05/test_prototype_navigateur.py --site "$RUNNER_TEMP/g09-site" --captures "$RUNNER_TEMP/captures-g09/g05"
+          python3 recette/territoires/g06/test_navigation.py --site "$RUNNER_TEMP/g09-site" --captures "$RUNNER_TEMP/captures-g09/g06"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: territoires-g09-integration-captures
+          path: ${{ runner.temp }}/captures-g09/
+          if-no-files-found: ignore
+          retention-days: 30
+  projection:
+    needs: integration
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/download-artifact@v4
+        with:
+          name: territoires-g09-2016-CANDIDATS
+          path: ${{ runner.temp }}/g09-produits
+      - name: Préparer ou vérifier la projection publique
+        run: |
+          set -euo pipefail
+          if ! test -f docs/data/territoires/cira-metropole-reference-2016.geojson; then
+            python3 recette/territoires/preparer_g09_publication.py --ci --input "$RUNNER_TEMP/g09-produits"
+          fi
+          python3 recette/territoires/verifier_g09_publication.py
+          python3 recette/territoires/verifier_g08_publication.py
+          python3 recette/territoires/verifier_g07_publication.py
+          python3 -m unittest discover -s tests -p test_territoires_publication.py -v
+          python3 -m unittest discover -s tests -p test_lieux_publication_multiechelon.py -v
+          python3 -m unittest discover -s tests -p test_lieux_ui.py -v
+          node --check docs/assets/lieux-multiechelon.js
+          node --check docs/assets/territoires.js
+      - name: Vérifier les 84 états publics
+        run: |
+          node - <<'JS'
+          const assert=require('node:assert/strict');
+          const r=require('./docs/data/territoires/registre.json');
+          const api=require('./docs/assets/territoires.js');
+          let total=0,exact=0;
+          for(let y=1943;y<=2026;y++){
+            const rows=api.selection(r,y,true);
+            total+=rows.length;exact+=rows.filter(x=>!x.isReference).length;
+            assert.equal(rows.length,y<=1994?0:y<=2007?6:y<=2017?7:6);
+            assert.equal(api.selection(r,y,false).filter(x=>x.visible).length,[2015,2016,2026].includes(y)?6:[2018,2019,2021,2022,2023,2024,2025].includes(y)?5:0);
+          }
+          assert.equal(total,202);assert.equal(exact,53);
+          console.log('G09 projection : 84 états, 53/202 concordances de millésime');
+          JS
+      - name: Tester Chromium sur la projection publique
+        run: |
+          python3 -m pip install --disable-pip-version-check 'playwright==1.58.0'
+          python3 -m playwright install chromium
+          python3 recette/territoires/test_g09_navigateur.py --site docs --captures "$RUNNER_TEMP/captures-g09-public/g09"
+          python3 recette/territoires/test_g07_navigateur.py --public --site docs --captures "$RUNNER_TEMP/captures-g09-public/g07"
+          python3 recette/territoires/g05/test_prototype_navigateur.py --site docs --captures "$RUNNER_TEMP/captures-g09-public/g05"
+          python3 recette/territoires/g06/test_navigation.py --site docs --captures "$RUNNER_TEMP/captures-g09-public/g06"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: territoires-g09-projection-captures
+          path: ${{ runner.temp }}/captures-g09-public/
+          if-no-files-found: ignore
+          retention-days: 30

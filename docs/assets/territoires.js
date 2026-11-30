@@ -93,7 +93,7 @@ function attach(map,L,options){
    panel.dataset.year=String(year);panel.dataset.state='loading';panel.dataset.active='0';panel.dataset.drawn='0';
    status.textContent='Chargement des ressorts…';
    try{
-     source=await fetchJSON(options.root+'registre.json?v=20261129-g07');
+     source=await fetchJSON(options.root+'registre.json?v=20261130-g09');
      if(token!==sequence)return;
      const rows=selection(source,year,reference);
      let inactiveRequest=false;
@@ -141,7 +141,8 @@ function attach(map,L,options){
      if(rows.some(r=>r.isReference))msg+=' Les millésimes des contours sont indiqués séparément ; les repères hors année sont discontinus et peuvent être masqués.';
      if(inactiveRequest)msg+=' Le ressort demandé n’est pas attesté pour cette année, ou son identifiant est inconnu.';
      if(year===2017)msg+=' Transition : ancien découpage annexé au 1er janvier ; dénomination législative CTRA depuis 2016, mandats effectifs à instruire.';
-     if(year>=1995&&year<=2017)msg+=year===2015?' CIRA métropolitaines : fond de référence 2015 reconstruit à partir du même fond administratif.':' CIRA métropolitaines : fond de référence 2015 reconstruit topologiquement, distinct du millésime sélectionné.';
+     if(year===2016)msg+=' CIRA métropolitaines : contours 2016 issus des départements rattachés aux anciennes régions COG 2015 ; la nouvelle région Occitanie chevauche deux ressorts. ';
+     else if(year>=1995&&year<=2017)msg+=year===2015?' CIRA métropolitaines : fond de référence 2015 reconstruit à partir du même fond administratif.':' CIRA métropolitaines : fond de référence 2015 reconstruit topologiquement, distinct du millésime sélectionné.';
      status.textContent=msg;panel.dataset.state='ready';panel.dataset.active=String(rows.length);panel.dataset.drawn=String(displayed.length);
    }catch(e){if(token!==sequence)return;clear();list.replaceChildren();detail.replaceChildren();panel.dataset.state='error';status.textContent='Ressorts indisponibles : '+e.message;}
  }
