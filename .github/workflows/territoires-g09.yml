@@ -6,6 +6,10 @@ on:
       - 'recette/territoires/assembler_g09_recette.py'
       - 'recette/territoires/test_g09_navigateur.py'
       - 'recette/territoires/mesurer_g09_fonds_2016.py'
+      - 'recette/territoires/preparer_g09_publication.py'
+      - 'recette/territoires/verifier_g09_publication.py'
+      - 'docs/data/lieux-historique/*-2016.geojson'
+      - 'docs/data/territoires/**'
       - 'recette/territoires/rapport-g09-qualification-2016.json'
       - '.github/workflows/territoires-g09.yml'
   workflow_dispatch:
@@ -17,6 +21,8 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: '2795c00c97ea995c39af2e0981a97fa8989eb503'
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -56,6 +62,8 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: '2795c00c97ea995c39af2e0981a97fa8989eb503'
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -130,5 +138,68 @@ jobs:
         with:
           name: territoires-g09-integration-captures
           path: ${{ runner.temp }}/captures-g09/
+          if-no-files-found: ignore
+          retention-days: 30
+  projection:
+    needs: integration
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/download-artifact@v4
+        with:
+          name: territoires-g09-2016-CANDIDATS
+          path: ${{ runner.temp }}/g09-produits
+      - name: Préparer ou vérifier la projection publique
+        run: |
+          set -euo pipefail
+          if ! test -f docs/data/territoires/cira-metropole-reference-2016.geojson; then
+            python3 recette/territoires/preparer_g09_publication.py --ci --input "$RUNNER_TEMP/g09-produits"
+          fi
+          python3 recette/territoires/verifier_g09_publication.py
+          python3 recette/territoires/verifier_g08_publication.py
+          python3 recette/territoires/verifier_g07_publication.py
+          python3 -m unittest discover -s tests -p test_territoires_publication.py -v
+          python3 -m unittest discover -s tests -p test_lieux_publication_multiechelon.py -v
+          python3 -m unittest discover -s tests -p test_lieux_ui.py -v
+          node --check docs/assets/lieux-multiechelon.js
+          node --check docs/assets/territoires.js
+      - name: Vérifier les 84 états publics
+        run: |
+          node - <<'JS'
+          const assert=require('node:assert/strict');
+          const r=require('./docs/data/territoires/registre.json');
+          const api=require('./docs/assets/territoires.js');
+          let total=0,exact=0;
+          for(let y=1943;y<=2026;y++){
+            const rows=api.selection(r,y,true);
+            total+=rows.length;exact+=rows.filter(x=>!x.isReference).length;
+            assert.equal(rows.length,y<=1994?0:y<=2007?6:y<=2017?7:6);
+            assert.equal(api.selection(r,y,false).filter(x=>x.visible).length,[2015,2016,2026].includes(y)?6:[2018,2019,2021,2022,2023,2024,2025].includes(y)?5:0);
+          }
+          assert.equal(total,202);assert.equal(exact,53);
+          console.log('G09 projection : 84 états, 53/202 concordances de millésime');
+          JS
+      - name: Tester Chromium sur la projection publique
+        run: |
+          python3 -m pip install --disable-pip-version-check 'playwright==1.58.0'
+          python3 -m playwright install chromium
+          python3 recette/territoires/test_g09_navigateur.py --site docs --captures "$RUNNER_TEMP/captures-g09-public/g09"
+          python3 recette/territoires/test_g07_navigateur.py --public --site docs --captures "$RUNNER_TEMP/captures-g09-public/g07"
+          python3 recette/territoires/g05/test_prototype_navigateur.py --site docs --captures "$RUNNER_TEMP/captures-g09-public/g05"
+          python3 recette/territoires/g06/test_navigation.py --site docs --captures "$RUNNER_TEMP/captures-g09-public/g06"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: territoires-g09-projection-captures
+          path: ${{ runner.temp }}/captures-g09-public/
           if-no-files-found: ignore
           retention-days: 30
