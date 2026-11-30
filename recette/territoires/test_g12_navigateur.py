@@ -7,6 +7,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 sys.path.insert(0,str(Path(__file__).resolve().parent/"g05"))
 from test_prototype_navigateur import serve
+from controle_requetes_diffusion import product_requested, no_original_requests
 
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument("--site",type=Path,required=True);p.add_argument("--captures",type=Path,required=True);a=p.parse_args()
@@ -52,7 +53,8 @@ def main():
                     row=rows.filter(has_text=t["label"])
                     require(row.count()==1,"Libellé "+v["key"])
                     require(row.get_attribute("data-geometry-year")==b["reference_date"][:4] and row.get_attribute("data-product")==b["product_key"],"Association "+v["key"])
-                    require(any("/"+products[b["product_key"]]["file"] in u for u in requests),"Produit "+v["key"])
+                    require(product_requested(a.site,requests,products[b["product_key"]]["file"]),"Produit "+v["key"])
+                    require(no_original_requests(a.site,requests),"Repli GeoJSON interdit")
                     row.click()
                     detail=page.locator("#territoires-detail")
                     require(t["authority_id"] in detail.inner_text(),"Identifiant "+v["key"])
