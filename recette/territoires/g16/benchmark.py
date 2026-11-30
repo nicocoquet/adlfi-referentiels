@@ -260,6 +260,67 @@ def navigation(browser, base, m, reg, width, height):
     return {"viewport":[width,height], "steps":steps}
 
 
+def forced_race(browser, base, m, reg):
+    """Inverser réellement l'ordre de résolution, sans modifier les fichiers publics."""
+    ctx, page, _, requests, errors = setup(browser)
+    page.goto(base+"lieux/?annee=2026",wait_until="domcontentloaded",timeout=60000)
+    def admin2026():
+        page.wait_for_function("""()=>document.querySelector('#map-status').textContent.includes('Échelon Région · 2026. 18 contours régionaux')""",timeout=60000)
+    def panel2026():
+        date = "2026-01-01"
+        n = sum(v["interval"]["from"]<=date and
+                (not v["interval"]["to_exclusive"] or date<v["interval"]["to_exclusive"])
+                for v in reg["versions"])
+        page.wait_for_function("""n=>{const p=document.querySelector('#territoires-panel');
+          return p.dataset.state==='ready'&&p.dataset.year==='2026'&&
+            p.dataset.active===String(n)&&p.dataset.drawn===String(n)}""",arg=n,timeout=60000)
+    def change(y):
+        page.locator("#year").evaluate("(el,y)=>{el.value=String(y);el.dispatchEvent(new Event('change',{bubbles:true}))}",y)
+    admin2026()
+    page.locator("#territoires-toggle").check()
+    panel2026()
+    rel = "lieux-historique/regions-2013.geojson"
+    delayed = m["mapping"][rel]["metadata"]
+    assert delayed not in diffusion_requests(requests), "La ressource doit être froide"
+    page.evaluate("""path=>{
+      const original=window.fetch.bind(window);
+      let release;
+      const gate=new Promise(r=>release=r);
+      window.g164Race={held:false,released:false,release:()=>{window.g164Race.released=true;release()}};
+      window.fetch=async(...args)=>{
+        const result=await original(...args);
+        const url=new URL(args[0] instanceof Request?args[0].url:args[0],document.baseURI);
+        if(url.pathname.endsWith('/'+path)){
+          window.g164Race.held=true;
+          await gate;
+        }
+        return result;
+      };
+    }""", delayed)
+    change(2013)
+    page.wait_for_function("()=>window.g164Race.held",timeout=60000)
+    assert page.locator("#year").input_value()=="2013"
+    change(2026)
+    admin2026()
+    panel2026()
+    assert page.evaluate("()=>!window.g164Race.released")
+    page.evaluate("()=>window.g164Race.release()")
+    # Joindre les reconstructions effectivement attendues par les couches 2013.
+    collections = [k for k in m["mapping"] if k==rel or
+                   (k.startswith("territoires/") and k.endswith("-2013.geojson"))]
+    page.evaluate("""async paths=>{await Promise.all(paths.map(
+      p=>AdlfiTerritoiresDiffusion.load('../data/'+p)))}""",collections)
+    page.evaluate(FRAMES)
+    assert page.locator("#map-status").inner_text().startswith("Échelon Région · 2026. 18 contours régionaux")
+    assert page.locator("#territoires-panel").get_attribute("data-year")=="2026"
+    assert page.locator("#territoires-panel").get_attribute("data-state")=="ready"
+    assert page.locator("#year").input_value()=="2026"
+    assert not errors, errors
+    ctx.close()
+    return {"held_collection":rel,"held_resource":delayed,"latest_year":2026,
+            "latest_ready_before_release":True,"latest_preserved_after_release":True}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--docs", type=Path, required=True)
@@ -276,14 +337,25 @@ def main():
                         "tas JS après GC dans le lecteur isolé, pas RSS ni mesure sur appareil mobile",
                         "référence GeoJSON : fetch et parsing seuls, sans vérification SHA ni rendu",
                         "un passage par scénario/viewport ; aucune conclusion statistique ni seuil temporel"]}
+    def checkpoint():
+        (a.output/"rapport-g16-4.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n")
+    report["status"]="MESURES_G16_4_PARTIELLES_NON_PUBLIEES"
+    checkpoint()
     with serve(a.docs) as base, sync_playwright() as pw:
         browser = pw.chromium.launch(headless=True,args=["--no-sandbox"])
         report["chromium"] = browser.version
         report["probe"] = probe_benchmark(browser,base,m)
+        checkpoint()
         report["baseline"] = baseline(browser,base,m)
-        report["navigation"] = [navigation(browser,base,m,reg,w,h) for w,h in ((1400,900),(390,844))]
+        checkpoint()
+        report["navigation"] = []
+        for w,h in ((1400,900),(390,844)):
+            report["navigation"].append(navigation(browser,base,m,reg,w,h))
+            checkpoint()
+        report["forced_race"] = forced_race(browser,base,m,reg)
         browser.close()
-    (a.output/"rapport-g16-4.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n")
+    report["status"]="MESURES_G16_4_NON_PUBLIEES"
+    checkpoint()
     print("G16.4 : invariants validés ; rapport",a.output/"rapport-g16-4.json",flush=True)
 
 
