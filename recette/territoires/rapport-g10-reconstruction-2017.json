@@ -1,0 +1,874 @@
+{
+  "commit": "9915d0799bf01210d7e3a80fe24973cadb0f243c",
+  "run": 46397997087,
+  "job": 141776843523,
+  "report": {
+    "schema": "adlfi.recette.territoires.g10.reconstruction.v1",
+    "status": "CANDIDATS_NON_PUBLIABLES_QUALIFIES",
+    "base_commit": "a4771f116a56c43c8aedf331660c89fc52b0db02",
+    "diagnostic_commit": "c87325e0ae93f4745f73abb7823e18c2440538f4",
+    "archive_sha256": "222c420c4edbbf6fac76a7426ff74f075feed337103794b5048ede92abcb0133",
+    "checks": {
+      "metropole_native": {
+        "count": 96,
+        "invalid": {},
+        "coverage_edges_valid": true,
+        "overlaps": [],
+        "vertices": 688130
+      },
+      "metropole_simplification": {
+        "count": 96,
+        "invalid": {},
+        "coverage_edges_valid": true,
+        "overlaps": [],
+        "vertices": 148741
+      },
+      "metropole_wgs84": {
+        "count": 96,
+        "invalid": {},
+        "coverage_edges_valid": true,
+        "overlaps": [],
+        "vertices": 148741
+      },
+      "metropole_departements_5": {
+        "count": 96,
+        "invalid": {},
+        "coverage_edges_valid": true,
+        "overlaps": [],
+        "vertices": 148741
+      },
+      "metropole_regions_5": {
+        "count": 13,
+        "invalid": {},
+        "coverage_edges_valid": true,
+        "overlaps": [],
+        "vertices": 63458
+      },
+      "metropole_cira_5": {
+        "count": 6,
+        "invalid": {},
+        "coverage_edges_valid": true,
+        "overlaps": [],
+        "vertices": 52116
+      },
+      "974_native": {
+        "count": 1,
+        "invalid": {},
+        "coverage_edges_valid": true,
+        "overlaps": [],
+        "vertices": 3497
+      },
+      "974_simplification": {
+        "count": 1,
+        "invalid": {},
+        "coverage_edges_valid": true,
+        "overlaps": [],
+        "vertices": 524
+      },
+      "974_wgs84": {
+        "count": 1,
+        "invalid": {},
+        "coverage_edges_valid": true,
+        "overlaps": [],
+        "vertices": 524
+      },
+      "974_departements_5": {
+        "count": 1,
+        "invalid": {},
+        "coverage_edges_valid": true,
+        "overlaps": [],
+        "vertices": 524
+      },
+      "974_regions_5": {
+        "count": 1,
+        "invalid": {},
+        "coverage_edges_valid": true,
+        "overlaps": [],
+        "vertices": 524
+      },
+      "971_native": {
+        "count": 1,
+        "invalid": {},
+        "coverage_edges_valid": true,
+        "overlaps": [],
+        "vertices": 9387
+      },
+      "971_simplification": {
+        "count": 1,
+        "invalid": {},
+        "coverage_edges_valid": true,
+        "overlaps": [],
+        "vertices": 1560
+      },
+      "971_wgs84": {
+        "count": 1,
+        "invalid": {},
+        "coverage_edges_valid": true,
+        "overlaps": [],
+        "vertices": 1560
+      },
+      "971_departements_5": {
+        "count": 1,
+        "invalid": {},
+        "coverage_edges_valid": true,
+        "overlaps": [],
+        "vertices": 1560
+      },
+      "971_regions_5": {
+        "count": 1,
+        "invalid": {},
+        "coverage_edges_valid": true,
+        "overlaps": [],
+        "vertices": 1560
+      },
+      "972_native": {
+        "count": 1,
+        "invalid": {},
+        "coverage_edges_valid": true,
+        "overlaps": [],
+        "vertices": 9217
+      },
+      "972_simplification": {
+        "count": 1,
+        "invalid": {},
+        "coverage_edges_valid": true,
+        "overlaps": [],
+        "vertices": 1312
+      },
+      "972_wgs84": {
+        "count": 1,
+        "invalid": {},
+        "coverage_edges_valid": true,
+        "overlaps": [],
+        "vertices": 1312
+      },
+      "972_departements_5": {
+        "count": 1,
+        "invalid": {},
+        "coverage_edges_valid": true,
+        "overlaps": [],
+        "vertices": 1312
+      },
+      "972_regions_5": {
+        "count": 1,
+        "invalid": {},
+        "coverage_edges_valid": true,
+        "overlaps": [],
+        "vertices": 1312
+      },
+      "973_native": {
+        "count": 1,
+        "invalid": {},
+        "coverage_edges_valid": true,
+        "overlaps": [],
+        "vertices": 7314
+      },
+      "973_simplification": {
+        "count": 1,
+        "invalid": {},
+        "coverage_edges_valid": true,
+        "overlaps": [],
+        "vertices": 4171
+      },
+      "973_wgs84": {
+        "count": 1,
+        "invalid": {},
+        "coverage_edges_valid": true,
+        "overlaps": [],
+        "vertices": 4171
+      },
+      "973_departements_5": {
+        "count": 1,
+        "invalid": {},
+        "coverage_edges_valid": true,
+        "overlaps": [],
+        "vertices": 4171
+      },
+      "973_regions_5": {
+        "count": 1,
+        "invalid": {},
+        "coverage_edges_valid": true,
+        "overlaps": [],
+        "vertices": 4171
+      },
+      "national_departements": {
+        "count": 101,
+        "invalid": {},
+        "coverage_edges_valid": true,
+        "overlaps": [],
+        "vertices": 157012
+      },
+      "national_regions": {
+        "count": 18,
+        "invalid": {},
+        "coverage_edges_valid": true,
+        "overlaps": [],
+        "vertices": 71729
+      },
+      "national_cira": {
+        "count": 6,
+        "invalid": {},
+        "coverage_edges_valid": true,
+        "overlaps": [],
+        "vertices": 52116
+      }
+    },
+    "products": {
+      "departements": {
+        "file": "departements-2017-CANDIDAT.geojson",
+        "sha256": "c78fb684376de1423754d31953f522b26ccf0dc30394ae544a553bd1b6ad8350",
+        "bytes": 3048920,
+        "count": 101,
+        "max_hausdorff_bords_m": 0.77944487531319,
+        "max_difference_relative": 0.00009928392476072265,
+        "details": {
+          "10": {
+            "hausdorff_bords_m": 0.6520601151517343,
+            "difference_symetrique_m2": 97220.27279182978,
+            "difference_relative": 0.000016142697849913963
+          },
+          "11": {
+            "hausdorff_bords_m": 0.6636822834070726,
+            "difference_symetrique_m2": 109953.21188776579,
+            "difference_relative": 0.000017302811917166123
+          },
+          "12": {
+            "hausdorff_bords_m": 0.6684490455032476,
+            "difference_symetrique_m2": 127315.19940567287,
+            "difference_relative": 0.00001451707428164739
+          },
+          "13": {
+            "hausdorff_bords_m": 0.6738300189481304,
+            "difference_symetrique_m2": 139284.16485264397,
+            "difference_relative": 0.000027337464164175584
+          },
+          "14": {
+            "hausdorff_bords_m": 0.6537857589010845,
+            "difference_symetrique_m2": 104236.59413437486,
+            "difference_relative": 0.00001859315561734083
+          },
+          "15": {
+            "hausdorff_bords_m": 0.6687115822615458,
+            "difference_symetrique_m2": 111617.48554821369,
+            "difference_relative": 0.00001935363381250153
+          },
+          "16": {
+            "hausdorff_bords_m": 0.6660790598813607,
+            "difference_symetrique_m2": 107605.18087842126,
+            "difference_relative": 0.00001804248613842536
+          },
+          "17": {
+            "hausdorff_bords_m": 0.6660440912557496,
+            "difference_symetrique_m2": 165185.56191914214,
+            "difference_relative": 0.00002344153589639767
+          },
+          "18": {
+            "hausdorff_bords_m": 0.6574021898994573,
+            "difference_symetrique_m2": 106140.948680824,
+            "difference_relative": 0.00001455353911249495
+          },
+          "19": {
+            "hausdorff_bords_m": 0.6651701218469669,
+            "difference_symetrique_m2": 99243.34949122142,
+            "difference_relative": 0.00001684975571708926
+          },
+          "21": {
+            "hausdorff_bords_m": 0.6445496112884888,
+            "difference_symetrique_m2": 127460.71066536124,
+            "difference_relative": 0.000014505348443387963
+          },
+          "22": {
+            "hausdorff_bords_m": 0.647978955721689,
+            "difference_symetrique_m2": 156245.37529136208,
+            "difference_relative": 0.000022373683752780768
+          },
+          "23": {
+            "hausdorff_bords_m": 0.664101824803387,
+            "difference_symetrique_m2": 99567.40739141901,
+            "difference_relative": 0.00001781316718367107
+          },
+          "24": {
+            "hausdorff_bords_m": 0.6627232637595692,
+            "difference_symetrique_m2": 123605.16477527688,
+            "difference_relative": 0.000013419850735149285
+          },
+          "25": {
+            "hausdorff_bords_m": 0.643898085563133,
+            "difference_symetrique_m2": 102791.48300418047,
+            "difference_relative": 0.00001959059229468579
+          },
+          "26": {
+            "hausdorff_bords_m": 0.6685762728601178,
+            "difference_symetrique_m2": 127223.99552168605,
+            "difference_relative": 0.000019412487058400454
+          },
+          "27": {
+            "hausdorff_bords_m": 0.6292036329076062,
+            "difference_symetrique_m2": 110909.21180430395,
+            "difference_relative": 0.000018378923900038647
+          },
+          "28": {
+            "hausdorff_bords_m": 0.637013077498793,
+            "difference_symetrique_m2": 104037.01344301926,
+            "difference_relative": 0.000017552562653168805
+          },
+          "29": {
+            "hausdorff_bords_m": 0.6564924155608944,
+            "difference_symetrique_m2": 271225.7479450746,
+            "difference_relative": 0.000040119003133600875
+          },
+          "30": {
+            "hausdorff_bords_m": 0.6588260073892106,
+            "difference_symetrique_m2": 126130.68324825037,
+            "difference_relative": 0.00002146642510523944
+          },
+          "31": {
+            "hausdorff_bords_m": 0.6652433954891165,
+            "difference_symetrique_m2": 169736.12014793674,
+            "difference_relative": 0.000026665285773358153
+          },
+          "32": {
+            "hausdorff_bords_m": 0.6556992624799962,
+            "difference_symetrique_m2": 111197.67609582897,
+            "difference_relative": 0.00001764066977514102
+          },
+          "33": {
+            "hausdorff_bords_m": 0.6495235598053117,
+            "difference_symetrique_m2": 139221.03369978268,
+            "difference_relative": 0.000013419932721087941
+          },
+          "34": {
+            "hausdorff_bords_m": 0.6475264139915311,
+            "difference_symetrique_m2": 100915.9390058626,
+            "difference_relative": 0.000016186944762888823
+          },
+          "35": {
+            "hausdorff_bords_m": 0.6517741555010724,
+            "difference_symetrique_m2": 117735.34008785924,
+            "difference_relative": 0.000017232850479512066
+          },
+          "36": {
+            "hausdorff_bords_m": 0.6574021898994573,
+            "difference_symetrique_m2": 97363.14758419713,
+            "difference_relative": 0.000014138118867797396
+          },
+          "37": {
+            "hausdorff_bords_m": 0.6545378395039337,
+            "difference_symetrique_m2": 92831.32532160122,
+            "difference_relative": 0.00001510237128103792
+          },
+          "38": {
+            "hausdorff_bords_m": 0.6602946660688318,
+            "difference_symetrique_m2": 118460.91283172411,
+            "difference_relative": 0.000015055296287312365
+          },
+          "39": {
+            "hausdorff_bords_m": 0.6461183666774781,
+            "difference_symetrique_m2": 100508.35317949516,
+            "difference_relative": 0.00001994219592629017
+          },
+          "40": {
+            "hausdorff_bords_m": 0.664655473723819,
+            "difference_symetrique_m2": 115933.99573214843,
+            "difference_relative": 0.000012395710724545001
+          },
+          "41": {
+            "hausdorff_bords_m": 0.6545378395039337,
+            "difference_symetrique_m2": 120670.38023505772,
+            "difference_relative": 0.000018819825428841018
+          },
+          "42": {
+            "hausdorff_bords_m": 0.657488727180093,
+            "difference_symetrique_m2": 109123.0128106586,
+            "difference_relative": 0.000022751509959947184
+          },
+          "43": {
+            "hausdorff_bords_m": 0.6593742109897615,
+            "difference_symetrique_m2": 102330.59094607994,
+            "difference_relative": 0.000020476185932601006
+          },
+          "44": {
+            "hausdorff_bords_m": 0.6509802949281663,
+            "difference_symetrique_m2": 121760.57657032326,
+            "difference_relative": 0.000017565165853594024
+          },
+          "45": {
+            "hausdorff_bords_m": 0.6604118797033531,
+            "difference_symetrique_m2": 108304.31981857006,
+            "difference_relative": 0.000015917400859534802
+          },
+          "46": {
+            "hausdorff_bords_m": 0.6614904103393874,
+            "difference_symetrique_m2": 94390.32734279227,
+            "difference_relative": 0.00001807554063122436
+          },
+          "47": {
+            "hausdorff_bords_m": 0.6582358587890412,
+            "difference_symetrique_m2": 101529.45164705627,
+            "difference_relative": 0.00001886261118543112
+          },
+          "48": {
+            "hausdorff_bords_m": 0.6588260073892106,
+            "difference_symetrique_m2": 83110.07597936112,
+            "difference_relative": 0.000016069101674799742
+          },
+          "49": {
+            "hausdorff_bords_m": 0.6480604223987169,
+            "difference_symetrique_m2": 121212.9839476322,
+            "difference_relative": 0.000016775048138737325
+          },
+          "50": {
+            "hausdorff_bords_m": 0.6547210340621548,
+            "difference_symetrique_m2": 136023.16123841924,
+            "difference_relative": 0.000022637237389342867
+          },
+          "51": {
+            "hausdorff_bords_m": 0.6459149641041633,
+            "difference_symetrique_m2": 120686.36398333486,
+            "difference_relative": 0.000014724121700805522
+          },
+          "52": {
+            "hausdorff_bords_m": 0.6469894061600129,
+            "difference_symetrique_m2": 113599.22201360707,
+            "difference_relative": 0.000018176739356446584
+          },
+          "53": {
+            "hausdorff_bords_m": 0.648820972768457,
+            "difference_symetrique_m2": 92528.68799572515,
+            "difference_relative": 0.000017768999433479156
+          },
+          "54": {
+            "hausdorff_bords_m": 0.6568410445063708,
+            "difference_symetrique_m2": 148427.50320744768,
+            "difference_relative": 0.00002809243557465465
+          },
+          "55": {
+            "hausdorff_bords_m": 0.6568410445063708,
+            "difference_symetrique_m2": 108679.58916072104,
+            "difference_relative": 0.000017431578036093782
+          },
+          "56": {
+            "hausdorff_bords_m": 0.6550968127405219,
+            "difference_symetrique_m2": 246949.3364725682,
+            "difference_relative": 0.00003614312626043893
+          },
+          "57": {
+            "hausdorff_bords_m": 0.6599006965730307,
+            "difference_symetrique_m2": 142100.75304624523,
+            "difference_relative": 0.000022722361070720185
+          },
+          "58": {
+            "hausdorff_bords_m": 0.6511577274394502,
+            "difference_symetrique_m2": 99299.10006524294,
+            "difference_relative": 0.000014467964012808352
+          },
+          "59": {
+            "hausdorff_bords_m": 0.6515388537126082,
+            "difference_symetrique_m2": 154643.2328078723,
+            "difference_relative": 0.000026811715832112598
+          },
+          "60": {
+            "hausdorff_bords_m": 0.653160918958012,
+            "difference_symetrique_m2": 126877.77557894515,
+            "difference_relative": 0.00002152527094974807
+          },
+          "61": {
+            "hausdorff_bords_m": 0.6547210340621548,
+            "difference_symetrique_m2": 117548.0620997166,
+            "difference_relative": 0.00001913524459598326
+          },
+          "62": {
+            "hausdorff_bords_m": 0.6515388537126082,
+            "difference_symetrique_m2": 129000.73873175257,
+            "difference_relative": 0.00001921181463320945
+          },
+          "63": {
+            "hausdorff_bords_m": 0.6687115822615458,
+            "difference_symetrique_m2": 109775.40829736115,
+            "difference_relative": 0.000013719372594402582
+          },
+          "64": {
+            "hausdorff_bords_m": 0.6664382531646449,
+            "difference_symetrique_m2": 127735.07404384637,
+            "difference_relative": 0.000016596330656743432
+          },
+          "65": {
+            "hausdorff_bords_m": 0.6652433954891165,
+            "difference_symetrique_m2": 101128.6893365445,
+            "difference_relative": 0.00002233037482354324
+          },
+          "66": {
+            "hausdorff_bords_m": 0.6858398941345513,
+            "difference_symetrique_m2": 87506.29365017852,
+            "difference_relative": 0.00002108619899647155
+          },
+          "67": {
+            "hausdorff_bords_m": 0.631068297855686,
+            "difference_symetrique_m2": 93411.48024776965,
+            "difference_relative": 0.000019478716659567833
+          },
+          "68": {
+            "hausdorff_bords_m": 0.6316908410039662,
+            "difference_symetrique_m2": 61490.8024805214,
+            "difference_relative": 0.00001743233850511325
+          },
+          "69": {
+            "hausdorff_bords_m": 0.657488727180093,
+            "difference_symetrique_m2": 82810.69700281038,
+            "difference_relative": 0.00002545817541394658
+          },
+          "70": {
+            "hausdorff_bords_m": 0.6469894061600129,
+            "difference_symetrique_m2": 100259.90297910373,
+            "difference_relative": 0.000018627226518788677
+          },
+          "71": {
+            "hausdorff_bords_m": 0.6511577274394502,
+            "difference_symetrique_m2": 140070.37275702172,
+            "difference_relative": 0.000016290040634529695
+          },
+          "72": {
+            "hausdorff_bords_m": 0.6446482156231841,
+            "difference_symetrique_m2": 95138.89509397563,
+            "difference_relative": 0.000015250549816854235
+          },
+          "73": {
+            "hausdorff_bords_m": 0.6602946660688318,
+            "difference_symetrique_m2": 97071.7326231809,
+            "difference_relative": 0.000015503501873661194
+          },
+          "74": {
+            "hausdorff_bords_m": 0.6576673378807097,
+            "difference_symetrique_m2": 78558.73053023888,
+            "difference_relative": 0.000017088767237599136
+          },
+          "75": {
+            "hausdorff_bords_m": 0.6089855205403991,
+            "difference_symetrique_m2": 10455.042962842497,
+            "difference_relative": 0.00009928392476072265
+          },
+          "76": {
+            "hausdorff_bords_m": 0.6353915565961673,
+            "difference_symetrique_m2": 97207.6631864418,
+            "difference_relative": 0.000015364439542642403
+          },
+          "77": {
+            "hausdorff_bords_m": 0.6621134829120197,
+            "difference_symetrique_m2": 103888.5001367257,
+            "difference_relative": 0.00001753708941771409
+          },
+          "78": {
+            "hausdorff_bords_m": 0.6456609347867655,
+            "difference_symetrique_m2": 62919.14679114981,
+            "difference_relative": 0.000027281206865983414
+          },
+          "79": {
+            "hausdorff_bords_m": 0.6633515133390487,
+            "difference_symetrique_m2": 122126.74306670323,
+            "difference_relative": 0.000020256517551813046
+          },
+          "80": {
+            "hausdorff_bords_m": 0.6465358282472375,
+            "difference_symetrique_m2": 120803.64873468743,
+            "difference_relative": 0.00001946333859287973
+          },
+          "81": {
+            "hausdorff_bords_m": 0.6570576905233125,
+            "difference_symetrique_m2": 98154.09956857379,
+            "difference_relative": 0.000016970073477475103
+          },
+          "82": {
+            "hausdorff_bords_m": 0.6684490455032476,
+            "difference_symetrique_m2": 113312.69280914741,
+            "difference_relative": 0.000030375813739763794
+          },
+          "83": {
+            "hausdorff_bords_m": 0.6609501913604753,
+            "difference_symetrique_m2": 124995.15236839424,
+            "difference_relative": 0.000020702952774811276
+          },
+          "84": {
+            "hausdorff_bords_m": 0.6685762728601178,
+            "difference_symetrique_m2": 76297.83957605532,
+            "difference_relative": 0.000021323611495225528
+          },
+          "85": {
+            "hausdorff_bords_m": 0.6557847569873723,
+            "difference_symetrique_m2": 126272.13363667091,
+            "difference_relative": 0.000018677667229771445
+          },
+          "86": {
+            "hausdorff_bords_m": 0.6660790598813607,
+            "difference_symetrique_m2": 116666.54009664652,
+            "difference_relative": 0.000016605346680269996
+          },
+          "87": {
+            "hausdorff_bords_m": 0.6651701218469669,
+            "difference_symetrique_m2": 112255.37535831067,
+            "difference_relative": 0.00002023576245000153
+          },
+          "88": {
+            "hausdorff_bords_m": 0.6476529526955154,
+            "difference_symetrique_m2": 117337.90735109123,
+            "difference_relative": 0.000019916868680118473
+          },
+          "89": {
+            "hausdorff_bords_m": 0.6445496112884888,
+            "difference_symetrique_m2": 122116.37459377307,
+            "difference_relative": 0.000016388051637595624
+          },
+          "90": {
+            "hausdorff_bords_m": 0.6264988975771656,
+            "difference_symetrique_m2": 31846.856836508923,
+            "difference_relative": 0.00005218746826493526
+          },
+          "91": {
+            "hausdorff_bords_m": 0.6621134829120197,
+            "difference_symetrique_m2": 55608.567956708284,
+            "difference_relative": 0.00003058177332403863
+          },
+          "92": {
+            "hausdorff_bords_m": 0.6035761405632776,
+            "difference_symetrique_m2": 15704.224584615818,
+            "difference_relative": 0.00008946373928879867
+          },
+          "93": {
+            "hausdorff_bords_m": 0.626781642251779,
+            "difference_symetrique_m2": 18177.437312243994,
+            "difference_relative": 0.00007672409685678954
+          },
+          "94": {
+            "hausdorff_bords_m": 0.6526450979654275,
+            "difference_symetrique_m2": 19693.79275210596,
+            "difference_relative": 0.00008042600089343637
+          },
+          "95": {
+            "hausdorff_bords_m": 0.636213426348563,
+            "difference_symetrique_m2": 50393.25736325953,
+            "difference_relative": 0.00004021536683203044
+          },
+          "971": {
+            "hausdorff_bords_m": 0.7522337233787141,
+            "difference_symetrique_m2": 106471.36546247071,
+            "difference_relative": 0.00006508064344304283
+          },
+          "972": {
+            "hausdorff_bords_m": 0.7391622929709657,
+            "difference_symetrique_m2": 80220.05037045345,
+            "difference_relative": 0.00007240561104525385
+          },
+          "973": {
+            "hausdorff_bords_m": 0.77944487531319,
+            "difference_symetrique_m2": 368354.7352662468,
+            "difference_relative": 0.0000043943236438773964
+          },
+          "974": {
+            "hausdorff_bords_m": 0.6909149391173226,
+            "difference_symetrique_m2": 45296.64491271881,
+            "difference_relative": 0.000018095945237533436
+          },
+          "01": {
+            "hausdorff_bords_m": 0.6292739462488546,
+            "difference_symetrique_m2": 93935.65328752989,
+            "difference_relative": 0.00001626656321518365
+          },
+          "02": {
+            "hausdorff_bords_m": 0.6369561912456976,
+            "difference_symetrique_m2": 131074.43107167253,
+            "difference_relative": 0.000017666401070038244
+          },
+          "03": {
+            "hausdorff_bords_m": 0.6437382107602411,
+            "difference_symetrique_m2": 113014.38084109272,
+            "difference_relative": 0.00001534382532516317
+          },
+          "04": {
+            "hausdorff_bords_m": 0.6777471187944494,
+            "difference_symetrique_m2": 112232.33922343965,
+            "difference_relative": 0.000016046419197053407
+          },
+          "05": {
+            "hausdorff_bords_m": 0.6777471187944494,
+            "difference_symetrique_m2": 114409.00090949428,
+            "difference_relative": 0.000020122097428008086
+          },
+          "06": {
+            "hausdorff_bords_m": 0.667267122328474,
+            "difference_symetrique_m2": 92346.52611028115,
+            "difference_relative": 0.000021500942175478644
+          },
+          "07": {
+            "hausdorff_bords_m": 0.6593742109897615,
+            "difference_symetrique_m2": 87930.74183001112,
+            "difference_relative": 0.000015813152069127482
+          },
+          "08": {
+            "hausdorff_bords_m": 0.6230356750313781,
+            "difference_symetrique_m2": 98410.77860753666,
+            "difference_relative": 0.000018744619364089745
+          },
+          "09": {
+            "hausdorff_bords_m": 0.6695293565330932,
+            "difference_symetrique_m2": 102111.01685943108,
+            "difference_relative": 0.00002074920357459996
+          },
+          "2A": {
+            "hausdorff_bords_m": 0.691878141023048,
+            "difference_symetrique_m2": 131300.81562584208,
+            "difference_relative": 0.000032517740177819644
+          },
+          "2B": {
+            "hausdorff_bords_m": 0.6715110785624356,
+            "difference_symetrique_m2": 91747.83873055241,
+            "difference_relative": 0.00001942920085553986
+          }
+        }
+      },
+      "regions": {
+        "file": "regions-2017-CANDIDAT.geojson",
+        "sha256": "385b3cd6c91eee9364da2f033cdd46a146884376c3a6243e7412dab00dcb6124",
+        "bytes": 1402582,
+        "count": 18,
+        "max_hausdorff_bords_m": 0.77944487531319,
+        "max_difference_relative": 0.00007240561104525385,
+        "details": {
+          "11": {
+            "hausdorff_bords_m": 0.6604118797033531,
+            "difference_symetrique_m2": 149247.1719397416,
+            "difference_relative": 0.00001237095614358634
+          },
+          "24": {
+            "hausdorff_bords_m": 0.6604118797033531,
+            "difference_symetrique_m2": 265539.6511452472,
+            "difference_relative": 0.00000672768311716085
+          },
+          "27": {
+            "hausdorff_bords_m": 0.6475175075601751,
+            "difference_symetrique_m2": 322390.69906181673,
+            "difference_relative": 0.000006719237313838194
+          },
+          "28": {
+            "hausdorff_bords_m": 0.6463881116481371,
+            "difference_symetrique_m2": 274912.32327475987,
+            "difference_relative": 0.00000912741709227123
+          },
+          "32": {
+            "hausdorff_bords_m": 0.653160918958012,
+            "difference_symetrique_m2": 243174.29538383978,
+            "difference_relative": 0.000007598504372479374
+          },
+          "44": {
+            "hausdorff_bords_m": 0.6599006965730307,
+            "difference_symetrique_m2": 347865.69578807265,
+            "difference_relative": 0.000006028329454518001
+          },
+          "52": {
+            "hausdorff_bords_m": 0.6557847569873723,
+            "difference_symetrique_m2": 283804.937997834,
+            "difference_relative": 0.000008769149625380145
+          },
+          "53": {
+            "hausdorff_bords_m": 0.6564924155608944,
+            "difference_symetrique_m2": 563776.742254134,
+            "difference_relative": 0.000020569379666173675
+          },
+          "75": {
+            "hausdorff_bords_m": 0.6664382531646449,
+            "difference_symetrique_m2": 507356.8462567487,
+            "difference_relative": 0.00000596125333252743
+          },
+          "76": {
+            "hausdorff_bords_m": 0.6858398941345513,
+            "difference_symetrique_m2": 409758.2706392385,
+            "difference_relative": 0.000005581629340565499
+          },
+          "84": {
+            "hausdorff_bords_m": 0.6685762728601178,
+            "difference_symetrique_m2": 464978.6223491536,
+            "difference_relative": 0.000006567798202586681
+          },
+          "93": {
+            "hausdorff_bords_m": 0.6738300189481304,
+            "difference_symetrique_m2": 366103.14166429255,
+            "difference_relative": 0.000011554242238182678
+          },
+          "94": {
+            "hausdorff_bords_m": 0.691878141023048,
+            "difference_symetrique_m2": 169365.41901418814,
+            "difference_relative": 0.000019333988822504684
+          },
+          "04": {
+            "hausdorff_bords_m": 0.6909149391173226,
+            "difference_symetrique_m2": 45296.64491271881,
+            "difference_relative": 0.000018095945237533436
+          },
+          "01": {
+            "hausdorff_bords_m": 0.7522337233787141,
+            "difference_symetrique_m2": 106471.36546247071,
+            "difference_relative": 0.00006508064344304283
+          },
+          "02": {
+            "hausdorff_bords_m": 0.7391622929709657,
+            "difference_symetrique_m2": 80220.05037045345,
+            "difference_relative": 0.00007240561104525385
+          },
+          "03": {
+            "hausdorff_bords_m": 0.77944487531319,
+            "difference_symetrique_m2": 368354.7352662468,
+            "difference_relative": 0.0000043943236438773964
+          }
+        }
+      },
+      "cira": {
+        "file": "cira-metropole-reference-2017-CANDIDAT.geojson",
+        "sha256": "043985c3f8954e7c06bc8da677a40ad392941519401ac28f72dfed00e2a765a1",
+        "bytes": 999258,
+        "count": 6,
+        "max_hausdorff_bords_m": 0.691878141023048,
+        "max_difference_relative": 0.00001135031916938709,
+        "details": {
+          "cira-centre-nord-v1": {
+            "hausdorff_bords_m": 0.6520601151517343,
+            "difference_symetrique_m2": 450618.52865831344,
+            "difference_relative": 0.000005394242819350901
+          },
+          "cira-est-v1": {
+            "hausdorff_bords_m": 0.6599006965730307,
+            "difference_symetrique_m2": 422967.64995229366,
+            "difference_relative": 0.000004002138568334493
+          },
+          "cira-centre-est-v1": {
+            "hausdorff_bords_m": 0.6685762728601178,
+            "difference_symetrique_m2": 464978.6223491536,
+            "difference_relative": 0.000006567798202586681
+          },
+          "cira-sud-est-v1": {
+            "hausdorff_bords_m": 0.691878141023048,
+            "difference_symetrique_m2": 774458.6994714785,
+            "difference_relative": 0.00001135031916938709
+          },
+          "cira-sud-ouest-v1": {
+            "hausdorff_bords_m": 0.6695293565330932,
+            "difference_symetrique_m2": 583387.0724941129,
+            "difference_relative": 0.000004462387415036719
+          },
+          "cira-ouest-v1": {
+            "hausdorff_bords_m": 0.6564924155608944,
+            "difference_symetrique_m2": 900261.7285854254,
+            "difference_relative": 0.000010014930031702781
+          }
+        }
+      }
+    },
+    "metrics": {},
+    "historical_boundary_certified": false,
+    "precision_decimales_nouvelles_geometries": 5,
+    "mayotte": {
+      "status": "CONSERVATION_GEOMETRIES_PUBLIQUES",
+      "equals": true,
+      "precision": "originale non modifiée",
+      "departement_geometry_sha256": "b4bffbfe9d9d08f4ec96667f9af30828f76b62282ebd2e521eb726f96ec947a5",
+      "region_geometry_sha256": "b4bffbfe9d9d08f4ec96667f9af30828f76b62282ebd2e521eb726f96ec947a5"
+    }
+  }
+}

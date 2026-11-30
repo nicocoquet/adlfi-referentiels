@@ -59,7 +59,7 @@ def main():
         page.locator("#reference").uncheck();ready(2020,6,0)
         assert page.locator("#territoires-map-pane canvas").count()==0
         year(2015);ready(2015,7,6)
-        year(2017);ready(2017,7,0)
+        year(2017);ready(2017,7,6)
         year(1994);ready(1994,0,0)
         year(2026);ready(2026,6,6)
         assert rows.locator(".is-reference").count()==0

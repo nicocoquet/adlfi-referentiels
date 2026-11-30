@@ -624,6 +624,7 @@
         "millesimes_geometriques": [
           2015,
           2016,
+          2017,
           2018,
           2019,
           2021,
@@ -644,12 +645,13 @@
           "data/territoires/ctra-metropole-reference-2023.geojson",
           "data/territoires/ctra-metropole-reference-2024.geojson",
           "data/territoires/ctra-metropole-reference-2025.geojson",
-          "data/territoires/cira-metropole-reference-2016.geojson"
+          "data/territoires/cira-metropole-reference-2016.geojson",
+          "data/territoires/cira-metropole-reference-2017.geojson"
         ],
         "historical_boundary_certified": false,
         "source_organismes": "1.65",
         "reserve": "transition 2017 ; contours de référence non homologués ; millésime exact si disponible, sinon repère initial ; pas de compétence opérationnelle inférée",
-        "associations_geometriques": 55,
+        "associations_geometriques": 61,
         "reconstruction_2015": {
           "qualification_commit": "35e0e34f080c7079947c833910aabe85f10ab1b4",
           "precision_coordonnees_degres": 1e-05,
@@ -698,6 +700,33 @@
               "sha256": "aae718d6a315d46cfad6829f9319492feb8d37cea8990d9d050761759d543c80",
               "bytes": 589818,
               "candidate_sha256": "accc95ed3867f2e6e2937903fa91d9173c9cb646b5dcde2036ba8a58032b3db2"
+            }
+          }
+        },
+        "reconstruction_2017": {
+          "qualification_commit": "9915d0799bf01210d7e3a80fe24973cadb0f243c",
+          "precision_coordonnees_degres_nouvelles_geometries": 1e-05,
+          "exception_mayotte": "geometries_publiques_conservees_integralement",
+          "historical_boundary_certified": false,
+          "composition_cira_cog": 2015,
+          "products": {
+            "departements": {
+              "file": "data/lieux-historique/departements-2017.geojson",
+              "sha256": "eaf1d1ab2a06c379065db1c4375aba33776fa1c7407ffe343e7b77b8982f0d89",
+              "bytes": 3049148,
+              "candidate_sha256": "c78fb684376de1423754d31953f522b26ccf0dc30394ae544a553bd1b6ad8350"
+            },
+            "regions": {
+              "file": "data/lieux-historique/regions-2017.geojson",
+              "sha256": "768d64ce7d9cce1d267151bbbf24d17c12dfc09c9871c062ef70755456cf79d6",
+              "bytes": 1402810,
+              "candidate_sha256": "385b3cd6c91eee9364da2f033cdd46a146884376c3a6243e7412dab00dcb6124"
+            },
+            "cira": {
+              "file": "data/territoires/cira-metropole-reference-2017.geojson",
+              "sha256": "642f6b8bf9323dda5e578b933578b437b95ef2c62e6f9651f6b80e60ce4c5555",
+              "bytes": 999488,
+              "candidate_sha256": "043985c3f8954e7c06bc8da677a40ad392941519401ac28f72dfed00e2a765a1"
             }
           }
         }

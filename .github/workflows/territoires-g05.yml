@@ -14,8 +14,11 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
+      # Rejouer le prototype historique avec son propre jeu de tests.
+      # La recette de publication contrôle séparément le site courant.
       - uses: actions/checkout@v4
         with:
+          ref: 'a4771f116a56c43c8aedf331660c89fc52b0db02'
           fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
