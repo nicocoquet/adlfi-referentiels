@@ -1,0 +1,57 @@
+name: Territoires — G12 audit transversal du jalon G11
+on:
+  pull_request:
+    paths:
+      - 'recette/territoires/auditer_g12_publication.py'
+      - 'recette/territoires/test_g12_navigateur.py'
+      - '.github/workflows/territoires-g12.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -m pip install --disable-pip-version-check 'shapely==2.1.2'
+      - name: Auditer les fichiers publics sur le jalon G11 immuable
+        run: |
+          python3 recette/territoires/auditer_g12_publication.py --output "$RUNNER_TEMP/g12-audit"
+          git diff --exit-code -- docs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: territoires-g12-audit
+          path: ${{ runner.temp }}/g12-audit/
+          if-no-files-found: warn
+          retention-days: 30
+  navigation:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python3 -m pip install --disable-pip-version-check 'playwright==1.58.0'
+          python3 -m playwright install chromium
+      - name: Tester les douze millésimes sur deux viewports
+        run: |
+          python3 recette/territoires/test_g12_navigateur.py --site docs --captures "$RUNNER_TEMP/g12-navigation"
+          git diff --exit-code -- docs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: territoires-g12-navigation
+          path: ${{ runner.temp }}/g12-navigation/
+          if-no-files-found: warn
+          retention-days: 30
