@@ -1,0 +1,410 @@
+{
+  "commit": "576fed374a762ef451cb5c45604da040890524f6",
+  "source_commit": "f5f1ed8be1642e3ccae2cb99a09a681509e2b0a4",
+  "run": 46457881922,
+  "job": 141988710678,
+  "artifact": 15397930779,
+  "artifact_sha256": "b3f5e30c7395e642bd61b5c5afa211a67aac4a1438f285dd82f1c207b857cdb1",
+  "summary": {
+    "geojson": {
+      "storage": {
+        "files": 40,
+        "bytes": 49920932,
+        "gzip_bytes": 15927542
+      },
+      "cold_medians": {
+        "region": {
+          "requests": 1,
+          "bytes": 967124,
+          "gzip_bytes": 296959
+        },
+        "full": {
+          "requests": 4,
+          "bytes": 4139805,
+          "gzip_bytes": 1249213
+        }
+      },
+      "cold_maxima": {
+        "region": {
+          "requests": 1,
+          "bytes": 1466005,
+          "gzip_bytes": 481997
+        },
+        "full": {
+          "requests": 4,
+          "bytes": 5935091,
+          "gzip_bytes": 1937974
+        }
+      },
+      "topology": null,
+      "journeys": {
+        "region_forward": {
+          "requests": 13,
+          "bytes": 12837967,
+          "gzip_bytes": 4137194
+        },
+        "region_reverse": {
+          "requests": 13,
+          "bytes": 12837967,
+          "gzip_bytes": 4137194
+        },
+        "region_2026_2021_2022": {
+          "requests": 3,
+          "bytes": 2900448,
+          "gzip_bytes": 890402
+        },
+        "region_2013_2015_2013": {
+          "requests": 2,
+          "bytes": 1297718,
+          "gzip_bytes": 441432
+        },
+        "full_forward": {
+          "requests": 40,
+          "bytes": 49920932,
+          "gzip_bytes": 15927542
+        },
+        "full_reverse": {
+          "requests": 40,
+          "bytes": 49920932,
+          "gzip_bytes": 15927542
+        },
+        "full_2026_2021_2022": {
+          "requests": 10,
+          "bytes": 11651652,
+          "gzip_bytes": 3520941
+        },
+        "full_2013_2015_2013": {
+          "requests": 7,
+          "bytes": 4968635,
+          "gzip_bytes": 1670721
+        }
+      }
+    },
+    "same_usage": {
+      "storage": {
+        "files": 161,
+        "bytes": 40233470,
+        "gzip_bytes": 13011564
+      },
+      "cold_medians": {
+        "region": {
+          "requests": 6,
+          "bytes": 970084,
+          "gzip_bytes": 294892
+        },
+        "full": {
+          "requests": 18,
+          "bytes": 3902071,
+          "gzip_bytes": 1180620
+        }
+      },
+      "cold_maxima": {
+        "region": {
+          "requests": 9,
+          "bytes": 1468829,
+          "gzip_bytes": 479963
+        },
+        "full": {
+          "requests": 25,
+          "bytes": 5632777,
+          "gzip_bytes": 1844622
+        }
+      },
+      "topology": null,
+      "journeys": {
+        "region_forward": {
+          "requests": 57,
+          "bytes": 11220458,
+          "gzip_bytes": 3622603
+        },
+        "region_reverse": {
+          "requests": 57,
+          "bytes": 11220458,
+          "gzip_bytes": 3622603
+        },
+        "region_2026_2021_2022": {
+          "requests": 14,
+          "bytes": 1919448,
+          "gzip_bytes": 582489
+        },
+        "region_2013_2015_2013": {
+          "requests": 5,
+          "bytes": 1304130,
+          "gzip_bytes": 449057
+        },
+        "full_forward": {
+          "requests": 161,
+          "bytes": 40233470,
+          "gzip_bytes": 13011564
+        },
+        "full_reverse": {
+          "requests": 161,
+          "bytes": 40233470,
+          "gzip_bytes": 13011564
+        },
+        "full_2026_2021_2022": {
+          "requests": 40,
+          "bytes": 7350772,
+          "gzip_bytes": 2221122
+        },
+        "full_2013_2015_2013": {
+          "requests": 20,
+          "bytes": 4870247,
+          "gzip_bytes": 1660753
+        }
+      }
+    },
+    "collection": {
+      "storage": {
+        "files": 41,
+        "bytes": 33533905,
+        "gzip_bytes": 10662796
+      },
+      "cold_medians": {
+        "region": {
+          "requests": 2,
+          "bytes": 718859,
+          "gzip_bytes": 216386
+        },
+        "full": {
+          "requests": 5,
+          "bytes": 2671750,
+          "gzip_bytes": 803232
+        }
+      },
+      "cold_maxima": {
+        "region": {
+          "requests": 2,
+          "bytes": 1129414,
+          "gzip_bytes": 365646
+        },
+        "full": {
+          "requests": 5,
+          "bytes": 4019562,
+          "gzip_bytes": 1301750
+        }
+      },
+      "topology": {
+        "files": 40,
+        "arcs": 12349,
+        "arc_coordinate_occurrences": 1801257,
+        "validation": {
+          "equal_topology": 1607,
+          "equal_normalized_wkb": 1607,
+          "identical_json_coordinates": 209
+        },
+        "quantization": false
+      },
+      "journeys": {
+        "region_forward": {
+          "requests": 14,
+          "bytes": 9448176,
+          "gzip_bytes": 3011327
+        },
+        "region_reverse": {
+          "requests": 14,
+          "bytes": 9448176,
+          "gzip_bytes": 3011327
+        },
+        "region_2026_2021_2022": {
+          "requests": 4,
+          "bytes": 2149594,
+          "gzip_bytes": 648184
+        },
+        "region_2013_2015_2013": {
+          "requests": 3,
+          "bytes": 869728,
+          "gzip_bytes": 300837
+        },
+        "full_forward": {
+          "requests": 41,
+          "bytes": 33533905,
+          "gzip_bytes": 10662796
+        },
+        "full_reverse": {
+          "requests": 41,
+          "bytes": 33533905,
+          "gzip_bytes": 10662796
+        },
+        "full_2026_2021_2022": {
+          "requests": 11,
+          "bytes": 7731926,
+          "gzip_bytes": 2327032
+        },
+        "full_2013_2015_2013": {
+          "requests": 8,
+          "bytes": 3113721,
+          "gzip_bytes": 1062369
+        }
+      }
+    },
+    "millesime": {
+      "storage": {
+        "files": 15,
+        "bytes": 17745917,
+        "gzip_bytes": 5592094
+      },
+      "cold_medians": {
+        "region": {
+          "requests": 2,
+          "bytes": 1356754,
+          "gzip_bytes": 405329
+        },
+        "full": {
+          "requests": 3,
+          "bytes": 1494791,
+          "gzip_bytes": 446018
+        }
+      },
+      "cold_maxima": {
+        "region": {
+          "requests": 2,
+          "bytes": 2009002,
+          "gzip_bytes": 648474
+        },
+        "full": {
+          "requests": 3,
+          "bytes": 2147039,
+          "gzip_bytes": 689163
+        }
+      },
+      "topology": {
+        "files": 14,
+        "arcs": 6717,
+        "arc_coordinate_occurrences": 937668,
+        "validation": {
+          "equal_topology": 1607,
+          "equal_normalized_wkb": 1607,
+          "identical_json_coordinates": 200
+        },
+        "quantization": false
+      },
+      "journeys": {
+        "region_forward": {
+          "requests": 14,
+          "bytes": 17607880,
+          "gzip_bytes": 5551405
+        },
+        "region_reverse": {
+          "requests": 14,
+          "bytes": 17607880,
+          "gzip_bytes": 5551405
+        },
+        "region_2026_2021_2022": {
+          "requests": 4,
+          "bytes": 4065944,
+          "gzip_bytes": 1215200
+        },
+        "region_2013_2015_2013": {
+          "requests": 3,
+          "bytes": 1514755,
+          "gzip_bytes": 509794
+        },
+        "full_forward": {
+          "requests": 15,
+          "bytes": 17745917,
+          "gzip_bytes": 5592094
+        },
+        "full_reverse": {
+          "requests": 15,
+          "bytes": 17745917,
+          "gzip_bytes": 5592094
+        },
+        "full_2026_2021_2022": {
+          "requests": 5,
+          "bytes": 4203981,
+          "gzip_bytes": 1255889
+        },
+        "full_2013_2015_2013": {
+          "requests": 4,
+          "bytes": 1652792,
+          "gzip_bytes": 550483
+        }
+      }
+    },
+    "global": {
+      "storage": {
+        "files": 2,
+        "bytes": 15756278,
+        "gzip_bytes": 4978328
+      },
+      "cold_medians": {
+        "region": {
+          "requests": 2,
+          "bytes": 15756278,
+          "gzip_bytes": 4978328
+        },
+        "full": {
+          "requests": 2,
+          "bytes": 15756278,
+          "gzip_bytes": 4978328
+        }
+      },
+      "cold_maxima": {
+        "region": {
+          "requests": 2,
+          "bytes": 15756278,
+          "gzip_bytes": 4978328
+        },
+        "full": {
+          "requests": 2,
+          "bytes": 15756278,
+          "gzip_bytes": 4978328
+        }
+      },
+      "topology": {
+        "files": 1,
+        "arcs": 91732,
+        "arc_coordinate_occurrences": 629396,
+        "validation": {
+          "equal_topology": 1607,
+          "identical_json_coordinates": 309,
+          "equal_normalized_wkb": 1607
+        },
+        "quantization": false
+      },
+      "journeys": {
+        "region_forward": {
+          "requests": 2,
+          "bytes": 15756278,
+          "gzip_bytes": 4978328
+        },
+        "region_reverse": {
+          "requests": 2,
+          "bytes": 15756278,
+          "gzip_bytes": 4978328
+        },
+        "region_2026_2021_2022": {
+          "requests": 2,
+          "bytes": 15756278,
+          "gzip_bytes": 4978328
+        },
+        "region_2013_2015_2013": {
+          "requests": 2,
+          "bytes": 15756278,
+          "gzip_bytes": 4978328
+        },
+        "full_forward": {
+          "requests": 2,
+          "bytes": 15756278,
+          "gzip_bytes": 4978328
+        },
+        "full_reverse": {
+          "requests": 2,
+          "bytes": 15756278,
+          "gzip_bytes": 4978328
+        },
+        "full_2026_2021_2022": {
+          "requests": 2,
+          "bytes": 15756278,
+          "gzip_bytes": 4978328
+        },
+        "full_2013_2015_2013": {
+          "requests": 2,
+          "bytes": 15756278,
+          "gzip_bytes": 4978328
+        }
+      }
+    }
+  }
+}
