@@ -1,0 +1,72 @@
+name: Territoires — G13.1 inventaire GEOFLA pré-2015
+on:
+  pull_request:
+    paths:
+      - 'recette/territoires/inventorier_g13_geofla.py'
+      - 'recette/territoires/diagnostiquer_g13_geofla.py'
+      - 'recette/territoires/comparer_g13_cog.py'
+      - 'recette/territoires/sources-g13-geofla.json'
+      - '.github/workflows/territoires-g13.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inventaire:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Interroger le catalogue officiel et vérifier les accès aux archives
+        run: |
+          python3 recette/territoires/inventorier_g13_geofla.py --output "$RUNNER_TEMP/g13-inventaire"
+          git diff --exit-code -- docs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: territoires-g13-inventaire
+          path: ${{ runner.temp }}/g13-inventaire/
+          if-no-files-found: warn
+          retention-days: 30
+  diagnostic:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -m pip install --disable-pip-version-check 'shapely==2.1.2' 'py7zr==1.0.0' 'geopandas==1.1.2' 'pyproj==3.7.2'
+      - name: Acquérir les 17 archives et inventorier leurs couches départementales
+        run: |
+          python3 recette/territoires/diagnostiquer_g13_geofla.py --output "$RUNNER_TEMP/g13-diagnostic"
+          git diff --exit-code -- docs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: territoires-g13-diagnostic
+          path: ${{ runner.temp }}/g13-diagnostic/rapport-g13-diagnostic.json
+          if-no-files-found: warn
+          retention-days: 30
+  concordance-cog:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -m pip install --disable-pip-version-check 'shapely==2.1.2' 'py7zr==1.0.0' 'geopandas==1.1.2' 'pyproj==3.7.2' 'beautifulsoup4==4.13.4'
+      - name: Confronter les sources officielles et instruire les projections manquantes
+        run: |
+          python3 recette/territoires/comparer_g13_cog.py --output "$RUNNER_TEMP/g13-cog"
+          git diff --exit-code -- docs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: territoires-g13-cog
+          path: ${{ runner.temp }}/g13-cog/
+          if-no-files-found: warn
+          retention-days: 30

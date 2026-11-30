@@ -1,0 +1,100 @@
+{
+  "commit": "e089e57c13aa291d7f6c8475132ad98d9fd20fd6",
+  "run": 46429827695,
+  "job": 141886317579,
+  "artifact": 15383942424,
+  "artifact_sha256": "e2e539989c04737654ed200c843bf1a26f8efb31e2e3f787465f12cc15abc9e8",
+  "summary": {
+    "catalogue_entries_pre2015": 30,
+    "editions": [
+      "1997-01-01",
+      "1998-01-01",
+      "1999-01-01",
+      "2000-01-01",
+      "2001-01-01",
+      "2002-01-01",
+      "2003-01-01",
+      "2004-01-01",
+      "2005-01-01",
+      "2006-01-01",
+      "2007-01-01",
+      "2008-01-01",
+      "2009-01-01",
+      "2010-01-01",
+      "2011-11-14",
+      "2012-12-14",
+      "2013-11-13"
+    ],
+    "subresources_examined": 17,
+    "archives_acquired": 4,
+    "catalogue_status": {
+      "controle-2016": "CATALOGUE_LU",
+      "pre2015": "CATALOGUE_LU",
+      "complet": "CATALOGUE_LU"
+    }
+  },
+  "downloads": [
+    {
+      "edition": "2013-11-13",
+      "source": "LIEN_CATALOGUE",
+      "url": "https://data.geopf.fr/telechargement/download/GEOFLA/GEOFLA_1-1_DEPARTEMENTS_SHP_LAMB93_FXX_2013-11-13/GEOFLA_1-1_DEPARTEMENTS_SHP_LAMB93_FXX_2013-11-13.7z",
+      "status": "OCTETS_ACQUIS_NON_QUALIFIES",
+      "http_status": 200,
+      "final_url": "https://data.geopf.fr/telechargement/download/GEOFLA/GEOFLA_1-1_DEPARTEMENTS_SHP_LAMB93_FXX_2013-11-13/GEOFLA_1-1_DEPARTEMENTS_SHP_LAMB93_FXX_2013-11-13.7z",
+      "bytes": 1970065,
+      "sha256": "ceba8d30d5dd18cf2e3f5351520b7c345f0f0d4f549f467408da571ec65dd2c6",
+      "format_detecte": "7z",
+      "file": "GEOFLA_1-1_DEPARTEMENTS_SHP_LAMB93_FXX_2013-11-13.7z"
+    },
+    {
+      "edition": "2012-12-14",
+      "source": "LIEN_CATALOGUE",
+      "url": "https://data.geopf.fr/telechargement/download/GEOFLA/GEOFLA_1-1_DEPARTEMENTS_SHP_LAMB93_FXX_2012-12-14/GEOFLA_1-1_DEPARTEMENTS_SHP_LAMB93_FXX_2012-12-14.7z",
+      "status": "OCTETS_ACQUIS_NON_QUALIFIES",
+      "http_status": 200,
+      "final_url": "https://data.geopf.fr/telechargement/download/GEOFLA/GEOFLA_1-1_DEPARTEMENTS_SHP_LAMB93_FXX_2012-12-14/GEOFLA_1-1_DEPARTEMENTS_SHP_LAMB93_FXX_2012-12-14.7z",
+      "bytes": 1967813,
+      "sha256": "c7fd330e835fc0b14ceb1ae0dbe8177742695451b18710e538f0bac02b55067b",
+      "format_detecte": "7z",
+      "file": "GEOFLA_1-1_DEPARTEMENTS_SHP_LAMB93_FXX_2012-12-14.7z"
+    },
+    {
+      "edition": "2011-11-14",
+      "source": "LIEN_CATALOGUE",
+      "url": "https://data.geopf.fr/telechargement/download/GEOFLA/GEOFLA_1-1_DEPARTEMENTS_SHP_LAMB93_FXX_2011-11-14/GEOFLA_1-1_DEPARTEMENTS_SHP_LAMB93_FXX_2011-11-14.7z",
+      "status": "OCTETS_ACQUIS_NON_QUALIFIES",
+      "http_status": 200,
+      "final_url": "https://data.geopf.fr/telechargement/download/GEOFLA/GEOFLA_1-1_DEPARTEMENTS_SHP_LAMB93_FXX_2011-11-14/GEOFLA_1-1_DEPARTEMENTS_SHP_LAMB93_FXX_2011-11-14.7z",
+      "bytes": 1966767,
+      "sha256": "287ff3d32da5473872c062ae27f730d9f74a2de6ad4188114af01218d89e5ba9",
+      "format_detecte": "7z",
+      "file": "GEOFLA_1-1_DEPARTEMENTS_SHP_LAMB93_FXX_2011-11-14.7z"
+    },
+    {
+      "edition": "2010-01-01",
+      "source": "LIEN_CATALOGUE",
+      "url": "https://data.geopf.fr/telechargement/download/GEOFLA/GEOFLA_1-1_DEPARTEMENTS_SHP_LAMB93_FXX_2010-01-01/GEOFLA_1-1_DEPARTEMENTS_SHP_LAMB93_FXX_2010-01-01.7z",
+      "status": "OCTETS_ACQUIS_NON_QUALIFIES",
+      "http_status": 200,
+      "final_url": "https://data.geopf.fr/telechargement/download/GEOFLA/GEOFLA_1-1_DEPARTEMENTS_SHP_LAMB93_FXX_2010-01-01/GEOFLA_1-1_DEPARTEMENTS_SHP_LAMB93_FXX_2010-01-01.7z",
+      "bytes": 631269,
+      "sha256": "5df79eb4d680e34fa813d93c9181e7663752c7cc2143fa5b08d5f33c1c9d4c1a",
+      "format_detecte": "7z",
+      "file": "GEOFLA_1-1_DEPARTEMENTS_SHP_LAMB93_FXX_2010-01-01.7z"
+    },
+    {
+      "edition": "2014-12-05",
+      "source": "HYPOTHESE_URL_MIGREE",
+      "url": "https://data.geopf.fr/telechargement/download/GEOFLA/GEOFLA_2-0_DEPARTEMENT_SHP_LAMB93_FXX_2014-12-05/GEOFLA_2-0_DEPARTEMENT_SHP_LAMB93_FXX_2014-12-05.7z",
+      "status": "NON_ACQUIS",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "edition": "2014-12-05",
+      "source": "LIEN_HISTORIQUE_2014",
+      "url": "https://wxs-telechargement.ign.fr/oikr5jryiph0iwhw36053ptm/telechargement/inspire/GEOFLA_THEME-DEPARTEMENTS_2014_GEOFLA_2-0_DEPARTEMENT_SHP_LAMB93_FXX_2014-12-05/file/GEOFLA_2-0_DEPARTEMENT_SHP_LAMB93_FXX_2014-12-05.7z",
+      "status": "NON_ACQUIS",
+      "error": "<urlopen error [Errno -2] Name or service not known>"
+    }
+  ]
+}

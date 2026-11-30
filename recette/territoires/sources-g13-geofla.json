@@ -1,0 +1,152 @@
+{
+  "schema": "adlfi.recette.territoires.g13.sources.v1",
+  "source_run": 46429827695,
+  "source_artifact": 15383942424,
+  "source_artifact_sha256": "e2e539989c04737654ed200c843bf1a26f8efb31e2e3f787465f12cc15abc9e8",
+  "status": "OCTETS_ACQUIS_TOPOLOGIE_NATIVE_DIAGNOSTIQUEE_NON_QUALIFIES",
+  "archives": [
+    {
+      "year": 1997,
+      "edition": "1997-01-01",
+      "name": "GEOFLA_1-0__SHP_LAMB93_FXX_1997-01-01.7z",
+      "url": "https://data.geopf.fr/telechargement/download/GEOFLA/GEOFLA_1-0__SHP_LAMB93_FXX_1997-01-01/GEOFLA_1-0__SHP_LAMB93_FXX_1997-01-01.7z",
+      "catalogue_bytes": 11170538,
+      "sha256": "bd183aa2c776a72e8977ba2f112c24812243320554555c2b8f5c31c956c62b4e"
+    },
+    {
+      "year": 1998,
+      "edition": "1998-01-01",
+      "name": "GEOFLA_1-0__SHP_LAMB93_FXX_1998-01-01.7z",
+      "url": "https://data.geopf.fr/telechargement/download/GEOFLA/GEOFLA_1-0__SHP_LAMB93_FXX_1998-01-01/GEOFLA_1-0__SHP_LAMB93_FXX_1998-01-01.7z",
+      "catalogue_bytes": 9991299,
+      "sha256": "0156d2d901a830e8d52052a2d2dc4c111059176e53a64bf4e74340a21619cc2c"
+    },
+    {
+      "year": 1999,
+      "edition": "1999-01-01",
+      "name": "GEOFLA_1-0__SHP_LAMB93_FXX_1999-01-01.7z",
+      "url": "https://data.geopf.fr/telechargement/download/GEOFLA/GEOFLA_1-0__SHP_LAMB93_FXX_1999-01-01/GEOFLA_1-0__SHP_LAMB93_FXX_1999-01-01.7z",
+      "catalogue_bytes": 17596790,
+      "sha256": "87fce6cf4d462b1c62aa21d74412e98f6818dd25211e0c527a0a7403952b8007"
+    },
+    {
+      "year": 2000,
+      "edition": "2000-01-01",
+      "name": "GEOFLA_1-0__SHP_LAMB93_FXX_2000-01-01.7z",
+      "url": "https://data.geopf.fr/telechargement/download/GEOFLA/GEOFLA_1-0__SHP_LAMB93_FXX_2000-01-01/GEOFLA_1-0__SHP_LAMB93_FXX_2000-01-01.7z",
+      "catalogue_bytes": 17606639,
+      "sha256": "b9fef17eda1d48795cdef6360089a77b6f6c5427c35be3d55f7f0a7043ac7bad"
+    },
+    {
+      "year": 2001,
+      "edition": "2001-01-01",
+      "name": "GEOFLA_1-0__SHP_LAMB93_FXX_2001-01-01.7z",
+      "url": "https://data.geopf.fr/telechargement/download/GEOFLA/GEOFLA_1-0__SHP_LAMB93_FXX_2001-01-01/GEOFLA_1-0__SHP_LAMB93_FXX_2001-01-01.7z",
+      "catalogue_bytes": 10871389,
+      "sha256": "22840bfc121c4cb8928f7d51037c27a9048e45561a0936ffb6eaf360edfb651b"
+    },
+    {
+      "year": 2002,
+      "edition": "2002-01-01",
+      "name": "GEOFLA_1-0__SHP__FXX_2002-01-01.7z",
+      "url": "https://data.geopf.fr/telechargement/download/GEOFLA/GEOFLA_1-0__SHP__FXX_2002-01-01/GEOFLA_1-0__SHP__FXX_2002-01-01.7z",
+      "catalogue_bytes": 6131509,
+      "sha256": "91d2b767c13108a37f14c18949f63602e324ef79be91ebf2e33149c48adaf1f4"
+    },
+    {
+      "year": 2003,
+      "edition": "2003-01-01",
+      "name": "GEOFLA_1-0__SHP_LAMB93_FXX_2003-01-01.7z",
+      "url": "https://data.geopf.fr/telechargement/download/GEOFLA/GEOFLA_1-0__SHP_LAMB93_FXX_2003-01-01/GEOFLA_1-0__SHP_LAMB93_FXX_2003-01-01.7z",
+      "catalogue_bytes": 11112152,
+      "sha256": "73dfc59910f0288f708f12d8b5577160be7324edfd8b999a5eaf0b072b7b31a8"
+    },
+    {
+      "year": 2004,
+      "edition": "2004-01-01",
+      "name": "GEOFLA_1-0_TOUSTHEMES_SHP_LAMB93_FXX_2004-01-01.7z",
+      "url": "https://data.geopf.fr/telechargement/download/GEOFLA/GEOFLA_1-0_TOUSTHEMES_SHP_LAMB93_FXX_2004-01-01/GEOFLA_1-0_TOUSTHEMES_SHP_LAMB93_FXX_2004-01-01.7z",
+      "catalogue_bytes": 18594699,
+      "sha256": "706e65e631ec2a2d8dfdc36f977599541d018b6bf4e192c910fff470438ea940"
+    },
+    {
+      "year": 2005,
+      "edition": "2005-01-01",
+      "name": "GEOFLA_1-1_TOUSTHEMES_SHP_LAMB93_FXX_2005-01-01.7z",
+      "url": "https://data.geopf.fr/telechargement/download/GEOFLA/GEOFLA_1-1_TOUSTHEMES_SHP_LAMB93_FXX_2005-01-01/GEOFLA_1-1_TOUSTHEMES_SHP_LAMB93_FXX_2005-01-01.7z",
+      "catalogue_bytes": 11642430,
+      "sha256": "c3a89e0db5d9740a19c9f44dbea49746f2e10a71684cd9b85a545e6748e1ea4d"
+    },
+    {
+      "year": 2006,
+      "edition": "2006-01-01",
+      "name": "GEOFLA_1-1_TOUSTHEMES_SHP_LAMB93_FXX_2006-01-01.7z",
+      "url": "https://data.geopf.fr/telechargement/download/GEOFLA/GEOFLA_1-1_TOUSTHEMES_SHP_LAMB93_FXX_2006-01-01/GEOFLA_1-1_TOUSTHEMES_SHP_LAMB93_FXX_2006-01-01.7z",
+      "catalogue_bytes": 11589145,
+      "sha256": "abfda7d79b2a8f35d2a01bcb122457edfe75fe400c9ff776cc9c6dbb68e500d2"
+    },
+    {
+      "year": 2007,
+      "edition": "2007-01-01",
+      "name": "GEOFLA_1-1_TOUSTHEMES_SHP_LAMB93_FXX_2007-01-01.7z",
+      "url": "https://data.geopf.fr/telechargement/download/GEOFLA/GEOFLA_1-1_TOUSTHEMES_SHP_LAMB93_FXX_2007-01-01/GEOFLA_1-1_TOUSTHEMES_SHP_LAMB93_FXX_2007-01-01.7z",
+      "catalogue_bytes": 12184947,
+      "sha256": "7e82a1d588a043b396349665bc8cb4388913af80203ecf2c917ec2964b8f153d"
+    },
+    {
+      "year": 2008,
+      "edition": "2008-01-01",
+      "name": "GEOFLA_1-1_TOUSTHEMES_SHP_LAMB93_FXX_2008-01-01.7z",
+      "url": "https://data.geopf.fr/telechargement/download/GEOFLA/GEOFLA_1-1_TOUSTHEMES_SHP_LAMB93_FXX_2008-01-01/GEOFLA_1-1_TOUSTHEMES_SHP_LAMB93_FXX_2008-01-01.7z",
+      "catalogue_bytes": 11970703,
+      "sha256": "63fdc18081c4fafb5ce8e59b06fec7ab8fe3e312ffeeda51bc42705b39bddb0c"
+    },
+    {
+      "year": 2009,
+      "edition": "2009-01-01",
+      "name": "GEOFLA_1-1_TOUSTHEMES_SHP_LAMB93_FXX_2009-01-01.7z",
+      "url": "https://data.geopf.fr/telechargement/download/GEOFLA/GEOFLA_1-1_TOUSTHEMES_SHP_LAMB93_FXX_2009-01-01/GEOFLA_1-1_TOUSTHEMES_SHP_LAMB93_FXX_2009-01-01.7z",
+      "catalogue_bytes": 11952929,
+      "sha256": "5521522ab70d7404df391d97f4f5e7443b30040835836381390f0137ee3b6a66"
+    },
+    {
+      "year": 2010,
+      "edition": "2010-01-01",
+      "name": "GEOFLA_1-1_DEPARTEMENTS_SHP_LAMB93_FXX_2010-01-01.7z",
+      "url": "https://data.geopf.fr/telechargement/download/GEOFLA/GEOFLA_1-1_DEPARTEMENTS_SHP_LAMB93_FXX_2010-01-01/GEOFLA_1-1_DEPARTEMENTS_SHP_LAMB93_FXX_2010-01-01.7z",
+      "catalogue_bytes": 631269,
+      "sha256": "5df79eb4d680e34fa813d93c9181e7663752c7cc2143fa5b08d5f33c1c9d4c1a"
+    },
+    {
+      "year": 2011,
+      "edition": "2011-11-14",
+      "name": "GEOFLA_1-1_DEPARTEMENTS_SHP_LAMB93_FXX_2011-11-14.7z",
+      "url": "https://data.geopf.fr/telechargement/download/GEOFLA/GEOFLA_1-1_DEPARTEMENTS_SHP_LAMB93_FXX_2011-11-14/GEOFLA_1-1_DEPARTEMENTS_SHP_LAMB93_FXX_2011-11-14.7z",
+      "catalogue_bytes": 1966767,
+      "sha256": "287ff3d32da5473872c062ae27f730d9f74a2de6ad4188114af01218d89e5ba9"
+    },
+    {
+      "year": 2012,
+      "edition": "2012-12-14",
+      "name": "GEOFLA_1-1_DEPARTEMENTS_SHP_LAMB93_FXX_2012-12-14.7z",
+      "url": "https://data.geopf.fr/telechargement/download/GEOFLA/GEOFLA_1-1_DEPARTEMENTS_SHP_LAMB93_FXX_2012-12-14/GEOFLA_1-1_DEPARTEMENTS_SHP_LAMB93_FXX_2012-12-14.7z",
+      "catalogue_bytes": 1967813,
+      "sha256": "c7fd330e835fc0b14ceb1ae0dbe8177742695451b18710e538f0bac02b55067b"
+    },
+    {
+      "year": 2013,
+      "edition": "2013-11-13",
+      "name": "GEOFLA_1-1_DEPARTEMENTS_SHP_LAMB93_FXX_2013-11-13.7z",
+      "url": "https://data.geopf.fr/telechargement/download/GEOFLA/GEOFLA_1-1_DEPARTEMENTS_SHP_LAMB93_FXX_2013-11-13/GEOFLA_1-1_DEPARTEMENTS_SHP_LAMB93_FXX_2013-11-13.7z",
+      "catalogue_bytes": 1970065,
+      "sha256": "ceba8d30d5dd18cf2e3f5351520b7c345f0f0d4f549f467408da571ec65dd2c6"
+    }
+  ],
+  "diagnostic_proof": {
+    "commit": "0f32b6cdbac87ba55accf0edbe57d74c150f780b",
+    "run": 46431018377,
+    "job": 141890497028,
+    "artifact": 15383939977,
+    "artifact_sha256": "63778ff3de12a09911303f16ecd21998b0fbb2f3b37fdcc5ad20e89cbb590ed5"
+  }
+}
