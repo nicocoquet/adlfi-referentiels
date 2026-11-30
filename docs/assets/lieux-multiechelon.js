@@ -157,6 +157,7 @@ function commitTimeline(){
 }
 function selectedFeature(){if(state.selected?.kind!=='admin')return null;const x=state.selected;return geo.layers[String(x.year)]?.[x.level]?.find(f=>f.properties.code===x.code)||null}
 async function loadJSON(url){
+ if(window.AdlfiTerritoiresDiffusion.handles(url))return window.AdlfiTerritoiresDiffusion.load(url);
  const r=await fetch(url,{cache:'force-cache'});
  if(!r.ok)throw new Error('Source indisponible ('+r.status+') : '+url);
  return r.json();
