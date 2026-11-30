@@ -1,0 +1,184 @@
+{
+  "commit": "7041e70fec4fcbb1ec003d9142355382fa56fd9a",
+  "run": 46444075885,
+  "job": 141936962601,
+  "report": {
+    "status": "DIAGNOSTIC_NON_PUBLIABLE",
+    "sizes": {
+      "repere_2015": {
+        "departements": {
+          "bytes": 1713184,
+          "gzip_bytes": 572770
+        },
+        "regions": {
+          "bytes": 915761,
+          "gzip_bytes": 312170
+        },
+        "cira": {
+          "bytes": 586170,
+          "gzip_bytes": 201350
+        },
+        "total": {
+          "bytes": 3215115,
+          "gzip_bytes": 1086290
+        }
+      },
+      "candidat_2013": {
+        "departements": {
+          "bytes": 750267,
+          "gzip_bytes": 255416
+        },
+        "regions": {
+          "bytes": 381729,
+          "gzip_bytes": 129155
+        },
+        "cira": {
+          "bytes": 237350,
+          "gzip_bytes": 86639
+        },
+        "total": {
+          "bytes": 1369346,
+          "gzip_bytes": 471210
+        },
+        "index_supplementaire": {
+          "bytes": 14103,
+          "gzip_bytes": 2439
+        }
+      }
+    },
+    "budgets_proposes_octets": {
+      "departements": 1000000,
+      "regions": 500000,
+      "cira": 350000
+    },
+    "samples": [
+      {
+        "variant": "repere_2015",
+        "viewport": 1400,
+        "rep": 1,
+        "region_ms": 65.7,
+        "departement_ms": 83,
+        "cira_ms": 117.1
+      },
+      {
+        "variant": "candidat_2013",
+        "viewport": 1400,
+        "rep": 1,
+        "region_ms": 56.4,
+        "departement_ms": 66.6,
+        "cira_ms": 116.5
+      },
+      {
+        "variant": "candidat_2013",
+        "viewport": 1400,
+        "rep": 2,
+        "region_ms": 48.7,
+        "departement_ms": 66.7,
+        "cira_ms": 116.2
+      },
+      {
+        "variant": "repere_2015",
+        "viewport": 1400,
+        "rep": 2,
+        "region_ms": 65.2,
+        "departement_ms": 82.9,
+        "cira_ms": 118.9
+      },
+      {
+        "variant": "repere_2015",
+        "viewport": 1400,
+        "rep": 3,
+        "region_ms": 63.3,
+        "departement_ms": 83.2,
+        "cira_ms": 121
+      },
+      {
+        "variant": "candidat_2013",
+        "viewport": 1400,
+        "rep": 3,
+        "region_ms": 48.6,
+        "departement_ms": 66.6,
+        "cira_ms": 116.4
+      },
+      {
+        "variant": "repere_2015",
+        "viewport": 390,
+        "rep": 1,
+        "region_ms": 51,
+        "departement_ms": 82.9,
+        "cira_ms": 116.3
+      },
+      {
+        "variant": "candidat_2013",
+        "viewport": 390,
+        "rep": 1,
+        "region_ms": 48.3,
+        "departement_ms": 50.1,
+        "cira_ms": 116.7
+      },
+      {
+        "variant": "candidat_2013",
+        "viewport": 390,
+        "rep": 2,
+        "region_ms": 51.6,
+        "departement_ms": 49.8,
+        "cira_ms": 116.7
+      },
+      {
+        "variant": "repere_2015",
+        "viewport": 390,
+        "rep": 2,
+        "region_ms": 54.1,
+        "departement_ms": 82.9,
+        "cira_ms": 117.1
+      },
+      {
+        "variant": "repere_2015",
+        "viewport": 390,
+        "rep": 3,
+        "region_ms": 61.7,
+        "departement_ms": 83.5,
+        "cira_ms": 116.8
+      },
+      {
+        "variant": "candidat_2013",
+        "viewport": 390,
+        "rep": 3,
+        "region_ms": 47.6,
+        "departement_ms": 50.2,
+        "cira_ms": 116.7
+      }
+    ],
+    "medians_ms": [
+      {
+        "variant": "repere_2015",
+        "viewport": 1400,
+        "region_ms": 65.2,
+        "departement_ms": 83,
+        "cira_ms": 118.9
+      },
+      {
+        "variant": "repere_2015",
+        "viewport": 390,
+        "region_ms": 54.1,
+        "departement_ms": 82.9,
+        "cira_ms": 116.8
+      },
+      {
+        "variant": "candidat_2013",
+        "viewport": 1400,
+        "region_ms": 48.7,
+        "departement_ms": 66.6,
+        "cira_ms": 116.4
+      },
+      {
+        "variant": "candidat_2013",
+        "viewport": 390,
+        "region_ms": 48.3,
+        "departement_ms": 50.1,
+        "cira_ms": 116.7
+      }
+    ],
+    "limits": "Chromium headless, deux serveurs locaux identiques, trois répétitions par variante et viewport ; ordre alterné, contextes neufs, tuiles OSM bloquées. 2015 est un repère hors millésime et non une ancienne géométrie 2013. Produit OM commun aux variantes exclu des volumes comparés ; index supplémentaire mesuré séparément. Gzip simulé, pas débit réseau réel ni appareil mobile physique."
+  }
+}

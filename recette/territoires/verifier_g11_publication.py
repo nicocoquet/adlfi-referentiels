@@ -24,8 +24,14 @@ def main():
             require(props(fc)==props(old),"Propriétés "+level)
             require("exception_mayotte" not in p,"Pas d'exception Mayotte en 2020")
     r=json.loads((ROOT/REG).read_bytes())
+    require(len(r["bindings"])==72 and len(r["products"])==14,"Effectifs G14")
+    require(all(b["product_key"]=="g14-cira-2013" and b["reference_date"]=="2013-01-01" for b in r["bindings"][66:]),"Nouvelles associations G14")
+    r["bindings"]=r["bindings"][:66];r["products"]=r["products"][:13]
     require(r==make_registry(files),"Registre : seules les cinq associations et leur produit sont ajoutés")
-    require(json.loads((ROOT/MAN).read_bytes())==make_manifest(files),"Manifeste")
+    m=json.loads((ROOT/MAN).read_bytes());e=m["modules"]["lieux"]["ressorts_archeologiques"]
+    e.pop("reconstruction_2013");e["associations_geometriques"]=66
+    e["millesimes_geometriques"].remove(2013);e["geometries"].remove("data/territoires/cira-metropole-reference-2013.geojson")
+    require(m==make_manifest(files),"Manifeste G11")
     require(len({(b["version_key"],b["reference_date"]) for b in r["bindings"]})==66,"Associations uniques")
     for p in r["products"][:-1]:
         path="docs/data/territoires/"+p["file"]

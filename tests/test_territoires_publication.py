@@ -39,7 +39,7 @@ class TerritoiresPublication(unittest.TestCase):
             self.assertNotIn("authority_id_candidate",t)
         self.assertEqual(p["annual_states"],self.qual["annual_states"])
         self.assertEqual(p["bindings"][:14],self.qual["bindings"])
-        self.assertEqual(len(p["bindings"]),66)
+        self.assertEqual(len(p["bindings"]),72)
         self.assertEqual(p["sources"],self.reg["sources"])
         self.assertEqual(p["non_regulatory_evidence"],self.reg["non_regulatory_evidence"])
         self.assertEqual(p["documentary_reservations"],self.reg["open_questions"])

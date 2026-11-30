@@ -22,6 +22,9 @@ def main():
             def props(obj):return {f["properties"]["code"]:f["properties"] for f in obj["features"]}
             require(props(fc)==props(json.loads(original(path))),"Propriétés "+level)
     r=json.loads((ROOT/REG).read_bytes())
+    require(len(r["bindings"])==72 and len(r["products"])==14,"Effectifs G14")
+    require(all(b["product_key"]=="g14-cira-2013" and b["reference_date"]=="2013-01-01" for b in r["bindings"][66:]),"Nouvelles associations G14")
+    r["bindings"]=r["bindings"][:66];r["products"]=r["products"][:13]
     require(len(r["bindings"])==66 and len(r["products"])==13,"Effectifs G11")
     require(all(b["product_key"]=="g11-ctra-2020" and b["reference_date"]=="2020-01-01" for b in r["bindings"][61:]),"Nouvelles associations G11")
     r["bindings"]=r["bindings"][:61];r["products"]=r["products"][:12]
@@ -30,6 +33,9 @@ def main():
     r["bindings"]=r["bindings"][:55];r["products"]=r["products"][:11]
     require(r==make_registry(files),"Registre : seules les six associations et leur produit sont ajoutés")
     m=json.loads((ROOT/MAN).read_bytes());e=m["modules"]["lieux"]["ressorts_archeologiques"]
+    e.pop("reconstruction_2013")
+    e["millesimes_geometriques"].remove(2013)
+    e["geometries"].remove("data/territoires/cira-metropole-reference-2013.geojson")
     e.pop("reconstruction_2020")
     e["millesimes_geometriques"].remove(2020)
     e["geometries"].remove("data/territoires/ctra-metropole-reference-2020.geojson")

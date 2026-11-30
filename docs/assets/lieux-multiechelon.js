@@ -1,12 +1,12 @@
 (()=>{
 'use strict';
-const geo={layers:{},edition_IGN:{'2015':'2015-03-04','2016':'2016-06-28'},
-  source_COG:{'2015':'https://www.insee.fr/fr/information/2560698','2016':'https://www.insee.fr/fr/information/2114819','2026':'https://www.insee.fr/fr/information/8740222'}};
+const geo={layers:{},edition_IGN:{'2013':'2013-11-13','2015':'2015-03-04','2016':'2016-06-28'},
+  source_COG:{'2013':'https://www.insee.fr/fr/information/2560615','2015':'https://www.insee.fr/fr/information/2560698','2016':'https://www.insee.fr/fr/information/2114819','2026':'https://www.insee.fr/fr/information/8740222'}};
 const commun={regions:{},pactols:null};
 const ANNEES_ETALAB=[2018,2019,2021,2022,2023,2024,2025];
 const ANNEES_PONTS=[2017,2020];
 const ANNEES_QUALIFIEES=[2017,2018,2019,2020,2021,2022,2023,2024,2025];
-const ANNEES_DISPONIBLES=new Set([2015,2016,...ANNEES_QUALIFIEES,2026]);
+const ANNEES_DISPONIBLES=new Set([2013,2015,2016,...ANNEES_QUALIFIEES,2026]);
 const core=window.AdlfiLieuxChronologieCore;
 const outremerSearch=window.AdlfiLieuxOutremerSearch;
 const guyaneHistorique=window.AdlfiLieuxGuyaneHistorique;
@@ -231,14 +231,24 @@ function validateAdminPonts(index){
      throw Error('Millésime IGN incomplet '+year);
  }
 }
+function validateAdminGeofla(index){
+ if(index.schema!=='adlfi.lieux.admin.index_geofla_anciens.v1'||JSON.stringify(index.annees)!=='[2013]'||index.nouvelles_correspondances_pactols!==0||index.entries?.length!==118)throw Error('Index GEOFLA ancien incompatible');
+ const seen=new Set(),counts={region:0,departement:0};
+ for(const e of index.entries){
+   const k=e.level+'/'+e.code;
+   if(e.kind!=='admin'||e.year!==2013||!Object.hasOwn(counts,e.level)||!e.code||!e.label||!e.champs?.length||seen.has(k))throw Error('Entrée GEOFLA ancienne invalide');
+   seen.add(k);counts[e.level]++;
+ }
+ if(counts.region!==22||counts.departement!==96)throw Error('Effectifs GEOFLA anciens');
+}
 async function layerFor(y,l){
  const key=l+'s-'+y;
  if(!layerData.has(key)){
-   const path=ROOT+'lieux-historique/'+key+'.geojson'+(y===2015?'?v=20261129-g08':y===2016?'?v=20261130-g09':y===2017?'?v=20261130-g10':y===2020?'?v=20261130-g11':'');
+   const path=ROOT+'lieux-historique/'+key+'.geojson'+(y===2013?'?v=20261130-g14':y===2015?'?v=20261129-g08':y===2016?'?v=20261130-g09':y===2017?'?v=20261130-g10':y===2020?'?v=20261130-g11':'');
    layerData.set(key,loadJSON(path).then(fc=>{
      const contemporaine=y===2026;
      const annuelle=ANNEES_QUALIFIEES.includes(y);
-     const taille=contemporaine||annuelle?(l==='region'?18:101):(l==='region'?(y===2015?22:13):96);
+     const taille=contemporaine||annuelle?(l==='region'?18:101):(l==='region'?(y===2015||y===2013?22:13):96);
      if(fc.type!=='FeatureCollection'||fc.provenance?.cog_au_premier_janvier!==String(y)||
         fc.provenance?.pactols_valide!==false||fc.features?.length!==taille||
         (contemporaine?
@@ -250,6 +260,10 @@ async function layerFor(y,l){
           fc.provenance?.annee_geometrie!==y||
           fc.provenance?.generalisation_m!==100||
           !fc.provenance?.source_archives_sha256):
+         y===2013?
+         (fc.provenance?.schema!=='adlfi.lieux.contours.annuels.v1'||fc.provenance?.edition_IGN!=='2013-11-13'||
+          fc.provenance?.perimetre!=='France métropolitaine exclusivement'||fc.provenance?.generalisation_m!==100||
+          fc.provenance?.historical_boundary_certified!==false):
          (fc.provenance?.schema!=='adlfi.lieux.contours.historiques.v1'||
           fc.provenance?.edition_IGN!==geo.edition_IGN[String(y)])))
        throw new Error('Couche IGN/COG incompatible : '+key);
@@ -332,12 +346,13 @@ async function chargerCommunes2026(zones=ids){
 }
 async function start(){
  if(!communeVue || !rechercheMillesime || !core || !corsePactols || !bfcPactols || !normandiePactols || !pdlPactols || !pdlUUIDResolus || !pdlNouvellesLot01 || !pdlChemille || !pdlNouvellesLot02 || !pdlOreeMod50 || !pdlWikidataP374 || !pdlTroisCollisions || !pdlDeux2024 || !pacaPactols || !pacaRenommages || !pacaNouvelles || !pacaAbriesRistolas || !dromContours || !spmContours || !ncContours || !pfContours || !window.AdlfiLieuxSearch || !outremerSearch || !guyaneHistorique || !martiniqueHistorique || !guadeloupeHistorique || !reunionHistorique || !mayotteHistorique || !spmHistorique || !antilles2007 || !wallisHistorique || !polynesieHistorique || !polynesieAssociees)throw Error('Moteur du référentiel communal absent');
- const [pactols,adminIndex,adminIndex2026,adminIndexAnnuels,indexPonts,indexOutremer,indexGuyaneHistorique,indexMartiniqueHistorique,indexGuadeloupeHistorique,indexReunionHistorique,indexMayotteHistorique,indexSPMHistorique,indexAntilles2007,indexWallisHistorique,indexPolynesieHistorique,indexPolynesieAssociees,...cogs]=await Promise.all([
+ const [pactols,adminIndex,adminIndex2026,adminIndexAnnuels,indexPonts,indexGeofla,indexOutremer,indexGuyaneHistorique,indexMartiniqueHistorique,indexGuadeloupeHistorique,indexReunionHistorique,indexMayotteHistorique,indexSPMHistorique,indexAntilles2007,indexWallisHistorique,indexPolynesieHistorique,indexPolynesieAssociees,...cogs]=await Promise.all([
    loadJSON(ROOT+'lieux.json'),
    loadJSON(ROOT+'lieux-historique/index.json'),
    loadJSON(ROOT+'lieux-historique/index-2026.json'),
    loadJSON(ROOT+'lieux-historique/index-annuels.json'),
    loadJSON(ROOT+'lieux-historique/index-ponts.json'),
+   loadJSON(ROOT+'lieux-historique/index-geofla-anciens.json?v=20261130-g14'),
    loadJSON(ROOT+'lieux-outremer/recherche-2026.json'),
    loadJSON(ROOT+'lieux-guyane/chronologie-cog-2026.json'),
    loadJSON(ROOT+'lieux-martinique/chronologie-cog-2026.json'),
@@ -353,7 +368,7 @@ async function start(){
  ]);
  if(pactols.autorites?.length!==103||pactols.totaux?.autorites_pactols!==103)
    throw Error('Les 103 autorités Pactols PACA doivent être conservées');
- commun.pactols=pactols;validateAdmin(adminIndex);validateAdmin2026(adminIndex2026);validateAdminAnnuels(adminIndexAnnuels);validateAdminPonts(indexPonts);
+ commun.pactols=pactols;validateAdmin(adminIndex);validateAdmin2026(adminIndex2026);validateAdminAnnuels(adminIndexAnnuels);validateAdminPonts(indexPonts);validateAdminGeofla(indexGeofla);
  for(let i=0;i<ids.length;i++){
    const id=ids[i],data=cogs[i];
    core.verifier(data);
@@ -422,7 +437,7 @@ async function start(){
      state.associees=polynesieAssociees.creer(indexPolynesieAssociees,indexOutremer);
  state.indexes=ids.flatMap(id=>core.indexer(commun.regions[id].cog)
    .map(e=>({...e,zone:id,champs:[...new Set([...(e.champs||[]),...(e.kind==='pactols'?(variants.get(e.ark)||[]):[])])]})))
-   .concat(adminIndex.entries,adminIndex2026.entries,adminIndexAnnuels.entries,indexPonts.entries,autresCOG,state.guyane.historicalIndex,state.guadeloupe.historicalIndex,state.associees.entries,state.corsePactols.index,state.bfcPactols.index,state.normandiePactols.index,state.pdlPactols.index,state.pdlUUIDResolus.index,state.pdlNouvellesLot01.index,state.pdlChemille.index,state.pdlNouvellesLot02.index,state.pdlOreeMod50.index,state.pdlWikidataP374.index,state.pdlTroisCollisions.index,state.pdlDeux2024.index,state.pacaPactols.index,state.pacaRenommages.index,state.pacaNouvelles.index,state.pacaAbriesRistolas.index);
+   .concat(adminIndex.entries,adminIndex2026.entries,adminIndexAnnuels.entries,indexPonts.entries,indexGeofla.entries,autresCOG,state.guyane.historicalIndex,state.guadeloupe.historicalIndex,state.associees.entries,state.corsePactols.index,state.bfcPactols.index,state.normandiePactols.index,state.pdlPactols.index,state.pdlUUIDResolus.index,state.pdlNouvellesLot01.index,state.pdlChemille.index,state.pdlNouvellesLot02.index,state.pdlOreeMod50.index,state.pdlWikidataP374.index,state.pdlTroisCollisions.index,state.pdlDeux2024.index,state.pacaPactols.index,state.pacaRenommages.index,state.pacaNouvelles.index,state.pacaAbriesRistolas.index);
  const params=new URLSearchParams(location.search);
  const zoom=params.get('zoom')||params.get('region');
  if(views[zoom])$('zoom').value=zoom;
@@ -620,7 +635,7 @@ async function render(){
          (ANNEES_PONTS.includes(y)?' et contours IGN ADMIN EXPRESS COG, édition '+
            geo.edition_IGN[String(y)]+' (100 m, réparations topologiques documentées).':
           ' et contours Etalab/IGN du millésime '+y+' (100 m, réparations topologiques documentées).'):
-       ' · IGN GEOFLA '+geo.edition_IGN[String(y)]+', généralisation à 100 m (affichage seulement).');
+       ' · IGN GEOFLA '+geo.edition_IGN[String(y)]+', généralisation à 100 m (affichage seulement).'+(y===2013?' France métropolitaine exclusivement ; aucun fond administratif ultramarin de 2013 qualifié.':''));
   }else if(l==='commune'&&y===2026){
     features=await chargerCommunes2026(zones);
     // Conserver la formulation détaillée des quatre familles ultramarines :
