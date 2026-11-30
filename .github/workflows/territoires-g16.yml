@@ -4,6 +4,11 @@ on:
     paths:
       - 'recette/territoires/g16/**'
       - 'docs/data/territoires-diffusion/**'
+      - 'docs/assets/territoires-diffusion.js'
+      - 'docs/assets/topojson-client-3.1.0.*'
+      - 'docs/assets/lieux-multiechelon.js'
+      - 'docs/assets/territoires.js'
+      - 'docs/lieux/index.html'
       - '.github/workflows/territoires-g16.yml'
   workflow_dispatch:
 permissions:
@@ -31,7 +36,7 @@ jobs:
           npm ci --prefix recette/territoires/g16 --ignore-scripts --no-audit --no-fund
           python3 -c 'import sys, numpy, shapely; print(sys.version, numpy.__version__, shapely.__version__, shapely.geos_version_string)'
           node --version
-      - name: Exporter le client local qualifié et sa licence
+      - name: Vérifier le client local qualifié et sa licence
         run: |
           python3 - <<'PY'
           import hashlib, json, pathlib
@@ -41,7 +46,9 @@ jobs:
           for name,src in (("topojson-client.min.js",vendor/"dist/topojson-client.min.js"),("LICENSE",vendor/"LICENSE")):
               raw=src.read_bytes()
               assert hashlib.sha256(raw).hexdigest()==proof[name],name
-              print("G16 vendor export "+json.dumps({"name":name,"sha256":proof[name],"content":raw.decode("utf-8")},ensure_ascii=True))
+              target=pathlib.Path("docs/assets")/("topojson-client-3.1.0.LICENSE" if name=="LICENSE" else "topojson-client-3.1.0.min.js")
+              assert target.read_bytes()==raw,name
+              print("G16 vendor vérifié",name,proof[name])
           PY
       - name: Deux générations indépendantes, mêmes octets
         run: |
@@ -118,7 +125,7 @@ jobs:
           diff -r --exclude=territoires-diffusion corpus-g14/docs "$RUNNER_TEMP/g16/site/docs"
           test -z "$(git -C corpus-g14 status --porcelain --untracked-files=all)"
           git diff --exit-code -- docs
-      - name: G16.3 — intégrer le lecteur dans une copie et contrôler Chromium
+      - name: G16.3b — contrôler la copie exacte du site candidat avec Chromium
         run: |
           python3 -m pip install --disable-pip-version-check 'playwright==1.58.0'
           python3 -m playwright install chromium
