@@ -7,7 +7,10 @@
     "autre_notice": null,
     "per_id": null,
     "statut_alignement": "candidat documenté; validation éditoriale et rapprochement Personnes requis",
-    "date_consultation": "2026-12-01"
+    "date_consultation": "2026-12-01",
+    "idref_statut": "non_documente",
+    "idref_candidat": null,
+    "idref_preuve": null
   },
   {
     "id": "CA-P-SIG-002",
@@ -17,7 +20,10 @@
     "autre_notice": null,
     "per_id": null,
     "statut_alignement": "candidat documenté; validation éditoriale et rapprochement Personnes requis",
-    "date_consultation": "2026-12-01"
+    "date_consultation": "2026-12-01",
+    "idref_statut": "notice_consultee",
+    "idref_candidat": null,
+    "idref_preuve": "https://www.idref.fr/127032649"
   },
   {
     "id": "CA-P-SIG-003",
@@ -27,7 +33,10 @@
     "autre_notice": "https://education.persee.fr/authority/720968",
     "per_id": null,
     "statut_alignement": "candidat documenté; validation éditoriale et rapprochement Personnes requis",
-    "date_consultation": "2026-12-01"
+    "date_consultation": "2026-12-01",
+    "idref_statut": "non_documente",
+    "idref_candidat": null,
+    "idref_preuve": null
   },
   {
     "id": "CA-P-SIG-004",
@@ -37,7 +46,10 @@
     "autre_notice": "https://www.persee.fr/authority/350755",
     "per_id": null,
     "statut_alignement": "candidat documenté; validation éditoriale et rapprochement Personnes requis",
-    "date_consultation": "2026-12-01"
+    "date_consultation": "2026-12-01",
+    "idref_statut": "lien_secondaire_notice_directe_inaccessible",
+    "idref_candidat": "026766531",
+    "idref_preuve": "https://www.persee.fr/authority/350755"
   },
   {
     "id": "CA-P-SIG-005",
@@ -47,17 +59,23 @@
     "autre_notice": "https://www.persee.fr/authority/243000",
     "per_id": null,
     "statut_alignement": "candidat documenté; validation éditoriale et rapprochement Personnes requis",
-    "date_consultation": "2026-12-01"
+    "date_consultation": "2026-12-01",
+    "idref_statut": "lien_secondaire_notice_directe_inaccessible",
+    "idref_candidat": "026884410",
+    "idref_preuve": "https://www.wikidata.org/wiki/Q2042"
   },
   {
     "id": "CA-P-SIG-006",
     "nom_normalise": "Capitant, René",
-    "ark_bnf": null,
-    "idref_ppn": null,
+    "ark_bnf": "https://catalogue.bnf.fr/ark:/12148/cb12359792k",
+    "idref_ppn": "031776086",
     "autre_notice": "https://www.persee.fr/authority/35689",
     "per_id": null,
     "statut_alignement": "candidat documenté; validation éditoriale et rapprochement Personnes requis",
-    "date_consultation": "2026-12-01"
+    "date_consultation": "2026-12-01",
+    "idref_statut": "notice_consultee",
+    "idref_candidat": null,
+    "idref_preuve": "https://www.idref.fr/031776086"
   },
   {
     "id": "CA-P-SIG-007",
@@ -67,17 +85,23 @@
     "autre_notice": "https://www2.assemblee-nationale.fr/sycomore/fiche?num_dept=3399",
     "per_id": null,
     "statut_alignement": "candidat documenté; validation éditoriale et rapprochement Personnes requis",
-    "date_consultation": "2026-12-01"
+    "date_consultation": "2026-12-01",
+    "idref_statut": "non_documente",
+    "idref_candidat": null,
+    "idref_preuve": null
   },
   {
     "id": "CA-P-SIG-008",
     "nom_normalise": "Durry, Marcel",
-    "ark_bnf": null,
+    "ark_bnf": "https://catalogue.bnf.fr/ark:/12148/cb12297262f",
     "idref_ppn": "031830684",
     "autre_notice": "https://www.persee.fr/authority/389010",
     "per_id": null,
     "statut_alignement": "candidat documenté; validation éditoriale et rapprochement Personnes requis",
-    "date_consultation": "2026-12-01"
+    "date_consultation": "2026-12-01",
+    "idref_statut": "notice_consultee",
+    "idref_candidat": null,
+    "idref_preuve": "https://www.idref.fr/031830684"
   },
   {
     "id": "CA-P-SIG-009",
@@ -87,7 +111,10 @@
     "autre_notice": null,
     "per_id": null,
     "statut_alignement": "candidat documenté; validation éditoriale et rapprochement Personnes requis",
-    "date_consultation": "2026-12-01"
+    "date_consultation": "2026-12-01",
+    "idref_statut": "non_documente",
+    "idref_candidat": null,
+    "idref_preuve": null
   },
   {
     "id": "CA-P-SIG-010",
@@ -97,7 +124,10 @@
     "autre_notice": null,
     "per_id": null,
     "statut_alignement": "candidat documenté; validation éditoriale et rapprochement Personnes requis",
-    "date_consultation": "2026-12-01"
+    "date_consultation": "2026-12-01",
+    "idref_statut": "non_documente",
+    "idref_candidat": null,
+    "idref_preuve": null
   },
   {
     "id": "CA-P-SIG-011",
@@ -107,7 +137,10 @@
     "autre_notice": "https://atom-archives.unil.ch/index.php/malraux-andre",
     "per_id": null,
     "statut_alignement": "candidat documenté; validation éditoriale et rapprochement Personnes requis",
-    "date_consultation": "2026-12-01"
+    "date_consultation": "2026-12-01",
+    "idref_statut": "lien_secondaire_notice_directe_inaccessible",
+    "idref_candidat": "02700483X",
+    "idref_preuve": "https://atom-archives.unil.ch/index.php/malraux-andre"
   },
   {
     "id": "CA-P-SIG-012",
@@ -117,7 +150,10 @@
     "autre_notice": "https://www.wikidata.org/wiki/Q822594",
     "per_id": null,
     "statut_alignement": "candidat documenté; validation éditoriale et rapprochement Personnes requis",
-    "date_consultation": "2026-12-01"
+    "date_consultation": "2026-12-01",
+    "idref_statut": "lien_secondaire_notice_directe_inaccessible",
+    "idref_candidat": "02694216X",
+    "idref_preuve": "https://www.persee.fr/authority/609068"
   },
   {
     "id": "CA-P-SIG-013",
@@ -127,7 +163,10 @@
     "autre_notice": null,
     "per_id": null,
     "statut_alignement": "candidat documenté; validation éditoriale et rapprochement Personnes requis",
-    "date_consultation": "2026-12-01"
+    "date_consultation": "2026-12-01",
+    "idref_statut": "non_documente",
+    "idref_candidat": null,
+    "idref_preuve": null
   },
   {
     "id": "CA-P-SIG-014",
@@ -137,6 +176,9 @@
     "autre_notice": null,
     "per_id": null,
     "statut_alignement": "candidat documenté; validation éditoriale et rapprochement Personnes requis",
-    "date_consultation": "2026-12-01"
+    "date_consultation": "2026-12-01",
+    "idref_statut": "notice_consultee",
+    "idref_candidat": null,
+    "idref_preuve": "https://www.idref.fr/02696404X"
   }
 ]
