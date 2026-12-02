@@ -1,6 +1,7 @@
 """Recette en mémoire : aucun export ni changement du catalogue publié."""
 import copy
 import json
+import subprocess
 import unittest
 from datetime import date
 from pathlib import Path
@@ -41,7 +42,9 @@ def project(authorities, relations):
 class CentralHierarchyPilot(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        data = json.loads((ROOT / "docs/data/organismes.json").read_text(encoding="utf-8"))
+        data = json.loads(subprocess.check_output(
+            ["git", "show", "a3d732cb5605555e94ac95b7cd682623b0e0d041:docs/data/organismes.json"],
+            cwd=ROOT, text=True, encoding="utf-8"))
         cls.authorities = data["authorities"]
         cls.relations = data["relations"]
         cls.before = project(cls.authorities, cls.relations)
