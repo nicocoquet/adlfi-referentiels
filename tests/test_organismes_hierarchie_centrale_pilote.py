@@ -56,10 +56,13 @@ class CentralHierarchyPilot(unittest.TestCase):
                                    "type": "service_administration_centrale"},
                 "quality": {},
             })
-        cls.pilot_relations = [r for r in cls.relations if r["id"] != "RSE-0053"]
+        cls.pilot_relations = copy.deepcopy(cls.relations)
+        for r in cls.pilot_relations:
+            if r["id"] == "RSE-0053":
+                r["type"] = "appartenance_ministerielle"
         cls.pilot_relations += [
             {"id": rid, "source": src, "target": dst, "type": "rattachement_service",
-             "validation": "valide", "start": "2026-11-01", "end": None}
+             "validation": "valide", "start": "2010-01-13", "end": None}
             for rid, src, dst in TMP_LINKS
         ]
         cls.after = project(cls.pilot_authorities, cls.pilot_relations)
@@ -84,6 +87,18 @@ class CentralHierarchyPilot(unittest.TestCase):
             self.assertEqual(c["level"], "national")
             self.assertTrue({"TMP-R1", "TMP-R2", "TMP-R3"}.issubset(c["level_origin"]["relation_ids"]))
             self.assertNotIn("RSE-0053", c["level_origin"]["relation_ids"])
+
+    def test_ministry_membership_not_organical_attachment(self):
+        r = next(r for r in self.pilot_relations if r["id"] == "RSE-0053")
+        self.assertEqual(r["type"], "appartenance_ministerielle")
+        self.assertEqual((r["source"], r["target"], r["start"], r["end"]),
+                         ("SER-0037", "ORG-0023", None, None))
+        for ident in ("SER-0037", "SER-0118"):
+            c = self.after[ident]["classification"]
+            self.assertNotIn("RSE-0053", c["level_origin"]["relation_ids"])
+            sector = c["sector_origin"]
+            provenance = sector.get("corroborated_by", sector)
+            self.assertNotIn("RSE-0053", provenance.get("relation_ids", []))
 
     def test_no_sra_hierarchy(self):
         graph = {}

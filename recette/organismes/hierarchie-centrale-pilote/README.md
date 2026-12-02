@@ -1,7 +1,13 @@
-# Pilote de hiérarchie centrale — non publiable
+# Pilote de hiérarchie centrale — recette 1.66
 
-Base : `a3d732cb5605555e94ac95b7cd682623b0e0d041`. Chantier #246 / PR historique #247. La simulation remplace RSE-0053 uniquement en mémoire par SDA → TMP-PATRIMOINE → TMP-DGPA → ORG-0023. CNP reste rattaché à SDA. Les trois dates de début du scénario (1er novembre 2026) sont des bornes de recette, non des dates de création de ces relations. Aucun changement dans docs/data, aucun identifiant définitif, aucun fichier maître modifié.
+Base publique a3d732cb5605555e94ac95b7cd682623b0e0d041. Chantier #246 / PR historique #247.
 
-Sources : arrêté du 25 août 2025, art.1 et 5, modifié par arrêté du 5 octobre 2026 (NOR MICB2626360A), dont l'art.2 modifie le II de l'art.5 sans changer la hiérarchie SDA. Voir https://www.legifrance.gouv.fr/eli/arrete/2026/10/5/MICB2626360A/jo/article_2.
+Visa éditorial du 2 décembre 2026 : SER-0203 (DGPA), SER-0204 (Service du patrimoine), RSE-0261–0263, HIS-SER-0097/0098. RSE-0053 conservée avec même clé, source et dates, requalifiée en appartenance_ministerielle : pas de parent organique immédiat, pas de date de fin inventée. Le type est distinct de rattachement_service ; il est hors héritage et hors index des enfants de service.
 
-Exécution : `python -m unittest discover -s tests -p test_organismes_hierarchie_centrale_pilote.py -v`. Recalcul sur les scripts réels, après effacement des seules classifications dérivées. Comparaison avant/après, racines et provenance SDA/CNP, absence de hiérarchie SRA→SDA et incompatibilité temporelle historique. Le maître privé reste nécessaire pour la migration effective et la parité d'export. Le pilote ne couvre pas les relations historiques ni le Drassm/LRMH/C2RMF.
+Les tests en mémoire simulent cette requalification avec deux identifiants TMP et trois liens datés du 13 janvier 2010. Aucun changement de docs/data. La projection locale du maître privé reste à exécuter :
+
+```bash
+python3 scripts/recette_hierarchie_centrale_166.py MAITRE_165.xlsx MAITRE_166.xlsx --output-dir ~/Downloads/AdlFI_166_recette
+```
+
+Le script compare les deux exports issus du même code et des mêmes assets, vérifie les empreintes des maîtres, les changements attendus, la parité des classifications et les tables d'affiliations. Le JSON et le rapport restent dans le dossier de recette privé, pas dans docs/data. Ce script n'a pas encore été exécuté sur les deux maîtres dans le dépôt local de l'éditeur. Ne pas publier avant recette et contrôle visuel.
