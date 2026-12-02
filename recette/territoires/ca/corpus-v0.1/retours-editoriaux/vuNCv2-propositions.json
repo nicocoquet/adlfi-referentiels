@@ -1,0 +1,861 @@
+{
+  "provenance": {
+    "fichier": "AdlFI_CA_recette_editoriale_v0-1_vuNCv2.xlsx",
+    "sha256": "3e200ca9c22e0e5ea304a27324eaddf07f1bbd1179e09762408698fe02613bed",
+    "onglet": "Lacunes",
+    "base_xlsx": "bf62412d4e14a3ed3fd5899b20e46f3812860687",
+    "date_retour": "2026-12-02",
+    "statut": "propositions de l'éditeur; fac-similés complémentaires signalés non joints"
+  },
+  "controle": {
+    "cellules_modifiees_depuis_base": 43,
+    "cellules_modifiees_depuis_v1": 32,
+    "autres_onglets_modifies": 0,
+    "identifiants_sans_collision": true,
+    "liens_signatures_valides": true
+  },
+  "nouveaux_actes": [
+    {
+      "id": "CA-S39",
+      "gap": "GAP-05",
+      "title": "Loi du 27 septembre 1941 portant réglementation des fouilles archéologiques",
+      "numero": "4011 (41-4011 dans Légifrance)",
+      "date_acte": "1941-09-27",
+      "date_publication": "1941-10-15",
+      "numero_jo": "283",
+      "pagination": "4438–4440",
+      "rubrique": "Lois",
+      "lieu": "Vichy",
+      "date_effet_rapportee": null,
+      "nor": null,
+      "fichier_signale": "JODEF_19411015_283.pdf",
+      "uri": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571418/1945-09-14",
+      "statut": "notice_editoriale_a_collationner",
+      "date_effet": null
+    },
+    {
+      "id": "CA-S40",
+      "gap": "GAP-06",
+      "title": "Décret n°60-516 du 2 juin 1960 portant harmonisation des circonscriptions administratives",
+      "numero": "60-516",
+      "date_acte": "1960-06-02",
+      "date_publication": "1960-06-03",
+      "numero_jo": "129",
+      "pagination": "5007–5008 (texte signalé)",
+      "rubrique": "Premier ministre",
+      "lieu": "Paris",
+      "date_effet_rapportee": null,
+      "nor": null,
+      "fichier_signale": "JORF_19600603_129.pdf",
+      "uri": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000521765",
+      "statut": "notice_editoriale_a_collationner",
+      "date_effet": null
+    },
+    {
+      "id": "CA-S41",
+      "gap": "GAP-08",
+      "title": "Décret n°91-786 du 14 août 1991 pris pour l’application de l’article 24 de la loi du 27 septembre 1941 portant réglementation des fouilles archéologiques",
+      "numero": "91-786",
+      "date_acte": "1991-08-14",
+      "date_publication": "1991-08-20",
+      "numero_jo": "193",
+      "pagination": "10958",
+      "rubrique": "Ministère de la Culture et de la Communication",
+      "lieu": "Paris",
+      "date_effet_rapportee": null,
+      "nor": "MCCB9100456D",
+      "fichier_signale": "JORF_19910820_193.pdf",
+      "uri": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000538711",
+      "statut": "texte_initial_numerique_verifie_facsimile_non_recu",
+      "date_effet": null
+    },
+    {
+      "id": "CA-S42",
+      "gap": "GAP-12",
+      "title": "Décret n°61-1354 du 12 décembre 1961 portant création d’académies à Nantes, Orléans et Reims",
+      "numero": "61-1354",
+      "date_acte": "1961-12-12",
+      "date_publication": "1961-12-13",
+      "numero_jo": "292",
+      "pagination": "11437",
+      "rubrique": "Ministère de l’Éducation nationale",
+      "lieu": null,
+      "date_effet_rapportee": "1962-01-01",
+      "nor": null,
+      "fichier_signale": "JORF_19611213_292.pdf",
+      "uri": null,
+      "statut": "notice_editoriale_a_collationner",
+      "date_effet": null
+    },
+    {
+      "id": "CA-S43",
+      "gap": "GAP-12",
+      "title": "Décret n°61-1355 du 12 décembre 1961 modifiant les circonscriptions académiques métropolitaines",
+      "numero": "61-1355",
+      "date_acte": "1961-12-12",
+      "date_publication": "1961-12-13",
+      "numero_jo": "292",
+      "pagination": "11437–11438",
+      "rubrique": "Ministère de l’Éducation nationale (rubrique à confirmer)",
+      "lieu": null,
+      "date_effet_rapportee": "1962-01-01",
+      "nor": null,
+      "fichier_signale": "JORF_19611213_292.pdf",
+      "uri": null,
+      "statut": "notice_editoriale_a_collationner",
+      "date_effet": null
+    },
+    {
+      "id": "CA-S44",
+      "gap": "GAP-13",
+      "title": "Décret n°78-1063 du 7 novembre 1978 relatif au conseil supérieur de la recherche archéologique",
+      "numero": "78-1063",
+      "date_acte": "1978-11-07",
+      "date_publication": "1978-11-09",
+      "numero_jo": "262",
+      "pagination": "3797–3799",
+      "rubrique": "Ministère de la Culture et de la Communication",
+      "lieu": "Paris",
+      "date_effet_rapportee": null,
+      "nor": null,
+      "fichier_signale": "JORF_19781109_262.pdf",
+      "uri": "https://www.persee.fr/doc/galia_0016-4119_1978_num_36_2_1654",
+      "statut": "notice_editoriale_a_collationner",
+      "date_effet": null
+    }
+  ],
+  "nouveaux_signataires": [
+    {
+      "id": "CA-P-SIG-015",
+      "nom_normalise_propose": "Alice Saunier-Seïté",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-016",
+      "nom_normalise_propose": "Bernard Chenot",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-017",
+      "nom_normalise_propose": "Christian Bonnet",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-018",
+      "nom_normalise_propose": "Henri Rochereau",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-019",
+      "nom_normalise_propose": "Jean-Michel Jeanneney",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-020",
+      "nom_normalise_propose": "Jean-Philippe Lecat",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-021",
+      "nom_normalise_propose": "Joseph Barthélemy",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-022",
+      "nom_normalise_propose": "Joseph Fontanet",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-023",
+      "nom_normalise_propose": "Louis de Guiringaud",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-024",
+      "nom_normalise_propose": "Lucien Paye",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-025",
+      "nom_normalise_propose": "Michel Charasse",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-026",
+      "nom_normalise_propose": "Michel Debré",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-027",
+      "nom_normalise_propose": "Michel Maurice-Bokanowski",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-028",
+      "nom_normalise_propose": "Michel d’Ornano",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-029",
+      "nom_normalise_propose": "Paul Bacon",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-030",
+      "nom_normalise_propose": "Paul Dijoud",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-031",
+      "nom_normalise_propose": "Philippe Marchand",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-032",
+      "nom_normalise_propose": "Pierre Bérégovoy",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-033",
+      "nom_normalise_propose": "Pierre Chatenet",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-034",
+      "nom_normalise_propose": "Pierre Méhaignerie",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-035",
+      "nom_normalise_propose": "Pierre Sudreau",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-036",
+      "nom_normalise_propose": "Raymond Barre",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-037",
+      "nom_normalise_propose": "Raymond Triboulet",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-038",
+      "nom_normalise_propose": "Robert Buron",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-039",
+      "nom_normalise_propose": "Roger Frey",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-040",
+      "nom_normalise_propose": "Valéry Giscard d’Estaing",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-041",
+      "nom_normalise_propose": "Wilfrid Baumgartner",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-042",
+      "nom_normalise_propose": "Édith Cresson",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    }
+  ],
+  "signatures": [
+    {
+      "source_id": "CA-S39",
+      "person_id": "CA-P-SIG-001",
+      "nom_normalise_propose": "Philippe Pétain",
+      "role": "signature",
+      "qualite_proposee": "Maréchal de France, chef de l’État français",
+      "statut": "retour_editorial_a_collationner"
+    },
+    {
+      "source_id": "CA-S39",
+      "person_id": "CA-P-SIG-003",
+      "nom_normalise_propose": "Pierre Pucheu",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre secrétaire d’État à l’Intérieur",
+      "statut": "retour_editorial_a_collationner"
+    },
+    {
+      "source_id": "CA-S39",
+      "person_id": "CA-P-SIG-021",
+      "nom_normalise_propose": "Joseph Barthélemy",
+      "role": "contresignature",
+      "qualite_proposee": "Garde des sceaux, ministre secrétaire d’État à la Justice",
+      "statut": "retour_editorial_a_collationner"
+    },
+    {
+      "source_id": "CA-S39",
+      "person_id": "CA-P-SIG-004",
+      "nom_normalise_propose": "Jérôme Carcopino",
+      "role": "contresignature",
+      "qualite_proposee": "Secrétaire d’État à l’Éducation nationale et à la Jeunesse",
+      "statut": "retour_editorial_a_collationner"
+    },
+    {
+      "source_id": "CA-S40",
+      "person_id": "CA-P-SIG-005",
+      "nom_normalise_propose": "Charles de Gaulle",
+      "role": "signature",
+      "qualite_proposee": "Président de la République",
+      "statut": "retour_editorial_a_collationner"
+    },
+    {
+      "source_id": "CA-S40",
+      "person_id": "CA-P-SIG-026",
+      "nom_normalise_propose": "Michel Debré",
+      "role": "contresignature",
+      "qualite_proposee": "Premier ministre",
+      "statut": "retour_editorial_a_collationner"
+    },
+    {
+      "source_id": "CA-S40",
+      "person_id": "CA-P-SIG-033",
+      "nom_normalise_propose": "Pierre Chatenet",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre de l’Intérieur",
+      "statut": "retour_editorial_a_collationner"
+    },
+    {
+      "source_id": "CA-S40",
+      "person_id": "CA-P-SIG-041",
+      "nom_normalise_propose": "Wilfrid Baumgartner",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre des Finances et des Affaires économiques",
+      "statut": "retour_editorial_a_collationner"
+    },
+    {
+      "source_id": "CA-S40",
+      "person_id": "CA-P-SIG-038",
+      "nom_normalise_propose": "Robert Buron",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre des Travaux publics et des Transports",
+      "statut": "retour_editorial_a_collationner"
+    },
+    {
+      "source_id": "CA-S40",
+      "person_id": "CA-P-SIG-019",
+      "nom_normalise_propose": "Jean-Michel Jeanneney",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre de l’Industrie",
+      "statut": "retour_editorial_a_collationner"
+    },
+    {
+      "source_id": "CA-S40",
+      "person_id": "CA-P-SIG-018",
+      "nom_normalise_propose": "Henri Rochereau",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre de l’Agriculture",
+      "statut": "retour_editorial_a_collationner"
+    },
+    {
+      "source_id": "CA-S40",
+      "person_id": "CA-P-SIG-029",
+      "nom_normalise_propose": "Paul Bacon",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre du Travail",
+      "statut": "retour_editorial_a_collationner"
+    },
+    {
+      "source_id": "CA-S40",
+      "person_id": "CA-P-SIG-016",
+      "nom_normalise_propose": "Bernard Chenot",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre de la Santé publique et de la Population",
+      "statut": "retour_editorial_a_collationner"
+    },
+    {
+      "source_id": "CA-S40",
+      "person_id": "CA-P-SIG-035",
+      "nom_normalise_propose": "Pierre Sudreau",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre de la Construction",
+      "statut": "retour_editorial_a_collationner"
+    },
+    {
+      "source_id": "CA-S40",
+      "person_id": "CA-P-SIG-037",
+      "nom_normalise_propose": "Raymond Triboulet",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre des Anciens combattants et Victimes de guerre",
+      "statut": "retour_editorial_a_collationner"
+    },
+    {
+      "source_id": "CA-S40",
+      "person_id": "CA-P-SIG-027",
+      "nom_normalise_propose": "Michel Maurice-Bokanowski",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre des Postes et Télécommunications",
+      "statut": "retour_editorial_a_collationner"
+    },
+    {
+      "source_id": "CA-S40",
+      "person_id": "CA-P-SIG-022",
+      "nom_normalise_propose": "Joseph Fontanet",
+      "role": "contresignature",
+      "qualite_proposee": "Secrétaire d’État au Commerce intérieur",
+      "statut": "retour_editorial_a_collationner"
+    },
+    {
+      "source_id": "CA-S41",
+      "person_id": "CA-P-SIG-042",
+      "nom_normalise_propose": "Édith Cresson",
+      "role": "signature",
+      "qualite_proposee": "Premier ministre",
+      "statut": "texte_numerique_verifie"
+    },
+    {
+      "source_id": "CA-S41",
+      "person_id": "CA-P-SIG-014",
+      "nom_normalise_propose": "Jack Lang",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre de la Culture et de la Communication, porte-parole du Gouvernement",
+      "statut": "texte_numerique_verifie"
+    },
+    {
+      "source_id": "CA-S41",
+      "person_id": "CA-P-SIG-032",
+      "nom_normalise_propose": "Pierre Bérégovoy",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre d’État, ministre de l’Économie, des Finances et du Budget",
+      "statut": "texte_numerique_verifie"
+    },
+    {
+      "source_id": "CA-S41",
+      "person_id": "CA-P-SIG-031",
+      "nom_normalise_propose": "Philippe Marchand",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre de l’Intérieur",
+      "statut": "texte_numerique_verifie"
+    },
+    {
+      "source_id": "CA-S41",
+      "person_id": "CA-P-SIG-025",
+      "nom_normalise_propose": "Michel Charasse",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre délégué au Budget",
+      "statut": "texte_numerique_verifie"
+    },
+    {
+      "source_id": "CA-S42",
+      "person_id": "CA-P-SIG-005",
+      "nom_normalise_propose": "Charles de Gaulle",
+      "role": "signature",
+      "qualite_proposee": "Président de la République",
+      "statut": "retour_editorial_a_collationner"
+    },
+    {
+      "source_id": "CA-S42",
+      "person_id": "CA-P-SIG-026",
+      "nom_normalise_propose": "Michel Debré",
+      "role": "contresignature",
+      "qualite_proposee": "Premier ministre",
+      "statut": "retour_editorial_a_collationner"
+    },
+    {
+      "source_id": "CA-S42",
+      "person_id": "CA-P-SIG-024",
+      "nom_normalise_propose": "Lucien Paye",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre de l’Éducation nationale",
+      "statut": "retour_editorial_a_collationner"
+    },
+    {
+      "source_id": "CA-S42",
+      "person_id": "CA-P-SIG-039",
+      "nom_normalise_propose": "Roger Frey",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre de l’Intérieur",
+      "statut": "retour_editorial_a_collationner"
+    },
+    {
+      "source_id": "CA-S42",
+      "person_id": "CA-P-SIG-041",
+      "nom_normalise_propose": "Wilfrid Baumgartner",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre des Finances et des Affaires économiques",
+      "statut": "retour_editorial_a_collationner"
+    },
+    {
+      "source_id": "CA-S42",
+      "person_id": "CA-P-SIG-035",
+      "nom_normalise_propose": "Pierre Sudreau",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre de la Construction",
+      "statut": "retour_editorial_a_collationner"
+    },
+    {
+      "source_id": "CA-S42",
+      "person_id": "CA-P-SIG-040",
+      "nom_normalise_propose": "Valéry Giscard d’Estaing",
+      "role": "contresignature",
+      "qualite_proposee": "Secrétaire d’État aux Finances",
+      "statut": "retour_editorial_a_collationner"
+    },
+    {
+      "source_id": "CA-S43",
+      "person_id": "CA-P-SIG-005",
+      "nom_normalise_propose": "Charles de Gaulle",
+      "role": "signature",
+      "qualite_proposee": "Président de la République",
+      "statut": "retour_editorial_a_collationner"
+    },
+    {
+      "source_id": "CA-S43",
+      "person_id": "CA-P-SIG-026",
+      "nom_normalise_propose": "Michel Debré",
+      "role": "contresignature",
+      "qualite_proposee": "Premier ministre",
+      "statut": "retour_editorial_a_collationner"
+    },
+    {
+      "source_id": "CA-S43",
+      "person_id": "CA-P-SIG-024",
+      "nom_normalise_propose": "Lucien Paye",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre de l’Éducation nationale",
+      "statut": "retour_editorial_a_collationner"
+    },
+    {
+      "source_id": "CA-S43",
+      "person_id": "CA-P-SIG-039",
+      "nom_normalise_propose": "Roger Frey",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre de l’Intérieur",
+      "statut": "retour_editorial_a_collationner"
+    },
+    {
+      "source_id": "CA-S43",
+      "person_id": "CA-P-SIG-041",
+      "nom_normalise_propose": "Wilfrid Baumgartner",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre des Finances et des Affaires économiques",
+      "statut": "retour_editorial_a_collationner"
+    },
+    {
+      "source_id": "CA-S43",
+      "person_id": "CA-P-SIG-035",
+      "nom_normalise_propose": "Pierre Sudreau",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre de la Construction",
+      "statut": "retour_editorial_a_collationner"
+    },
+    {
+      "source_id": "CA-S43",
+      "person_id": "CA-P-SIG-040",
+      "nom_normalise_propose": "Valéry Giscard d’Estaing",
+      "role": "contresignature",
+      "qualite_proposee": "Secrétaire d’État aux Finances",
+      "statut": "retour_editorial_a_collationner"
+    },
+    {
+      "source_id": "CA-S44",
+      "person_id": "CA-P-SIG-036",
+      "nom_normalise_propose": "Raymond Barre",
+      "role": "signature",
+      "qualite_proposee": "Premier ministre",
+      "statut": "retour_editorial_a_collationner"
+    },
+    {
+      "source_id": "CA-S44",
+      "person_id": "CA-P-SIG-020",
+      "nom_normalise_propose": "Jean-Philippe Lecat",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre de la Culture et de la Communication",
+      "statut": "retour_editorial_a_collationner"
+    },
+    {
+      "source_id": "CA-S44",
+      "person_id": "CA-P-SIG-017",
+      "nom_normalise_propose": "Christian Bonnet",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre de l’Intérieur",
+      "statut": "retour_editorial_a_collationner"
+    },
+    {
+      "source_id": "CA-S44",
+      "person_id": "CA-P-SIG-023",
+      "nom_normalise_propose": "Louis de Guiringaud",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre des Affaires étrangères",
+      "statut": "retour_editorial_a_collationner"
+    },
+    {
+      "source_id": "CA-S44",
+      "person_id": "CA-P-SIG-028",
+      "nom_normalise_propose": "Michel d’Ornano",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre de l’Environnement et du Cadre de vie",
+      "statut": "retour_editorial_a_collationner"
+    },
+    {
+      "source_id": "CA-S44",
+      "person_id": "CA-P-SIG-015",
+      "nom_normalise_propose": "Alice Saunier-Seïté",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre des Universités",
+      "statut": "retour_editorial_a_collationner"
+    },
+    {
+      "source_id": "CA-S44",
+      "person_id": "CA-P-SIG-034",
+      "nom_normalise_propose": "Pierre Méhaignerie",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre de l’Agriculture",
+      "statut": "retour_editorial_a_collationner"
+    },
+    {
+      "source_id": "CA-S44",
+      "person_id": "CA-P-SIG-030",
+      "nom_normalise_propose": "Paul Dijoud",
+      "role": "contresignature",
+      "qualite_proposee": "Secrétaire d’État auprès du ministère de l’Intérieur (Départements et territoires d’outre-mer)",
+      "statut": "retour_editorial_a_collationner"
+    }
+  ],
+  "propositions_corrections": [
+    {
+      "source_id": "CA-S08",
+      "champ": "rubrique",
+      "valeur": "Ministère de l’Éducation nationale, de la Jeunesse et des Sports",
+      "statut": "proposition_non_appliquee"
+    },
+    {
+      "source_id": "CA-S09",
+      "champ": "rubrique",
+      "valeur": "Ministère de l’Éducation nationale, de la Jeunesse et des Sports",
+      "statut": "proposition_non_appliquee"
+    },
+    {
+      "source_id": "CA-S08",
+      "champ": "signature_statut",
+      "valeur": "non_reproduite_selon_editeur",
+      "statut": "proposition_non_appliquee"
+    },
+    {
+      "source_id": "CA-S09",
+      "champ": "signature_statut",
+      "valeur": "non_reproduite_selon_editeur",
+      "statut": "proposition_non_appliquee"
+    },
+    {
+      "source_id": "CA-S22",
+      "champ": "rubrique",
+      "valeur": "Ministère de l’Éducation nationale",
+      "statut": "proposition_non_appliquee"
+    },
+    {
+      "source_id": "CA-S32",
+      "champ": "numero_publication",
+      "valeur": "39",
+      "statut": "proposition_non_appliquee"
+    },
+    {
+      "source_id": "CA-S33",
+      "champ": "numero_publication",
+      "valeur": "39",
+      "statut": "proposition_non_appliquee"
+    },
+    {
+      "source_id": "CA-S34",
+      "champ": "numero_publication",
+      "valeur": "75",
+      "statut": "proposition_non_appliquee"
+    },
+    {
+      "source_id": "CA-S35",
+      "champ": "numero_publication",
+      "valeur": "75",
+      "statut": "proposition_non_appliquee"
+    },
+    {
+      "source_id": "CA-S36",
+      "champ": "numero_publication",
+      "valeur": "75",
+      "statut": "proposition_non_appliquee"
+    },
+    {
+      "source_id": "CA-S37",
+      "champ": "numero_publication",
+      "valeur": "60",
+      "statut": "proposition_non_appliquee"
+    },
+    {
+      "source_id": "CA-S38",
+      "champ": "numero_publication",
+      "valeur": "275",
+      "statut": "proposition_non_appliquee"
+    }
+  ],
+  "recette_lacunes": [
+    {
+      "id": "GAP-01",
+      "statut": "complement_propose",
+      "source": "CA-S08",
+      "analyse": "Rubrique Ministère de l’Éducation nationale, de la Jeunesse et des Sports ; signature non reproduite selon le retour ; titre Délimitation, à collationner."
+    },
+    {
+      "id": "GAP-02",
+      "statut": "complement_propose",
+      "source": "CA-S09",
+      "analyse": "Notice sans titre autonome ; même rubrique ; signature non reproduite selon le retour."
+    },
+    {
+      "id": "GAP-03",
+      "statut": "non_retrouve",
+      "source": null,
+      "analyse": "Recherche Picard infructueuse conservée."
+    },
+    {
+      "id": "GAP-04",
+      "statut": "acte_distinct",
+      "source": "CA-S16",
+      "analyse": "Retour relatif au décret 45-2098 déjà enregistré, non à l’ordonnance 45-2092 ; piste JORF 14 septembre 1945 n°216 p.5750 (https://zenodo.org/records/6384649)."
+    },
+    {
+      "id": "GAP-05",
+      "statut": "nouvel_acte",
+      "source": "CA-S39",
+      "analyse": "Loi 1941, fac-similé à joindre."
+    },
+    {
+      "id": "GAP-06",
+      "statut": "nouvel_acte_recherche_ouverte",
+      "source": "CA-S40",
+      "analyse": "Décret 1960 ; annexes, rectificatif du 11 juin 1960 et modifications applicables en 1984 à qualifier."
+    },
+    {
+      "id": "GAP-07",
+      "statut": "recherche_ciblee",
+      "source": null,
+      "analyse": "Décrets 77-115 du 3 février 1977, 77-1515 du 27 décembre 1977, circulaire 9 mars 1978 ; divergence entre récits 1982 et 1991. Aucune fusion nationale en 1982 présumée."
+    },
+    {
+      "id": "GAP-08",
+      "statut": "texte_initial_numerique_verifie",
+      "source": "CA-S41",
+      "analyse": "Art.3 abrogation 45-2098 modifié ; art.2 maintien indemnitaire transitoire d’un an à compter de publication ; fac-similé encore à joindre."
+    },
+    {
+      "id": "GAP-09",
+      "statut": "complement_propose",
+      "source": "CA-S32 / 33 / 34 / 35 / 36 / 37 / 38",
+      "analyse": "N°39 (14 février 1942), 75 (28 mars 1942), 60 (12 mars 1965), 275 (24 novembre 1984)."
+    },
+    {
+      "id": "GAP-10",
+      "statut": "partiel",
+      "source": "CA-S22",
+      "analyse": "Rubrique Éducation nationale ; rectificatifs non apportés."
+    },
+    {
+      "id": "GAP-11",
+      "statut": "partiel",
+      "source": "CA-S34 / 35 / 36",
+      "analyse": "Titres et rubrique précisés ; divergence du visa 21 janvier / dispositif 12 février non levée."
+    },
+    {
+      "id": "GAP-12",
+      "statut": "deux_actes_proposes",
+      "source": "CA-S42 / CA-S43",
+      "analyse": "Dates d’effet rapportées 1er janvier 1962 ; pages et dispositif à collationner."
+    },
+    {
+      "id": "GAP-13",
+      "statut": "nouvel_acte",
+      "source": "CA-S44",
+      "analyse": "Décret CSRA 1978 ; fac-similé à joindre."
+    }
+  ]
+}
