@@ -25,8 +25,17 @@ class TerritoiresPublication(unittest.TestCase):
 
     def test_catalogue_projection_exacte(self):
         actual=DOCS/"data/organismes.json"
-        self.assertEqual(actual.read_bytes(),(R/"organismes_165_CANDIDAT.json").read_bytes())
-        validate_catalogue(actual)
+        snapshot=R/"organismes_165_CANDIDAT.json"
+        # La parité G06 est historique : ne pas figer le catalogue vivant.
+        validate_catalogue(snapshot)
+        archived={a["id"]:a for a in read(snapshot)["authorities"]}
+        current={a["id"]:a for a in read(actual)["authorities"]}
+        for ident in self.public["catalogue_links"]:
+            self.assertIn(ident,current)
+            before,after=archived[ident],current[ident]
+            for field in ("kind","names","classification","activity","validation"):
+                self.assertEqual(after[field],before[field],(ident,field))
+            self.assertTrue(after["presentation"]["visible"])
 
     def test_registre_et_liens(self):
         p=self.public
@@ -97,8 +106,13 @@ class TerritoiresPublication(unittest.TestCase):
         self.assertEqual((entry["autorites_liees"],entry["versions"]),(13,14))
         self.assertTrue(all((DOCS/x).is_file() for x in [entry["data"],*entry["geometries"]]))
         org=after["modules"]["organismes"]
-        self.assertEqual((org["autorites"],org["autorites_visibles"],org["relations"]),(951,698,601))
-        self.assertEqual(org["source_sha256"],read(DOCS/"data/organismes.json")["provenance"]["source_sha256"])
+        catalogue=read(DOCS/"data/organismes.json")
+        totals=catalogue["totals"]
+        for key,source in (("autorites","authorities"),("autorites_visibles","catalog_included"),("autorites_exclues","catalog_excluded"),("organismes","organismes"),("services","services")):
+            self.assertEqual(org[key],totals[source],key)
+        self.assertEqual(org["relations"],len(catalogue["relations"]))
+        self.assertEqual(org["source_sha256"],catalogue["provenance"]["source_sha256"])
+        self.assertEqual(org["ressorts_lies"],len(self.public["catalogue_links"]))
         for year in range(2015,2027):
             for level in ("regions","departements"):
                 rel=f"docs/data/lieux-historique/{level}-{year}.geojson"

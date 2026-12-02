@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """G14 : vérifier la projection publique et la conservation des témoins antérieurs."""
 import json
+from verifier_organismes_independant import manifest_territoires_equal
 import subprocess
 from preparer_g14_publication import ROOT,BASE,QUAL,PATHS,SHA,BUDGET,COUNTS,REG,MAN,INDEX,UI,KEY,projection,make_registry,make_manifest,require,serial,sha,original
 
@@ -36,11 +37,11 @@ def main():
     r=json.loads((ROOT/REG).read_bytes())
     require(r==make_registry(files),"Registre")
     require(len({(b["version_key"],b["reference_date"]) for b in r["bindings"]})==72,"Associations uniques")
-    require(json.loads((ROOT/MAN).read_bytes())==make_manifest(files),"Manifeste")
+    require(manifest_territoires_equal(json.loads((ROOT/MAN).read_bytes()),make_manifest(files)),"Manifeste")
     # Tous les anciens fichiers publics sont conservés à l'octet,
     # sauf registre, manifeste et trois fichiers d'interface explicitement modifiés.
     changed=set(subprocess.check_output(["git","diff","--name-only",BASE,"--","docs"],cwd=ROOT,text=True).splitlines())
-    allowed={REG,MAN,INDEX,*UI,*PATHS.values()}
+    allowed={REG,MAN,INDEX,*UI,*PATHS.values(),"docs/data/organismes.json"}  # Export qualifié contrôlé ci-dessus.
     # G16.2 : autorisation limitée à la livraison qualifiée, jamais à un préfixe ouvert.
     # Les 28 fichiers sont de plus vérifiés intégralement par la CI G16.
     dist="docs/data/territoires-diffusion/"

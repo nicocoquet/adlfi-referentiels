@@ -1,5 +1,9 @@
 """Recette Chromium ciblée de la publication Organismes 1.52 (A02–A03)."""
 from test_lieux_corse_pactols_navigateur import serveur
+import json
+from pathlib import Path
+
+VERSION = json.loads((Path(__file__).resolve().parents[1] / 'docs/data/manifest.json').read_bytes())['modules']['organismes']['version_maitre']
 
 
 def main():
@@ -25,7 +29,7 @@ def main():
                 'xpath=following-sibling::dd[1]').inner_text().strip()
 
         consulter('SER-0027')
-        assert page.locator('#dataset-version').inner_text()=='1.65'
+        assert page.locator('#dataset-version').inner_text()==VERSION
         assert echelon()=='Régional',echelon()
 
         for ident,expected in [

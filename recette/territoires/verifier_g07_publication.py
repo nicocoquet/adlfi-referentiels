@@ -2,6 +2,7 @@
 """Contrôle de la projection publique G07, sans dépendance Python externe."""
 import hashlib
 import json
+from verifier_organismes_independant import manifest_territoires_equal
 import subprocess
 from pathlib import Path
 
@@ -76,7 +77,7 @@ def main():
     before=json.loads(original("docs/data/manifest.json"))
     e=m["modules"]["lieux"].pop("ressorts_archeologiques")
     before["modules"]["lieux"].pop("ressorts_archeologiques")
-    require(m==before,"Manifeste hors ressorts")
+    require(manifest_territoires_equal(m,before),"Manifeste hors ressorts")
     require(e["data_schema"]==r["schema"] and e["associations_geometriques"]==72 and e["millesimes_geometriques"]==sorted({int(b["reference_date"][:4]) for b in r["bindings"]}),"Manifeste ressorts")
     require(e["geometries"]==["data/territoires/"+p["file"] for p in r["products"]],"Fichiers manifeste")
     print("G07 publication OK : 7 fichiers, 35 géométries identiques aux candidats, 35 géométries G07 conservées, 72 associations au total.")

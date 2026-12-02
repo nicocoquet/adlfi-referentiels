@@ -1,0 +1,78 @@
+{
+  "statut": "parite_reussie_non_publication",
+  "base_sha256": "51fd60b9f0daaf4f93568007ac8c6a8da20b74e1b0e27820683c2238e02989bd",
+  "candidate_sha256": "5b81eac41b625e58ad4b4f9cb168ff97bd85ed537bbf1c0b18e82a9c00514c0a",
+  "base_totals": {
+    "authorities": 951,
+    "organismes": 751,
+    "services": 200,
+    "catalog_included": 698,
+    "catalog_excluded": 253,
+    "service_sector_resolution": {
+      "prive": 3,
+      "public": 197
+    },
+    "service_sector_unresolved_ids": [],
+    "service_level_resolution": {
+      "cantonal": 2,
+      "communal": 56,
+      "departemental": 43,
+      "intercommunal": 24,
+      "metropolitain": 1,
+      "national": 24,
+      "not_applicable": 8,
+      "provincial": 1,
+      "regional": 39,
+      "unresolved": 2
+    },
+    "service_level_unresolved_ids": [
+      "SER-0178",
+      "SER-0202"
+    ]
+  },
+  "candidate_totals": {
+    "authorities": 953,
+    "organismes": 751,
+    "services": 202,
+    "catalog_included": 700,
+    "catalog_excluded": 253,
+    "service_sector_resolution": {
+      "prive": 3,
+      "public": 199
+    },
+    "service_sector_unresolved_ids": [],
+    "service_level_resolution": {
+      "cantonal": 2,
+      "communal": 56,
+      "departemental": 43,
+      "intercommunal": 24,
+      "metropolitain": 1,
+      "national": 26,
+      "not_applicable": 8,
+      "provincial": 1,
+      "regional": 39,
+      "unresolved": 2
+    },
+    "service_level_unresolved_ids": [
+      "SER-0178",
+      "SER-0202"
+    ]
+  },
+  "new_authorities": [
+    "SER-0203",
+    "SER-0204"
+  ],
+  "new_relations": [
+    "RSE-0261",
+    "RSE-0262",
+    "RSE-0263"
+  ],
+  "relation_requalified": "RSE-0053",
+  "origins_changed": [
+    "SER-0037",
+    "SER-0118"
+  ],
+  "export_sha256": "cd59d9a6cf2cf882ff944b5bdb697ea294f76e06aac1804239e29419f8cc86f5",
+  "export_file": "organismes_166_CANDIDAT.json",
+  "limite": "Comparaison des deux maîtres avec le même exporteur et les mêmes assets ; pas de déploiement."
+}

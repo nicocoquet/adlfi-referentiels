@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """G10 : parité publique, conservation des témoins Mayotte et non-régression."""
 import json
+from verifier_organismes_independant import manifest_territoires_equal
 from preparer_g10_publication import ROOT, PATHS, SHA, BUDGET, REG, MAN, projection, make_manifest, make_registry, require, serial, sha, original
 
 def main():
@@ -40,12 +41,12 @@ def main():
     e["geometries"].remove("data/territoires/cira-metropole-reference-2013.geojson")
     e.pop("reconstruction_2020");e["associations_geometriques"]=61
     e["millesimes_geometriques"].remove(2020);e["geometries"].remove("data/territoires/ctra-metropole-reference-2020.geojson")
-    require(m==make_manifest(files),"Manifeste G10")
+    require(manifest_territoires_equal(m,make_manifest(files)),"Manifeste G10")
     require(len({(b["version_key"],b["reference_date"]) for b in r["bindings"]})==61,"Associations uniques")
     for p in r["products"][:-1]:
         path="docs/data/territoires/"+p["file"]
         require((ROOT/path).read_bytes()==original(path),"Ancien produit "+path)
-    for path in ["docs/data/lieux-historique/index.json","docs/data/lieux-historique/index-ponts.json","docs/data/lieux-historique/rapport-2017.json","docs/data/organismes.json","docs/data/personnes.json","docs/data/personnes-articles.json"]:
+    for path in ["docs/data/lieux-historique/index.json","docs/data/lieux-historique/index-ponts.json","docs/data/lieux-historique/rapport-2017.json","docs/data/personnes.json","docs/data/personnes-articles.json"]:
         require((ROOT/path).read_bytes()==original(path),"Non-régression "+path)
     for year in range(2015,2027):
         if year not in (2017,2020):

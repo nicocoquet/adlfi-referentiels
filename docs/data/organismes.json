@@ -2,20 +2,20 @@
   "schema_version": "0.3.0",
   "dataset": "adlfi-referentiels/organismes",
   "provenance": {
-    "source_filename": "AdlFI_referentiel_1-65_territoires_lot01_CANDIDAT_NON_VALIDE.xlsx",
-    "source_sha256": "51fd60b9f0daaf4f93568007ac8c6a8da20b74e1b0e27820683c2238e02989bd",
-    "exported_at_utc": "2026-11-22T00:00:00+00:00",
+    "source_filename": "AdlFI_referentiel_1-66_hierarchie_centrale_VALIDE_RECETTE.xlsx",
+    "source_sha256": "5b81eac41b625e58ad4b4f9cb168ff97bd85ed537bbf1c0b18e82a9c00514c0a",
+    "exported_at_utc": "2026-12-02T00:00:00+00:00",
     "caution": "Villes déclarées non géocodées ; seules les relations validées sont présentées comme établies. Les statuts historiques non validés sont signalés comme provisoires. Le secteur des SER est déduit des rattachements validés, sauf attribution directe documentée dans le maître pour des services historiques, sans attribuer ce secteur à une date donnée. L’échelon institutionnel des SER est résolu par les rattachements validés applicables, indépendamment du périmètre de compétence."
   },
   "totals": {
-    "authorities": 951,
+    "authorities": 953,
     "organismes": 751,
-    "services": 200,
-    "catalog_included": 698,
+    "services": 202,
+    "catalog_included": 700,
     "catalog_excluded": 253,
     "service_sector_resolution": {
       "prive": 3,
-      "public": 197
+      "public": 199
     },
     "service_sector_unresolved_ids": [],
     "service_level_resolution": {
@@ -24,7 +24,7 @@
       "departemental": 43,
       "intercommunal": 24,
       "metropolitain": 1,
-      "national": 24,
+      "national": 26,
       "not_applicable": 8,
       "provincial": 1,
       "regional": 39,
@@ -50451,8 +50451,10 @@
             "ORG-0023"
           ],
           "relation_ids": [
-            "RSE-0053",
-            "RSE-0133"
+            "RSE-0133",
+            "RSE-0261",
+            "RSE-0262",
+            "RSE-0263"
           ]
         },
         "territorial_competence": null,
@@ -50464,8 +50466,10 @@
               "ORG-0023"
             ],
             "relation_ids": [
-              "RSE-0053",
-              "RSE-0133"
+              "RSE-0133",
+              "RSE-0261",
+              "RSE-0262",
+              "RSE-0263"
             ]
           }
         }
@@ -52429,7 +52433,9 @@
             "ORG-0023"
           ],
           "relation_ids": [
-            "RSE-0053"
+            "RSE-0261",
+            "RSE-0262",
+            "RSE-0263"
           ]
         },
         "territorial_competence": null,
@@ -52441,7 +52447,9 @@
               "ORG-0023"
             ],
             "relation_ids": [
-              "RSE-0053"
+              "RSE-0261",
+              "RSE-0262",
+              "RSE-0263"
             ]
           }
         }
@@ -68400,6 +68408,199 @@
         "sector_unresolved": false,
         "level_unresolved": true
       }
+    },
+    {
+      "id": "SER-0203",
+      "kind": "SER",
+      "validation": {
+        "status": "valide",
+        "established": true
+      },
+      "presentation": {
+        "catalog": "inclure",
+        "visible": true,
+        "media": {
+          "image": null,
+          "logo": null
+        }
+      },
+      "names": {
+        "preferred": "Direction générale des patrimoines et de l’architecture",
+        "acronym": "DGPA",
+        "other_acronyms": [],
+        "historical_free_text": null,
+        "history": [
+          {
+            "id": "HIS-SER-0097",
+            "label": "Direction générale des patrimoines",
+            "type": "ancienne_denomination",
+            "start": "2010-01-13",
+            "end": "2021-01-01",
+            "validation": "valide",
+            "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000021262661 ; https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000042845513",
+            "acronym": null
+          },
+          {
+            "id": "HIS-SER-0098",
+            "label": "DGP",
+            "type": "acronyme_historique",
+            "start": "2010-01-13",
+            "end": "2021-01-01",
+            "validation": "valide",
+            "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000021262661 ; https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000042845513",
+            "acronym": null
+          }
+        ],
+        "legal_status_history": []
+      },
+      "classification": {
+        "type": "service_administration_centrale",
+        "bsr": "MC",
+        "sector": "public",
+        "level": "national",
+        "level_origin": {
+          "method": "inherited",
+          "org_ids": [
+            "ORG-0023"
+          ],
+          "relation_ids": [
+            "RSE-0261"
+          ]
+        },
+        "territorial_competence": null,
+        "sector_origin": {
+          "method": "explicit",
+          "field": "Services.secteur_institutionnel",
+          "corroborated_by": {
+            "org_ids": [
+              "ORG-0023"
+            ],
+            "relation_ids": [
+              "RSE-0261"
+            ]
+          }
+        }
+      },
+      "activity": {
+        "active": true,
+        "start": "2010-01-13",
+        "end": null,
+        "catalog": "inclure"
+      },
+      "identifiers": {
+        "ror": null,
+        "rnsr": null,
+        "idref": null,
+        "wikidata": null,
+        "lab": null
+      },
+      "geography": {
+        "institutional_country_iso2": "FR",
+        "cities_label": "Paris",
+        "locations": []
+      },
+      "website": null,
+      "usage": {
+        "affiliations_linked": 0,
+        "affiliations_validated": 0,
+        "source_occurrences_linked": 0
+      },
+      "quality": {
+        "activity_unknown": false,
+        "end_missing": false,
+        "city_unrecorded": false,
+        "country_unrecorded": false,
+        "no_website": true,
+        "sector_unresolved": false,
+        "level_unresolved": false
+      }
+    },
+    {
+      "id": "SER-0204",
+      "kind": "SER",
+      "validation": {
+        "status": "valide",
+        "established": true
+      },
+      "presentation": {
+        "catalog": "inclure",
+        "visible": true,
+        "media": {
+          "image": null,
+          "logo": null
+        }
+      },
+      "names": {
+        "preferred": "Service du patrimoine",
+        "acronym": null,
+        "other_acronyms": [],
+        "historical_free_text": null,
+        "history": [],
+        "legal_status_history": []
+      },
+      "classification": {
+        "type": "service_administration_centrale",
+        "bsr": "MC",
+        "sector": "public",
+        "level": "national",
+        "level_origin": {
+          "method": "inherited",
+          "org_ids": [
+            "ORG-0023"
+          ],
+          "relation_ids": [
+            "RSE-0261",
+            "RSE-0262"
+          ]
+        },
+        "territorial_competence": null,
+        "sector_origin": {
+          "method": "explicit",
+          "field": "Services.secteur_institutionnel",
+          "corroborated_by": {
+            "org_ids": [
+              "ORG-0023"
+            ],
+            "relation_ids": [
+              "RSE-0261",
+              "RSE-0262"
+            ]
+          }
+        }
+      },
+      "activity": {
+        "active": true,
+        "start": "2010-01-13",
+        "end": null,
+        "catalog": "inclure"
+      },
+      "identifiers": {
+        "ror": null,
+        "rnsr": null,
+        "idref": null,
+        "wikidata": null,
+        "lab": null
+      },
+      "geography": {
+        "institutional_country_iso2": "FR",
+        "cities_label": "Paris",
+        "locations": []
+      },
+      "website": null,
+      "usage": {
+        "affiliations_linked": 0,
+        "affiliations_validated": 0,
+        "source_occurrences_linked": 0
+      },
+      "quality": {
+        "activity_unknown": false,
+        "end_missing": false,
+        "city_unrecorded": false,
+        "country_unrecorded": false,
+        "no_website": true,
+        "sector_unresolved": false,
+        "level_unresolved": false
+      }
     }
   ],
   "relations": [
@@ -71962,7 +72163,7 @@
       "id": "RSE-0053",
       "source": "SER-0037",
       "target": "ORG-0023",
-      "type": "rattachement_service",
+      "type": "appartenance_ministerielle",
       "start": null,
       "end": null,
       "validation": "valide"
@@ -73810,6 +74011,33 @@
       "type": "rattachement_service",
       "start": "1980",
       "end": "1996",
+      "validation": "valide"
+    },
+    {
+      "id": "RSE-0261",
+      "source": "SER-0203",
+      "target": "ORG-0023",
+      "type": "rattachement_service",
+      "start": "2010-01-13",
+      "end": null,
+      "validation": "valide"
+    },
+    {
+      "id": "RSE-0262",
+      "source": "SER-0204",
+      "target": "SER-0203",
+      "type": "rattachement_service",
+      "start": "2010-01-13",
+      "end": null,
+      "validation": "valide"
+    },
+    {
+      "id": "RSE-0263",
+      "source": "SER-0037",
+      "target": "SER-0204",
+      "type": "rattachement_service",
+      "start": "2010-01-13",
+      "end": null,
       "validation": "valide"
     }
   ],
