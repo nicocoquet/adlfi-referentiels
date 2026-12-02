@@ -39,6 +39,8 @@ SOURCES = {
         'fb475d0270ca74757c7d34dc97978897dccdf5b12cc10c2ec8aa3f35a65e8b98',
     'AdlFI_referentiel_1-62_lot01_huit_associations_CANDIDAT.xlsx':
         '430cef30bd9aa2cd0a70e2b6c384f9cbc91cc7aca4e8d70b53de7a666645cc52',
+    'AdlFI_referentiel_1-66_hierarchie_centrale_VALIDE_RECETTE.xlsx':
+        '5b81eac41b625e58ad4b4f9cb168ff97bd85ed537bbf1c0b18e82a9c00514c0a',
     'AdlFI_referentiel_1-65_territoires_lot01_CANDIDAT_NON_VALIDE.xlsx':
         '51fd60b9f0daaf4f93568007ac8c6a8da20b74e1b0e27820683c2238e02989bd',
     'AdlFI_referentiel_1-63_lot02_quatorze_activites_CANDIDAT.xlsx':
@@ -57,11 +59,11 @@ class PublicationSnapshotsTests(unittest.TestCase):
         source = d['provenance']['source_filename']
         self.assertIn(source, SOURCES)
         self.assertEqual(d['provenance']['source_sha256'], SOURCES[source])
-        self.assertEqual(len(self.by_id), 951)
-        self.assertEqual(len(self.relations), 601)
+        self.assertEqual(len(self.by_id), 953)
+        self.assertEqual(len(self.relations), 604)
         self.assertEqual(d['totals']['organismes'], 751)
-        self.assertEqual(d['totals']['services'], 200)
-        self.assertEqual(d['totals']['catalog_included'], 698)
+        self.assertEqual(d['totals']['services'], 202)
+        self.assertEqual(d['totals']['catalog_included'], 700)
 
     def test_historical_publication_and_adera_correction(self):
         # Les historiques enrichis s'appliquent à toutes les versions >= 1.49.
@@ -77,7 +79,7 @@ class PublicationSnapshotsTests(unittest.TestCase):
             h for a in self.data['authorities'] if a['kind'] == 'SER'
             for h in a['names']['history']
         ]
-        self.assertEqual(len(service_histories), 96)
+        self.assertEqual(len(service_histories), 98)
         if is_149:
             self.assertEqual(len(histories), 144)
             self.assertEqual([(a,h['id']) for a,h in histories if h['id']=='HIS-0144'], [('ORG-0763','HIS-0144')])
