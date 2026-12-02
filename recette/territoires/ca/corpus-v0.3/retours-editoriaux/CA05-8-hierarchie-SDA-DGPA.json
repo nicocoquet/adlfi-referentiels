@@ -1,0 +1,478 @@
+{
+  "base_commit": "91a20a051b52a08ebba0b5380d827f51359dbfa0",
+  "organismes_commit": "a3d732cb5605555e94ac95b7cd682623b0e0d041",
+  "statut": "propositions_non_appliquees",
+  "origine": "retour éditorial : rapprochement CA-INS-CAND-010 / SER-0037 et réexamen des rattachements intermédiaires",
+  "decisions": [
+    {
+      "candidat": "CA-INS-CAND-010",
+      "org_ser": "SER-0037",
+      "decision": "rapprochement validé comme orientation éditoriale ; identité historique fine à arbitrer",
+      "motif": "Le changement de titre 1981 est explicitement rapporté ; la réforme 2004 élargit le périmètre, celle de 2010 rétablit une SDA. Ne pas rétrodater la création de SER-0037 sans preuve ni traiter toute la séquence comme un simple changement de nom."
+    },
+    {
+      "candidat": "CA-INS-CAND-009",
+      "decision": "maintien comme direction historique distincte de la DGPA",
+      "motif": "Réorganisation constitutive en 1998 et 2010, non simple changement de nom."
+    },
+    {
+      "relation": "RSE-0053",
+      "decision": "conserver pendant la migration ; préciser lien ministériel global vs parent direct",
+      "motif": "Le lien actuel est valide au niveau ministériel et participe aux calculs de secteur et d'échelon ; ne pas supprimer sans recette des projections et héritages."
+    }
+  ],
+  "sources_externes": [
+    {
+      "id": "EXT-081",
+      "date_acte": "1981-02-02",
+      "date_publication": "1981-03-11",
+      "date_effet": null,
+      "titre": "Arrêté relatif à l'organisation de la direction du patrimoine (changement de titre de la sous-direction rapporté par Les Nouvelles de l'archéologie, n°5, 1981)",
+      "url": "https://www.persee.fr/doc/nda_0242-7702_1981_num_5_1_987",
+      "preuve": "publication contemporaine ; texte original à acquérir",
+      "statut": "source_externe_non_integree_au_corpus_JO"
+    },
+    {
+      "id": "EXT-098D",
+      "date_acte": "1998-09-21",
+      "date_publication": "1998-09-22",
+      "date_effet": null,
+      "titre": "Décret n° 98-840 portant création d'une direction de l'architecture et du patrimoine",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000391138",
+      "preuve": "texte initial numérique, art.1–3",
+      "statut": "source_externe_non_integree_au_corpus_JO"
+    },
+    {
+      "id": "EXT-098A",
+      "date_acte": "1998-09-21",
+      "date_publication": "1998-09-22",
+      "date_effet": null,
+      "titre": "Arrêté relatif à l'organisation de la direction de l'architecture et du patrimoine",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000573951",
+      "preuve": "texte initial numérique, art.1,3,7,15",
+      "statut": "source_externe_non_integree_au_corpus_JO"
+    },
+    {
+      "id": "EXT-101",
+      "date_acte": "2001-11-28",
+      "date_publication": "2001-11-30",
+      "date_effet": null,
+      "titre": "Arrêté relatif à l'organisation de la direction de l'architecture et du patrimoine",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000580739",
+      "preuve": "texte initial numérique, art.1,7,12",
+      "statut": "source_externe_non_integree_au_corpus_JO"
+    },
+    {
+      "id": "EXT-104",
+      "date_acte": "2004-10-14",
+      "date_publication": null,
+      "date_effet": "2004-12-01",
+      "titre": "Arrêté relatif à l'organisation et aux missions des services de la direction de l'architecture et du patrimoine",
+      "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000804693",
+      "preuve": "ChronoLégi, art.1 et 6, période 2004-12-01 au 2010-01-13",
+      "statut": "source_externe_non_integree_au_corpus_JO"
+    },
+    {
+      "id": "EXT-109D",
+      "date_acte": "2009-11-11",
+      "date_publication": null,
+      "date_effet": "2010-01-13",
+      "titre": "Décret n° 2009-1393 relatif aux missions et à l'organisation de l'administration centrale du ministère de la culture et de la communication",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000021262661",
+      "preuve": "texte initial numérique, art.3,8 et disposition finale",
+      "statut": "source_externe_non_integree_au_corpus_JO"
+    },
+    {
+      "id": "EXT-109A",
+      "date_acte": "2009-11-17",
+      "date_publication": null,
+      "date_effet": null,
+      "titre": "Arrêté relatif aux missions et à l'organisation de la direction générale des patrimoines",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000021384630",
+      "preuve": "texte initial numérique, art.1,5,10",
+      "statut": "source_externe_non_integree_au_corpus_JO"
+    },
+    {
+      "id": "EXT-120D",
+      "date_acte": "2020-12-31",
+      "date_publication": "2021-01-01",
+      "date_effet": "2021-01-02",
+      "titre": "Décret n° 2020-1831 modifiant le décret n° 2009-1393",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000042845513",
+      "preuve": "texte initial numérique ; substitution de dénomination explicite, art.12",
+      "statut": "source_externe_non_integree_au_corpus_JO"
+    },
+    {
+      "id": "EXT-120A",
+      "date_acte": "2020-12-31",
+      "date_publication": "2021-01-01",
+      "date_effet": "2021-01-02",
+      "titre": "Arrêté relatif aux missions et à l'organisation de la direction générale des patrimoines et de l'architecture",
+      "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000042845622/",
+      "preuve": "version historique, abrogée en 2025",
+      "statut": "source_externe_non_integree_au_corpus_JO"
+    },
+    {
+      "id": "EXT-125",
+      "date_acte": "2025-08-25",
+      "date_publication": "2025-08-27",
+      "date_effet": "2025-09-01",
+      "titre": "Arrêté relatif aux missions et à l'organisation de la direction générale des patrimoines et de l'architecture",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052138347",
+      "preuve": "texte initial numérique, art.1,5,8,9",
+      "statut": "source_externe_non_integree_au_corpus_JO"
+    }
+  ],
+  "autorites_complementaires": [
+    {
+      "id": "CA-INS-CAND-016",
+      "libelle": "Direction de l'architecture (créée en 1996)",
+      "nature": "direction centrale",
+      "chronologie": "1996-03-22 (acte cité), jusqu'à réforme 1998",
+      "preuves": "EXT-098D art.1 et 3",
+      "commentaire": "Décret 96-237 cité mais non collationné ; ne pas confondre avec la direction 1959–1978.",
+      "org_ser_propose": null,
+      "statut": "candidat_a_valider"
+    },
+    {
+      "id": "CA-INS-CAND-017",
+      "libelle": "Direction de l'architecture et du patrimoine (DAP)",
+      "nature": "direction centrale",
+      "chronologie": "1998-09-21 (acte), réforme 2010-01-13",
+      "preuves": "EXT-098D, EXT-109D",
+      "commentaire": "Nouveau périmètre issu du rapprochement des directions de l'architecture et du patrimoine.",
+      "org_ser_propose": null,
+      "statut": "candidat_a_valider"
+    },
+    {
+      "id": "CA-INS-CAND-018",
+      "libelle": "Direction générale des patrimoines et de l'architecture (DGPA)",
+      "nature": "direction générale",
+      "chronologie": "2010-01-13 : DGP ; 2021-01-02 : DGPA",
+      "preuves": "EXT-109D, EXT-120D",
+      "commentaire": "Une autorité candidate, deux dénominations successives ; substitution explicite en 2021.",
+      "org_ser_propose": null,
+      "statut": "candidat_a_valider"
+    },
+    {
+      "id": "CA-INS-CAND-019",
+      "libelle": "Service du patrimoine",
+      "nature": "service central",
+      "chronologie": "attesté par arrêté du 17 novembre 2009 ; confirmé 2020 et 2025",
+      "preuves": "EXT-109A, EXT-120A, EXT-125",
+      "commentaire": "Échelon organique intermédiaire entre DGP/DGPA et SDA ; distinct de la Direction du patrimoine de 1978.",
+      "org_ser_propose": null,
+      "statut": "candidat_a_valider"
+    },
+    {
+      "id": "CA-INS-CAND-020",
+      "libelle": "Service de la connaissance, de la conservation et de la création",
+      "nature": "service central historique",
+      "chronologie": "attesté par arrêté du 21 septembre 1998 ; absent de l'organisation de 2001",
+      "preuves": "EXT-098A art.1 et 3 ; EXT-101 art.1",
+      "commentaire": "Intermédiaire hiérarchique historique, dates d'effet exactes à contrôler.",
+      "org_ser_propose": null,
+      "statut": "candidat_a_valider"
+    },
+    {
+      "id": "CA-INS-CAND-021",
+      "libelle": "Sous-direction de l'archéologie, de l'ethnologie, de l'inventaire et du système d'information",
+      "nature": "sous-direction historique",
+      "chronologie": "2004-12-01 à réforme du 2010-01-13",
+      "preuves": "EXT-104 art.1 et 6 ; EXT-109A",
+      "commentaire": "Périmètre élargi ; candidat distinct pour ne pas assimiler à une variante graphique de SDA. Identité/continuité à arbitrer.",
+      "org_ser_propose": null,
+      "statut": "candidat_a_valider"
+    }
+  ],
+  "relations": [
+    {
+      "id": "CA-INS-REL-058-01",
+      "source": "CA-INS-CAND-009",
+      "cible": "CA-INS-CAND-017",
+      "type": "regroupement_et_transfert_de_competences",
+      "preuve": "EXT-098D",
+      "localisation": "art.1–3",
+      "date_acte": "1998-09-21",
+      "date_effet": null,
+      "statut": "assertion_documentaire_candidature"
+    },
+    {
+      "id": "CA-INS-REL-058-02",
+      "source": "CA-INS-CAND-016",
+      "cible": "CA-INS-CAND-017",
+      "type": "transformation_et_regroupement",
+      "preuve": "EXT-098D",
+      "localisation": "art.1–3",
+      "date_acte": "1998-09-21",
+      "date_effet": null,
+      "statut": "assertion_documentaire_candidature"
+    },
+    {
+      "id": "CA-INS-REL-058-03",
+      "source": "CA-INS-CAND-017",
+      "cible": "CA-INS-CAND-018",
+      "type": "reorganisation_et_transfert_de_competences",
+      "preuve": "EXT-109D",
+      "localisation": "art.3 et 8",
+      "date_acte": "2009-11-11",
+      "date_effet": "2010-01-13",
+      "statut": "assertion_documentaire_candidature"
+    },
+    {
+      "id": "CA-INS-REL-058-04",
+      "source": "CA-INS-CAND-018",
+      "cible": "ORG-0023",
+      "type": "rattachement_organique",
+      "preuve": "EXT-109D",
+      "localisation": "art.1 et 3",
+      "date_acte": "2009-11-11",
+      "date_effet": "2010-01-13",
+      "statut": "assertion_documentaire_candidature"
+    },
+    {
+      "id": "CA-INS-REL-058-05",
+      "source": "CA-INS-CAND-019",
+      "cible": "CA-INS-CAND-018",
+      "type": "rattachement_organique",
+      "preuve": "EXT-109A",
+      "localisation": "art.1 et 5",
+      "date_acte": "2009-11-17",
+      "date_effet": null,
+      "statut": "assertion_documentaire_candidature"
+    },
+    {
+      "id": "CA-INS-REL-058-06",
+      "source": "CA-INS-CAND-019",
+      "cible": "CA-INS-CAND-018",
+      "type": "rattachement_organique_confirme",
+      "preuve": "EXT-125",
+      "localisation": "art.1 et 5",
+      "date_acte": "2025-08-25",
+      "date_effet": "2025-09-01",
+      "statut": "assertion_documentaire_candidature"
+    },
+    {
+      "id": "CA-INS-REL-058-07",
+      "source": "SER-0037",
+      "cible": "CA-INS-CAND-009",
+      "type": "rattachement_organique_rapporte",
+      "preuve": "EXT-081",
+      "localisation": "notice contemporaine",
+      "date_acte": "1981-02-02",
+      "date_effet": null,
+      "statut": "assertion_documentaire_candidature"
+    },
+    {
+      "id": "CA-INS-REL-058-08",
+      "source": "SER-0037",
+      "cible": "CA-INS-CAND-020",
+      "type": "rattachement_organique",
+      "preuve": "EXT-098A",
+      "localisation": "art.3",
+      "date_acte": "1998-09-21",
+      "date_effet": null,
+      "statut": "assertion_documentaire_candidature"
+    },
+    {
+      "id": "CA-INS-REL-058-09",
+      "source": "CA-INS-CAND-020",
+      "cible": "CA-INS-CAND-017",
+      "type": "rattachement_organique",
+      "preuve": "EXT-098A",
+      "localisation": "art.1",
+      "date_acte": "1998-09-21",
+      "date_effet": null,
+      "statut": "assertion_documentaire_candidature"
+    },
+    {
+      "id": "CA-INS-REL-058-10",
+      "source": "SER-0037",
+      "cible": "CA-INS-CAND-017",
+      "type": "rattachement_organique",
+      "preuve": "EXT-101",
+      "localisation": "art.1",
+      "date_acte": "2001-11-28",
+      "date_effet": null,
+      "statut": "assertion_documentaire_candidature"
+    },
+    {
+      "id": "CA-INS-REL-058-11",
+      "source": "SER-0037",
+      "cible": "CA-INS-CAND-021",
+      "type": "reorganisation_perimetre_elargi",
+      "preuve": "EXT-104",
+      "localisation": "art.1 et 6",
+      "date_acte": "2004-10-14",
+      "date_effet": "2004-12-01",
+      "statut": "assertion_documentaire_candidature"
+    },
+    {
+      "id": "CA-INS-REL-058-12",
+      "source": "CA-INS-CAND-021",
+      "cible": "CA-INS-CAND-017",
+      "type": "rattachement_organique",
+      "preuve": "EXT-104",
+      "localisation": "art.1",
+      "date_acte": "2004-10-14",
+      "date_effet": "2004-12-01",
+      "statut": "assertion_documentaire_candidature"
+    },
+    {
+      "id": "CA-INS-REL-058-13",
+      "source": "CA-INS-CAND-021",
+      "cible": "SER-0037",
+      "type": "reorganisation_retour_perimetre_archeologique",
+      "preuve": "EXT-109A",
+      "localisation": "art.5 et 10",
+      "date_acte": "2009-11-17",
+      "date_effet": null,
+      "statut": "assertion_documentaire_candidature"
+    },
+    {
+      "id": "CA-INS-REL-058-14",
+      "source": "SER-0037",
+      "cible": "CA-INS-CAND-019",
+      "type": "rattachement_organique",
+      "preuve": "EXT-109A",
+      "localisation": "art.5",
+      "date_acte": "2009-11-17",
+      "date_effet": null,
+      "statut": "assertion_documentaire_candidature"
+    },
+    {
+      "id": "CA-INS-REL-058-15",
+      "source": "SER-0037",
+      "cible": "CA-INS-CAND-019",
+      "type": "rattachement_organique_confirme",
+      "preuve": "EXT-125",
+      "localisation": "art.5",
+      "date_acte": "2025-08-25",
+      "date_effet": "2025-09-01",
+      "statut": "assertion_documentaire_candidature"
+    },
+    {
+      "id": "CA-INS-REL-058-16",
+      "source": "SER-0118",
+      "cible": "SER-0037",
+      "type": "rattachement_organique_confirme",
+      "preuve": "EXT-109A",
+      "localisation": "art.5 III",
+      "date_acte": "2009-11-17",
+      "date_effet": null,
+      "statut": "assertion_documentaire_candidature"
+    },
+    {
+      "id": "CA-INS-REL-058-17",
+      "source": "SER-0083",
+      "cible": "SER-0037",
+      "type": "rattachement_au_sous_directeur",
+      "preuve": "EXT-098A",
+      "localisation": "art.7",
+      "date_acte": "1998-09-21",
+      "date_effet": null,
+      "statut": "assertion_documentaire_candidature"
+    },
+    {
+      "id": "CA-INS-REL-058-18",
+      "source": "SER-0083",
+      "cible": "CA-INS-CAND-021",
+      "type": "rattachement_au_sous_directeur",
+      "preuve": "EXT-104",
+      "localisation": "art.6",
+      "date_acte": "2004-10-14",
+      "date_effet": "2004-12-01",
+      "statut": "assertion_documentaire_candidature"
+    }
+  ],
+  "relations_existantes_a_auditer": [
+    {
+      "id": "RSE-0053",
+      "source": "SER-0037",
+      "target": "ORG-0023",
+      "type": "rattachement_service",
+      "start": null,
+      "end": null,
+      "validation": "valide"
+    },
+    {
+      "id": "RSE-0105",
+      "source": "SER-0083",
+      "target": "ORG-0023",
+      "type": "rattachement_service",
+      "start": null,
+      "end": null,
+      "validation": "valide"
+    },
+    {
+      "id": "RSE-0129",
+      "source": "SER-0105",
+      "target": "ORG-0023",
+      "type": "rattachement_service",
+      "start": null,
+      "end": null,
+      "validation": "valide"
+    },
+    {
+      "id": "RSE-0131",
+      "source": "SER-0152",
+      "target": "SER-0083",
+      "type": "fusion_constitutive",
+      "start": "1996",
+      "end": null,
+      "validation": "valide"
+    },
+    {
+      "id": "RSE-0133",
+      "source": "SER-0118",
+      "target": "SER-0037",
+      "type": "rattachement_service",
+      "start": null,
+      "end": null,
+      "validation": "valide"
+    },
+    {
+      "id": "RSE-0260",
+      "source": "SER-0152",
+      "target": "ORG-0023",
+      "type": "rattachement_service",
+      "start": "1980",
+      "end": "1996",
+      "validation": "valide"
+    }
+  ],
+  "denominations": [
+    {
+      "candidat": "CA-INS-CAND-018",
+      "label": "Direction générale des patrimoines",
+      "debut": "2010-01-13",
+      "fin_exclusive": "2021-01-02",
+      "preuve": "EXT-109D, EXT-120D"
+    },
+    {
+      "candidat": "CA-INS-CAND-018",
+      "label": "Direction générale des patrimoines et de l'architecture",
+      "debut": "2021-01-02",
+      "fin_exclusive": null,
+      "preuve": "EXT-120D"
+    }
+  ],
+  "regles": [
+    "Distinguer rattachement organique immédiat, appartenance ministérielle transitive, tutelle, coordination et transfert d'attributions.",
+    "Ne pas produire de dates de fin à partir du seul silence d'un état réglementaire ; conserver dates d'acte et dates d'effet séparées.",
+    "Les six relations existantes sont un premier périmètre d'audit, non des erreurs toutes établies.",
+    "Préserver les affiliations, identifiants, héritages BSR/secteur/échelon et fiches publiques pendant la future migration.",
+    "Ne pas dupliquer automatiquement l'intégralité de l'organigramme du ministère ; intégrer la chaîne utile aux services archéologiques."
+  ],
+  "controle": {
+    "candidats_sans_collision": true,
+    "relations_references": true,
+    "relations_organismes_existantes": true,
+    "ser0037": true
+  },
+  "limites": [
+    "Pas de modification du maître Organismes ni de SER nouveaux définitifs. Pas de validation globale des 15 candidats déduite du retour.",
+    "Sources numériques consultées, non fac-similés acquis ; références 1981 rapportées par publication contemporaine. Certains débuts/fins et nature de la continuité restent à instruire, notamment la séquence 2004–2010.",
+    "Aucune publication."
+  ]
+}
