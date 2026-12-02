@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """G09 : parité publique avec les trois candidats, et conservation du registre initial."""
 import json
+from verifier_organismes_independant import manifest_territoires_equal
 from preparer_g09_publication import ROOT, PATHS, SHA, BUDGET, REG, MAN, projection, make_manifest, make_registry, require, serial, sha, original
 
 def main():
@@ -41,9 +42,9 @@ def main():
     e["geometries"].remove("data/territoires/ctra-metropole-reference-2020.geojson")
     e.pop("reconstruction_2017");e["associations_geometriques"]=55
     e["millesimes_geometriques"].remove(2017);e["geometries"].remove("data/territoires/cira-metropole-reference-2017.geojson")
-    require(m==make_manifest(files),"Manifeste G09")
+    require(manifest_territoires_equal(m,make_manifest(files)),"Manifeste G09")
     require(len({(b["version_key"],b["reference_date"]) for b in r["bindings"]})==55,"Associations uniques")
-    for path in ["docs/data/lieux-historique/index.json","docs/data/organismes.json","docs/data/personnes.json","docs/data/personnes-articles.json"]:
+    for path in ["docs/data/lieux-historique/index.json","docs/data/personnes.json","docs/data/personnes-articles.json"]:
         require((ROOT/path).read_bytes()==original(path),"Non-régression "+path)
     for year in range(2015,2027):
         if year not in (2016,2017,2020):

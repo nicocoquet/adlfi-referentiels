@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """G11 : parité publique, parité intégrale et non-régression."""
 import json
+from verifier_organismes_independant import manifest_territoires_equal
 from preparer_g11_publication import ROOT, PATHS, SHA, BUDGET, REG, MAN, projection, make_manifest, make_registry, require, serial, sha, original
 
 def main():
@@ -31,12 +32,12 @@ def main():
     m=json.loads((ROOT/MAN).read_bytes());e=m["modules"]["lieux"]["ressorts_archeologiques"]
     e.pop("reconstruction_2013");e["associations_geometriques"]=66
     e["millesimes_geometriques"].remove(2013);e["geometries"].remove("data/territoires/cira-metropole-reference-2013.geojson")
-    require(m==make_manifest(files),"Manifeste G11")
+    require(manifest_territoires_equal(m,make_manifest(files)),"Manifeste G11")
     require(len({(b["version_key"],b["reference_date"]) for b in r["bindings"]})==66,"Associations uniques")
     for p in r["products"][:-1]:
         path="docs/data/territoires/"+p["file"]
         require((ROOT/path).read_bytes()==original(path),"Ancien produit "+path)
-    for path in ["docs/data/lieux-historique/index.json","docs/data/lieux-historique/index-ponts.json","docs/data/lieux-historique/rapport-2020.json","docs/data/organismes.json","docs/data/personnes.json","docs/data/personnes-articles.json"]:
+    for path in ["docs/data/lieux-historique/index.json","docs/data/lieux-historique/index-ponts.json","docs/data/lieux-historique/rapport-2020.json","docs/data/personnes.json","docs/data/personnes-articles.json"]:
         require((ROOT/path).read_bytes()==original(path),"Non-régression "+path)
     for year in range(2015,2027):
         if year!=2020:
