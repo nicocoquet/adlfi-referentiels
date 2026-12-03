@@ -1,0 +1,88 @@
+{
+  "statut": "parite_reussie_non_publication",
+  "base_sha256": "64a2feea2d8f25b46e0139ab34e5d11070313385c2f8eceb485da1e5063c7177",
+  "candidate_sha256": "cc8165f9cfafa0d4e9c6a53179cd471e0cf5c1dd05874648f892f2fea19df7b2",
+  "matrix_sha256": "1fe21520632103e16a3e54a694afb408aa8390ee582414c2bff7e7ee88f8ec0d",
+  "base_totals": {
+    "authorities": 957,
+    "organismes": 751,
+    "services": 206,
+    "catalog_included": 704,
+    "catalog_excluded": 253,
+    "service_sector_resolution": {
+      "prive": 3,
+      "public": 203
+    },
+    "service_sector_unresolved_ids": [],
+    "service_level_resolution": {
+      "cantonal": 2,
+      "communal": 56,
+      "departemental": 43,
+      "intercommunal": 24,
+      "metropolitain": 1,
+      "national": 30,
+      "not_applicable": 8,
+      "provincial": 1,
+      "regional": 39,
+      "unresolved": 2
+    },
+    "service_level_unresolved_ids": [
+      "SER-0178",
+      "SER-0202"
+    ]
+  },
+  "candidate_totals": {
+    "authorities": 958,
+    "organismes": 751,
+    "services": 207,
+    "catalog_included": 705,
+    "catalog_excluded": 253,
+    "service_sector_resolution": {
+      "prive": 3,
+      "public": 204
+    },
+    "service_sector_unresolved_ids": [],
+    "service_level_resolution": {
+      "cantonal": 2,
+      "communal": 56,
+      "departemental": 43,
+      "intercommunal": 24,
+      "metropolitain": 1,
+      "national": 31,
+      "not_applicable": 8,
+      "provincial": 1,
+      "regional": 39,
+      "unresolved": 2
+    },
+    "service_level_unresolved_ids": [
+      "SER-0178",
+      "SER-0202"
+    ]
+  },
+  "new_authorities": [
+    "SER-0209"
+  ],
+  "changed_authorities": [
+    "SER-0083",
+    "SER-0118",
+    "SER-0151",
+    "SER-0152"
+  ],
+  "new_relations": [
+    "RSE-0273",
+    "RSE-0274",
+    "RSE-0275",
+    "RSE-0276",
+    "RSE-0277",
+    "RSE-0278"
+  ],
+  "changed_relations": [
+    "RSE-0130",
+    "RSE-0131",
+    "RSE-0133",
+    "RSE-0259",
+    "RSE-0260"
+  ],
+  "export_sha256": "df5ce400dec157dcdf42ce4e70d74cd6b620483d9883658f2d73ed026e9bc5d0",
+  "export_file": "organismes_167B1_CANDIDAT.json"
+}
