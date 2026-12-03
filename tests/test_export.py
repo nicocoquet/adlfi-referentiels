@@ -128,8 +128,9 @@ class TestReferentielOrganismes(unittest.TestCase):
                          'syndicat_mixte_ouvert')
         # Le logo historique ORG-0093 a été ajouté au lot de publication
         # 1.49 ; son absence était propre à l'instantané 1.47.
-        match = re.match(r'^AdlFI_referentiel_1-(\d+)_', self.d['provenance']['source_filename'])
-        is_149 = bool(match and int(match.group(1)) >= 49)
+        match = re.match(r'^AdlFI_referentiel_1-(\d+)(?:[A-Z]\d*)?_', self.d['provenance']['source_filename'])
+        self.assertIsNotNone(match, 'Version du maître non reconnue')
+        is_149 = int(match.group(1)) >= 49
         self.assertEqual(
             old['presentation']['media']['logo'],
             'assets/organismes/ORG-0093.jpg' if is_149 else None)
