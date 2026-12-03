@@ -1,0 +1,84 @@
+{
+  "statut": "parite_reussie_non_publication",
+  "base_sha256": "5b81eac41b625e58ad4b4f9cb168ff97bd85ed537bbf1c0b18e82a9c00514c0a",
+  "candidate_sha256": "64a2feea2d8f25b46e0139ab34e5d11070313385c2f8eceb485da1e5063c7177",
+  "base_totals": {
+    "authorities": 953,
+    "organismes": 751,
+    "services": 202,
+    "catalog_included": 700,
+    "catalog_excluded": 253,
+    "service_sector_resolution": {
+      "prive": 3,
+      "public": 199
+    },
+    "service_sector_unresolved_ids": [],
+    "service_level_resolution": {
+      "cantonal": 2,
+      "communal": 56,
+      "departemental": 43,
+      "intercommunal": 24,
+      "metropolitain": 1,
+      "national": 26,
+      "not_applicable": 8,
+      "provincial": 1,
+      "regional": 39,
+      "unresolved": 2
+    },
+    "service_level_unresolved_ids": [
+      "SER-0178",
+      "SER-0202"
+    ]
+  },
+  "candidate_totals": {
+    "authorities": 957,
+    "organismes": 751,
+    "services": 206,
+    "catalog_included": 704,
+    "catalog_excluded": 253,
+    "service_sector_resolution": {
+      "prive": 3,
+      "public": 203
+    },
+    "service_sector_unresolved_ids": [],
+    "service_level_resolution": {
+      "cantonal": 2,
+      "communal": 56,
+      "departemental": 43,
+      "intercommunal": 24,
+      "metropolitain": 1,
+      "national": 30,
+      "not_applicable": 8,
+      "provincial": 1,
+      "regional": 39,
+      "unresolved": 2
+    },
+    "service_level_unresolved_ids": [
+      "SER-0178",
+      "SER-0202"
+    ]
+  },
+  "new_authorities": [
+    "SER-0205",
+    "SER-0206",
+    "SER-0207",
+    "SER-0208"
+  ],
+  "new_relations": [
+    "RSE-0264",
+    "RSE-0265",
+    "RSE-0266",
+    "RSE-0267",
+    "RSE-0268",
+    "RSE-0269",
+    "RSE-0270",
+    "RSE-0271",
+    "RSE-0272"
+  ],
+  "sector_origins_changed": [
+    "SER-0037",
+    "SER-0118"
+  ],
+  "export_sha256": "2a336a87d303aea5eba76e097cd40958daeb7cc00806ccf0d7dcebb97d26f168",
+  "export_file": "organismes_167A_CANDIDAT.json"
+}

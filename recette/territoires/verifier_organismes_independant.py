@@ -10,7 +10,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 CAT = "docs/data/organismes.json"
 ARCHIVE = ROOT / "recette/territoires/organismes_165_CANDIDAT.json"
-REPORT = ROOT / "recette/organismes/hierarchie-centrale-pilote/rapport_parite_166.json"
+REPORTS = {
+    "1.66": ROOT / "recette/organismes/hierarchie-centrale-pilote/rapport_parite_166.json",
+    "1.67": ROOT / "recette/organismes/hierarchie-historique/rapport_parite_167A.json",
+}
 
 
 def verify_organismes():
@@ -18,15 +21,21 @@ def verify_organismes():
     archived = ARCHIVE.read_bytes()
     data = json.loads(raw)
     manifest = json.loads((ROOT / "docs/data/manifest.json").read_bytes())["modules"]["organismes"]
-    if raw != archived:
-        report = json.loads(REPORT.read_bytes())
+    version = manifest.get("version_maitre")
+    if raw == archived:
+        if version != "1.65":
+            raise ValueError("Version Organismes historique incohérente")
+    else:
+        if version not in REPORTS:
+            raise ValueError("Version Organismes non qualifiée")
+        report = json.loads(REPORTS[version].read_bytes())
         if hashlib.sha256(raw).hexdigest() != report["export_sha256"]:
-            raise ValueError("Export Organismes différent des instantanés qualifiés 1.65/1.66")
+            raise ValueError("Export Organismes différent de l'instantané qualifié")
         if data["provenance"]["source_sha256"] != report["candidate_sha256"]:
-            raise ValueError("Provenance Organismes 1.66")
+            raise ValueError("Provenance Organismes incohérente")
         if data["totals"] != report["candidate_totals"]:
-            raise ValueError("Effectifs Organismes 1.66")
-    expected = {"version_maitre": "1.65" if raw == archived else "1.66",
+            raise ValueError("Effectifs Organismes incohérents")
+    expected = {"version_maitre": version,
                 "source_sha256": data["provenance"]["source_sha256"],
                 "relations": len(data["relations"])}
     for k, v in (("autorites", "authorities"), ("organismes", "organismes"),

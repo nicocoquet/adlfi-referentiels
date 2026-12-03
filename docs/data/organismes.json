@@ -2,20 +2,20 @@
   "schema_version": "0.3.0",
   "dataset": "adlfi-referentiels/organismes",
   "provenance": {
-    "source_filename": "AdlFI_referentiel_1-66_hierarchie_centrale_VALIDE_RECETTE.xlsx",
-    "source_sha256": "5b81eac41b625e58ad4b4f9cb168ff97bd85ed537bbf1c0b18e82a9c00514c0a",
-    "exported_at_utc": "2026-12-02T00:00:00+00:00",
+    "source_filename": "AdlFI_referentiel_1-67_hierarchie_historique_lotA_VALIDE_RECETTE.xlsx",
+    "source_sha256": "64a2feea2d8f25b46e0139ab34e5d11070313385c2f8eceb485da1e5063c7177",
+    "exported_at_utc": "2026-12-03T00:00:00+00:00",
     "caution": "Villes déclarées non géocodées ; seules les relations validées sont présentées comme établies. Les statuts historiques non validés sont signalés comme provisoires. Le secteur des SER est déduit des rattachements validés, sauf attribution directe documentée dans le maître pour des services historiques, sans attribuer ce secteur à une date donnée. L’échelon institutionnel des SER est résolu par les rattachements validés applicables, indépendamment du périmètre de compétence."
   },
   "totals": {
-    "authorities": 953,
+    "authorities": 957,
     "organismes": 751,
-    "services": 202,
-    "catalog_included": 700,
+    "services": 206,
+    "catalog_included": 704,
     "catalog_excluded": 253,
     "service_sector_resolution": {
       "prive": 3,
-      "public": 199
+      "public": 203
     },
     "service_sector_unresolved_ids": [],
     "service_level_resolution": {
@@ -24,7 +24,7 @@
       "departemental": 43,
       "intercommunal": 24,
       "metropolitain": 1,
-      "national": 26,
+      "national": 30,
       "not_applicable": 8,
       "provincial": 1,
       "regional": 39,
@@ -50469,7 +50469,13 @@
               "RSE-0133",
               "RSE-0261",
               "RSE-0262",
-              "RSE-0263"
+              "RSE-0263",
+              "RSE-0264",
+              "RSE-0266",
+              "RSE-0267",
+              "RSE-0270",
+              "RSE-0271",
+              "RSE-0272"
             ]
           }
         }
@@ -52449,7 +52455,13 @@
             "relation_ids": [
               "RSE-0261",
               "RSE-0262",
-              "RSE-0263"
+              "RSE-0263",
+              "RSE-0264",
+              "RSE-0266",
+              "RSE-0267",
+              "RSE-0270",
+              "RSE-0271",
+              "RSE-0272"
             ]
           }
         }
@@ -68601,6 +68613,348 @@
         "sector_unresolved": false,
         "level_unresolved": false
       }
+    },
+    {
+      "id": "SER-0205",
+      "kind": "SER",
+      "validation": {
+        "status": "valide",
+        "established": true
+      },
+      "presentation": {
+        "catalog": "inclure",
+        "visible": true,
+        "media": {
+          "image": null,
+          "logo": null
+        }
+      },
+      "names": {
+        "preferred": "Direction du patrimoine",
+        "acronym": null,
+        "other_acronyms": [],
+        "historical_free_text": null,
+        "history": [],
+        "legal_status_history": []
+      },
+      "classification": {
+        "type": "service_administration_centrale",
+        "bsr": "MC",
+        "sector": "public",
+        "level": "national",
+        "level_origin": {
+          "method": "inherited_historical",
+          "org_ids": [
+            "ORG-0023"
+          ],
+          "relation_ids": [
+            "RSE-0264"
+          ]
+        },
+        "territorial_competence": null,
+        "sector_origin": {
+          "method": "explicit",
+          "field": "Services.secteur_institutionnel",
+          "corroborated_by": {
+            "org_ids": [
+              "ORG-0023"
+            ],
+            "relation_ids": [
+              "RSE-0264"
+            ]
+          }
+        }
+      },
+      "activity": {
+        "active": false,
+        "start": "1978",
+        "end": "1998",
+        "catalog": "inclure"
+      },
+      "identifiers": {
+        "ror": null,
+        "rnsr": null,
+        "idref": null,
+        "wikidata": null,
+        "lab": null
+      },
+      "geography": {
+        "institutional_country_iso2": "FR",
+        "cities_label": null,
+        "locations": []
+      },
+      "website": null,
+      "usage": {
+        "affiliations_linked": 0,
+        "affiliations_validated": 0,
+        "source_occurrences_linked": 0
+      },
+      "quality": {
+        "activity_unknown": false,
+        "end_missing": false,
+        "city_unrecorded": true,
+        "country_unrecorded": false,
+        "no_website": true,
+        "sector_unresolved": false,
+        "level_unresolved": false
+      }
+    },
+    {
+      "id": "SER-0206",
+      "kind": "SER",
+      "validation": {
+        "status": "valide",
+        "established": true
+      },
+      "presentation": {
+        "catalog": "inclure",
+        "visible": true,
+        "media": {
+          "image": null,
+          "logo": null
+        }
+      },
+      "names": {
+        "preferred": "Direction de l’architecture",
+        "acronym": null,
+        "other_acronyms": [],
+        "historical_free_text": null,
+        "history": [],
+        "legal_status_history": []
+      },
+      "classification": {
+        "type": "service_administration_centrale",
+        "bsr": "MC",
+        "sector": "public",
+        "level": "national",
+        "level_origin": {
+          "method": "inherited_historical",
+          "org_ids": [
+            "ORG-0023"
+          ],
+          "relation_ids": [
+            "RSE-0265"
+          ]
+        },
+        "territorial_competence": null,
+        "sector_origin": {
+          "method": "explicit",
+          "field": "Services.secteur_institutionnel",
+          "corroborated_by": {
+            "org_ids": [
+              "ORG-0023"
+            ],
+            "relation_ids": [
+              "RSE-0265"
+            ]
+          }
+        }
+      },
+      "activity": {
+        "active": false,
+        "start": "1996",
+        "end": "1998",
+        "catalog": "inclure"
+      },
+      "identifiers": {
+        "ror": null,
+        "rnsr": null,
+        "idref": null,
+        "wikidata": null,
+        "lab": null
+      },
+      "geography": {
+        "institutional_country_iso2": "FR",
+        "cities_label": null,
+        "locations": []
+      },
+      "website": null,
+      "usage": {
+        "affiliations_linked": 0,
+        "affiliations_validated": 0,
+        "source_occurrences_linked": 0
+      },
+      "quality": {
+        "activity_unknown": false,
+        "end_missing": false,
+        "city_unrecorded": true,
+        "country_unrecorded": false,
+        "no_website": true,
+        "sector_unresolved": false,
+        "level_unresolved": false
+      }
+    },
+    {
+      "id": "SER-0207",
+      "kind": "SER",
+      "validation": {
+        "status": "valide",
+        "established": true
+      },
+      "presentation": {
+        "catalog": "inclure",
+        "visible": true,
+        "media": {
+          "image": null,
+          "logo": null
+        }
+      },
+      "names": {
+        "preferred": "Direction de l’architecture et du patrimoine",
+        "acronym": "DAPA",
+        "other_acronyms": [],
+        "historical_free_text": null,
+        "history": [],
+        "legal_status_history": []
+      },
+      "classification": {
+        "type": "service_administration_centrale",
+        "bsr": "MC",
+        "sector": "public",
+        "level": "national",
+        "level_origin": {
+          "method": "inherited_historical",
+          "org_ids": [
+            "ORG-0023"
+          ],
+          "relation_ids": [
+            "RSE-0266"
+          ]
+        },
+        "territorial_competence": null,
+        "sector_origin": {
+          "method": "explicit",
+          "field": "Services.secteur_institutionnel",
+          "corroborated_by": {
+            "org_ids": [
+              "ORG-0023"
+            ],
+            "relation_ids": [
+              "RSE-0266"
+            ]
+          }
+        }
+      },
+      "activity": {
+        "active": false,
+        "start": "1998",
+        "end": "2010-01-12",
+        "catalog": "inclure"
+      },
+      "identifiers": {
+        "ror": null,
+        "rnsr": null,
+        "idref": null,
+        "wikidata": null,
+        "lab": null
+      },
+      "geography": {
+        "institutional_country_iso2": "FR",
+        "cities_label": null,
+        "locations": []
+      },
+      "website": null,
+      "usage": {
+        "affiliations_linked": 0,
+        "affiliations_validated": 0,
+        "source_occurrences_linked": 0
+      },
+      "quality": {
+        "activity_unknown": false,
+        "end_missing": false,
+        "city_unrecorded": true,
+        "country_unrecorded": false,
+        "no_website": true,
+        "sector_unresolved": false,
+        "level_unresolved": false
+      }
+    },
+    {
+      "id": "SER-0208",
+      "kind": "SER",
+      "validation": {
+        "status": "valide",
+        "established": true
+      },
+      "presentation": {
+        "catalog": "inclure",
+        "visible": true,
+        "media": {
+          "image": null,
+          "logo": null
+        }
+      },
+      "names": {
+        "preferred": "Service de la connaissance, de la conservation et de la création",
+        "acronym": null,
+        "other_acronyms": [],
+        "historical_free_text": null,
+        "history": [],
+        "legal_status_history": []
+      },
+      "classification": {
+        "type": "service_administration_centrale",
+        "bsr": "MC",
+        "sector": "public",
+        "level": "national",
+        "level_origin": {
+          "method": "inherited_historical",
+          "org_ids": [
+            "ORG-0023"
+          ],
+          "relation_ids": [
+            "RSE-0266",
+            "RSE-0267"
+          ]
+        },
+        "territorial_competence": null,
+        "sector_origin": {
+          "method": "explicit",
+          "field": "Services.secteur_institutionnel",
+          "corroborated_by": {
+            "org_ids": [
+              "ORG-0023"
+            ],
+            "relation_ids": [
+              "RSE-0266",
+              "RSE-0267"
+            ]
+          }
+        }
+      },
+      "activity": {
+        "active": false,
+        "start": "1998",
+        "end": "2001",
+        "catalog": "inclure"
+      },
+      "identifiers": {
+        "ror": null,
+        "rnsr": null,
+        "idref": null,
+        "wikidata": null,
+        "lab": null
+      },
+      "geography": {
+        "institutional_country_iso2": "FR",
+        "cities_label": null,
+        "locations": []
+      },
+      "website": null,
+      "usage": {
+        "affiliations_linked": 0,
+        "affiliations_validated": 0,
+        "source_occurrences_linked": 0
+      },
+      "quality": {
+        "activity_unknown": false,
+        "end_missing": false,
+        "city_unrecorded": true,
+        "country_unrecorded": false,
+        "no_website": true,
+        "sector_unresolved": false,
+        "level_unresolved": false
+      }
     }
   ],
   "relations": [
@@ -74038,6 +74392,87 @@
       "type": "rattachement_service",
       "start": "2010-01-13",
       "end": null,
+      "validation": "valide"
+    },
+    {
+      "id": "RSE-0264",
+      "source": "SER-0205",
+      "target": "ORG-0023",
+      "type": "rattachement_service",
+      "start": "1978",
+      "end": "1998",
+      "validation": "valide"
+    },
+    {
+      "id": "RSE-0265",
+      "source": "SER-0206",
+      "target": "ORG-0023",
+      "type": "rattachement_service",
+      "start": "1996",
+      "end": "1998",
+      "validation": "valide"
+    },
+    {
+      "id": "RSE-0266",
+      "source": "SER-0207",
+      "target": "ORG-0023",
+      "type": "rattachement_service",
+      "start": "1998",
+      "end": "2010-01-12",
+      "validation": "valide"
+    },
+    {
+      "id": "RSE-0267",
+      "source": "SER-0208",
+      "target": "SER-0207",
+      "type": "rattachement_service",
+      "start": "1998",
+      "end": "2001",
+      "validation": "valide"
+    },
+    {
+      "id": "RSE-0268",
+      "source": "SER-0205",
+      "target": "SER-0207",
+      "type": "fusion_constitutive",
+      "start": "1998",
+      "end": null,
+      "validation": "valide"
+    },
+    {
+      "id": "RSE-0269",
+      "source": "SER-0206",
+      "target": "SER-0207",
+      "type": "fusion_constitutive",
+      "start": "1998",
+      "end": null,
+      "validation": "valide"
+    },
+    {
+      "id": "RSE-0270",
+      "source": "SER-0037",
+      "target": "SER-0205",
+      "type": "rattachement_service",
+      "start": "1981",
+      "end": "1998",
+      "validation": "valide"
+    },
+    {
+      "id": "RSE-0271",
+      "source": "SER-0037",
+      "target": "SER-0208",
+      "type": "rattachement_service",
+      "start": "1998",
+      "end": "2001",
+      "validation": "valide"
+    },
+    {
+      "id": "RSE-0272",
+      "source": "SER-0037",
+      "target": "SER-0207",
+      "type": "rattachement_service",
+      "start": "2001",
+      "end": "2004-11-30",
       "validation": "valide"
     }
   ],
