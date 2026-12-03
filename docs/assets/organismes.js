@@ -593,7 +593,7 @@
   }
   function init(d){
     data=d;records=d.authorities;recordById=new Map(records.map(x=>[x.id,x]));relsById=new Map();
-    const currentVersion=String(d.provenance?.source_filename||'').match(/referentiel_(\d+)-(\d+)/);
+    const currentVersion=String(d.provenance?.source_filename||'').match(/^AdlFI_referentiel_(\d+)-(\d+(?:[A-Z]\d*)?)_/);
     const versionNode=$('#dataset-version');
     if(versionNode)versionNode.textContent=currentVersion?currentVersion[1]+'.'+currentVersion[2]:'Non précisée';
     indexIdentityAliases(d.aliases||[]);
