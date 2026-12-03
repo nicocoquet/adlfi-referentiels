@@ -13,6 +13,7 @@ ARCHIVE = ROOT / "recette/territoires/organismes_165_CANDIDAT.json"
 REPORTS = {
     "1.66": ROOT / "recette/organismes/hierarchie-centrale-pilote/rapport_parite_166.json",
     "1.67": ROOT / "recette/organismes/hierarchie-historique/rapport_parite_167A.json",
+    "1.67B1": ROOT / "recette/organismes/hierarchie-historique/rapport_parite_167B1.json",
 }
 
 

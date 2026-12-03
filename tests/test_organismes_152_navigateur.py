@@ -43,7 +43,9 @@ def main():
             modal=consulter(ident)
             assert echelon()==expected,(ident,echelon())
             if ident in ('SER-0151','SER-0152'):
-                assert modal.locator('button.attachment-link[data-detail="ORG-0023"]').count()>=1,ident
+                # Depuis 1.67B1, le parent documenté est la SDA ; le ministère
+                # reste une appartenance ministérielle, non un parent immédiat.
+                assert modal.locator('button.attachment-link[data-detail="SER-0037"]').count()>=1,ident
             if ident=='SER-0191':
                 assert modal.locator('button.attachment-link[data-detail="ORG-0137"]').count()>=1
 
