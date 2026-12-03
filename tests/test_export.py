@@ -43,6 +43,8 @@ SOURCES = {
         'fb475d0270ca74757c7d34dc97978897dccdf5b12cc10c2ec8aa3f35a65e8b98',
     'AdlFI_referentiel_1-62_lot01_huit_associations_CANDIDAT.xlsx':
         '430cef30bd9aa2cd0a70e2b6c384f9cbc91cc7aca4e8d70b53de7a666645cc52',
+    'AdlFI_referentiel_1-67_hierarchie_historique_lotA_VALIDE_RECETTE.xlsx':
+        '64a2feea2d8f25b46e0139ab34e5d11070313385c2f8eceb485da1e5063c7177',
     'AdlFI_referentiel_1-66_hierarchie_centrale_VALIDE_RECETTE.xlsx':
         '5b81eac41b625e58ad4b4f9cb168ff97bd85ed537bbf1c0b18e82a9c00514c0a',
     'AdlFI_referentiel_1-65_territoires_lot01_CANDIDAT_NON_VALIDE.xlsx':
@@ -72,11 +74,11 @@ class TestReferentielOrganismes(unittest.TestCase):
         self.assertIn(name, SOURCES)
         self.assertEqual(self.d['provenance']['source_sha256'], SOURCES[name])
         services = [a for a in self.authorities.values() if a['kind'] == 'SER']
-        self.assertEqual(len(services), 202)
+        self.assertEqual(len(services), 206)
         inherited = [a for a in services if a['classification']['sector_origin']['method'] == 'inherited']
         explicit = [a for a in services if a['classification']['sector_origin']['method'] == 'explicit']
         self.assertEqual(len(inherited), 2)
-        self.assertEqual(len(explicit), 200)
+        self.assertEqual(len(explicit), 204)
         self.assertEqual(
             {a['id'] for a in inherited}, {'SER-0116', 'SER-0149'})
         for a in inherited:
@@ -88,9 +90,9 @@ class TestReferentielOrganismes(unittest.TestCase):
             self.assertEqual(a['classification']['sector_origin']['field'], 'Services.secteur_institutionnel')
             self.assertFalse(a['quality']['sector_unresolved'])
         self.assertEqual(self.d['totals']['service_sector_unresolved_ids'], [])
-        self.assertEqual(self.d['totals']['service_sector_resolution'], {'prive': 3, 'public': 199})
+        self.assertEqual(self.d['totals']['service_sector_resolution'], {'prive': 3, 'public': 203})
         visible = [a for a in self.authorities.values() if a['presentation']['visible']]
-        self.assertEqual(sum(a['classification']['sector'] == 'public' for a in visible), 469)
+        self.assertEqual(sum(a['classification']['sector'] == 'public' for a in visible), 473)
         self.assertEqual(sum(a['classification']['sector'] == 'prive' for a in visible), 231)
         self.assertEqual(sum(a['classification']['sector'] is None for a in visible), 0)
         scp = self.authorities['ORG-0292']
@@ -313,8 +315,8 @@ class TestReferentielOrganismes(unittest.TestCase):
                          '1991')
         self.assertEqual(self.authorities['SER-0083']['names']['history'], [])
         self.assertEqual(self.d['totals']['organismes'], 751)
-        self.assertEqual(self.d['totals']['services'], 202)
-        self.assertEqual(len(self.d['relations']), 604)
+        self.assertEqual(self.d['totals']['services'], 206)
+        self.assertEqual(len(self.d['relations']), 613)
         rels = {rel['id']: rel for rel in self.d['relations']}
         for key, src, dst, role in [
             ('REL-0288','ORG-0478','ORG-0023','tutelle'),
@@ -343,7 +345,7 @@ class TestReferentielOrganismes(unittest.TestCase):
         }
         relations = {(r['source'], r['target'], r['type'], r['validation'])
                      for r in self.d['relations']}
-        self.assertEqual(self.d['totals']['authorities'], 953)
+        self.assertEqual(self.d['totals']['authorities'], 957)
         for service, tutelle in expected.items():
             self.assertIn(service, self.authorities)
             self.assertIn(tutelle, self.authorities)
