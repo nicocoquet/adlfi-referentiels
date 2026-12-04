@@ -5,6 +5,8 @@ on:
       - 'recette/territoires/ca/ca04-gcp-chaberton-CANDIDAT.json'
       - 'recette/territoires/ca/controler_ca04_chaberton.py'
       - 'recette/territoires/ca/vectoriser_ca04_chaberton.py'
+      - 'recette/territoires/ca/comparer_ca04_chaberton_ign.py'
+      - 'recette/territoires/ca/ca04-chaberton-chronologie-CANDIDAT.json'
       - 'recette/territoires/ca/ca04-traces-chaberton-CANDIDAT.json'
       - 'recette/territoires/ca/preparer_ca04_calage.py'
       - 'recette/territoires/ca/controler_ca04_transformation.py'
@@ -16,14 +18,16 @@ permissions:
 jobs:
   calages:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - name: Installer les versions de rendu et de géomatique
-        run: python3 -m pip install 'PyMuPDF==1.26.7' 'numpy==2.2.6' 'shapely==2.1.2' 'pyproj==3.7.2'
+        run: python3 -m pip install 'PyMuPDF==1.26.7' 'numpy==2.2.6' 'shapely==2.1.2' 'pyproj==3.7.2' 'py7zr==1.0.0' 'pyshp==2.3.1'
       - name: Réacquérir les sources épinglées
         run: |
           set -euo pipefail
@@ -32,6 +36,12 @@ jobs:
           printf '%s  %s\n' e12719f6020096bd25ffc55f5dd18dd3038b3ebecf0d0951e1c4e2c9dd3e2f0c "$RUNNER_TEMP/v50.pdf" | sha256sum --check
           curl --fail --location --show-error --silent --retry 3 --retry-all-errors --connect-timeout 20 --max-time 120 'https://cdn.proj.org/fr_ign_gr3df97a.tif' -o "$RUNNER_TEMP/ca04-grids/fr_ign_gr3df97a.tif"
           printf '%s  %s\n' 63a13d7a38f9e0fc1edcbff8fc2248cc4e1a80a8df5fe3b43a0c11a6393c5544 "$RUNNER_TEMP/ca04-grids/fr_ign_gr3df97a.tif" | sha256sum --check
+      - name: Réacquérir l'archive IGN 2020 épinglée
+        run: |
+          set -euo pipefail
+          paquet=ADMIN-EXPRESS-COG_2-1__SHP__FRA_2020-11-20
+          curl --fail --location --show-error --silent --retry 8 --retry-all-errors --retry-delay 4 --connect-timeout 30 --max-time 1200 "https://data.geopf.fr/telechargement/download/ADMIN-EXPRESS-COG/$paquet/$paquet.7z" -o "$RUNNER_TEMP/ign2020.7z"
+          printf '%s  %s\n' ff7a732872a069cbc31f426b613a751cf990e80f4a98e984ecd81d9adbf0fd08 "$RUNNER_TEMP/ign2020.7z" | sha256sum --check
       - name: Rejouer le calage de Briançon et vérifier la reproductibilité
         run: |
           set -euo pipefail
@@ -39,7 +49,9 @@ jobs:
           for n in 1 2; do
             python3 recette/territoires/ca/controler_ca04_chaberton.py --pdf "$RUNNER_TEMP/v50.pdf" --grid "$RUNNER_TEMP/ca04-grids/fr_ign_gr3df97a.tif" --output "$RUNNER_TEMP/ca04-5a-$n"
             python3 recette/territoires/ca/vectoriser_ca04_chaberton.py --grid "$RUNNER_TEMP/ca04-grids/fr_ign_gr3df97a.tif" --calage "$RUNNER_TEMP/ca04-5a-$n/rapport_CA04_5A.json" --output "$RUNNER_TEMP/ca04-5b-$n"
+            python3 recette/territoires/ca/comparer_ca04_chaberton_ign.py --archive "$RUNNER_TEMP/ign2020.7z" --candidate "$RUNNER_TEMP/ca04-5b-$n/CA04_5B_traces_polygone_NON_VALIDE.geojson" --polygon-report "$RUNNER_TEMP/ca04-5b-$n/rapport_CA04_5B.json" --output "$RUNNER_TEMP/ca04-5c-$n"
           done
+          diff -rq "$RUNNER_TEMP/ca04-5c-1" "$RUNNER_TEMP/ca04-5c-2"
           diff -rq "$RUNNER_TEMP/ca04-5b-1" "$RUNNER_TEMP/ca04-5b-2"
           diff -rq "$RUNNER_TEMP/ca04-5a-1" "$RUNNER_TEMP/ca04-5a-2"
           git diff --exit-code -- docs/
@@ -48,9 +60,10 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: CA04-5AB-chaberton-NON-VALIDE
+          name: CA04-5ABC-chaberton-NON-VALIDE
           path: |
             ${{ runner.temp }}/ca04-5a-1/rapport_CA04_5A.json
             ${{ runner.temp }}/ca04-5b-1/
+            ${{ runner.temp }}/ca04-5c-1/rapport_CA04_5C.json
           retention-days: 30
           if-no-files-found: warn
