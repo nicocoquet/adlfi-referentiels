@@ -3,6 +3,8 @@ on:
   pull_request:
     paths:
       - 'recette/territoires/ca/acquerir_ca04_clavieres_orthophotos.py'
+      - 'recette/territoires/ca/acquerir_ca04_clavieres_mosaiquage.py'
+      - 'recette/territoires/ca/ca04-clavieres-orthophotos-inspection-CANDIDAT.json'
       - 'recette/territoires/ca/acquerir_ca04_clavieres_reperes.py'
       - 'recette/territoires/ca/ca04-clavieres-homologies-CANDIDAT.json'
       - '.github/workflows/territoires-ca04-clavieres-orthophotos.yml'
@@ -12,7 +14,7 @@ permissions:
 jobs:
   acquisition:
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -26,11 +28,24 @@ jobs:
           python3 recette/territoires/ca/acquerir_ca04_clavieres_orthophotos.py --output "$RUNNER_TEMP/ca04-5g"
           git diff --exit-code -- docs/
           test -z "$(git status --porcelain -- docs/)"
+      - name: Acquérir les extraits détaillés du noyau villageois
+        run: |
+          set -euo pipefail
+          python3 recette/territoires/ca/acquerir_ca04_clavieres_orthophotos.py --detail --output "$RUNNER_TEMP/ca04-5h-detail"
+      - name: Rechercher les métadonnées locales des prises de vue
+        run: |
+          set -euo pipefail
+          python3 recette/territoires/ca/acquerir_ca04_clavieres_mosaiquage.py --output "$RUNNER_TEMP/ca04-5h-dates"
+          git diff --exit-code -- docs/
+          test -z "$(git status --porcelain -- docs/)"
       - name: Conserver les extraits et leur provenance pour la recette
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: CA04-5G-orthophotos-IGN-A-INSPECTER
-          path: ${{ runner.temp }}/ca04-5g/
+          name: CA04-5GH-orthophotos-IGN-A-INSPECTER
+          path: |
+            ${{ runner.temp }}/ca04-5g/
+            ${{ runner.temp }}/ca04-5h-detail/
+            ${{ runner.temp }}/ca04-5h-dates/
           retention-days: 30
           if-no-files-found: warn
