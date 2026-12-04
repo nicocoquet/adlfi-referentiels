@@ -4,6 +4,8 @@ on:
     paths:
       - 'recette/territoires/ca/ca04-gcp-mont-cenis-CANDIDAT.json'
       - 'recette/territoires/ca/controler_ca04_mont_cenis.py'
+      - 'recette/territoires/ca/controler_ca04_raccords.py'
+      - 'recette/territoires/ca/ca04-raccords-mont-cenis-CANDIDAT.json'
       - 'recette/territoires/ca/preparer_ca04_calage.py'
       - 'recette/territoires/ca/controler_ca04_transformation.py'
       - 'recette/territoires/ca/projeter_ca02_f05a.py'
@@ -36,15 +38,19 @@ jobs:
           export PROJ_NETWORK=OFF
           for n in 1 2; do
             python3 recette/territoires/ca/controler_ca04_mont_cenis.py --pdf "$RUNNER_TEMP/v50.pdf" --grid "$RUNNER_TEMP/ca04-grids/fr_ign_gr3df97a.tif" --output "$RUNNER_TEMP/ca04-4a-$n"
+            python3 recette/territoires/ca/controler_ca04_raccords.py --calages "$RUNNER_TEMP/ca04-4a-$n/rapport_CA04_4A.json" --output "$RUNNER_TEMP/ca04-4b-$n"
           done
           diff -rq "$RUNNER_TEMP/ca04-4a-1" "$RUNNER_TEMP/ca04-4a-2"
+          diff -rq "$RUNNER_TEMP/ca04-4b-1" "$RUNNER_TEMP/ca04-4b-2"
           git diff --exit-code -- docs/
           test -z "$(git status --porcelain -- docs/)"
-      - name: Archiver uniquement le rapport
+      - name: Archiver uniquement les rapports
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: CA04-4A-calages-mont-cenis-NON-VALIDES
-          path: ${{ runner.temp }}/ca04-4a-1/rapport_CA04_4A.json
+          path: |
+            ${{ runner.temp }}/ca04-4a-1/rapport_CA04_4A.json
+            ${{ runner.temp }}/ca04-4b-1/rapport_CA04_4B.json
           retention-days: 30
           if-no-files-found: warn
