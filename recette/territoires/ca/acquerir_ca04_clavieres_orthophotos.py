@@ -33,6 +33,7 @@ def text_children(node,tag):
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output",required=True,type=Path)
+    parser.add_argument("--detail",action="store_true",help="Fenêtre du village sélectionnée sur les extraits 2 m")
     a=parser.parse_args()
     require(not a.output.exists() and not a.output.resolve().is_relative_to(ROOT/"docs"),"Sortie interdite")
     a.output.mkdir(parents=True)
@@ -61,9 +62,16 @@ def main():
     require(fmt is not None,"Format raster absent")
     t=Transformer.from_crs(4326,2154,always_xy=True)
     bounds=t.transform_bounds(*BBOX_WGS84,densify_pts=21)
-    xmin,ymin=[math.floor(x/PIXEL_M)*PIXEL_M for x in bounds[:2]]
-    xmax,ymax=[math.ceil(x/PIXEL_M)*PIXEL_M for x in bounds[2:]]
-    width=(xmax-xmin)//PIXEL_M;height=(ymax-ymin)//PIXEL_M
+    pixel_m=0.5 if a.detail else PIXEL_M
+    if a.detail:
+        # Crop [300,420,750,800] de l'extrait 2 m CA04.5G vérifié.
+        # Coordonnées des bords de pixels, et non de leurs centres.
+        xmin,ymin,xmax,ymax=995230,6433234,996130,6433994
+    else:
+        xmin,ymin=[math.floor(x/pixel_m)*pixel_m for x in bounds[:2]]
+        xmax,ymax=[math.ceil(x/pixel_m)*pixel_m for x in bounds[2:]]
+    width=int((xmax-xmin)/pixel_m);height=int((ymax-ymin)/pixel_m)
+    require(width*pixel_m==xmax-xmin and height*pixel_m==ymax-ymin,"Emprise non entière en pixels")
     require(0<width<=2048 and 0<height<=2048,"Dimensions de prospection")
     report={"schema":"adlfi.recette.ca04.clavieres.orthophotos.v1",
         "status":"ACQUISITION_CANDIDATE_NON_PUBLIABLE","acquired_at_utc":acquired,
@@ -71,10 +79,11 @@ def main():
         "source_metadata":"https://www.data.gouv.fr/datasets/bd-ortho-r-historique",
         "license":"Licence Ouverte 2.0","source_crs":CRS,
         "bbox_wgs84_prospection":BBOX_WGS84,"bbox_lambert93":[xmin,ymin,xmax,ymax],
-        "pixel_size_m":PIXEL_M,"dimensions":[width,height],"images":[],
+        "pixel_size_m":pixel_m,"dimensions":[width,height],"images":[],
+        "detail":a.detail,
         "qualified_gcps":0,"georeferencing":None,"masks_generated":0,
         "limits":["Emprise choisie pour prospection, non géoréférence de la carte de 1967.",
-                  "Résolution de rendu 2 m, non résolution native ni exactitude absolue.",
+                  "Résolution de rendu, non résolution native ni exactitude absolue.",
                   "La couverture locale, notamment côté italien, doit être inspectée.",
                   "Les dates exactes des clichés doivent être recherchées dans les graphes de mosaïquage.",
                   "Aucune homologie ni frontière déduite automatiquement."]}
@@ -100,7 +109,7 @@ def main():
             (a.output/(stem+ext)).write_bytes(data)
             # World file: centre du pixel supérieur gauche, axe Y négatif.
             (a.output/(stem+(".pgw" if ext==".png" else ".jgw"))).write_text(
-                f"{PIXEL_M}\n0\n0\n{-PIXEL_M}\n{xmin+PIXEL_M/2}\n{ymax-PIXEL_M/2}\n")
+                f"{pixel_m}\n0\n0\n{-pixel_m}\n{xmin+pixel_m/2}\n{ymax-pixel_m/2}\n")
             (a.output/(stem+".prj")).write_text(t.target_crs.to_wkt(),encoding="utf-8")
             rec.update({"filename":stem+ext,"status":"IMAGE_A_INSPECTER",
                         "coverage_qualified":False})
