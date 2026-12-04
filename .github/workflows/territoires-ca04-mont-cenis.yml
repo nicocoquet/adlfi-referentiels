@@ -1,0 +1,50 @@
+name: CA04.4A — calages indépendants des trois planches du Mont-Cenis
+on:
+  pull_request:
+    paths:
+      - 'recette/territoires/ca/ca04-gcp-mont-cenis-CANDIDAT.json'
+      - 'recette/territoires/ca/controler_ca04_mont_cenis.py'
+      - 'recette/territoires/ca/preparer_ca04_calage.py'
+      - 'recette/territoires/ca/controler_ca04_transformation.py'
+      - 'recette/territoires/ca/projeter_ca02_f05a.py'
+      - '.github/workflows/territoires-ca04-mont-cenis.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  calages:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Installer les versions de rendu et de géomatique
+        run: python3 -m pip install 'PyMuPDF==1.26.7' 'numpy==2.2.6' 'shapely==2.1.2' 'pyproj==3.7.2'
+      - name: Réacquérir les sources épinglées
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/ca04-grids"
+          curl --fail --location --show-error --silent --retry 3 --retry-all-errors --connect-timeout 20 --max-time 240 'https://treaties.un.org/doc/Publication/UNTS/Volume%2050/v50.pdf' -o "$RUNNER_TEMP/v50.pdf"
+          printf '%s  %s\n' e12719f6020096bd25ffc55f5dd18dd3038b3ebecf0d0951e1c4e2c9dd3e2f0c "$RUNNER_TEMP/v50.pdf" | sha256sum --check
+          curl --fail --location --show-error --silent --retry 3 --retry-all-errors --connect-timeout 20 --max-time 120 'https://cdn.proj.org/fr_ign_gr3df97a.tif' -o "$RUNNER_TEMP/ca04-grids/fr_ign_gr3df97a.tif"
+          printf '%s  %s\n' 63a13d7a38f9e0fc1edcbff8fc2248cc4e1a80a8df5fe3b43a0c11a6393c5544 "$RUNNER_TEMP/ca04-grids/fr_ign_gr3df97a.tif" | sha256sum --check
+      - name: Rejouer les trois calages et vérifier la reproductibilité
+        run: |
+          set -euo pipefail
+          export PROJ_NETWORK=OFF
+          for n in 1 2; do
+            python3 recette/territoires/ca/controler_ca04_mont_cenis.py --pdf "$RUNNER_TEMP/v50.pdf" --grid "$RUNNER_TEMP/ca04-grids/fr_ign_gr3df97a.tif" --output "$RUNNER_TEMP/ca04-4a-$n"
+          done
+          diff -rq "$RUNNER_TEMP/ca04-4a-1" "$RUNNER_TEMP/ca04-4a-2"
+          git diff --exit-code -- docs/
+          test -z "$(git status --porcelain -- docs/)"
+      - name: Archiver uniquement le rapport
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: CA04-4A-calages-mont-cenis-NON-VALIDES
+          path: ${{ runner.temp }}/ca04-4a-1/rapport_CA04_4A.json
+          retention-days: 30
+          if-no-files-found: warn
