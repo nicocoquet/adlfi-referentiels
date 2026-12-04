@@ -3,6 +3,7 @@ on:
   pull_request:
     paths:
       - 'recette/territoires/ca/acquerir_ca04_clavieres_reperes.py'
+      - 'recette/territoires/ca/test_acquerir_ca04_clavieres_reperes.py'
       - '.github/workflows/territoires-ca04-clavieres-reperes.yml'
   workflow_dispatch:
 permissions:
@@ -18,6 +19,8 @@ jobs:
           python-version: '3.12'
       - name: Installer pyproj
         run: python3 -m pip install 'pyproj==3.7.2'
+      - name: Tester la subdivision et le dédoublonnage hors réseau
+        run: python3 recette/territoires/ca/test_acquerir_ca04_clavieres_reperes.py
       - name: Interroger les services WFS officiels dans la fenêtre locale
         run: |
           set -euo pipefail
