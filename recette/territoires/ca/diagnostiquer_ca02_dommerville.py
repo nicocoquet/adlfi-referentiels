@@ -23,15 +23,25 @@ from projeter_ca02_f05a import ROOT, require, serial, valid
 
 BASE = "https://cadastre.data.gouv.fr/data/etalab-cadastre/2026-09-01/geojson/communes/91/91016/"
 LAYERS = ("communes", "prefixes_sections", "sections")
+EXPECTED = {
+    "communes":"8be1b5da73029d5c83878faf74190f636b12fdfe7fdb6d6553dbd29bd2df745c",
+    "prefixes_sections":"c3771a48aaeb093961302c6c2fda2f3e27ce9b5b0867efe7e762381d62e8f29b",
+    "sections":"752610d6cc3a8eb8565b97d07b86c3f2463cf44f9b0bc6de01c2e1ca0161011c",
+}
 PROJECT = Transformer.from_crs(4326,2154,always_xy=True).transform
 
 def area(g):
     return transform(PROJECT,g).area
 
 def describe(g):
+    if g is None:
+        return {"valid":False,"status":"NON_CONSTRUCTIBLE"}
     return {"type":g.geom_type,"valid":bool(g.is_valid),"empty":bool(g.is_empty),
             "reason":explain_validity(g),"bounds":list(g.bounds),
             "area_m2":area(g) if valid(g) else None}
+
+def usable(g):
+    return g is not None and valid(g)
 
 def difference(g,h):
     if not valid(g) or not valid(h):
@@ -64,25 +74,36 @@ def main():
             raw=(a.sources/name).read_bytes()
             report["sources"][layer]={"url":BASE+name,"sha256":hashlib.sha256(raw).hexdigest(),
                                       "octets":len(raw)}
+            require(report["sources"][layer]["sha256"]==EXPECTED[layer],"Source différente "+layer)
             fc=json.loads(gzip.decompress(raw))
             require(fc["type"]=="FeatureCollection","Format "+layer)
-            rows=[]
+            rows=[]; diagnostics=[]
             for f in fc["features"]:
-                g=shape(f["geometry"])
-                require(not g.is_empty and -180<=g.bounds[0]<=g.bounds[2]<=180 and
-                        -90<=g.bounds[1]<=g.bounds[3]<=90,"Bornes WGS84 "+layer)
+                raw_geom=f["geometry"]
+                try:
+                    g=shape(raw_geom)
+                    diag=describe(g)
+                except (ValueError,TypeError,shapely.errors.GEOSException) as exc:
+                    g=None
+                    polys=(raw_geom["coordinates"] if raw_geom["type"]=="MultiPolygon"
+                           else [raw_geom["coordinates"]] if raw_geom["type"]=="Polygon" else [])
+                    diag={"valid":False,"status":"NON_CONSTRUCTIBLE","error":str(exc),
+                          "raw_type":raw_geom["type"],
+                          "rings_too_short":[{"polygon_index":i,"ring_index":j,"coordinates":ring}
+                             for i,poly in enumerate(polys) for j,ring in enumerate(poly) if len(ring)<4]}
                 rows.append((f["properties"],g))
+                diagnostics.append({"properties":f["properties"],"geometry":diag})
             require(bool(rows),"Couche vide "+layer)
             layers[layer]=rows
-            report["layers"][layer]={"count":len(rows),
-                "features":[{"properties":pr,"geometry":describe(g)} for pr,g in rows]}
+            report["layers"][layer]={"count":len(rows),"features":diagnostics,
+                                       "non_constructible":sum(g is None for _,g in rows)}
         sections=collections.defaultdict(list)
         for pr,g in layers["sections"]:
             prefix=pr.get("prefixe")
             require(isinstance(prefix,str) and len(prefix)==3,"Préfixe de section non interprétable")
             sections[prefix].append(g)
         report["checks"]["sections_by_prefix"]={k:{"count":len(gs),
-            "all_valid":all(valid(g) for g in gs)} for k,gs in sorted(sections.items())}
+            "all_valid":all(usable(g) for g in gs)} for k,gs in sorted(sections.items())}
         # Prefixes layer fields are recorded without assuming its identifier schema.
         # Only a genuine explicit prefix attribute is eligible for comparison.
         prefixes=collections.defaultdict(list)
@@ -91,15 +112,16 @@ def main():
                 prefixes[pr["prefixe"]].append(g)
         report["checks"]["prefixes_explicit"]={k:len(v) for k,v in sorted(prefixes.items())}
         for k,gs in sorted(sections.items()):
-            if all(valid(g) for g in gs):
+            if all(usable(g) for g in gs):
                 merged=union_all(gs)
                 report["checks"]["sections_by_prefix"][k]["union"]=describe(merged)
-                if k in prefixes and all(valid(g) for g in prefixes[k]):
+                if k in prefixes and all(usable(g) for g in prefixes[k]):
                     report["checks"]["sections_by_prefix"][k]["comparison_prefix_layer"]=difference(merged,union_all(prefixes[k]))
         allsections=[g for _,g in layers["sections"]]
         communes=[g for _,g in layers["communes"]]
-        if all(valid(g) for g in allsections+communes):
+        if all(usable(g) for g in allsections+communes):
             report["checks"]["sections_vs_commune"]=difference(union_all(allsections),union_all(communes))
+        report["checks"]["unions_bloquees_par_invalidite"]=[k for k,gs in sorted(sections.items()) if not all(usable(g) for g in gs)]
         report["status"]="INVENTAIRE_CADASTRAL_ACHEVE_NON_VALIDE"
         print(json.dumps(report,ensure_ascii=False),flush=True)
     except Exception as exc:
