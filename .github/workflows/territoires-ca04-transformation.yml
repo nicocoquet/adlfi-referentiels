@@ -1,0 +1,47 @@
+name: CA04.3B — transformation NTF RGF93 et contrôles topographiques
+on:
+  pull_request:
+    paths:
+      - 'recette/territoires/ca/controler_ca04_transformation.py'
+      - 'recette/territoires/ca/preparer_ca04_calage.py'
+      - 'recette/territoires/ca/ca04-gcp-sainte-foy-CANDIDAT.json'
+      - 'recette/territoires/ca/ca04-controles-sainte-foy-CANDIDAT.json'
+      - '.github/workflows/territoires-ca04-transformation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  qualification:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Installer les versions utilisées pour le calage
+        run: python3 -m pip install 'PyMuPDF==1.26.5' 'numpy==2.2.6' 'shapely==2.1.2' 'pyproj==3.7.2'
+      - name: Première acquisition de la grille IGN distribuée par PROJ
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/ca04-grids"
+          curl --fail --location --show-error --silent --retry 3 --retry-all-errors --connect-timeout 20 --max-time 120 'https://cdn.proj.org/fr_ign_gr3df97a.tif' -o "$RUNNER_TEMP/ca04-grids/fr_ign_gr3df97a.tif"
+          sha256sum "$RUNNER_TEMP/ca04-grids/fr_ign_gr3df97a.tif"
+      - name: Vérifier la transformation explicite sans approximation ballpark
+        run: |
+          set -euo pipefail
+          export PROJ_NETWORK=OFF
+          for n in 1 2; do
+            python3 recette/territoires/ca/controler_ca04_transformation.py --grid "$RUNNER_TEMP/ca04-grids/fr_ign_gr3df97a.tif" --output "$RUNNER_TEMP/ca04-3b-$n"
+          done
+          diff -rq "$RUNNER_TEMP/ca04-3b-1" "$RUNNER_TEMP/ca04-3b-2"
+          git diff --exit-code -- docs/
+          test -z "$(git status --porcelain -- docs/)"
+      - name: Archiver uniquement le diagnostic
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: CA04-3B-transformation-et-controles-NON-VALIDES
+          path: ${{ runner.temp }}/ca04-3b-1/rapport_CA04_3B.json
+          retention-days: 30
+          if-no-files-found: warn
