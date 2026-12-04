@@ -149,9 +149,22 @@
       "pdf_page_1based": 11,
       "grid_label_observed": "Lambert II zone centrale",
       "visual_review": "checked_current_turn",
-      "crs_epsg": null,
-      "georeferencing": null,
-      "geometry": null
+      "crs_epsg": 27562,
+      "georeferencing": {
+        "status": "CALAGE_AFFINE_CANDIDAT_A_QUALIFIER",
+        "gcp_file": "ca04-gcp-sainte-foy-CANDIDAT.json",
+        "source_epsg_candidate": 27562,
+        "fit_count": 6,
+        "check_count": 6,
+        "check_rmse_m_approx": 11.2,
+        "check_max_m_approx": 16.3,
+        "absolute_accuracy_certified": false
+      },
+      "geometry": null,
+      "crs_status": "CANDIDAT_COHERENT_QUADRILLAGE_ET_LOCALISATION",
+      "pdf_page_occurrences_1based": [
+        11
+      ]
     },
     {
       "id": "FRIT47-M02",
@@ -163,55 +176,70 @@
       "visual_review": "checked_current_turn",
       "crs_epsg": null,
       "georeferencing": null,
-      "geometry": null
+      "geometry": null,
+      "pdf_page_occurrences_1based": [
+        13
+      ]
     },
     {
       "id": "FRIT47-M03",
       "label": "Lanslebourg 7-8",
       "scale_denominator": 20000,
       "annex_II_reference": true,
-      "pdf_page_1based": null,
+      "pdf_page_1based": 15,
       "grid_label_observed": null,
       "visual_review": "reference_only_pending_page_collation",
       "crs_epsg": null,
       "georeferencing": null,
-      "geometry": null
+      "geometry": null,
+      "pdf_page_occurrences_1based": [
+        15
+      ]
     },
     {
       "id": "FRIT47-M04",
       "label": "Mont d'Ambin 1-2",
       "scale_denominator": 20000,
       "annex_II_reference": true,
-      "pdf_page_1based": null,
+      "pdf_page_1based": 17,
       "grid_label_observed": null,
       "visual_review": "reference_only_pending_page_collation",
       "crs_epsg": null,
       "georeferencing": null,
-      "geometry": null
+      "geometry": null,
+      "pdf_page_occurrences_1based": [
+        17
+      ]
     },
     {
       "id": "FRIT47-M05",
       "label": "Névache 1-2",
       "scale_denominator": 20000,
       "annex_II_reference": true,
-      "pdf_page_1based": null,
+      "pdf_page_1based": 19,
       "grid_label_observed": null,
       "visual_review": "reference_only_pending_page_collation",
       "crs_epsg": null,
       "georeferencing": null,
-      "geometry": null
+      "geometry": null,
+      "pdf_page_occurrences_1based": [
+        19
+      ]
     },
     {
       "id": "FRIT47-M06",
       "label": "Névache 5-6",
       "scale_denominator": 20000,
       "annex_II_reference": true,
-      "pdf_page_1based": null,
+      "pdf_page_1based": 21,
       "grid_label_observed": null,
       "visual_review": "reference_only_pending_page_collation",
       "crs_epsg": null,
       "georeferencing": null,
-      "geometry": null
+      "geometry": null,
+      "pdf_page_occurrences_1based": [
+        21
+      ]
     },
     {
       "id": "FRIT47-M07",
@@ -220,10 +248,15 @@
       "annex_II_reference": true,
       "pdf_page_1based": 25,
       "grid_label_observed": "Lambert III zone sud",
-      "visual_review": "checked_current_turn",
+      "visual_review": "two_title_occurrences_checked",
       "crs_epsg": null,
       "georeferencing": null,
-      "geometry": null
+      "geometry": null,
+      "pdf_page_occurrences_1based": [
+        23,
+        25
+      ],
+      "occurrence_note": "Deux scans distincts de même titre Névache 7–8, p.23 et 25 ; identité cartographique intégrale non démontrée."
     },
     {
       "id": "FRIT47-M08",
@@ -235,7 +268,10 @@
       "visual_review": "checked_current_turn",
       "crs_epsg": null,
       "georeferencing": null,
-      "geometry": null
+      "geometry": null,
+      "pdf_page_occurrences_1based": [
+        27
+      ]
     },
     {
       "id": "FRIT47-M09",
@@ -247,7 +283,10 @@
       "visual_review": "checked_current_turn",
       "crs_epsg": null,
       "georeferencing": null,
-      "geometry": null
+      "geometry": null,
+      "pdf_page_occurrences_1based": [
+        29
+      ]
     },
     {
       "id": "FRIT47-M10",
@@ -259,7 +298,10 @@
       "visual_review": "checked_current_turn",
       "crs_epsg": null,
       "georeferencing": null,
-      "geometry": null
+      "geometry": null,
+      "pdf_page_occurrences_1based": [
+        31
+      ]
     },
     {
       "id": "FRIT47-M11",
@@ -271,103 +313,130 @@
       "visual_review": "checked_current_turn",
       "crs_epsg": null,
       "georeferencing": null,
-      "geometry": null
+      "geometry": null,
+      "pdf_page_occurrences_1based": [
+        33
+      ]
     },
     {
       "id": "FRIT47-M12",
       "label": "Madonna delle Finestre",
       "scale_denominator": 20000,
       "annex_II_reference": true,
-      "pdf_page_1based": null,
+      "pdf_page_1based": 35,
       "grid_label_observed": null,
       "visual_review": "reference_only_pending_page_collation",
       "crs_epsg": null,
       "georeferencing": null,
-      "geometry": null
+      "geometry": null,
+      "pdf_page_occurrences_1based": [
+        35
+      ]
     },
     {
       "id": "FRIT47-M13",
       "label": "Colle di Tenda",
       "scale_denominator": 20000,
       "annex_II_reference": true,
-      "pdf_page_1based": null,
+      "pdf_page_1based": 37,
       "grid_label_observed": null,
       "visual_review": "reference_only_pending_page_collation",
       "crs_epsg": null,
       "georeferencing": null,
-      "geometry": null
+      "geometry": null,
+      "pdf_page_occurrences_1based": [
+        37
+      ]
     },
     {
       "id": "FRIT47-M14",
       "label": "Tenda",
       "scale_denominator": 20000,
       "annex_II_reference": true,
-      "pdf_page_1based": null,
+      "pdf_page_1based": 39,
       "grid_label_observed": null,
       "visual_review": "reference_only_pending_page_collation",
       "crs_epsg": null,
       "georeferencing": null,
-      "geometry": null
+      "geometry": null,
+      "pdf_page_occurrences_1based": [
+        39
+      ]
     },
     {
       "id": "FRIT47-M15",
       "label": "Certosa di Pesio",
       "scale_denominator": 20000,
       "annex_II_reference": true,
-      "pdf_page_1based": null,
+      "pdf_page_1based": 41,
       "grid_label_observed": null,
       "visual_review": "reference_only_pending_page_collation",
       "crs_epsg": null,
       "georeferencing": null,
-      "geometry": null
+      "geometry": null,
+      "pdf_page_occurrences_1based": [
+        41
+      ]
     },
     {
       "id": "FRIT47-M16",
       "label": "Pointe de Lugo 1-2",
       "scale_denominator": 20000,
       "annex_II_reference": true,
-      "pdf_page_1based": null,
+      "pdf_page_1based": 43,
       "grid_label_observed": null,
       "visual_review": "reference_only_pending_page_collation",
       "crs_epsg": null,
       "georeferencing": null,
-      "geometry": null
+      "geometry": null,
+      "pdf_page_occurrences_1based": [
+        43
+      ]
     },
     {
       "id": "FRIT47-M17",
       "label": "Pointe de Lugo 5-6",
       "scale_denominator": 20000,
       "annex_II_reference": true,
-      "pdf_page_1based": null,
+      "pdf_page_1based": 45,
       "grid_label_observed": null,
       "visual_review": "reference_only_pending_page_collation",
       "crs_epsg": null,
       "georeferencing": null,
-      "geometry": null
+      "geometry": null,
+      "pdf_page_occurrences_1based": [
+        45
+      ]
     },
     {
       "id": "FRIT47-M18",
       "label": "San Remo 1-2",
       "scale_denominator": 20000,
       "annex_II_reference": true,
-      "pdf_page_1based": null,
+      "pdf_page_1based": 47,
       "grid_label_observed": null,
       "visual_review": "reference_only_pending_page_collation",
       "crs_epsg": null,
       "georeferencing": null,
-      "geometry": null
+      "geometry": null,
+      "pdf_page_occurrences_1based": [
+        47
+      ]
     },
     {
       "id": "FRIT47-M19",
       "label": "Menton 3-4",
       "scale_denominator": 20000,
       "annex_II_reference": true,
-      "pdf_page_1based": null,
+      "pdf_page_1based": 49,
       "grid_label_observed": null,
       "visual_review": "reference_only_pending_page_collation",
       "crs_epsg": null,
       "georeferencing": null,
-      "geometry": null
+      "geometry": null,
+      "pdf_page_occurrences_1based": [
+        49
+      ]
     }
   ],
   "limits": [
@@ -376,6 +445,13 @@
     "Ne pas déduire le code EPSG de la seule mention Lambert ; contrôler datum, faux-nord, unités et transformation pour chaque feuille.",
     "Aucune numérisation de frontière, aucune estimation surfacique, aucune correction appliquée.",
     "Vérifier actes de délimitation ultérieurs et conditions de réutilisation des cartes ; aucun original déposé.",
-    "Avant correction : identifier ancienne et nouvelle frontière, caler et contrôler indépendamment les points, documenter raccords et écarts, comparer avec fond antérieur."
-  ]
+    "Avant correction : identifier ancienne et nouvelle frontière, caler et contrôler indépendamment les points, documenter raccords et écarts, comparer avec fond antérieur.",
+    "Volume acquis : 20 occurrences cartographiques aux pages impaires 11–49, 19 références de feuilles ; titres Névache 7–8 aux pages 23 et 25, flux image distincts. Autres pages localisées par séquence et aperçu du PDF, pas nouvelle collation de toutes les légendes."
+  ],
+  "pdf_acquisition": {
+    "sha256": "e12719f6020096bd25ffc55f5dd18dd3038b3ebecf0d0951e1c4e2c9dd3e2f0c",
+    "bytes": 10436579,
+    "pages": 56,
+    "editorial_file_identical_to_ci": true
+  }
 }
