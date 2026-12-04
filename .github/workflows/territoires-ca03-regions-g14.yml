@@ -1,0 +1,47 @@
+name: CA03.3 — réemploi du fond G14 pour les états régionaux candidats
+on:
+  pull_request:
+    paths:
+      - 'recette/territoires/ca/recette_ca03_regions_g14.py'
+      - 'recette/territoires/ca/ca03-regions-1984-1991-CANDIDAT.json'
+      - 'recette/territoires/ca/projeter_ca02_f05a.py'
+      - 'recette/territoires/ca/inventorier_ca02_f05b1.py'
+      - '.github/workflows/territoires-ca03-regions-g14.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  recette:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Installer les outils déjà utilisés dans les recettes
+        run: python3 -m pip install 'py7zr==1.0.0' 'pyshp==2.3.1' 'shapely==2.1.2' 'pyproj==3.7.2'
+      - name: Réacquérir le COG épinglé
+        run: |
+          set -euo pipefail
+          git show c378b16e8ab4c608d2f5ea63ba6ad24cd4654f07:scripts/recuperer_cog_2026.py > "$RUNNER_TEMP/recuperer_cog_2026.py"
+          python3 "$RUNNER_TEMP/recuperer_cog_2026.py" --sortie "$RUNNER_TEMP/cog"
+      - name: Contrôler les compositions, unions et associations candidates
+        run: |
+          set -euo pipefail
+          for n in 1 2; do
+            python3 recette/territoires/ca/recette_ca03_regions_g14.py --mouvements "$RUNNER_TEMP/cog/v_mvt_commune_2026.csv" --output "$RUNNER_TEMP/ca03-3-$n"
+          done
+          diff -rq "$RUNNER_TEMP/ca03-3-1" "$RUNNER_TEMP/ca03-3-2"
+          git diff --exit-code -- docs/
+          test -z "$(git status --porcelain -- docs/)"
+      - name: Archiver la collection de référence et le rapport
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: CA03-3-regions-G14-1984-1991-NON-VALIDEES
+          path: ${{ runner.temp }}/ca03-3-1/
+          retention-days: 30
+          if-no-files-found: warn
