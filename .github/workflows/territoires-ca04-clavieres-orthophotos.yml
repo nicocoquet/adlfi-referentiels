@@ -5,6 +5,7 @@ on:
       - 'recette/territoires/ca/acquerir_ca04_clavieres_orthophotos.py'
       - 'recette/territoires/ca/acquerir_ca04_clavieres_mosaiquage.py'
       - 'recette/territoires/ca/ca04-clavieres-orthophotos-inspection-CANDIDAT.json'
+      - 'recette/territoires/ca/ca04-clavieres-releves-village-CANDIDAT.json'
       - 'recette/territoires/ca/acquerir_ca04_clavieres_reperes.py'
       - 'recette/territoires/ca/ca04-clavieres-homologies-CANDIDAT.json'
       - '.github/workflows/territoires-ca04-clavieres-orthophotos.yml'
@@ -20,8 +21,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Installer pyproj et Pillow
-        run: python3 -m pip install 'pyproj==3.7.2' 'Pillow==11.3.0'
+      - name: Installer pyproj, Pillow et Shapely
+        run: python3 -m pip install 'pyproj==3.7.2' 'Pillow==11.3.0' 'shapely==2.1.2'
       - name: Acquérir les extraits IGN sous Licence Ouverte
         run: |
           set -euo pipefail
