@@ -1,0 +1,381 @@
+{
+  "schema": "adlfi.recette.ca04.frontiere.v1",
+  "status": "INVENTAIRE_DOCUMENTAIRE_NON_PUBLIABLE",
+  "historical_boundary_certified": false,
+  "treaty": {
+    "un_registration": "747",
+    "signature": "1947-02-10",
+    "entry_into_force": "1947-09-15",
+    "reference_frontier": "1938-01-01",
+    "publication_collection_year": 1950,
+    "legal_source": "https://treaties.un.org/doc/Publication/UNTS/Volume%2049/v49.pdf",
+    "article_pages": "6–7",
+    "annex_II_pages": "56–64",
+    "map_source": "https://treaties.un.org/doc/Publication/UNTS/Volume%2050/v50.pdf",
+    "precedence": "Article 1 : description textuelle prioritaire en cas de divergence avec les cartes",
+    "cog_events": [
+      {
+        "date": "1947-09-17",
+        "mod": "20",
+        "code": "06162"
+      },
+      {
+        "date": "1947-09-17",
+        "mod": "20",
+        "code": "06163"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "FRIT47-S01",
+      "clause": "2.1",
+      "label": "Petit-Saint-Bernard",
+      "annex_II_printed_pages": "56–57",
+      "map_refs": [
+        "FRIT47-M01"
+      ],
+      "geometry": null
+    },
+    {
+      "id": "FRIT47-S02",
+      "clause": "2.2",
+      "label": "Mont-Cenis",
+      "annex_II_printed_pages": "57",
+      "map_refs": [
+        "FRIT47-M02",
+        "FRIT47-M03",
+        "FRIT47-M04"
+      ],
+      "geometry": null
+    },
+    {
+      "id": "FRIT47-S03",
+      "clause": "2.3a",
+      "label": "Mont Thabor",
+      "annex_II_printed_pages": "58",
+      "map_refs": [
+        "FRIT47-M05",
+        "FRIT47-M06",
+        "FRIT47-M07"
+      ],
+      "geometry": null
+    },
+    {
+      "id": "FRIT47-S04",
+      "clause": "2.3b",
+      "label": "Chaberton",
+      "annex_II_printed_pages": "58–59",
+      "map_refs": [
+        "FRIT47-M08"
+      ],
+      "geometry": null
+    },
+    {
+      "id": "FRIT47-S05",
+      "clause": "2.4.1",
+      "label": "Colla Longa – Mercantour",
+      "annex_II_printed_pages": "59–60",
+      "map_refs": [
+        "FRIT47-M09",
+        "FRIT47-M10",
+        "FRIT47-M11"
+      ],
+      "geometry": null
+    },
+    {
+      "id": "FRIT47-S06",
+      "clause": "2.4.2",
+      "label": "Mercantour – Clapier",
+      "annex_II_printed_pages": "61",
+      "map_refs": [
+        "FRIT47-M11",
+        "FRIT47-M12"
+      ],
+      "geometry": null
+    },
+    {
+      "id": "FRIT47-S07",
+      "clause": "2.4.3",
+      "label": "Clapier – col de Tende",
+      "annex_II_printed_pages": "61–62",
+      "map_refs": [
+        "FRIT47-M12",
+        "FRIT47-M13"
+      ],
+      "geometry": null
+    },
+    {
+      "id": "FRIT47-S08",
+      "clause": "2.4.4",
+      "label": "Col de Tende – Cima Missun",
+      "annex_II_printed_pages": "62–63",
+      "map_refs": [
+        "FRIT47-M14",
+        "FRIT47-M15"
+      ],
+      "geometry": null
+    },
+    {
+      "id": "FRIT47-S09",
+      "clause": "2.4.5",
+      "label": "Cima Missun – col de Pegairole",
+      "annex_II_printed_pages": "63",
+      "map_refs": [
+        "FRIT47-M16",
+        "FRIT47-M17"
+      ],
+      "geometry": null
+    },
+    {
+      "id": "FRIT47-S10",
+      "clause": "2.4.6",
+      "label": "Pegairole – mont Mergo",
+      "annex_II_printed_pages": "64",
+      "map_refs": [
+        "FRIT47-M17",
+        "FRIT47-M18",
+        "FRIT47-M19"
+      ],
+      "geometry": null
+    }
+  ],
+  "sheets": [
+    {
+      "id": "FRIT47-M01",
+      "label": "Sainte-Foy-Tarentaise 1-2",
+      "scale_denominator": 20000,
+      "annex_II_reference": true,
+      "pdf_page_1based": 11,
+      "grid_label_observed": "Lambert II zone centrale",
+      "visual_review": "checked_current_turn",
+      "crs_epsg": null,
+      "georeferencing": null,
+      "geometry": null
+    },
+    {
+      "id": "FRIT47-M02",
+      "label": "Lanslebourg 5-6",
+      "scale_denominator": 20000,
+      "annex_II_reference": true,
+      "pdf_page_1based": 13,
+      "grid_label_observed": "Lambert III zone sud",
+      "visual_review": "checked_current_turn",
+      "crs_epsg": null,
+      "georeferencing": null,
+      "geometry": null
+    },
+    {
+      "id": "FRIT47-M03",
+      "label": "Lanslebourg 7-8",
+      "scale_denominator": 20000,
+      "annex_II_reference": true,
+      "pdf_page_1based": null,
+      "grid_label_observed": null,
+      "visual_review": "reference_only_pending_page_collation",
+      "crs_epsg": null,
+      "georeferencing": null,
+      "geometry": null
+    },
+    {
+      "id": "FRIT47-M04",
+      "label": "Mont d'Ambin 1-2",
+      "scale_denominator": 20000,
+      "annex_II_reference": true,
+      "pdf_page_1based": null,
+      "grid_label_observed": null,
+      "visual_review": "reference_only_pending_page_collation",
+      "crs_epsg": null,
+      "georeferencing": null,
+      "geometry": null
+    },
+    {
+      "id": "FRIT47-M05",
+      "label": "Névache 1-2",
+      "scale_denominator": 20000,
+      "annex_II_reference": true,
+      "pdf_page_1based": null,
+      "grid_label_observed": null,
+      "visual_review": "reference_only_pending_page_collation",
+      "crs_epsg": null,
+      "georeferencing": null,
+      "geometry": null
+    },
+    {
+      "id": "FRIT47-M06",
+      "label": "Névache 5-6",
+      "scale_denominator": 20000,
+      "annex_II_reference": true,
+      "pdf_page_1based": null,
+      "grid_label_observed": null,
+      "visual_review": "reference_only_pending_page_collation",
+      "crs_epsg": null,
+      "georeferencing": null,
+      "geometry": null
+    },
+    {
+      "id": "FRIT47-M07",
+      "label": "Névache 7-8",
+      "scale_denominator": 20000,
+      "annex_II_reference": true,
+      "pdf_page_1based": 25,
+      "grid_label_observed": "Lambert III zone sud",
+      "visual_review": "checked_current_turn",
+      "crs_epsg": null,
+      "georeferencing": null,
+      "geometry": null
+    },
+    {
+      "id": "FRIT47-M08",
+      "label": "Briançon 3-4",
+      "scale_denominator": 20000,
+      "annex_II_reference": true,
+      "pdf_page_1based": 27,
+      "grid_label_observed": "Lambert III zone sud",
+      "visual_review": "checked_current_turn",
+      "crs_epsg": null,
+      "georeferencing": null,
+      "geometry": null
+    },
+    {
+      "id": "FRIT47-M09",
+      "label": "Saint-Étienne-de-Tinée 3-4",
+      "scale_denominator": 20000,
+      "annex_II_reference": true,
+      "pdf_page_1based": 29,
+      "grid_label_observed": "Lambert III zone sud",
+      "visual_review": "checked_current_turn",
+      "crs_epsg": null,
+      "georeferencing": null,
+      "geometry": null
+    },
+    {
+      "id": "FRIT47-M10",
+      "label": "Saint-Étienne-de-Tinée 7-8",
+      "scale_denominator": 20000,
+      "annex_II_reference": true,
+      "pdf_page_1based": 31,
+      "grid_label_observed": "Lambert III zone sud",
+      "visual_review": "checked_current_turn",
+      "crs_epsg": null,
+      "georeferencing": null,
+      "geometry": null
+    },
+    {
+      "id": "FRIT47-M11",
+      "label": "Les Trois Ponts 5-6",
+      "scale_denominator": 20000,
+      "annex_II_reference": true,
+      "pdf_page_1based": 33,
+      "grid_label_observed": "Lambert III zone sud",
+      "visual_review": "checked_current_turn",
+      "crs_epsg": null,
+      "georeferencing": null,
+      "geometry": null
+    },
+    {
+      "id": "FRIT47-M12",
+      "label": "Madonna delle Finestre",
+      "scale_denominator": 20000,
+      "annex_II_reference": true,
+      "pdf_page_1based": null,
+      "grid_label_observed": null,
+      "visual_review": "reference_only_pending_page_collation",
+      "crs_epsg": null,
+      "georeferencing": null,
+      "geometry": null
+    },
+    {
+      "id": "FRIT47-M13",
+      "label": "Colle di Tenda",
+      "scale_denominator": 20000,
+      "annex_II_reference": true,
+      "pdf_page_1based": null,
+      "grid_label_observed": null,
+      "visual_review": "reference_only_pending_page_collation",
+      "crs_epsg": null,
+      "georeferencing": null,
+      "geometry": null
+    },
+    {
+      "id": "FRIT47-M14",
+      "label": "Tenda",
+      "scale_denominator": 20000,
+      "annex_II_reference": true,
+      "pdf_page_1based": null,
+      "grid_label_observed": null,
+      "visual_review": "reference_only_pending_page_collation",
+      "crs_epsg": null,
+      "georeferencing": null,
+      "geometry": null
+    },
+    {
+      "id": "FRIT47-M15",
+      "label": "Certosa di Pesio",
+      "scale_denominator": 20000,
+      "annex_II_reference": true,
+      "pdf_page_1based": null,
+      "grid_label_observed": null,
+      "visual_review": "reference_only_pending_page_collation",
+      "crs_epsg": null,
+      "georeferencing": null,
+      "geometry": null
+    },
+    {
+      "id": "FRIT47-M16",
+      "label": "Pointe de Lugo 1-2",
+      "scale_denominator": 20000,
+      "annex_II_reference": true,
+      "pdf_page_1based": null,
+      "grid_label_observed": null,
+      "visual_review": "reference_only_pending_page_collation",
+      "crs_epsg": null,
+      "georeferencing": null,
+      "geometry": null
+    },
+    {
+      "id": "FRIT47-M17",
+      "label": "Pointe de Lugo 5-6",
+      "scale_denominator": 20000,
+      "annex_II_reference": true,
+      "pdf_page_1based": null,
+      "grid_label_observed": null,
+      "visual_review": "reference_only_pending_page_collation",
+      "crs_epsg": null,
+      "georeferencing": null,
+      "geometry": null
+    },
+    {
+      "id": "FRIT47-M18",
+      "label": "San Remo 1-2",
+      "scale_denominator": 20000,
+      "annex_II_reference": true,
+      "pdf_page_1based": null,
+      "grid_label_observed": null,
+      "visual_review": "reference_only_pending_page_collation",
+      "crs_epsg": null,
+      "georeferencing": null,
+      "geometry": null
+    },
+    {
+      "id": "FRIT47-M19",
+      "label": "Menton 3-4",
+      "scale_denominator": 20000,
+      "annex_II_reference": true,
+      "pdf_page_1based": null,
+      "grid_label_observed": null,
+      "visual_review": "reference_only_pending_page_collation",
+      "crs_epsg": null,
+      "georeferencing": null,
+      "geometry": null
+    }
+  ],
+  "limits": [
+    "Références de l'annexe II collationnées sur fac-similés p.56–64 ; noms de feuilles normalisés pour l'inventaire.",
+    "Sept planches contrôlées visuellement dans ce tour ; autres références à localiser ou recollationner. Pagination PDF 1-based, indépendante de la pagination imprimée.",
+    "Ne pas déduire le code EPSG de la seule mention Lambert ; contrôler datum, faux-nord, unités et transformation pour chaque feuille.",
+    "Aucune numérisation de frontière, aucune estimation surfacique, aucune correction appliquée.",
+    "Vérifier actes de délimitation ultérieurs et conditions de réutilisation des cartes ; aucun original déposé.",
+    "Avant correction : identifier ancienne et nouvelle frontière, caler et contrôler indépendamment les points, documenter raccords et écarts, comparer avec fond antérieur."
+  ]
+}
