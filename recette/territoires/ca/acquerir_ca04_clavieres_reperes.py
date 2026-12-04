@@ -24,7 +24,10 @@ SERVICES=[
     ("piemonte_imm","https://geoservices.csi.it/ms/wfs/taims/rp-01/taimswfs/bdtre_imm","1.0.0",32632,["EDIFC"]),
     ("ign","https://data.geopf.fr/wfs/ows","2.0.0",2154,["detail_orographique","noeud_hydrographique","batiment"]),
 ]
-LIMIT=10000
+LIMIT_IGN=10000
+LIMIT_PIEMONTE=1000
+MAX_DEPTH=7
+MAX_REQUESTS_PER_LAYER=128
 MAX_BYTES=50_000_000
 
 def local(tag):
@@ -69,6 +72,92 @@ def select(names,target,service):
     if len(pool)!=1:raise ValueError("Couche non unique : "+target+" "+str(pool))
     return pool[0]
 
+def feature_elements(doc):
+    if local(doc.tag)!="FeatureCollection":
+        raise ValueError("Réponse non FeatureCollection : "+ET.tostring(doc,encoding="unicode")[:16384])
+    features=[]
+    for node in doc:
+        kind=local(node.tag)
+        if kind in ("featureMember","member"):
+            if len(node)!=1:raise ValueError("Membre WFS non unitaire")
+            features.append(node[0])
+        elif kind=="featureMembers":
+            features.extend(list(node))
+    return features
+
+def feature_id(node):
+    keys=("fid","{http://www.opengis.net/gml}id","{http://www.opengis.net/gml/3.2}id")
+    ids={node.attrib[k] for k in keys if node.attrib.get(k)}
+    if len(ids)!=1:raise ValueError("Identifiant source absent ou ambigu")
+    return ids.pop()
+
+def acquire_layer(base,actual,name,bounds,axes,limit,output,stem,entry):
+    attempts=[];unique={};leaf_total=0;srs=set()
+    entry["requests"]=attempts
+    def visit(box,depth,token):
+        nonlocal leaf_total
+        if len(attempts)>=MAX_REQUESTS_PER_LAYER:raise ValueError("Budget de requêtes dépassé")
+        x0,y0,x1,y1=box
+        if actual=="1.0.0" or axes==["east","north"]:
+            ordered=box
+        elif axes==["north","east"]:
+            ordered=(y0,x0,y1,x1)
+        else:raise ValueError("Ordre des axes non traité "+str(axes))
+        bbox=",".join(str(round(x,8)) for x in ordered)
+        params={"service":"WFS","version":actual,"request":"GetFeature","bbox":bbox}
+        if actual=="2.0.0":params.update({"typeNames":name,"count":str(limit)})
+        else:params.update({"typeName":name,"maxFeatures":str(limit)})
+        record={"tile":token,"depth":depth,"bbox":bbox,"bbox_xy":box,"limit":limit}
+        attempts.append(record)
+        raw,info=fetch(base,params)
+        record["response"]=info
+        filename=stem+"_"+token+".gml"
+        (output/filename).write_bytes(raw)
+        record["file"]=filename
+        doc=ET.fromstring(raw)
+        features=feature_elements(doc)
+        n=len(features)
+        matched=doc.attrib.get("numberMatched")
+        returned=doc.attrib.get("numberReturned")
+        if n>limit or (returned and returned.isdigit() and int(returned)!=n):
+            raise ValueError("Nombre de réponses incohérent")
+        if matched and matched.isdigit() and int(matched)<n:
+            raise ValueError("numberMatched inférieur au nombre de réponses")
+        saturated=(n==limit or (matched and matched.isdigit() and int(matched)>n) or bool(doc.attrib.get("next")))
+        record.update({"feature_count":n,"numberMatched":matched,"numberReturned":returned,
+                       "saturated":bool(saturated)})
+        if saturated:
+            record["status"]="SUBDIVISE_NON_COMPTABILISE"
+            if depth>=MAX_DEPTH:raise ValueError("Profondeur maximale ; extrait non exhaustif")
+            # Bissection sur l'axe le plus long dans le CRS de requête.
+            if x1-x0>=y1-y0:
+                mid=(x0+x1)/2
+                boxes=[(x0,y0,mid,y1),(mid,y0,x1,y1)]
+            else:
+                mid=(y0+y1)/2
+                boxes=[(x0,y0,x1,mid),(x0,mid,x1,y1)]
+            for i,child in enumerate(boxes):visit(child,depth+1,token+str(i))
+            return
+        record["status"]="FEUILLE_NON_SATUREE"
+        srs.update(x.attrib["srsName"] for x in doc.iter() if "srsName" in x.attrib)
+        leaf_total+=n
+        for node in features:
+            fid=feature_id(node)
+            # Ignorer l'ordre des attributs XML, pas les divergences du contenu.
+            canonical=ET.canonicalize(ET.tostring(node,encoding="unicode"),strip_text=True)
+            fingerprint=hashlib.sha256(canonical.encode("utf-8")).hexdigest()
+            if fid in unique and unique[fid]!=fingerprint:
+                raise ValueError("Même identifiant, contenu divergent : "+fid)
+            unique[fid]=fingerprint
+    visit(bounds,0,"r")
+    entry.update({"feature_count":len(unique),"leaf_feature_count":leaf_total,
+        "duplicates_removed":leaf_total-len(unique),"request_count":len(attempts),
+        "leaf_count":sum(x.get("status")=="FEUILLE_NON_SATUREE" for x in attempts),
+        "declared_srs":sorted(srs),"requested_srs":None,
+        "id_manifest_sha256":hashlib.sha256(json.dumps(unique,sort_keys=True,separators=(",",":")).encode()).hexdigest(),
+        "status":"EXTRAIT_A_CONTROLER"})
+    (output/(stem+"_ids.json")).write_text(json.dumps(unique,sort_keys=True,indent=2)+"\n",encoding="utf-8")
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output",type=Path,required=True)
@@ -84,6 +173,7 @@ def main():
             "La fenêtre est une zone de prospection, pas une géoréférence de la carte.",
             "Aucune limite administrative demandée.",
             "Un objet contemporain ne prouve pas l'homologie historique.",
+            "BDTRE : plafond 1000 ; subdivision des réponses saturées, dédoublonnage des feuilles par identifiant et contenu. WFS 1.0 sans total déclaré : exhaustivité conditionnelle au comportement du serveur.",
             "Les réponses brutes restent hors dépôt ; contrôler les conditions de réutilisation avant diffusion."]}
     failed=False
     for service,base,version,epsg,targets in SERVICES:
@@ -118,28 +208,9 @@ def main():
                     bbox=",".join(str(round(x,8)) for x in ordered)
                     entry.update({"bbox":bbox,"bbox_xy":bounds,"axis_directions":axes,
                                   "default_crs":crs,"request_mode":"default_crs_four_value_bbox"})
-                    params={"service":"WFS","version":actual,"request":"GetFeature","bbox":bbox}
-                    if actual=="2.0.0":
-                        params.update({"typeNames":name,"count":str(LIMIT)})
-                    else:
-                        params.update({"typeName":name,"maxFeatures":str(LIMIT)})
-                    raw,info=fetch(base,params)
-                    doc=ET.fromstring(raw)
-                    if local(doc.tag)!="FeatureCollection":raise ValueError("Réponse non FeatureCollection : "+raw[:16384].decode("utf-8",errors="replace"))
-                    members=[x for x in doc.iter() if local(x.tag) in ("featureMember","member")
-                        and x.tag.startswith(("{http://www.opengis.net/gml","{http://www.opengis.net/wfs"))]
-                    n=len(members)
-                    if not n:
-                        n=sum(len(x) for x in doc.iter() if local(x.tag)=="featureMembers")
-                    if n>=LIMIT:raise ValueError("Limite atteinte ; extrait potentiellement tronqué")
-                    matched=doc.attrib.get("numberMatched")
-                    if matched and matched.isdigit() and int(matched)!=n:
-                        raise ValueError("Nombre de réponses différent de numberMatched")
-                    srs=sorted({x.attrib["srsName"] for x in doc.iter() if "srsName" in x.attrib})
-                    entry.update({"typename":name,"response":info,"feature_count":n,
-                        "numberMatched":matched,"declared_srs":srs,"requested_srs":None,
-                        "status":"EXTRAIT_A_CONTROLER"})
-                    (a.output/(service+"_"+target+".gml")).write_bytes(raw)
+                    limit=LIMIT_IGN if service=="ign" else LIMIT_PIEMONTE
+                    entry["request_limit"]=limit
+                    acquire_layer(base,actual,name,bounds,axes,limit,a.output,service+"_"+target,entry)
                 except Exception as exc:
                     entry["error"]=str(exc);failed=True
         except Exception as exc:
