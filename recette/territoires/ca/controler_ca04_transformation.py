@@ -17,6 +17,7 @@ from shapely.geometry import LineString, Point
 from preparer_ca04_calage import fit, ROOT, require, serial
 
 GRID="fr_ign_gr3df97a.tif"
+GRID_SHA="63a13d7a38f9e0fc1edcbff8fc2248cc4e1a80a8df5fe3b43a0c11a6393c5544"
 DIR=Path(__file__).resolve().parent
 GCP=DIR/"ca04-gcp-sainte-foy-CANDIDAT.json"
 OBS=DIR/"ca04-controles-sainte-foy-CANDIDAT.json"
@@ -38,6 +39,7 @@ def main():
         obs=json.loads(OBS.read_bytes())
         require(gcp["raster_sha256"]==obs["raster_sha256"] and gcp["source_epsg"]==27562,"Sources incompatibles")
         require(a.grid.name==GRID and a.grid.is_file() and a.grid.stat().st_size>0,"Grille IGN absente")
+        require(sha(a.grid)==GRID_SHA and a.grid.stat().st_size==99782,"Empreinte grille IGN divergente")
         network.set_network_enabled(False)
         datadir.append_data_dir(str(a.grid.resolve().parent))
         area=AreaOfInterest(6.84,45.62,7.01,45.72)
@@ -47,7 +49,7 @@ def main():
         t=candidates[0]
         require(0<=t.accuracy<=2,"Précision déclarée inattendue")
         report["grid"]={"file":GRID,"sha256":sha(a.grid),"bytes":a.grid.stat().st_size,
-                        "url":"https://cdn.proj.org/"+GRID,"status":"PREMIERE_ACQUISITION_A_EPINGLER"}
+                        "url":"https://cdn.proj.org/"+GRID,"status":"EMPREINTE_EPINGLEE"}
         report["operation"]={"description":t.description,"definition":t.definition,"accuracy_m":t.accuracy,
                              "pyproj":pyproj.__version__,"proj":pyproj.proj_version_str}
         f=fit(gcp["points"])
