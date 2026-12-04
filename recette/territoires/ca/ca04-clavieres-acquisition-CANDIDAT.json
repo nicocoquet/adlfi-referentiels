@@ -1,0 +1,94 @@
+{
+  "schema": "adlfi.recette.ca04.clavieres.acquisition.v1",
+  "status": "DOCUMENTATION_NON_PUBLIABLE",
+  "section": "FRIT47-S04",
+  "event": "FRIT47-S04-1973",
+  "source": {
+    "un_registration": 13371,
+    "volume": 939,
+    "pdf_url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20939/v939.pdf",
+    "expected_pdf_pages": 386,
+    "map_page_1based": 385,
+    "scale_denominator": 10000,
+    "inspection": "Fac-similé ONU p.385 consulté ; carte de la zone de Clavière et légende bilingue, sans quadrillage métrique ni CRS explicite identifié. Confirmation sur raster original nécessaire.",
+    "pdf_sha256": null,
+    "raster_sha256": null
+  },
+  "legal_constraints": {
+    "entry_into_force": "1973-06-30",
+    "printed_page": 66,
+    "pdf_page_1based": 76,
+    "items": [
+      {
+        "id": "LC01",
+        "description": "Contournement nord et ouest de Clavières, village en Italie."
+      },
+      {
+        "id": "LC02",
+        "description": "Intersection avec Rio Secco, environ 200 m en amont du pont de Clavières."
+      },
+      {
+        "id": "LC03",
+        "description": "Intersection avec la route, 350 m au sud-ouest du même pont."
+      },
+      {
+        "id": "LC04",
+        "description": "Descente perpendiculaire jusqu'à 10 m de la Doire Ripaire, puis tracé parallèle avec intervalle minimum de 10 m."
+      },
+      {
+        "id": "LC05",
+        "description": "Recette inférieure du téléphérique laissée à la France."
+      },
+      {
+        "id": "LC06",
+        "description": "Jonction avec la Doire Ripaire environ 50 m en amont de sa confluence avec Rio Secco, puis suit son cours environ 150 m."
+      },
+      {
+        "id": "LC07",
+        "description": "Rejoint horizontalement un canal laissé à l'Italie, parallèle à la route du Val Gimont, puis le suit jusqu'au pont sur le Gimont."
+      }
+    ],
+    "qualification": "Distances et repères du texte ; aucune conversion en coordonnées ni interprétation de distance planimétrique versus le long des cours d'eau au-delà du texte."
+  },
+  "calage_protocol": {
+    "status": "A_INSTRUIRE",
+    "method": "Identification de repères homologues stables, dans une source géoréférencée indépendante et documentée (IGN orthophotographies historiques ou contemporaines, cartes et relief). Ajustement de similitude et affine candidats, comparaison des résidus sur un jeu de contrôle réservé ; ne pas supposer le CRS source.",
+    "target_crs": 2154,
+    "min_fit": 6,
+    "min_check": 4,
+    "points": [],
+    "candidate_anchor_classes": [
+      {
+        "type": "topography",
+        "description": "Sommets et ruptures de relief identifiables, si symbole et position homologués."
+      },
+      {
+        "type": "building",
+        "description": "Angles de bâtiments pérennes attestés par comparaison historique ; aucun bâtiment admis sans vérification."
+      },
+      {
+        "type": "hydrography",
+        "description": "Confluences, ponts et franchissements uniquement si stabilité et identité démontrées."
+      }
+    ],
+    "excluded_as_fit": [
+      "Frontière prescrite de 1947",
+      "Nouvelle frontière de l'accord de 1967",
+      "Bornes implantées après l'accord",
+      "Limite IGN contemporaine"
+    ],
+    "checks": [
+      "Provenance et empreintes des rasters et des références",
+      "Répartition spatiale des points et absence d'alignement",
+      "Résidus séparés fit/check et contrôle de sensibilité du choix du modèle",
+      "Contrôle des repères juridiques sur les deux lignes, sans ajustement forcé",
+      "Comparaison indépendante de la frontière IGN 2020 et du tracé de 1947 ; ne pas transformer une discordance graphique en mutation juridique"
+    ]
+  },
+  "limits": [
+    "Le modèle de calage n'est pas choisi définitivement.",
+    "Aucun point mesuré sur la capture web, aucun calage ni polygone de rétrocession produit.",
+    "Échelle d'impression nominale 1:10000 : ne pas déduire une résolution sol du seul DPI de rendu PDF.",
+    "Les distances légales concernent des repères historiques, dont la stabilité et l'homologie doivent être vérifiées."
+  ]
+}
