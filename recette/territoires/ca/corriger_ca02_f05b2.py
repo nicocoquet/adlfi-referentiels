@@ -72,7 +72,7 @@ def read_layers(archive, cases, root):
         cpg=path.with_suffix(".cpg")
         enc=cpg.read_text(errors="replace").strip() if cpg.exists() else "cp1252"
         enc={"1252":"cp1252","ANSI 1252":"cp1252","UTF8":"utf-8","65001":"utf-8"}.get(enc.upper(),enc)
-        wanted=METRO|DROM if layer=="DEPARTEMENT" else commune_codes if layer=="COMMUNE" else entity_codes
+        wanted=METRO if layer=="DEPARTEMENT" else commune_codes if layer=="COMMUNE" else entity_codes
         field="INSEE_DEP" if layer=="DEPARTEMENT" else "INSEE_COM"
         rows={}
         with shapefile.Reader(str(path),encoding=enc) as reader:
