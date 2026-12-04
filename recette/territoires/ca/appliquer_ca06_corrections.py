@@ -101,7 +101,10 @@ def apply(base,rules,masks,ref):
         if mid not in masks:continue
         require(after[r["target"]].covers(masks[mid]),"Masque absent du bénéficiaire "+r["id"])
         require(after[r["donor"]].intersection(masks[mid]).area==0,"Masque conservé chez donneur "+r["id"])
-    require({k for k,g in after.items() if not g.equals(base[k])}==set(incoming)|set(outgoing),"Ressorts modifiés")
+    expected={k for k,v in incoming.items() if v}|{k for k,v in outgoing.items() if v}
+    observed={k for k,g in after.items() if not g.equals(base[k])}
+    require(observed==expected,"Ressorts modifiés : inattendus="+str(sorted(observed-expected))+
+            "; manquants="+str(sorted(expected-observed)))
     return after,applied,pending,checks
 
 def compare_legacy(year,groups,cases,layers,ds,ref,project,before,after,root):
