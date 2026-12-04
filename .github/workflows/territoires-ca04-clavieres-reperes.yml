@@ -3,6 +3,7 @@ on:
   pull_request:
     paths:
       - 'recette/territoires/ca/acquerir_ca04_clavieres_reperes.py'
+      - 'recette/territoires/ca/inventorier_ca04_clavieres_orographie.py'
       - 'recette/territoires/ca/test_acquerir_ca04_clavieres_reperes.py'
       - '.github/workflows/territoires-ca04-clavieres-reperes.yml'
   workflow_dispatch:
@@ -27,11 +28,19 @@ jobs:
           python3 recette/territoires/ca/acquerir_ca04_clavieres_reperes.py --output "$RUNNER_TEMP/ca04-5e"
           git diff --exit-code -- docs/
           test -z "$(git status --porcelain -- docs/)"
-      - name: Archiver le diagnostic des acquisitions (pas les géométries brutes)
+      - name: Inventorier et contrôler les points orographiques
+        run: |
+          set -euo pipefail
+          python3 recette/territoires/ca/inventorier_ca04_clavieres_orographie.py --input "$RUNNER_TEMP/ca04-5e" --output "$RUNNER_TEMP/ca04-5f"
+          git diff --exit-code -- docs/
+          test -z "$(git status --porcelain -- docs/)"
+      - name: Archiver le diagnostic et l’inventaire orographique candidat
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: CA04-5E-references-clavieres-metadonnees
-          path: ${{ runner.temp }}/ca04-5e/rapport_CA04_5E.json
+          name: CA04-5EF-references-clavieres-NON-VALIDE
+          path: |
+            ${{ runner.temp }}/ca04-5e/rapport_CA04_5E.json
+            ${{ runner.temp }}/ca04-5f/inventaire_CA04_5F.json
           retention-days: 30
           if-no-files-found: warn
