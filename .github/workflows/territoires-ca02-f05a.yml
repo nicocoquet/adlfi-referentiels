@@ -1,0 +1,45 @@
+name: CA02 F05A — projection candidate des ressorts 1957 sur IGN 2020
+on:
+  pull_request:
+    paths:
+      - 'recette/territoires/ca/projeter_ca02_f05a.py'
+      - 'recette/territoires/ca/corpus-v0.3/ressorts.json'
+      - '.github/workflows/territoires-ca02-f05a.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  recette:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Installer les versions géomatiques de recette
+        run: python3 -m pip install 'shapely==2.1.2' 'pyproj==3.7.2'
+      - name: Vérifier les sources Git immuables
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse c378b16e8ab4c608d2f5ea63ba6ad24cd4654f07:docs/data/lieux-historique/departements-2020.geojson)" = c899dc37580fec8eec277f881e9e5697100ba71c
+          test "$(git rev-parse 9a5768a4e997ce3db495c4c23072a273c37d3945:recette/territoires/ca/corpus-v0.3/ressorts.json)" = da15072a3e5d08f12c78d984d10ca5efae4b409d
+      - name: Produire deux fois les projections non historiques
+        run: |
+          set -euo pipefail
+          for n in 1 2; do
+            python3 recette/territoires/ca/projeter_ca02_f05a.py --output "$RUNNER_TEMP/ca02-f05a-$n"
+          done
+          diff -rq "$RUNNER_TEMP/ca02-f05a-1" "$RUNNER_TEMP/ca02-f05a-2"
+          git diff --exit-code -- docs/
+          test -z "$(git status --porcelain -- docs/)"
+      - name: Archiver la recette non publiable
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: CA02-F05A-projections-1957-sur-IGN2020-NON-VALIDEES
+          path: ${{ runner.temp }}/ca02-f05a-1/
+          retention-days: 30
+          if-no-files-found: warn
