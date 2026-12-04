@@ -59,6 +59,28 @@ def priority(moves, groups):
     require(sum(r["DATE_EFF"]<=REF for r in selected)==29,"Incidence millésime à réexaminer")
     return selected
 
+def connected_events(moves, case):
+    # First identify parallel rows in the same event, then later rows
+    # connected by code AND administrative status. A merged parent is only
+    # a search lead, not a reconstruction of the original territory.
+    known={(case["TYPECOM_AV"],case["COM_AV"]),(case["TYPECOM_AP"],case["COM_AP"])}
+    selected=[]
+    dates=sorted({r["DATE_EFF"] for r in moves if case["DATE_EFF"]<=r["DATE_EFF"]<=REF})
+    for date in dates:
+        rows=[r for r in moves if r["DATE_EFF"]==date]
+        pending=list(rows)
+        while True:
+            hits=[r for r in pending if any((r["TYPECOM_"+side],r["COM_"+side]) in known
+                                          for side in ("AV","AP"))]
+            if not hits:break
+            for r in hits:
+                selected.append({k:r[k] for k in COLS})
+                for side in ("AV","AP"):
+                    if r["COM_"+side]:
+                        known.add((r["TYPECOM_"+side],r["COM_"+side]))
+                pending.remove(r)
+    return selected
+
 def scan_layer(path, cases):
     cpg=path.with_suffix(".cpg")
     enc=cpg.read_text(errors="replace").strip() if cpg.exists() else "cp1252"
@@ -76,6 +98,13 @@ def scan_layer(path, cases):
             for side in ("AV","AP"):
                 bycode[c["COM_"+side]].append((i,side))
                 byname[norm(c["LIBELLE_"+side])].append((i,side))
+            # Include linked codes, including Cormicy and preserved COMA/COMD.
+            # Do not conflate matches through these extra search leads with
+            # original before/after matches.
+            for code in sorted({r["COM_"+side] for r in c["connected_events"]
+                                for side in ("AV","AP") if r["COM_"+side]}
+                               - {c["COM_AV"],c["COM_AP"]}):
+                bycode[code].append((i,"LIE"))
         for rec in reader.iterRecords():
             attrs=rec.as_dict(); hits=collections.defaultdict(list)
             # Toutes les valeurs textuelles exactes sont signalées avec le nom
@@ -111,11 +140,11 @@ def main():
     a=p.parse_args()
     require(not a.output.exists() and not a.output.resolve().is_relative_to(ROOT/"docs"),"Sortie interdite")
     a.output.mkdir(parents=True)
-    report={"schema":"adlfi.recette.ca02.f05b1.v1","status":"DIAGNOSTIC_NON_PUBLIABLE",
+    report={"schema":"adlfi.recette.ca02.f05b1.v2","status":"DIAGNOSTIC_NON_PUBLIABLE",
             "historical_boundary_certified":False,"archive_sha256":ARCHIVE_SHA,
             "mouvements_sha256":MVT_SHA,"geometry_edition":"2020-11-20","cog_reference":REF,
             "limits":["Codes et noms exacts : indices, non validation d'identité ou de géométrie historique.",
-                      "Aucune traversée automatique des fusions successives; candidats de premier niveau.",
+                      "Mouvements connexes par code et statut à partir de la date du transfert jusqu’au COG 2020; pistes, non filiation territoriale prouvée.",
                       "Transferts parcellaires F04 hors de cet inventaire; aucune correction appliquée.",
                       "Absence dans l'archive ne démontre pas l'absence de géométrie dans d'autres fonds."]}
     try:
@@ -129,15 +158,21 @@ def main():
         names={f["properties"]["nom"]:f["properties"]["code"] for f in src["features"]
                if f["properties"]["code"] in METRO}
         cases=priority(moves,compositions(corpus,names))
+        for c in cases:
+            c["connected_events"]=connected_events(moves,c)
         report["cases"]=cases;report["layers"]={}
         with tempfile.TemporaryDirectory() as t:
             out=Path(t)
             with SevenZipFile(a.archive,"r") as arc:
                 files=arc.getnames()
                 report["all_shp"]=sorted(n for n in files if n.lower().endswith(".shp"))
-                # Recenser les couches contenant COMMUNE dans le nom; les
-                # points (chef-lieu) et variantes sont identifiés, non fusionnés.
-                candidates=[n for n in report["all_shp"] if "COMMUNE" in PurePosixPath(n).stem.upper()]
+                # ENTITE_RATTACHEE is the delivered class of attached entities.
+                # Inventory it explicitly instead of assuming COMMUNE in its name.
+                candidates=[n for n in report["all_shp"]
+                            if PurePosixPath(n).stem.upper() in
+                            {"COMMUNE","COMMUNE_CARTO","ENTITE_RATTACHEE","CHFLIEU_ENTITE_RATTACHEE"}]
+                require(any(PurePosixPath(n).stem.upper()=="ENTITE_RATTACHEE" for n in candidates),
+                        "Couche des entités rattachées absente")
                 require(candidates,"Aucune couche communale détectée")
                 lookup={n.casefold():n for n in files}
                 targets=[]
@@ -167,6 +202,19 @@ def main():
                 "after_code_match":any(e["kind"]=="code_exact" and e["side"]=="AP"
                                        for l,m in matches for e in m["evidence"])})
         report["summary"]=summary
+        # Compact evidence for review through CI logs, not just totals.
+        report["targeted_review"]=[]
+        for i,c in enumerate(cases):
+            matches=[(layer,m) for layer,v in report["layers"].items() for m in v["matches"]
+                     if m["case_index"]==i and PurePosixPath(layer).stem.upper()!="COMMUNE_CARTO"]
+            report["targeted_review"].append({
+                "case_index":i,"label":c["LIBELLE_AV"],"mod":c["MOD"],
+                "connected_events":c["connected_events"],
+                "candidates":[{"layer":PurePosixPath(l).stem,"attributes":m["attributes"],
+                               "evidence":m["evidence"],"geometry_diagnostic":m["geometry_diagnostic"]}
+                              for l,m in matches]})
+        for item in report["targeted_review"]:
+            print("CA02_REVIEW "+json.dumps(item,ensure_ascii=False),flush=True)
         report["status"]="INVENTAIRE_ACHEVE_NON_VALIDE_NON_PUBLIABLE"
         print(json.dumps({"status":report["status"],"all_shp":report["all_shp"],
                           "layers":{k:{"rows":v["rows"],"fields":v["fields"],"status":v["status"],
