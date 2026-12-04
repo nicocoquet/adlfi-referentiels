@@ -11,8 +11,20 @@
     "map_page_1based": 385,
     "scale_denominator": 10000,
     "inspection": "Fac-similé ONU p.385 consulté ; carte de la zone de Clavière et légende bilingue, sans quadrillage métrique ni CRS explicite identifié. Confirmation sur raster original nécessaire.",
-    "pdf_sha256": null,
-    "raster_sha256": null
+    "pdf_sha256": "eeba64aeb065a79a94d1d8b5b3d78a385d1aba7c6bb994866cee94b343285a97",
+    "raster_sha256": "50a41db4a2bcab3cecab6d3f07425dbfd36be98a493dee53e79ddffe5af9e6dd",
+    "pdf_bytes": 5619431,
+    "raster_dimensions": [
+      5100,
+      3300
+    ],
+    "renderer": "PyMuPDF 1.26.7",
+    "dpi": 300,
+    "embedded_image_dimensions": [
+      5120,
+      3328
+    ],
+    "acquisition_run": 47374180567
   },
   "legal_constraints": {
     "entry_into_force": "1973-06-30",
