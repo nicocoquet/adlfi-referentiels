@@ -3,6 +3,7 @@ on:
   pull_request:
     paths:
       - 'recette/territoires/ca/preparer_ca04_calage.py'
+      - 'recette/territoires/ca/ca04-gcp-sainte-foy-CANDIDAT.json'
       - '.github/workflows/territoires-ca04-calage.yml'
       - 'recette/territoires/ca/projeter_ca02_f05a.py'
   workflow_dispatch:
@@ -23,12 +24,12 @@ jobs:
         run: |
           set -euo pipefail
           curl --fail --location --show-error --silent --retry 3 --retry-all-errors --connect-timeout 20 --max-time 240 'https://treaties.un.org/doc/Publication/UNTS/Volume%2050/v50.pdf' -o "$RUNNER_TEMP/v50.pdf"
-          sha256sum "$RUNNER_TEMP/v50.pdf"
-      - name: Préparer le raster de recette et contrôler le calcul sur données synthétiques
+          printf '%s  %s\n' e12719f6020096bd25ffc55f5dd18dd3038b3ebecf0d0951e1c4e2c9dd3e2f0c "$RUNNER_TEMP/v50.pdf" | sha256sum --check
+      - name: Rejouer le calage sur les douze GCP candidats et contrôler le test synthétique
         run: |
           set -euo pipefail
           for n in 1 2; do
-            python3 recette/territoires/ca/preparer_ca04_calage.py --pdf "$RUNNER_TEMP/v50.pdf" --output "$RUNNER_TEMP/ca04-3a-$n"
+            python3 recette/territoires/ca/preparer_ca04_calage.py --pdf "$RUNNER_TEMP/v50.pdf" --output "$RUNNER_TEMP/ca04-3a-$n" --gcp recette/territoires/ca/ca04-gcp-sainte-foy-CANDIDAT.json
           done
           diff -rq "$RUNNER_TEMP/ca04-3a-1" "$RUNNER_TEMP/ca04-3a-2"
           git diff --exit-code -- docs/
