@@ -25,3 +25,6 @@ jobs:
       - name: Contrôler le vocabulaire et les règles de projection
         run: |
           python recette/territoires/ca/recette_ca09_5G_modele.py --self-test
+      - name: Contrôler l'audit d'intégrabilité des assertions
+        run: |
+          python recette/territoires/ca/recette_ca09_5H_integrabilite.py --self-test
