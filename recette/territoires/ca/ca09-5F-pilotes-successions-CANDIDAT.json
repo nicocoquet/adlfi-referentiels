@@ -1,0 +1,572 @@
+{
+  "schema": "adlfi.ca.ca09.institutions.pilot.v1",
+  "status": "DOCUMENTATION_CANDIDATE_NON_PUBLIABLE",
+  "publication_authorized": false,
+  "input_commit": "ddb5e7d0d6f5d4697ad9387020287638df26d241",
+  "inputs": [
+    {
+      "path": "recette/territoires/ca/ca09-5D-matrice-nationale-CANDIDAT.json",
+      "blob": "441ba3d5c052e5fd1275cced7b9e1b70f7a2edfa"
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5E-rapprochement-organismes-CANDIDAT.json",
+      "blob": "9eeec51592bdcc4f9428d4d647434f6399be36a7"
+    }
+  ],
+  "model_rules": [
+    "Un événement n'est pas une relation d'identité ou de succession.",
+    "Un participant analytique n'est pas une autorité à créer.",
+    "Une date rapportée n'est pas une date juridique d'effet.",
+    "Une dénomination nationale ne date pas la transformation organique locale.",
+    "Un mandat commun n'est pas une fusion de ressorts ou de services.",
+    "Les relations existantes sont citées, pas modifiées."
+  ],
+  "source_review": [
+    {
+      "id": "CA09-5-D03",
+      "status": "TRANSCRIPTION_RECONSULTEE_ORIGINAL_ANNEXE_NON_ACQUIS"
+    },
+    {
+      "id": "CA09-5-D34",
+      "status": "TEXTE_INDEXE_RECONSULTE_FACSIMILE_NON_COLLATIONNE"
+    },
+    {
+      "id": "CA09-5-D56",
+      "status": "TEXTE_PDF_RECONSULTE_CAPTURE_ECHOUEE"
+    },
+    {
+      "id": "CA09-5-D50",
+      "status": "FACSIMILE_PAGES_3_4_RECOLLATIONNE"
+    },
+    {
+      "id": "CA09-5-D51",
+      "status": "TEXTE_INDEXE_RECONSULTE"
+    }
+  ],
+  "dossiers": [
+    {
+      "id": "CA09-5F-PIC",
+      "regions": [
+        "CA09-REG-02"
+      ],
+      "nodes": [
+        {
+          "id": "PIC-P",
+          "label": "Direction P — libellé de travail",
+          "region": "CA09-REG-02",
+          "authority_id": null,
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "PIC-H",
+          "label": "Direction H — libellé de travail",
+          "region": "CA09-REG-02",
+          "authority_id": null,
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "PIC-U",
+          "label": "Direction des antiquités — état unifié",
+          "region": "CA09-REG-02",
+          "authority_id": null,
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "PIC-SRA",
+          "label": "SRA Picardie",
+          "region": "CA09-REG-02",
+          "authority_id": "SER-0024",
+          "kind": "EXISTING_SER_REFERENCE",
+          "authority_creation_authorized": false
+        }
+      ],
+      "events": [
+        {
+          "id": "PIC-E01",
+          "type": "COLOCALISATION_PROGRESSIVE",
+          "assertion_ids": [
+            "CA09-5-A35"
+          ],
+          "legal_effective_date": null,
+          "start_year": 1978,
+          "participants": [
+            "PIC-P",
+            "PIC-H"
+          ]
+        },
+        {
+          "id": "PIC-E02",
+          "type": "REUNION_SERVICES",
+          "assertion_ids": [
+            "CA09-5-A36"
+          ],
+          "legal_effective_date": null,
+          "reported_date": "1984-10",
+          "precision": "MONTH",
+          "participants": [
+            "PIC-P",
+            "PIC-H",
+            "PIC-U"
+          ],
+          "note": "Participants analytiques, pas de création ou suppression d'autorité impliquée."
+        },
+        {
+          "id": "PIC-E03",
+          "type": "PRISE_FONCTION_DIRECTION_UNIQUE",
+          "assertion_ids": [
+            "CA09-5-A37"
+          ],
+          "legal_effective_date": null,
+          "reported_date": "1985-01-01",
+          "precision": "DAY",
+          "participants": [
+            "PIC-U"
+          ],
+          "person_name": "Jean-Claude Blanchet",
+          "person_id": null
+        },
+        {
+          "id": "PIC-E04",
+          "type": "DENOMINATION_NATIONALE",
+          "assertion_ids": [
+            "CA09-5-A04"
+          ],
+          "legal_effective_date": null,
+          "act_date": "1991-10-07",
+          "participants": [
+            "PIC-U",
+            "PIC-SRA"
+          ],
+          "note": "Applicabilité nationale, transition locale non datée."
+        }
+      ],
+      "supplementary_observations": [
+        {
+          "id": "CA09-5F-O01",
+          "source_id": "CA09-5-D34",
+          "locator": "p.31, I.1.1",
+          "qualification": "TEXTE_INDEXE_RECONSULTE_2026-12-05",
+          "reference_year": 1988,
+          "literal_label": "Direction des antiquités",
+          "note": "Effectif décrit : un directeur, deux conservateurs spécialisés, cinq ITA, deux secrétaires; dénomination imprimée au singulier dans le texte indexé, fac-similé non consulté."
+        },
+        {
+          "id": "CA09-5F-O02",
+          "source_id": "CA09-5-D34",
+          "locator": "p.31, I",
+          "qualification": "TEXTE_INDEXE_RECONSULTE_2026-12-05",
+          "reported_year": 1978,
+          "note": "Blanchet associe la création de la DRAC à 1978; ORG-0062 commence en 1977-02-03 dans la projection. Distinction création normative/implantation à instruire, aucune correction proposée."
+        }
+      ],
+      "hypotheses": [
+        {
+          "id": "PIC-H01",
+          "type": "CONTINUITE_AVEC_CHANGEMENT_DENOMINATION",
+          "participants": [
+            "PIC-U",
+            "PIC-SRA"
+          ],
+          "assertion_ids": [
+            "CA09-5-A36",
+            "CA09-5-A04"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "Hypothèse à privilégier pour investigation, non décision d'identité.",
+          "proposed_master_relation": null
+        },
+        {
+          "id": "PIC-H02",
+          "type": "SUCCESSION_ENTRE_SERVICES_DISTINCTS",
+          "participants": [
+            "PIC-U",
+            "PIC-SRA"
+          ],
+          "assertion_ids": [
+            "CA09-5-A36",
+            "CA09-5-A04"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "Alternative si acte local ou rupture organique probante.",
+          "proposed_master_relation": null
+        },
+        {
+          "id": "PIC-H03",
+          "type": "REUNION_ORGANIQUE_IDENTITES_PREDECESSEURS_A_QUALIFIER",
+          "participants": [
+            "PIC-P",
+            "PIC-H",
+            "PIC-U"
+          ],
+          "assertion_ids": [
+            "CA09-5-A36"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "Fusion attestée, mais absorption ou création nouvelle non déterminée.",
+          "proposed_master_relation": null
+        }
+      ],
+      "existing_relation_ids": [
+        "RSE-0024",
+        "RSE-0040"
+      ],
+      "decision": "Conserver SER-0024 et sa date 1991; aucune nouvelle autorité, date ou relation proposée. Rechercher libellés, organigrammes et actes locaux 1984-1991."
+    },
+    {
+      "id": "CA09-5F-HNO",
+      "regions": [
+        "CA09-REG-05"
+      ],
+      "nodes": [
+        {
+          "id": "HNO-P",
+          "label": "Direction P — libellé de travail",
+          "region": "CA09-REG-05",
+          "authority_id": null,
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "HNO-H",
+          "label": "Direction H — libellé de travail",
+          "region": "CA09-REG-05",
+          "authority_id": null,
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "HNO-SRA",
+          "label": "SRA Haute-Normandie",
+          "region": "CA09-REG-05",
+          "authority_id": "SER-0023",
+          "kind": "EXISTING_SER_REFERENCE",
+          "authority_creation_authorized": false
+        }
+      ],
+      "events": [
+        {
+          "id": "HNO-E01",
+          "type": "COLOCALISATION",
+          "assertion_ids": [
+            "CA09-5-A63"
+          ],
+          "legal_effective_date": null,
+          "reported_year": 1984,
+          "precision": "SUMMER",
+          "participants": [
+            "HNO-P",
+            "HNO-H"
+          ]
+        },
+        {
+          "id": "HNO-E02",
+          "type": "DENOMINATION_NATIONALE",
+          "assertion_ids": [
+            "CA09-5-A04"
+          ],
+          "legal_effective_date": null,
+          "act_date": "1991-10-07",
+          "participants": [
+            "HNO-SRA"
+          ],
+          "note": "Pas de date locale déduite."
+        },
+        {
+          "id": "HNO-E03",
+          "type": "REUNION_SERVICES_RAPPORTEE",
+          "assertion_ids": [
+            "CA09-5-A64"
+          ],
+          "legal_effective_date": null,
+          "reported_year": 1992,
+          "precision": "YEAR",
+          "participants": [
+            "HNO-P",
+            "HNO-H",
+            "HNO-SRA"
+          ],
+          "note": "Récit rétrospectif BSR 2012, texte PDF relu, capture inaccessible."
+        }
+      ],
+      "supplementary_observations": [],
+      "hypotheses": [
+        {
+          "id": "HNO-H01",
+          "type": "DECALAGE_DENOMINATION_ET_REUNION_EFFECTIVE",
+          "participants": [
+            "HNO-P",
+            "HNO-H",
+            "HNO-SRA"
+          ],
+          "assertion_ids": [
+            "CA09-5-A04",
+            "CA09-5-A64"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "1991 cadre national; 1992 réunion effective rapportée.",
+          "proposed_master_relation": null
+        },
+        {
+          "id": "HNO-H02",
+          "type": "DEBUT_LOCAL_SRA_A_REQUALIFIER",
+          "participants": [
+            "HNO-SRA"
+          ],
+          "assertion_ids": [
+            "CA09-5-A64"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "Si preuve de création locale 1992, réexaminer activity.start 1991; aucune modification automatique.",
+          "proposed_master_relation": null
+        }
+      ],
+      "existing_relation_ids": [
+        "RSE-0023",
+        "RSE-0039"
+      ],
+      "decision": "Conserver 1991 comme valeur du catalogue, 1992 comme événement rapporté indépendant; date juridique non déterminée."
+    },
+    {
+      "id": "CA09-5F-MGY",
+      "regions": [
+        "CA09-REG-23",
+        "CA09-REG-25"
+      ],
+      "nodes": [
+        {
+          "id": "MGY-M-DIR",
+          "label": "Direction des Antiquités de Martinique — libellé de travail",
+          "region": "CA09-REG-23",
+          "authority_id": null,
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "MGY-G-DIR",
+          "label": "Direction des Antiquités de Guyane — libellé de travail",
+          "region": "CA09-REG-25",
+          "authority_id": null,
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "MGY-M-SRA",
+          "label": "SRA Martinique",
+          "region": "CA09-REG-23",
+          "authority_id": "SER-0087",
+          "kind": "EXISTING_SER_REFERENCE",
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "MGY-G-SRA",
+          "label": "SRA Guyane",
+          "region": "CA09-REG-25",
+          "authority_id": "SER-0074",
+          "kind": "EXISTING_SER_REFERENCE",
+          "authority_creation_authorized": false
+        }
+      ],
+      "events": [
+        {
+          "id": "MGY-E01",
+          "type": "CREATION_DIRECTION_RAPPORTEE",
+          "assertion_ids": [
+            "CA09-5-A53"
+          ],
+          "legal_effective_date": null,
+          "reported_year": 1972,
+          "precision": "YEAR",
+          "participants": [
+            "MGY-M-DIR"
+          ]
+        },
+        {
+          "id": "MGY-E02",
+          "type": "CREATION_DIRECTION_RAPPORTEE",
+          "assertion_ids": [
+            "CA09-5-A52"
+          ],
+          "legal_effective_date": null,
+          "reported_year": 1972,
+          "precision": "YEAR",
+          "participants": [
+            "MGY-G-DIR"
+          ]
+        },
+        {
+          "id": "MGY-E03",
+          "type": "RATTACHEMENT_INTERREGIONAL_RAPPORTE",
+          "assertion_ids": [
+            "CA09-5-A54"
+          ],
+          "legal_effective_date": null,
+          "reported_start_year": 1986,
+          "reported_end_year": 1991,
+          "participants": [
+            "MGY-G-DIR",
+            "MGY-M-DIR"
+          ]
+        },
+        {
+          "id": "MGY-E04",
+          "type": "GESTION_DEPUIS_MARTINIQUE_RAPPORTEE",
+          "assertion_ids": [
+            "CA09-5-A55"
+          ],
+          "legal_effective_date": null,
+          "reported_start_year": 1987,
+          "participants": [
+            "MGY-G-DIR",
+            "MGY-M-DIR"
+          ],
+          "note": "Autre nature possible d'événement; ne pas arbitrer 1986/1987."
+        },
+        {
+          "id": "MGY-E05",
+          "type": "DIRECTION_COMMUNE_ATTESTEE",
+          "assertion_ids": [
+            "CA09-5-A56",
+            "CA09-5-A59"
+          ],
+          "legal_effective_date": null,
+          "through_year": 1991,
+          "participants": [
+            "MGY-M-DIR",
+            "MGY-G-DIR"
+          ],
+          "person_name": "François Rodriguez-Loubet",
+          "person_id": null,
+          "region_ids": [
+            "CA09-REG-23",
+            "CA09-REG-25"
+          ],
+          "note": "Le BSR distingue deux circonscriptions; dénomination SRA et titre CRA attestés dans le bilan 1991 publié en 1992; pas de date initiale de mandat."
+        },
+        {
+          "id": "MGY-E06",
+          "type": "CHANGEMENT_TITULAIRE_CRA",
+          "assertion_ids": [
+            "CA09-5-A57"
+          ],
+          "legal_effective_date": null,
+          "reported_date": "1992-01-01",
+          "precision": "DAY",
+          "participants": [
+            "MGY-G-SRA"
+          ],
+          "previous_name": "François Rodriguez-Loubet",
+          "new_name": "Guy Mazière",
+          "person_id": null
+        },
+        {
+          "id": "MGY-E07",
+          "type": "INSTALLATION_SERVICE_PROPRE_RAPPORTEE",
+          "assertion_ids": [
+            "CA09-5-A58"
+          ],
+          "legal_effective_date": null,
+          "reported_year": 1992,
+          "precision": "YEAR",
+          "participants": [
+            "MGY-G-SRA"
+          ]
+        }
+      ],
+      "supplementary_observations": [
+        {
+          "id": "CA09-5F-O03",
+          "source_id": "CA09-5-D50",
+          "locator": "PDF p.3-4",
+          "qualification": "FACSIMILE_RECOLLATIONNE_2026-12-05",
+          "note": "Titre commun SRA et deux rubriques Administration; même CRA; remplacement pour Guyane explicitement au 01/01/92."
+        },
+        {
+          "id": "CA09-5F-O04",
+          "source_id": "CA09-5-D51",
+          "locator": "p.210, I",
+          "qualification": "TEXTE_INDEXE_RECONSULTE_2026-12-05",
+          "note": "Installation en 1992 en même temps que DRAC; rattachement 1986-1991 confirmé dans texte indexé."
+        }
+      ],
+      "hypotheses": [
+        {
+          "id": "MGY-H01",
+          "type": "CONTINUITE_DIRECTION_MARTINIQUE_SRA",
+          "participants": [
+            "MGY-M-DIR",
+            "MGY-M-SRA"
+          ],
+          "assertion_ids": [
+            "CA09-5-A53",
+            "CA09-5-A59",
+            "CA09-5-A04"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "Continuité à instruire.",
+          "proposed_master_relation": null
+        },
+        {
+          "id": "MGY-H02",
+          "type": "CONTINUITE_OU_SUCCESSION_DIRECTION_GUYANE_SRA",
+          "participants": [
+            "MGY-G-DIR",
+            "MGY-G-SRA"
+          ],
+          "assertion_ids": [
+            "CA09-5-A52",
+            "CA09-5-A54",
+            "CA09-5-A58"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "Rattachement et reprise de service propre, identité non démontrée.",
+          "proposed_master_relation": null
+        },
+        {
+          "id": "MGY-H03",
+          "type": "NATURE_RATTACHEMENT_INTERREGIONAL",
+          "participants": [
+            "MGY-G-DIR",
+            "MGY-M-DIR"
+          ],
+          "assertion_ids": [
+            "CA09-5-A54",
+            "CA09-5-A55",
+            "CA09-5-A56"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "Ne pas convertir direction commune en fusion de services ou union de ressorts; hiérarchie exacte non qualifiée.",
+          "proposed_master_relation": null
+        }
+      ],
+      "existing_relation_ids": [
+        "RSE-0109",
+        "RSE-0095",
+        "RSE-0214"
+      ],
+      "decision": "Deux ressorts conservés. Deux SRA existants conservés, aucune relation entre eux proposée. Le mandat partagé est une observation fonctionnelle, non une autorité interrégionale créée."
+    }
+  ],
+  "counts": {
+    "dossiers": 3,
+    "regions": 4,
+    "events": 14,
+    "hypotheses": 8,
+    "supplementary_observations": 4,
+    "existing_ser_references": 4,
+    "analytical_placeholders": 7,
+    "authorized_master_changes": 0
+  },
+  "limits": [
+    "Source D52 et D60 reprises du registre sans nouvelle consultation.",
+    "Aucun original de nomination ni acte local de fusion acquis.",
+    "Les hypothèses ne sont ni validées ni exclusives à ce stade. Ne pas traiter les participants comme nouvelles autorités.",
+    "Aucune publication ni modification des données Organismes."
+  ],
+  "next": [
+    "Recette de validation spécifique des dossiers pilotes.",
+    "Acquérir prioritairement les preuves de continuité locale Picardie 1984-1991, BSR Haute-Normandie 1991-1992 et acte de rattachement Guyane-Martinique."
+  ]
+}
