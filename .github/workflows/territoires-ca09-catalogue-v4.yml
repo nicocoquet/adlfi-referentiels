@@ -17,10 +17,17 @@ jobs:
           for zone in BLM MAF; do
             for produit in ADMIN-EXPRESS-COG ADMIN-EXPRESS; do
               url="https://data.geopf.fr/telechargement/resource/$produit?zone=$zone&format=GPKG&page=1&limit=50"
-              fichier="catalogue/$produit-$zone.json"
+              fichier="catalogue/$produit-$zone.xml"
               printf '%s\n' "$url"
               curl --fail --location --show-error --silent --retry 2 --max-time 60 "$url" -o "$fichier"
-              python3 -m json.tool "$fichier"
+              python3 -c 'import sys,xml.etree.ElementTree as E; r=E.parse(sys.argv[1]).getroot(); ns={"a":"http://www.w3.org/2005/Atom"}; assert r.tag=="{http://www.w3.org/2005/Atom}feed"; print("\n".join(e.findtext("a:title",namespaces=ns) for e in r.findall("a:entry",ns)))' "$fichier"
+              python3 -c 'import sys,xml.etree.ElementTree as E; r=E.parse(sys.argv[1]); ns={"a":"http://www.w3.org/2005/Atom"}; print("\n".join(e.findtext("a:id",namespaces=ns) for e in r.findall("a:entry",ns)))' "$fichier" > "$fichier.urls"
+              while IFS= read -r notice; do
+                [[ -z "$notice" ]] && continue
+                [[ "$notice" == https://data.geopf.fr/telechargement/resource/* ]]
+                curl --fail --location --show-error --silent --retry 2 --max-time 60 "$notice" -o "catalogue/${notice##*/}.xml"
+                python3 -c 'import sys,xml.etree.ElementTree as E; E.parse(sys.argv[1])' "catalogue/${notice##*/}.xml"
+              done < "$fichier.urls"
               sha256sum "$fichier"
             done
           done
