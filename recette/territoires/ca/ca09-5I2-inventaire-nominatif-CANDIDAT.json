@@ -1,0 +1,2314 @@
+{
+  "schema": "adlfi.ca.ca09.institutions.personnes-inventory.v1",
+  "status": "DOCUMENTATION_CANDIDATE_NON_PUBLIABLE",
+  "publication_authorized": false,
+  "input_commit": "bea0c7a6eeb46298cb8106629b58b41777b050d9",
+  "inputs": [
+    {
+      "path": "recette/territoires/ca/ca09-5D-matrice-nationale-CANDIDAT.json",
+      "blob": "441ba3d5c052e5fd1275cced7b9e1b70f7a2edfa"
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5I-pilote-personnes-CANDIDAT.json",
+      "blob": "ee4a609d583c2ce5e55652642d843e06ea54eed1"
+    }
+  ],
+  "personnes_snapshots": [
+    {
+      "ref": "main",
+      "path": "docs/data/personnes.json",
+      "blob": "3430d0640594279310a0e4455ac42759d0532416",
+      "totals": {
+        "authorities": 1522,
+        "contributions": 1980,
+        "notices": 1779
+      }
+    },
+    {
+      "ref": "main",
+      "path": "docs/data/personnes-articles.json",
+      "blob": "493816b7354ffa80509d3727a3a90275ed9f8f22",
+      "totals": {
+        "articles": 2318,
+        "contributions": 4024,
+        "authorities": 1513
+      }
+    }
+  ],
+  "scope": "Inventaire des formes nominatives présentes dans les assertions régionales de CA09.5D, champs structurés et notes explicites. Pas un inventaire exhaustif des titulaires historiques. Les assertions DEL23 non régionales et noms présents seulement dans les notices de sources sont hors périmètre.",
+  "method": {
+    "normalization": "NFD, suppression des diacritiques, minuscules, suppression de tout caractère autre que a-z ou 0-9. Comparaison exacte sur nom privilégié et variantes.",
+    "evidence": "Chaque mention conserve son champ et, pour les notes, un extrait littéral de l'assertion (pas du document original). Les interprétations temporelles extraites des notes sont distinctes.",
+    "identity": "Correspondance nominative candidate uniquement, pas alignement validé ni attribution de mandat. Les deux rapprochements du pilote sont conservés sans duplication de décision.",
+    "regional_context": "Le code région de l'assertion désigne un contexte documentaire, pas nécessairement le ressort effectif du mandat, en particulier le mandat P antérieur de Guy Verron."
+  },
+  "counts": {
+    "regions_examined": 26,
+    "regions_with_mentions": 18,
+    "regional_assertions_with_mentions": 29,
+    "mentions": 54,
+    "structured_mentions": 41,
+    "note_mentions": 13,
+    "nominal_groups": 29,
+    "match_status": {
+      "UNIQUE_NORMALIZED_NAME_CANDIDATE": 26,
+      "NO_NORMALIZED_NAME_MATCH": 3
+    },
+    "validated_links": 0,
+    "authorized_exports": 0
+  },
+  "regions": [
+    {
+      "region": "CA09-REG-01",
+      "label": "Nord-Pas-de-Calais",
+      "mention_ids": [
+        "CA09-5I2-M017",
+        "CA09-5I2-M018",
+        "CA09-5I2-M021",
+        "CA09-5I2-M022",
+        "CA09-5I2-M023",
+        "CA09-5I2-M024"
+      ],
+      "nominal_group_ids": [
+        "CA09-5I2-N025"
+      ],
+      "status": "NAMED_OBSERVATIONS_IN_MATRIX"
+    },
+    {
+      "region": "CA09-REG-02",
+      "label": "Picardie",
+      "mention_ids": [
+        "CA09-5I2-M034",
+        "CA09-5I2-M035",
+        "CA09-5I2-M036"
+      ],
+      "nominal_group_ids": [
+        "CA09-5I2-N015",
+        "CA09-5I2-N018",
+        "CA09-5I2-N028"
+      ],
+      "status": "NAMED_OBSERVATIONS_IN_MATRIX"
+    },
+    {
+      "region": "CA09-REG-03",
+      "label": "Région parisienne",
+      "mention_ids": [],
+      "nominal_group_ids": [],
+      "status": "NO_NAMED_OBSERVATION_IN_MATRIX"
+    },
+    {
+      "region": "CA09-REG-04",
+      "label": "Centre",
+      "mention_ids": [
+        "CA09-5I2-M042",
+        "CA09-5I2-M043"
+      ],
+      "nominal_group_ids": [
+        "CA09-5I2-N001",
+        "CA09-5I2-N014"
+      ],
+      "status": "NAMED_OBSERVATIONS_IN_MATRIX"
+    },
+    {
+      "region": "CA09-REG-05",
+      "label": "Haute-Normandie",
+      "mention_ids": [],
+      "nominal_group_ids": [],
+      "status": "NO_NAMED_OBSERVATION_IN_MATRIX"
+    },
+    {
+      "region": "CA09-REG-06",
+      "label": "Basse-Normandie",
+      "mention_ids": [
+        "CA09-5I2-M019",
+        "CA09-5I2-M020",
+        "CA09-5I2-M030",
+        "CA09-5I2-M031"
+      ],
+      "nominal_group_ids": [
+        "CA09-5I2-N012"
+      ],
+      "status": "NAMED_OBSERVATIONS_IN_MATRIX"
+    },
+    {
+      "region": "CA09-REG-07",
+      "label": "Bretagne",
+      "mention_ids": [
+        "CA09-5I2-M003",
+        "CA09-5I2-M004",
+        "CA09-5I2-M005",
+        "CA09-5I2-M025",
+        "CA09-5I2-M026",
+        "CA09-5I2-M027"
+      ],
+      "nominal_group_ids": [
+        "CA09-5I2-N005",
+        "CA09-5I2-N022",
+        "CA09-5I2-N026"
+      ],
+      "status": "NAMED_OBSERVATIONS_IN_MATRIX"
+    },
+    {
+      "region": "CA09-REG-08",
+      "label": "Pays de la Loire",
+      "mention_ids": [
+        "CA09-5I2-M037",
+        "CA09-5I2-M044",
+        "CA09-5I2-M045"
+      ],
+      "nominal_group_ids": [
+        "CA09-5I2-N010",
+        "CA09-5I2-N017"
+      ],
+      "status": "NAMED_OBSERVATIONS_IN_MATRIX"
+    },
+    {
+      "region": "CA09-REG-09",
+      "label": "Poitou-Charentes",
+      "mention_ids": [
+        "CA09-5I2-M046"
+      ],
+      "nominal_group_ids": [
+        "CA09-5I2-N016"
+      ],
+      "status": "NAMED_OBSERVATIONS_IN_MATRIX"
+    },
+    {
+      "region": "CA09-REG-10",
+      "label": "Limousin",
+      "mention_ids": [
+        "CA09-5I2-M047"
+      ],
+      "nominal_group_ids": [
+        "CA09-5I2-N006"
+      ],
+      "status": "NAMED_OBSERVATIONS_IN_MATRIX"
+    },
+    {
+      "region": "CA09-REG-11",
+      "label": "Aquitaine",
+      "mention_ids": [
+        "CA09-5I2-M038",
+        "CA09-5I2-M039"
+      ],
+      "nominal_group_ids": [
+        "CA09-5I2-N021",
+        "CA09-5I2-N024"
+      ],
+      "status": "NAMED_OBSERVATIONS_IN_MATRIX"
+    },
+    {
+      "region": "CA09-REG-12",
+      "label": "Midi-Pyrénées",
+      "mention_ids": [],
+      "nominal_group_ids": [],
+      "status": "NO_NAMED_OBSERVATION_IN_MATRIX"
+    },
+    {
+      "region": "CA09-REG-13",
+      "label": "Champagne",
+      "mention_ids": [
+        "CA09-5I2-M051",
+        "CA09-5I2-M052",
+        "CA09-5I2-M053"
+      ],
+      "nominal_group_ids": [
+        "CA09-5I2-N004",
+        "CA09-5I2-N011",
+        "CA09-5I2-N027"
+      ],
+      "status": "NAMED_OBSERVATIONS_IN_MATRIX"
+    },
+    {
+      "region": "CA09-REG-14",
+      "label": "Lorraine",
+      "mention_ids": [
+        "CA09-5I2-M001",
+        "CA09-5I2-M002",
+        "CA09-5I2-M015",
+        "CA09-5I2-M016"
+      ],
+      "nominal_group_ids": [
+        "CA09-5I2-N018",
+        "CA09-5I2-N023"
+      ],
+      "status": "NAMED_OBSERVATIONS_IN_MATRIX"
+    },
+    {
+      "region": "CA09-REG-15",
+      "label": "Alsace",
+      "mention_ids": [
+        "CA09-5I2-M006",
+        "CA09-5I2-M007",
+        "CA09-5I2-M008",
+        "CA09-5I2-M009",
+        "CA09-5I2-M028",
+        "CA09-5I2-M029"
+      ],
+      "nominal_group_ids": [
+        "CA09-5I2-N003",
+        "CA09-5I2-N008"
+      ],
+      "status": "NAMED_OBSERVATIONS_IN_MATRIX"
+    },
+    {
+      "region": "CA09-REG-16",
+      "label": "Franche-Comté",
+      "mention_ids": [
+        "CA09-5I2-M010",
+        "CA09-5I2-M011",
+        "CA09-5I2-M032"
+      ],
+      "nominal_group_ids": [
+        "CA09-5I2-N019"
+      ],
+      "status": "NAMED_OBSERVATIONS_IN_MATRIX"
+    },
+    {
+      "region": "CA09-REG-17",
+      "label": "Bourgogne",
+      "mention_ids": [
+        "CA09-5I2-M040",
+        "CA09-5I2-M041"
+      ],
+      "nominal_group_ids": [
+        "CA09-5I2-N013",
+        "CA09-5I2-N020"
+      ],
+      "status": "NAMED_OBSERVATIONS_IN_MATRIX"
+    },
+    {
+      "region": "CA09-REG-18",
+      "label": "Auvergne",
+      "mention_ids": [],
+      "nominal_group_ids": [],
+      "status": "NO_NAMED_OBSERVATION_IN_MATRIX"
+    },
+    {
+      "region": "CA09-REG-19",
+      "label": "Rhône-Alpes",
+      "mention_ids": [],
+      "nominal_group_ids": [],
+      "status": "NO_NAMED_OBSERVATION_IN_MATRIX"
+    },
+    {
+      "region": "CA09-REG-20",
+      "label": "Languedoc-Roussillon",
+      "mention_ids": [
+        "CA09-5I2-M012",
+        "CA09-5I2-M013",
+        "CA09-5I2-M014",
+        "CA09-5I2-M033"
+      ],
+      "nominal_group_ids": [
+        "CA09-5I2-N002",
+        "CA09-5I2-N029"
+      ],
+      "status": "NAMED_OBSERVATIONS_IN_MATRIX"
+    },
+    {
+      "region": "CA09-REG-21",
+      "label": "Provence-Alpes-Côte d'Azur",
+      "mention_ids": [],
+      "nominal_group_ids": [],
+      "status": "NO_NAMED_OBSERVATION_IN_MATRIX"
+    },
+    {
+      "region": "CA09-REG-22",
+      "label": "Guadeloupe",
+      "mention_ids": [],
+      "nominal_group_ids": [],
+      "status": "NO_NAMED_OBSERVATION_IN_MATRIX"
+    },
+    {
+      "region": "CA09-REG-23",
+      "label": "Martinique",
+      "mention_ids": [
+        "CA09-5I2-M050"
+      ],
+      "nominal_group_ids": [
+        "CA09-5I2-N009"
+      ],
+      "status": "NAMED_OBSERVATIONS_IN_MATRIX"
+    },
+    {
+      "region": "CA09-REG-24",
+      "label": "Réunion",
+      "mention_ids": [],
+      "nominal_group_ids": [],
+      "status": "NO_NAMED_OBSERVATION_IN_MATRIX"
+    },
+    {
+      "region": "CA09-REG-25",
+      "label": "Guyane",
+      "mention_ids": [
+        "CA09-5I2-M048",
+        "CA09-5I2-M049"
+      ],
+      "nominal_group_ids": [
+        "CA09-5I2-N009",
+        "CA09-5I2-N011"
+      ],
+      "status": "NAMED_OBSERVATIONS_IN_MATRIX"
+    },
+    {
+      "region": "CA09-REG-26",
+      "label": "Corse",
+      "mention_ids": [
+        "CA09-5I2-M054"
+      ],
+      "nominal_group_ids": [
+        "CA09-5I2-N007"
+      ],
+      "status": "NAMED_OBSERVATIONS_IN_MATRIX"
+    }
+  ],
+  "nominal_groups": [
+    {
+      "id": "CA09-5I2-N001",
+      "normalization_key": "alainferdiere",
+      "literal_forms": [
+        "Alain Ferdière"
+      ],
+      "mention_ids": [
+        "CA09-5I2-M042"
+      ],
+      "region_contexts": [
+        "CA09-REG-04"
+      ],
+      "match_status": "UNIQUE_NORMALIZED_NAME_CANDIDATE",
+      "person_candidates": [
+        {
+          "authority_id": "PER-000200",
+          "name": "Alain Ferdière",
+          "identifiers": {
+            "idref": "028611624",
+            "bnf": "cb12041196n",
+            "persee": "401015",
+            "wikidata": "Q112468247"
+          },
+          "adlfi_contributions": 2,
+          "article_contributions": 7
+        }
+      ],
+      "validated_person_id": null,
+      "identity_decision_authorized": false
+    },
+    {
+      "id": "CA09-5I2-N002",
+      "normalization_key": "andrenickels",
+      "literal_forms": [
+        "André Nickels"
+      ],
+      "mention_ids": [
+        "CA09-5I2-M013",
+        "CA09-5I2-M014",
+        "CA09-5I2-M033"
+      ],
+      "region_contexts": [
+        "CA09-REG-20"
+      ],
+      "match_status": "UNIQUE_NORMALIZED_NAME_CANDIDATE",
+      "person_candidates": [
+        {
+          "authority_id": "PER-001171",
+          "name": "André Nickels",
+          "identifiers": {
+            "idref": "029739845",
+            "wikidata": "Q55999287",
+            "persee": "193539",
+            "bnf": "cb12129900p"
+          },
+          "adlfi_contributions": 0,
+          "article_contributions": 4
+        }
+      ],
+      "validated_person_id": null,
+      "identity_decision_authorized": false
+    },
+    {
+      "id": "CA09-5I2-N003",
+      "normalization_key": "andrethevenin",
+      "literal_forms": [
+        "André Thévenin"
+      ],
+      "mention_ids": [
+        "CA09-5I2-M007",
+        "CA09-5I2-M028"
+      ],
+      "region_contexts": [
+        "CA09-REG-15"
+      ],
+      "match_status": "NO_NORMALIZED_NAME_MATCH",
+      "person_candidates": [],
+      "validated_person_id": null,
+      "identity_decision_authorized": false
+    },
+    {
+      "id": "CA09-5I2-N004",
+      "normalization_key": "bernardchertier",
+      "literal_forms": [
+        "Bernard Chertier"
+      ],
+      "mention_ids": [
+        "CA09-5I2-M051"
+      ],
+      "region_contexts": [
+        "CA09-REG-13"
+      ],
+      "match_status": "UNIQUE_NORMALIZED_NAME_CANDIDATE",
+      "person_candidates": [
+        {
+          "authority_id": "PER-001433",
+          "name": "Bernard Chertier",
+          "identifiers": {
+            "idref": "117286958",
+            "persee": "171061"
+          },
+          "adlfi_contributions": 0,
+          "article_contributions": 6
+        }
+      ],
+      "validated_person_id": null,
+      "identity_decision_authorized": false
+    },
+    {
+      "id": "CA09-5I2-N005",
+      "normalization_key": "charlestanguyleroux",
+      "literal_forms": [
+        "Charles-Tanguy Le Roux"
+      ],
+      "mention_ids": [
+        "CA09-5I2-M004",
+        "CA09-5I2-M005",
+        "CA09-5I2-M025"
+      ],
+      "region_contexts": [
+        "CA09-REG-07"
+      ],
+      "match_status": "UNIQUE_NORMALIZED_NAME_CANDIDATE",
+      "person_candidates": [
+        {
+          "authority_id": "PER-000749",
+          "name": "Charles-Tanguy Le Roux",
+          "identifiers": {
+            "idref": "058554874",
+            "wikidata": "Q2958312",
+            "persee": "235481",
+            "bnf": "cb12702618v"
+          },
+          "adlfi_contributions": 0,
+          "article_contributions": 9
+        }
+      ],
+      "validated_person_id": null,
+      "identity_decision_authorized": false
+    },
+    {
+      "id": "CA09-5I2-N006",
+      "normalization_key": "dominiquevuaillat",
+      "literal_forms": [
+        "Dominique Vuaillat"
+      ],
+      "mention_ids": [
+        "CA09-5I2-M047"
+      ],
+      "region_contexts": [
+        "CA09-REG-10"
+      ],
+      "match_status": "UNIQUE_NORMALIZED_NAME_CANDIDATE",
+      "person_candidates": [
+        {
+          "authority_id": "PER-000033",
+          "name": "Dominique Vuaillat",
+          "identifiers": {
+            "idref": "027190641",
+            "bnf": "cb119287097",
+            "persee": "254918",
+            "wikidata": "Q138572716"
+          },
+          "adlfi_contributions": 12,
+          "article_contributions": 4
+        }
+      ],
+      "validated_person_id": null,
+      "identity_decision_authorized": false
+    },
+    {
+      "id": "CA09-5I2-N007",
+      "normalization_key": "eugenebonifay",
+      "literal_forms": [
+        "Eugène Bonifay"
+      ],
+      "mention_ids": [
+        "CA09-5I2-M054"
+      ],
+      "region_contexts": [
+        "CA09-REG-26"
+      ],
+      "match_status": "UNIQUE_NORMALIZED_NAME_CANDIDATE",
+      "person_candidates": [
+        {
+          "authority_id": "PER-000032",
+          "name": "Eugène Bonifay",
+          "identifiers": {
+            "idref": "029713331",
+            "bnf": "cb12127854v",
+            "persee": "226873",
+            "wikidata": "Q115384704"
+          },
+          "adlfi_contributions": 13,
+          "article_contributions": 7
+        }
+      ],
+      "validated_person_id": null,
+      "identity_decision_authorized": false
+    },
+    {
+      "id": "CA09-5I2-N008",
+      "normalization_key": "francoispetry",
+      "literal_forms": [
+        "François Pétry"
+      ],
+      "mention_ids": [
+        "CA09-5I2-M006",
+        "CA09-5I2-M008",
+        "CA09-5I2-M009",
+        "CA09-5I2-M029"
+      ],
+      "region_contexts": [
+        "CA09-REG-15"
+      ],
+      "match_status": "UNIQUE_NORMALIZED_NAME_CANDIDATE",
+      "person_candidates": [
+        {
+          "authority_id": "PER-001061",
+          "name": "François Pétry",
+          "identifiers": {
+            "idref": "029445191",
+            "wikidata": "Q133829957",
+            "persee": "267934",
+            "bnf": "cb13091913h"
+          },
+          "adlfi_contributions": 0,
+          "article_contributions": 7
+        }
+      ],
+      "validated_person_id": null,
+      "identity_decision_authorized": false
+    },
+    {
+      "id": "CA09-5I2-N009",
+      "normalization_key": "francoisrodriguezloubet",
+      "literal_forms": [
+        "François Rodriguez-Loubet"
+      ],
+      "mention_ids": [
+        "CA09-5I2-M049",
+        "CA09-5I2-M050"
+      ],
+      "region_contexts": [
+        "CA09-REG-23",
+        "CA09-REG-25"
+      ],
+      "match_status": "NO_NORMALIZED_NAME_MATCH",
+      "person_candidates": [],
+      "validated_person_id": null,
+      "identity_decision_authorized": false
+    },
+    {
+      "id": "CA09-5I2-N010",
+      "normalization_key": "gerardaubin",
+      "literal_forms": [
+        "Gérard Aubin"
+      ],
+      "mention_ids": [
+        "CA09-5I2-M044"
+      ],
+      "region_contexts": [
+        "CA09-REG-08"
+      ],
+      "match_status": "UNIQUE_NORMALIZED_NAME_CANDIDATE",
+      "person_candidates": [
+        {
+          "authority_id": "PER-001056",
+          "name": "Gérard Aubin",
+          "identifiers": {
+            "idref": "184883415",
+            "wikidata": "Q115915950",
+            "persee": "246434",
+            "bnf": "cb16998247j"
+          },
+          "adlfi_contributions": 0,
+          "article_contributions": 7
+        }
+      ],
+      "validated_person_id": null,
+      "identity_decision_authorized": false
+    },
+    {
+      "id": "CA09-5I2-N011",
+      "normalization_key": "guymaziere",
+      "literal_forms": [
+        "Guy Mazière"
+      ],
+      "mention_ids": [
+        "CA09-5I2-M048",
+        "CA09-5I2-M053"
+      ],
+      "region_contexts": [
+        "CA09-REG-13",
+        "CA09-REG-25"
+      ],
+      "match_status": "UNIQUE_NORMALIZED_NAME_CANDIDATE",
+      "person_candidates": [
+        {
+          "authority_id": "PER-000182",
+          "name": "Guy Mazière",
+          "identifiers": {
+            "idref": "083794921"
+          },
+          "adlfi_contributions": 3,
+          "article_contributions": 5
+        }
+      ],
+      "validated_person_id": null,
+      "identity_decision_authorized": false
+    },
+    {
+      "id": "CA09-5I2-N012",
+      "normalization_key": "guyverron",
+      "literal_forms": [
+        "Guy Verron"
+      ],
+      "mention_ids": [
+        "CA09-5I2-M019",
+        "CA09-5I2-M020",
+        "CA09-5I2-M030",
+        "CA09-5I2-M031"
+      ],
+      "region_contexts": [
+        "CA09-REG-06"
+      ],
+      "match_status": "UNIQUE_NORMALIZED_NAME_CANDIDATE",
+      "person_candidates": [
+        {
+          "authority_id": "PER-000333",
+          "name": "Guy Verron",
+          "identifiers": {
+            "idref": "05342431X",
+            "wikidata": "Q133805391",
+            "persee": "238575",
+            "bnf": "cb12644699t"
+          },
+          "adlfi_contributions": 0,
+          "article_contributions": 8
+        }
+      ],
+      "validated_person_id": null,
+      "identity_decision_authorized": false
+    },
+    {
+      "id": "CA09-5I2-N013",
+      "normalization_key": "henrigaillarddesemainville",
+      "literal_forms": [
+        "Henri Gaillard de Sémainville"
+      ],
+      "mention_ids": [
+        "CA09-5I2-M040"
+      ],
+      "region_contexts": [
+        "CA09-REG-17"
+      ],
+      "match_status": "UNIQUE_NORMALIZED_NAME_CANDIDATE",
+      "person_candidates": [
+        {
+          "authority_id": "PER-001177",
+          "name": "Henri Gaillard de Sémainville",
+          "identifiers": {
+            "idref": "02862050X",
+            "wikidata": "Q138572293",
+            "persee": "172302",
+            "bnf": "cb12041925b"
+          },
+          "adlfi_contributions": 0,
+          "article_contributions": 3
+        }
+      ],
+      "validated_person_id": null,
+      "identity_decision_authorized": false
+    },
+    {
+      "id": "CA09-5I2-N014",
+      "normalization_key": "jackiedespriee",
+      "literal_forms": [
+        "Jackie Despriée"
+      ],
+      "mention_ids": [
+        "CA09-5I2-M043"
+      ],
+      "region_contexts": [
+        "CA09-REG-04"
+      ],
+      "match_status": "UNIQUE_NORMALIZED_NAME_CANDIDATE",
+      "person_candidates": [
+        {
+          "authority_id": "PER-000769",
+          "name": "Jackie Despriée",
+          "identifiers": {
+            "idref": "029295661",
+            "wikidata": "Q117236114",
+            "persee": "76669",
+            "bnf": "cb12095251z"
+          },
+          "adlfi_contributions": 0,
+          "article_contributions": 3
+        }
+      ],
+      "validated_person_id": null,
+      "identity_decision_authorized": false
+    },
+    {
+      "id": "CA09-5I2-N015",
+      "normalization_key": "jeanclaudeblanchet",
+      "literal_forms": [
+        "Jean-Claude Blanchet"
+      ],
+      "mention_ids": [
+        "CA09-5I2-M036"
+      ],
+      "region_contexts": [
+        "CA09-REG-02"
+      ],
+      "match_status": "UNIQUE_NORMALIZED_NAME_CANDIDATE",
+      "person_candidates": [
+        {
+          "authority_id": "PER-000967",
+          "name": "Jean-Claude Blanchet",
+          "identifiers": {
+            "idref": "02673172X",
+            "wikidata": "Q123144521",
+            "persee": "57152",
+            "bnf": "cb11892285s"
+          },
+          "adlfi_contributions": 0,
+          "article_contributions": 1
+        }
+      ],
+      "validated_person_id": null,
+      "identity_decision_authorized": false
+    },
+    {
+      "id": "CA09-5I2-N016",
+      "normalization_key": "jeanclaudepapinot",
+      "literal_forms": [
+        "Jean-Claude Papinot"
+      ],
+      "mention_ids": [
+        "CA09-5I2-M046"
+      ],
+      "region_contexts": [
+        "CA09-REG-09"
+      ],
+      "match_status": "UNIQUE_NORMALIZED_NAME_CANDIDATE",
+      "person_candidates": [
+        {
+          "authority_id": "PER-000464",
+          "name": "Jean-Claude Papinot",
+          "identifiers": {
+            "idref": "027057585",
+            "wikidata": "Q138572554",
+            "persee": "172310",
+            "bnf": "cb11918565z"
+          },
+          "adlfi_contributions": 0,
+          "article_contributions": 3
+        }
+      ],
+      "validated_person_id": null,
+      "identity_decision_authorized": false
+    },
+    {
+      "id": "CA09-5I2-N017",
+      "normalization_key": "jeanlhelgouach",
+      "literal_forms": [
+        "Jean L'Helgouac'h",
+        "Jean L'Helgouach"
+      ],
+      "mention_ids": [
+        "CA09-5I2-M037",
+        "CA09-5I2-M045"
+      ],
+      "region_contexts": [
+        "CA09-REG-08"
+      ],
+      "match_status": "UNIQUE_NORMALIZED_NAME_CANDIDATE",
+      "person_candidates": [
+        {
+          "authority_id": "PER-000751",
+          "name": "Jean L'Helgouach",
+          "identifiers": {
+            "idref": "026955547",
+            "wikidata": "Q3172912",
+            "persee": "235459",
+            "bnf": "cb119102207"
+          },
+          "adlfi_contributions": 0,
+          "article_contributions": 10
+        }
+      ],
+      "validated_person_id": null,
+      "identity_decision_authorized": false
+    },
+    {
+      "id": "CA09-5I2-N018",
+      "normalization_key": "jeanlucmassy",
+      "literal_forms": [
+        "Jean-Luc Massy"
+      ],
+      "mention_ids": [
+        "CA09-5I2-M001",
+        "CA09-5I2-M015",
+        "CA09-5I2-M016",
+        "CA09-5I2-M034"
+      ],
+      "region_contexts": [
+        "CA09-REG-02",
+        "CA09-REG-14"
+      ],
+      "match_status": "UNIQUE_NORMALIZED_NAME_CANDIDATE",
+      "person_candidates": [
+        {
+          "authority_id": "PER-000461",
+          "name": "Jean-Luc Massy",
+          "identifiers": {
+            "idref": "027016072",
+            "wikidata": "Q113791952",
+            "persee": "267904",
+            "bnf": "cb119150488"
+          },
+          "adlfi_contributions": 0,
+          "article_contributions": 4
+        }
+      ],
+      "validated_person_id": null,
+      "identity_decision_authorized": false
+    },
+    {
+      "id": "CA09-5I2-N019",
+      "normalization_key": "jeanpauljacob",
+      "literal_forms": [
+        "Jean-Paul Jacob"
+      ],
+      "mention_ids": [
+        "CA09-5I2-M010",
+        "CA09-5I2-M011",
+        "CA09-5I2-M032"
+      ],
+      "region_contexts": [
+        "CA09-REG-16"
+      ],
+      "match_status": "UNIQUE_NORMALIZED_NAME_CANDIDATE",
+      "person_candidates": [
+        {
+          "authority_id": "PER-001196",
+          "name": "Jean-Paul Jacob",
+          "identifiers": {
+            "idref": "028319591",
+            "wikidata": "Q43400567",
+            "persee": "363808",
+            "bnf": "cb12017984p"
+          },
+          "adlfi_contributions": 0,
+          "article_contributions": 3
+        }
+      ],
+      "validated_person_id": null,
+      "identity_decision_authorized": false
+    },
+    {
+      "id": "CA09-5I2-N020",
+      "normalization_key": "jeanpaulthevenot",
+      "literal_forms": [
+        "Jean-Paul Thevenot"
+      ],
+      "mention_ids": [
+        "CA09-5I2-M041"
+      ],
+      "region_contexts": [
+        "CA09-REG-17"
+      ],
+      "match_status": "UNIQUE_NORMALIZED_NAME_CANDIDATE",
+      "person_candidates": [
+        {
+          "authority_id": "PER-001434",
+          "name": "Jean-Paul Thévenot",
+          "identifiers": {
+            "idref": "034447512",
+            "idhal": "jean-paul-thevenot"
+          },
+          "adlfi_contributions": 0,
+          "article_contributions": 4
+        }
+      ],
+      "validated_person_id": null,
+      "identity_decision_authorized": false
+    },
+    {
+      "id": "CA09-5I2-N021",
+      "normalization_key": "jeanphilipperigaud",
+      "literal_forms": [
+        "Jean-Philippe Rigaud"
+      ],
+      "mention_ids": [
+        "CA09-5I2-M039"
+      ],
+      "region_contexts": [
+        "CA09-REG-11"
+      ],
+      "match_status": "UNIQUE_NORMALIZED_NAME_CANDIDATE",
+      "person_candidates": [
+        {
+          "authority_id": "PER-000755",
+          "name": "Jean-Philippe Rigaud",
+          "identifiers": {
+            "idref": "027100308",
+            "wikidata": "Q114574183",
+            "persee": "171969",
+            "bnf": "cb11921971h"
+          },
+          "adlfi_contributions": 0,
+          "article_contributions": 6
+        }
+      ],
+      "validated_person_id": null,
+      "identity_decision_authorized": false
+    },
+    {
+      "id": "CA09-5I2-N022",
+      "normalization_key": "michelclement",
+      "literal_forms": [
+        "Michel Clément"
+      ],
+      "mention_ids": [
+        "CA09-5I2-M003",
+        "CA09-5I2-M026"
+      ],
+      "region_contexts": [
+        "CA09-REG-07"
+      ],
+      "match_status": "UNIQUE_NORMALIZED_NAME_CANDIDATE",
+      "person_candidates": [
+        {
+          "authority_id": "PER-001488",
+          "name": "Michel Clément",
+          "identifiers": {
+            "idref": "250292866",
+            "persee": "172290",
+            "wikidata": "Q138572173"
+          },
+          "adlfi_contributions": 0,
+          "article_contributions": 3
+        }
+      ],
+      "validated_person_id": null,
+      "identity_decision_authorized": false
+    },
+    {
+      "id": "CA09-5I2-N023",
+      "normalization_key": "michelcolardelle",
+      "literal_forms": [
+        "Michel Colardelle"
+      ],
+      "mention_ids": [
+        "CA09-5I2-M002"
+      ],
+      "region_contexts": [
+        "CA09-REG-14"
+      ],
+      "match_status": "NO_NORMALIZED_NAME_MATCH",
+      "person_candidates": [],
+      "validated_person_id": null,
+      "identity_decision_authorized": false
+    },
+    {
+      "id": "CA09-5I2-N024",
+      "normalization_key": "pierregarmy",
+      "literal_forms": [
+        "Pierre Garmy"
+      ],
+      "mention_ids": [
+        "CA09-5I2-M038"
+      ],
+      "region_contexts": [
+        "CA09-REG-11"
+      ],
+      "match_status": "UNIQUE_NORMALIZED_NAME_CANDIDATE",
+      "person_candidates": [
+        {
+          "authority_id": "PER-000474",
+          "name": "Pierre Garmy",
+          "identifiers": {
+            "idref": "026882124",
+            "wikidata": "Q55627944",
+            "persee": "267717",
+            "bnf": "cb11904158d"
+          },
+          "adlfi_contributions": 0,
+          "article_contributions": 2
+        }
+      ],
+      "validated_person_id": null,
+      "identity_decision_authorized": false
+    },
+    {
+      "id": "CA09-5I2-N025",
+      "normalization_key": "pierreleman",
+      "literal_forms": [
+        "Pierre Léman"
+      ],
+      "mention_ids": [
+        "CA09-5I2-M017",
+        "CA09-5I2-M018",
+        "CA09-5I2-M021",
+        "CA09-5I2-M022",
+        "CA09-5I2-M023",
+        "CA09-5I2-M024"
+      ],
+      "region_contexts": [
+        "CA09-REG-01"
+      ],
+      "match_status": "UNIQUE_NORMALIZED_NAME_CANDIDATE",
+      "person_candidates": [
+        {
+          "authority_id": "PER-000328",
+          "name": "Pierre Leman",
+          "identifiers": {
+            "idref": "026982137",
+            "wikidata": "Q95242878",
+            "persee": "271183",
+            "bnf": "cb130915273"
+          },
+          "adlfi_contributions": 0,
+          "article_contributions": 12
+        }
+      ],
+      "validated_person_id": null,
+      "identity_decision_authorized": false
+    },
+    {
+      "id": "CA09-5I2-N026",
+      "normalization_key": "renesanquer",
+      "literal_forms": [
+        "René Sanquer"
+      ],
+      "mention_ids": [
+        "CA09-5I2-M027"
+      ],
+      "region_contexts": [
+        "CA09-REG-07"
+      ],
+      "match_status": "UNIQUE_NORMALIZED_NAME_CANDIDATE",
+      "person_candidates": [
+        {
+          "authority_id": "PER-000931",
+          "name": "René Sanquer",
+          "identifiers": {
+            "idref": "027122077",
+            "wikidata": "Q104713175",
+            "persee": "171834",
+            "bnf": "cb11923646z"
+          },
+          "adlfi_contributions": 0,
+          "article_contributions": 8
+        }
+      ],
+      "validated_person_id": null,
+      "identity_decision_authorized": false
+    },
+    {
+      "id": "CA09-5I2-N027",
+      "normalization_key": "robertneiss",
+      "literal_forms": [
+        "Robert Neiss"
+      ],
+      "mention_ids": [
+        "CA09-5I2-M052"
+      ],
+      "region_contexts": [
+        "CA09-REG-13"
+      ],
+      "match_status": "UNIQUE_NORMALIZED_NAME_CANDIDATE",
+      "person_candidates": [
+        {
+          "authority_id": "PER-001190",
+          "name": "Robert Neiss",
+          "identifiers": {
+            "idref": "028802993",
+            "wikidata": "Q51781662",
+            "persee": "146744",
+            "bnf": "cb120563760"
+          },
+          "adlfi_contributions": 0,
+          "article_contributions": 3
+        }
+      ],
+      "validated_person_id": null,
+      "identity_decision_authorized": false
+    },
+    {
+      "id": "CA09-5I2-N028",
+      "normalization_key": "rogeragache",
+      "literal_forms": [
+        "Roger Agache"
+      ],
+      "mention_ids": [
+        "CA09-5I2-M035"
+      ],
+      "region_contexts": [
+        "CA09-REG-02"
+      ],
+      "match_status": "UNIQUE_NORMALIZED_NAME_CANDIDATE",
+      "person_candidates": [
+        {
+          "authority_id": "PER-000753",
+          "name": "Roger Agache",
+          "identifiers": {
+            "idref": "032693249",
+            "wikidata": "Q3438633",
+            "persee": "262425",
+            "bnf": "cb12367402p"
+          },
+          "adlfi_contributions": 0,
+          "article_contributions": 8
+        }
+      ],
+      "validated_person_id": null,
+      "identity_decision_authorized": false
+    },
+    {
+      "id": "CA09-5I2-N029",
+      "normalization_key": "xaviergutherz",
+      "literal_forms": [
+        "Xavier Gutherz"
+      ],
+      "mention_ids": [
+        "CA09-5I2-M012"
+      ],
+      "region_contexts": [
+        "CA09-REG-20"
+      ],
+      "match_status": "UNIQUE_NORMALIZED_NAME_CANDIDATE",
+      "person_candidates": [
+        {
+          "authority_id": "PER-000250",
+          "name": "Xavier Gutherz",
+          "identifiers": {
+            "idhal": "xavier-gutherz",
+            "idref": "077813405",
+            "orcid": "0000-0001-7433-5514",
+            "wikidata": "Q65384452",
+            "persee": "222013",
+            "bnf": "cb126114559"
+          },
+          "adlfi_contributions": 0,
+          "article_contributions": 2
+        }
+      ],
+      "validated_person_id": null,
+      "identity_decision_authorized": false
+    }
+  ],
+  "mentions": [
+    {
+      "assertion_id": "CA09-5-A14",
+      "region": "CA09-REG-14",
+      "source_ids": [
+        "CA09-5-D12"
+      ],
+      "source_field": "note",
+      "source_excerpt": "Jean-Luc Massy lui succède en janvier 1985",
+      "literal_name": "Jean-Luc Massy",
+      "role": "SUCCESSION_PERSONNELLE_RAPPORTEE",
+      "source_temporal_fields": {},
+      "interpretation_temporal_fields": {
+        "reported_succession": "1985-01"
+      },
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M001",
+      "nominal_group_id": "CA09-5I2-N018"
+    },
+    {
+      "assertion_id": "CA09-5-A14",
+      "region": "CA09-REG-14",
+      "source_ids": [
+        "CA09-5-D12"
+      ],
+      "source_field": "note",
+      "source_excerpt": "Michel Colardelle arrive en novembre 1983",
+      "literal_name": "Michel Colardelle",
+      "role": "ARRIVEE_RAPPORTEE",
+      "source_temporal_fields": {},
+      "interpretation_temporal_fields": {
+        "reported_arrival": "1983-11"
+      },
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M002",
+      "nominal_group_id": "CA09-5I2-N023"
+    },
+    {
+      "assertion_id": "CA09-5-A17",
+      "region": "CA09-REG-07",
+      "source_ids": [
+        "CA09-5-D16"
+      ],
+      "source_field": "adjoint_name_candidate",
+      "source_excerpt": null,
+      "literal_name": "Michel Clément",
+      "role": "MENTION_ADJOINT_A_COLLATIONNER",
+      "source_temporal_fields": {
+        "bibliographic_year": 1985
+      },
+      "interpretation_temporal_fields": {},
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M003",
+      "nominal_group_id": "CA09-5I2-N022"
+    },
+    {
+      "assertion_id": "CA09-5-A17",
+      "region": "CA09-REG-07",
+      "source_ids": [
+        "CA09-5-D16"
+      ],
+      "source_field": "name_H",
+      "source_excerpt": null,
+      "literal_name": "Charles-Tanguy Le Roux",
+      "role": "MENTION_H",
+      "source_temporal_fields": {
+        "bibliographic_year": 1985
+      },
+      "interpretation_temporal_fields": {},
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M004",
+      "nominal_group_id": "CA09-5I2-N005"
+    },
+    {
+      "assertion_id": "CA09-5-A17",
+      "region": "CA09-REG-07",
+      "source_ids": [
+        "CA09-5-D16"
+      ],
+      "source_field": "name_P",
+      "source_excerpt": null,
+      "literal_name": "Charles-Tanguy Le Roux",
+      "role": "MENTION_P",
+      "source_temporal_fields": {
+        "bibliographic_year": 1985
+      },
+      "interpretation_temporal_fields": {},
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M005",
+      "nominal_group_id": "CA09-5I2-N005"
+    },
+    {
+      "assertion_id": "CA09-5-A18",
+      "region": "CA09-REG-15",
+      "source_ids": [
+        "CA09-5-D16"
+      ],
+      "source_field": "name_H",
+      "source_excerpt": null,
+      "literal_name": "François Pétry",
+      "role": "MENTION_H",
+      "source_temporal_fields": {
+        "bibliographic_year": 1985
+      },
+      "interpretation_temporal_fields": {},
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M006",
+      "nominal_group_id": "CA09-5I2-N008"
+    },
+    {
+      "assertion_id": "CA09-5-A18",
+      "region": "CA09-REG-15",
+      "source_ids": [
+        "CA09-5-D16"
+      ],
+      "source_field": "name_P",
+      "source_excerpt": null,
+      "literal_name": "André Thévenin",
+      "role": "MENTION_P",
+      "source_temporal_fields": {
+        "bibliographic_year": 1985
+      },
+      "interpretation_temporal_fields": {},
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M007",
+      "nominal_group_id": "CA09-5I2-N003"
+    },
+    {
+      "assertion_id": "CA09-5-A19",
+      "region": "CA09-REG-15",
+      "source_ids": [
+        "CA09-5-D17"
+      ],
+      "source_field": "name_H",
+      "source_excerpt": null,
+      "literal_name": "François Pétry",
+      "role": "MENTION_H",
+      "source_temporal_fields": {
+        "bibliographic_year": 1986
+      },
+      "interpretation_temporal_fields": {},
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M008",
+      "nominal_group_id": "CA09-5I2-N008"
+    },
+    {
+      "assertion_id": "CA09-5-A19",
+      "region": "CA09-REG-15",
+      "source_ids": [
+        "CA09-5-D17"
+      ],
+      "source_field": "name_P",
+      "source_excerpt": null,
+      "literal_name": "François Pétry",
+      "role": "MENTION_P",
+      "source_temporal_fields": {
+        "bibliographic_year": 1986
+      },
+      "interpretation_temporal_fields": {},
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M009",
+      "nominal_group_id": "CA09-5I2-N008"
+    },
+    {
+      "assertion_id": "CA09-5-A20",
+      "region": "CA09-REG-16",
+      "source_ids": [
+        "CA09-5-D17"
+      ],
+      "source_field": "name_H",
+      "source_excerpt": null,
+      "literal_name": "Jean-Paul Jacob",
+      "role": "MENTION_H",
+      "source_temporal_fields": {
+        "bibliographic_year": 1986
+      },
+      "interpretation_temporal_fields": {},
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M010",
+      "nominal_group_id": "CA09-5I2-N019"
+    },
+    {
+      "assertion_id": "CA09-5-A20",
+      "region": "CA09-REG-16",
+      "source_ids": [
+        "CA09-5-D17"
+      ],
+      "source_field": "name_P",
+      "source_excerpt": null,
+      "literal_name": "Jean-Paul Jacob",
+      "role": "MENTION_P",
+      "source_temporal_fields": {
+        "bibliographic_year": 1986
+      },
+      "interpretation_temporal_fields": {},
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M011",
+      "nominal_group_id": "CA09-5I2-N019"
+    },
+    {
+      "assertion_id": "CA09-5-A21",
+      "region": "CA09-REG-20",
+      "source_ids": [
+        "CA09-5-D17"
+      ],
+      "source_field": "adjoint_name_candidate",
+      "source_excerpt": null,
+      "literal_name": "Xavier Gutherz",
+      "role": "MENTION_ADJOINT_A_COLLATIONNER",
+      "source_temporal_fields": {
+        "bibliographic_year": 1986
+      },
+      "interpretation_temporal_fields": {},
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M012",
+      "nominal_group_id": "CA09-5I2-N029"
+    },
+    {
+      "assertion_id": "CA09-5-A21",
+      "region": "CA09-REG-20",
+      "source_ids": [
+        "CA09-5-D17"
+      ],
+      "source_field": "name_H",
+      "source_excerpt": null,
+      "literal_name": "André Nickels",
+      "role": "MENTION_H",
+      "source_temporal_fields": {
+        "bibliographic_year": 1986
+      },
+      "interpretation_temporal_fields": {},
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M013",
+      "nominal_group_id": "CA09-5I2-N002"
+    },
+    {
+      "assertion_id": "CA09-5-A21",
+      "region": "CA09-REG-20",
+      "source_ids": [
+        "CA09-5-D17"
+      ],
+      "source_field": "name_P",
+      "source_excerpt": null,
+      "literal_name": "André Nickels",
+      "role": "MENTION_P",
+      "source_temporal_fields": {
+        "bibliographic_year": 1986
+      },
+      "interpretation_temporal_fields": {},
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M014",
+      "nominal_group_id": "CA09-5I2-N002"
+    },
+    {
+      "assertion_id": "CA09-5-A22",
+      "region": "CA09-REG-14",
+      "source_ids": [
+        "CA09-5-D17"
+      ],
+      "source_field": "name_H",
+      "source_excerpt": null,
+      "literal_name": "Jean-Luc Massy",
+      "role": "MENTION_H",
+      "source_temporal_fields": {
+        "bibliographic_year": 1986
+      },
+      "interpretation_temporal_fields": {},
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M015",
+      "nominal_group_id": "CA09-5I2-N018"
+    },
+    {
+      "assertion_id": "CA09-5-A22",
+      "region": "CA09-REG-14",
+      "source_ids": [
+        "CA09-5-D17"
+      ],
+      "source_field": "name_P",
+      "source_excerpt": null,
+      "literal_name": "Jean-Luc Massy",
+      "role": "MENTION_P",
+      "source_temporal_fields": {
+        "bibliographic_year": 1986
+      },
+      "interpretation_temporal_fields": {},
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M016",
+      "nominal_group_id": "CA09-5I2-N018"
+    },
+    {
+      "assertion_id": "CA09-5-A23",
+      "region": "CA09-REG-01",
+      "source_ids": [
+        "CA09-5-D17"
+      ],
+      "source_field": "name_H",
+      "source_excerpt": null,
+      "literal_name": "Pierre Léman",
+      "role": "MENTION_H",
+      "source_temporal_fields": {
+        "bibliographic_year": 1986
+      },
+      "interpretation_temporal_fields": {},
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M017",
+      "nominal_group_id": "CA09-5I2-N025"
+    },
+    {
+      "assertion_id": "CA09-5-A23",
+      "region": "CA09-REG-01",
+      "source_ids": [
+        "CA09-5-D17"
+      ],
+      "source_field": "name_P",
+      "source_excerpt": null,
+      "literal_name": "Pierre Léman",
+      "role": "MENTION_P",
+      "source_temporal_fields": {
+        "bibliographic_year": 1986
+      },
+      "interpretation_temporal_fields": {},
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M018",
+      "nominal_group_id": "CA09-5I2-N025"
+    },
+    {
+      "assertion_id": "CA09-5-A24",
+      "region": "CA09-REG-06",
+      "source_ids": [
+        "CA09-5-D17"
+      ],
+      "source_field": "name_H",
+      "source_excerpt": null,
+      "literal_name": "Guy Verron",
+      "role": "MENTION_H",
+      "source_temporal_fields": {
+        "bibliographic_year": 1986
+      },
+      "interpretation_temporal_fields": {},
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M019",
+      "nominal_group_id": "CA09-5I2-N012"
+    },
+    {
+      "assertion_id": "CA09-5-A24",
+      "region": "CA09-REG-06",
+      "source_ids": [
+        "CA09-5-D17"
+      ],
+      "source_field": "name_P",
+      "source_excerpt": null,
+      "literal_name": "Guy Verron",
+      "role": "MENTION_P",
+      "source_temporal_fields": {
+        "bibliographic_year": 1986
+      },
+      "interpretation_temporal_fields": {},
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M020",
+      "nominal_group_id": "CA09-5I2-N012"
+    },
+    {
+      "assertion_id": "CA09-5-A25",
+      "region": "CA09-REG-01",
+      "source_ids": [
+        "CA09-5-D18"
+      ],
+      "source_field": "name_H",
+      "source_excerpt": null,
+      "literal_name": "Pierre Léman",
+      "role": "MENTION_H",
+      "source_temporal_fields": {
+        "bibliographic_year": 1978
+      },
+      "interpretation_temporal_fields": {},
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M021",
+      "nominal_group_id": "CA09-5I2-N025"
+    },
+    {
+      "assertion_id": "CA09-5-A25",
+      "region": "CA09-REG-01",
+      "source_ids": [
+        "CA09-5-D18"
+      ],
+      "source_field": "name_P",
+      "source_excerpt": null,
+      "literal_name": "Pierre Léman",
+      "role": "MENTION_INTERIM_P_EXPLICITE",
+      "source_temporal_fields": {
+        "bibliographic_year": 1978
+      },
+      "interpretation_temporal_fields": {},
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M022",
+      "nominal_group_id": "CA09-5I2-N025"
+    },
+    {
+      "assertion_id": "CA09-5-A26",
+      "region": "CA09-REG-01",
+      "source_ids": [
+        "CA09-5-D19"
+      ],
+      "source_field": "name_H",
+      "source_excerpt": null,
+      "literal_name": "Pierre Léman",
+      "role": "MENTION_H",
+      "source_temporal_fields": {
+        "bibliographic_year": 1980
+      },
+      "interpretation_temporal_fields": {},
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M023",
+      "nominal_group_id": "CA09-5I2-N025"
+    },
+    {
+      "assertion_id": "CA09-5-A26",
+      "region": "CA09-REG-01",
+      "source_ids": [
+        "CA09-5-D19"
+      ],
+      "source_field": "name_P",
+      "source_excerpt": null,
+      "literal_name": "Pierre Léman",
+      "role": "MENTION_INTERIM_P_EXPLICITE",
+      "source_temporal_fields": {
+        "bibliographic_year": 1980
+      },
+      "interpretation_temporal_fields": {},
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M024",
+      "nominal_group_id": "CA09-5I2-N025"
+    },
+    {
+      "assertion_id": "CA09-5-A27",
+      "region": "CA09-REG-07",
+      "source_ids": [
+        "CA09-5-D23"
+      ],
+      "source_field": "note",
+      "source_excerpt": "service unifié dirigé par Charles-Tanguy Le Roux",
+      "literal_name": "Charles-Tanguy Le Roux",
+      "role": "DIRECTION_UNIFIEE_RAPPORTEE",
+      "source_temporal_fields": {},
+      "interpretation_temporal_fields": {
+        "context_year": 1983
+      },
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M025",
+      "nominal_group_id": "CA09-5I2-N005"
+    },
+    {
+      "assertion_id": "CA09-5-A27",
+      "region": "CA09-REG-07",
+      "source_ids": [
+        "CA09-5-D23"
+      ],
+      "source_field": "note",
+      "source_excerpt": "assisté de Michel Clément",
+      "literal_name": "Michel Clément",
+      "role": "ASSISTANCE_DIRECTION_RAPPORTEE",
+      "source_temporal_fields": {},
+      "interpretation_temporal_fields": {
+        "context_year": 1983
+      },
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M026",
+      "nominal_group_id": "CA09-5I2-N022"
+    },
+    {
+      "assertion_id": "CA09-5-A27",
+      "region": "CA09-REG-07",
+      "source_ids": [
+        "CA09-5-D23"
+      ],
+      "source_field": "note",
+      "source_excerpt": "Réorganisation après le départ de René Sanquer",
+      "literal_name": "René Sanquer",
+      "role": "DEPART_MENTIONNE",
+      "source_temporal_fields": {},
+      "interpretation_temporal_fields": {
+        "context_year": 1983
+      },
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M027",
+      "nominal_group_id": "CA09-5I2-N026"
+    },
+    {
+      "assertion_id": "CA09-5-A30",
+      "region": "CA09-REG-15",
+      "source_ids": [
+        "CA09-5-D28"
+      ],
+      "source_field": "note",
+      "source_excerpt": "au départ d’André Thévenin",
+      "literal_name": "André Thévenin",
+      "role": "DEPART_RAPPORTE",
+      "source_temporal_fields": {},
+      "interpretation_temporal_fields": {
+        "context_year": 1985
+      },
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M028",
+      "nominal_group_id": "CA09-5I2-N003"
+    },
+    {
+      "assertion_id": "CA09-5-A30",
+      "region": "CA09-REG-15",
+      "source_ids": [
+        "CA09-5-D28"
+      ],
+      "source_field": "note",
+      "source_excerpt": "François Pétry décrit la fusion de son poste H avec le poste P",
+      "literal_name": "François Pétry",
+      "role": "FUSION_POSTE_H_RAPPORTEE",
+      "source_temporal_fields": {},
+      "interpretation_temporal_fields": {
+        "reported_year": 1985
+      },
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M029",
+      "nominal_group_id": "CA09-5I2-N008"
+    },
+    {
+      "assertion_id": "CA09-5-A31",
+      "region": "CA09-REG-06",
+      "source_ids": [
+        "CA09-5-D29"
+      ],
+      "source_field": "note",
+      "source_excerpt": "Guy Verron dirige auparavant les Antiquités préhistoriques de Haute et Basse-Normandie 1971-1985",
+      "literal_name": "Guy Verron",
+      "role": "DIRECTION_COMMUNE_RAPPORTEE",
+      "source_temporal_fields": {},
+      "interpretation_temporal_fields": {
+        "reported_start_year": 1985,
+        "reported_end_year": 1989
+      },
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M030",
+      "nominal_group_id": "CA09-5I2-N012"
+    },
+    {
+      "assertion_id": "CA09-5-A31",
+      "region": "CA09-REG-06",
+      "source_ids": [
+        "CA09-5-D29"
+      ],
+      "source_field": "note",
+      "source_excerpt": "Guy Verron dirige auparavant les Antiquités préhistoriques de Haute et Basse-Normandie 1971-1985",
+      "literal_name": "Guy Verron",
+      "role": "MANDAT_P_ANTERIEUR_RAPPORTE",
+      "source_temporal_fields": {},
+      "interpretation_temporal_fields": {
+        "reported_start_year": 1971,
+        "reported_end_year": 1985,
+        "territorial_context_literal": "Haute et Basse-Normandie",
+        "region_scope_resolved": false
+      },
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M031",
+      "nominal_group_id": "CA09-5I2-N012"
+    },
+    {
+      "assertion_id": "CA09-5-A32",
+      "region": "CA09-REG-16",
+      "source_ids": [
+        "CA09-5-D30"
+      ],
+      "source_field": "person_name",
+      "source_excerpt": null,
+      "literal_name": "Jean-Paul Jacob",
+      "role": "PRISE_FONCTION_H_RAPPORTEE",
+      "source_temporal_fields": {
+        "year": 1981
+      },
+      "interpretation_temporal_fields": {},
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M032",
+      "nominal_group_id": "CA09-5I2-N019"
+    },
+    {
+      "assertion_id": "CA09-5-A34",
+      "region": "CA09-REG-20",
+      "source_ids": [
+        "CA09-5-D32"
+      ],
+      "source_field": "person_name",
+      "source_excerpt": null,
+      "literal_name": "André Nickels",
+      "role": "TITRE_COMMUN_ATTESTE",
+      "source_temporal_fields": {
+        "observation_date": "1990-03-20"
+      },
+      "interpretation_temporal_fields": {},
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M033",
+      "nominal_group_id": "CA09-5I2-N002"
+    },
+    {
+      "assertion_id": "CA09-5-A36",
+      "region": "CA09-REG-02",
+      "source_ids": [
+        "CA09-5-D34"
+      ],
+      "source_field": "note",
+      "source_excerpt": "Fusion opérée par Jean-Luc Massy",
+      "literal_name": "Jean-Luc Massy",
+      "role": "ACTEUR_REORGANISATION_MENTIONNE",
+      "source_temporal_fields": {},
+      "interpretation_temporal_fields": {
+        "context_date": "1984-10"
+      },
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M034",
+      "nominal_group_id": "CA09-5I2-N018"
+    },
+    {
+      "assertion_id": "CA09-5-A36",
+      "region": "CA09-REG-02",
+      "source_ids": [
+        "CA09-5-D34"
+      ],
+      "source_field": "note",
+      "source_excerpt": "après le départ de Roger Agache",
+      "literal_name": "Roger Agache",
+      "role": "DEPART_MENTIONNE",
+      "source_temporal_fields": {},
+      "interpretation_temporal_fields": {
+        "context_date": "1984-10"
+      },
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M035",
+      "nominal_group_id": "CA09-5I2-N028"
+    },
+    {
+      "assertion_id": "CA09-5-A37",
+      "region": "CA09-REG-02",
+      "source_ids": [
+        "CA09-5-D34"
+      ],
+      "source_field": "person_name",
+      "source_excerpt": null,
+      "literal_name": "Jean-Claude Blanchet",
+      "role": "PRISE_FONCTION_DIRECTION_UNIQUE_RAPPORTEE",
+      "source_temporal_fields": {
+        "date": "1985-01-01"
+      },
+      "interpretation_temporal_fields": {},
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M036",
+      "nominal_group_id": "CA09-5I2-N015"
+    },
+    {
+      "assertion_id": "CA09-5-A40",
+      "region": "CA09-REG-08",
+      "source_ids": [
+        "CA09-5-D38"
+      ],
+      "source_field": "person_name",
+      "source_excerpt": null,
+      "literal_name": "Jean L'Helgouac'h",
+      "role": "FIN_FONCTION_P_RAPPORTEE",
+      "source_temporal_fields": {
+        "year": 1989
+      },
+      "interpretation_temporal_fields": {},
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M037",
+      "nominal_group_id": "CA09-5I2-N017"
+    },
+    {
+      "assertion_id": "CA09-5-A41",
+      "region": "CA09-REG-11",
+      "source_ids": [
+        "CA09-5-D17"
+      ],
+      "source_field": "name_H",
+      "source_excerpt": null,
+      "literal_name": "Pierre Garmy",
+      "role": "MENTION_H",
+      "source_temporal_fields": {
+        "bibliographic_year": 1986
+      },
+      "interpretation_temporal_fields": {},
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M038",
+      "nominal_group_id": "CA09-5I2-N024"
+    },
+    {
+      "assertion_id": "CA09-5-A41",
+      "region": "CA09-REG-11",
+      "source_ids": [
+        "CA09-5-D17"
+      ],
+      "source_field": "name_P",
+      "source_excerpt": null,
+      "literal_name": "Jean-Philippe Rigaud",
+      "role": "MENTION_P",
+      "source_temporal_fields": {
+        "bibliographic_year": 1986
+      },
+      "interpretation_temporal_fields": {},
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M039",
+      "nominal_group_id": "CA09-5I2-N021"
+    },
+    {
+      "assertion_id": "CA09-5-A42",
+      "region": "CA09-REG-17",
+      "source_ids": [
+        "CA09-5-D17"
+      ],
+      "source_field": "name_H",
+      "source_excerpt": null,
+      "literal_name": "Henri Gaillard de Sémainville",
+      "role": "MENTION_H",
+      "source_temporal_fields": {
+        "bibliographic_year": 1986
+      },
+      "interpretation_temporal_fields": {},
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M040",
+      "nominal_group_id": "CA09-5I2-N013"
+    },
+    {
+      "assertion_id": "CA09-5-A42",
+      "region": "CA09-REG-17",
+      "source_ids": [
+        "CA09-5-D17"
+      ],
+      "source_field": "name_P",
+      "source_excerpt": null,
+      "literal_name": "Jean-Paul Thevenot",
+      "role": "MENTION_P",
+      "source_temporal_fields": {
+        "bibliographic_year": 1986
+      },
+      "interpretation_temporal_fields": {},
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M041",
+      "nominal_group_id": "CA09-5I2-N020"
+    },
+    {
+      "assertion_id": "CA09-5-A43",
+      "region": "CA09-REG-04",
+      "source_ids": [
+        "CA09-5-D17"
+      ],
+      "source_field": "name_H",
+      "source_excerpt": null,
+      "literal_name": "Alain Ferdière",
+      "role": "MENTION_H",
+      "source_temporal_fields": {
+        "bibliographic_year": 1986
+      },
+      "interpretation_temporal_fields": {},
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M042",
+      "nominal_group_id": "CA09-5I2-N001"
+    },
+    {
+      "assertion_id": "CA09-5-A43",
+      "region": "CA09-REG-04",
+      "source_ids": [
+        "CA09-5-D17"
+      ],
+      "source_field": "name_P",
+      "source_excerpt": null,
+      "literal_name": "Jackie Despriée",
+      "role": "MENTION_P",
+      "source_temporal_fields": {
+        "bibliographic_year": 1986
+      },
+      "interpretation_temporal_fields": {},
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M043",
+      "nominal_group_id": "CA09-5I2-N014"
+    },
+    {
+      "assertion_id": "CA09-5-A44",
+      "region": "CA09-REG-08",
+      "source_ids": [
+        "CA09-5-D17"
+      ],
+      "source_field": "name_H",
+      "source_excerpt": null,
+      "literal_name": "Gérard Aubin",
+      "role": "MENTION_H",
+      "source_temporal_fields": {
+        "bibliographic_year": 1986
+      },
+      "interpretation_temporal_fields": {},
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M044",
+      "nominal_group_id": "CA09-5I2-N010"
+    },
+    {
+      "assertion_id": "CA09-5-A44",
+      "region": "CA09-REG-08",
+      "source_ids": [
+        "CA09-5-D17"
+      ],
+      "source_field": "name_P",
+      "source_excerpt": null,
+      "literal_name": "Jean L'Helgouach",
+      "role": "MENTION_P",
+      "source_temporal_fields": {
+        "bibliographic_year": 1986
+      },
+      "interpretation_temporal_fields": {},
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M045",
+      "nominal_group_id": "CA09-5I2-N017"
+    },
+    {
+      "assertion_id": "CA09-5-A47",
+      "region": "CA09-REG-09",
+      "source_ids": [
+        "CA09-5-D42"
+      ],
+      "source_field": "person_name",
+      "source_excerpt": null,
+      "literal_name": "Jean-Claude Papinot",
+      "role": "FONCTION_ASSOCIEE_A_DENOMINATION",
+      "source_temporal_fields": {
+        "year": 1989
+      },
+      "interpretation_temporal_fields": {},
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M046",
+      "nominal_group_id": "CA09-5I2-N016"
+    },
+    {
+      "assertion_id": "CA09-5-A51",
+      "region": "CA09-REG-10",
+      "source_ids": [
+        "CA09-5-D47"
+      ],
+      "source_field": "person_name",
+      "source_excerpt": null,
+      "literal_name": "Dominique Vuaillat",
+      "role": "AFFILIATION_P_EN_PUBLICATION",
+      "source_temporal_fields": {
+        "bibliographic_year": 1989
+      },
+      "interpretation_temporal_fields": {},
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M047",
+      "nominal_group_id": "CA09-5I2-N006"
+    },
+    {
+      "assertion_id": "CA09-5-A57",
+      "region": "CA09-REG-25",
+      "source_ids": [
+        "CA09-5-D50"
+      ],
+      "source_field": "new_name",
+      "source_excerpt": null,
+      "literal_name": "Guy Mazière",
+      "role": "REMPLACEMENT_ATTESTE",
+      "source_temporal_fields": {
+        "date": "1992-01-01"
+      },
+      "interpretation_temporal_fields": {},
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M048",
+      "nominal_group_id": "CA09-5I2-N011"
+    },
+    {
+      "assertion_id": "CA09-5-A57",
+      "region": "CA09-REG-25",
+      "source_ids": [
+        "CA09-5-D50"
+      ],
+      "source_field": "previous_name",
+      "source_excerpt": null,
+      "literal_name": "François Rodriguez-Loubet",
+      "role": "TITULAIRE_REMPLACE_MENTIONNE",
+      "source_temporal_fields": {
+        "date": "1992-01-01"
+      },
+      "interpretation_temporal_fields": {},
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M049",
+      "nominal_group_id": "CA09-5I2-N009"
+    },
+    {
+      "assertion_id": "CA09-5-A59",
+      "region": "CA09-REG-23",
+      "source_ids": [
+        "CA09-5-D50"
+      ],
+      "source_field": "person_name",
+      "source_excerpt": null,
+      "literal_name": "François Rodriguez-Loubet",
+      "role": "TITULAIRE_CRA_MENTIONNE",
+      "source_temporal_fields": {
+        "reference_year": 1991,
+        "publication_year": 1992
+      },
+      "interpretation_temporal_fields": {},
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M050",
+      "nominal_group_id": "CA09-5I2-N009"
+    },
+    {
+      "assertion_id": "CA09-5-A65",
+      "region": "CA09-REG-13",
+      "source_ids": [
+        "CA09-5-D57"
+      ],
+      "source_field": "note",
+      "source_excerpt": "et Bernard Chertier P",
+      "literal_name": "Bernard Chertier",
+      "role": "MENTION_P_CONTEXTUELLE",
+      "source_temporal_fields": {},
+      "interpretation_temporal_fields": {},
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M051",
+      "nominal_group_id": "CA09-5I2-N004"
+    },
+    {
+      "assertion_id": "CA09-5-A65",
+      "region": "CA09-REG-13",
+      "source_ids": [
+        "CA09-5-D57"
+      ],
+      "source_field": "note",
+      "source_excerpt": "Remerciements évoquant aussi Robert Neiss H",
+      "literal_name": "Robert Neiss",
+      "role": "MENTION_H_CONTEXTUELLE",
+      "source_temporal_fields": {},
+      "interpretation_temporal_fields": {},
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M052",
+      "nominal_group_id": "CA09-5I2-N027"
+    },
+    {
+      "assertion_id": "CA09-5-A65",
+      "region": "CA09-REG-13",
+      "source_ids": [
+        "CA09-5-D57"
+      ],
+      "source_field": "person_name",
+      "source_excerpt": null,
+      "literal_name": "Guy Mazière",
+      "role": "PRISE_FONCTION_P_RAPPORTEE",
+      "source_temporal_fields": {
+        "year": 1986
+      },
+      "interpretation_temporal_fields": {},
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M053",
+      "nominal_group_id": "CA09-5I2-N011"
+    },
+    {
+      "assertion_id": "CA09-5-A66",
+      "region": "CA09-REG-26",
+      "source_ids": [
+        "CA09-5-D58"
+      ],
+      "source_field": "person_name",
+      "source_excerpt": null,
+      "literal_name": "Eugène Bonifay",
+      "role": "PERIODE_MANDAT_P_RAPPORTEE",
+      "source_temporal_fields": {
+        "start_year": 1980,
+        "end_year": 1992
+      },
+      "interpretation_temporal_fields": {},
+      "authority_link_status": "CANDIDATE_ONLY",
+      "legal_effective_date": null,
+      "authority_id": null,
+      "id": "CA09-5I2-M054",
+      "nominal_group_id": "CA09-5I2-N007"
+    }
+  ],
+  "limits": [
+    "Aucune nouvelle consultation de fac-similé ou notice externe.",
+    "Les deux mentions P et H d'une même personne sont conservées séparément, sans inférence de deux mandats ou d'un mandat unique.",
+    "Les dates bibliographiques et les dates de contexte ne sont pas des bornes de mandat.",
+    "Les groupes normalisés peuvent réunir des homonymes ; pas d'identité personnelle déduite.",
+    "Les noms non retrouvés ne prouvent pas leur absence de Heurist ou de sources privées.",
+    "Aucune création d'autorité, aucun enrichissement d'identifiant ni modification du catalogue Personnes."
+  ]
+}
