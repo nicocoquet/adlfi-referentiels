@@ -1,0 +1,31 @@
+name: CA09.4B.3 — catalogue IGN COM v4
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/territoires-ca09-catalogue-v4.yml'
+  workflow_dispatch:
+jobs:
+  catalogue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Interroger le catalogue officiel
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p catalogue
+          for zone in BLM MAF; do
+            for produit in ADMIN-EXPRESS-COG ADMIN-EXPRESS; do
+              url="https://data.geopf.fr/telechargement/resource/$produit?zone=$zone&format=GPKG&page=1&limit=50"
+              fichier="catalogue/$produit-$zone.json"
+              printf '%s\n' "$url"
+              curl --fail --location --show-error --silent --retry 2 --max-time 60 "$url" -o "$fichier"
+              python3 -m json.tool "$fichier"
+              sha256sum "$fichier"
+            done
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: CA09-4B3-catalogue-IGN
+          path: catalogue/
