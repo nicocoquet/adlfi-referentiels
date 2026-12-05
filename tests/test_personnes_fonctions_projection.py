@@ -1,0 +1,93 @@
+"""Recette synthétique de la simulation privée, sans données nominatives CA09."""
+import copy
+from pathlib import Path
+import sys
+import unittest
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+from projeter_personnes_fonctions_ca09 import project
+
+
+def fixture():
+    pid = "PER-000001"
+    new = "PER-000002"
+    people = {"schema_version": "0.5.0", "publication_status": "PUBLIC_PILOT",
+              "authorities": [{"id": pid, "identifiers": {"idref": "111111111"}, "contributions_count": 1}],
+              "contributions": [{"person_id": pid, "handle": "test-notice"}],
+              "totals": {"authorities": 1, "contributions": 1, "notices": 1}}
+    article = {"id": "test-article", "journal": "gallia", "doi": "10.0000/test", "url": "https://example.org/article"}
+    bibliography = {"schema_version": "0.1.0", "publication_status": "PUBLIC_PILOT",
+                    "articles": [article], "contributions": [{"article_id": article["id"], "person_id": pid,
+                                                               "role": "auteur", "position_in_role": 1}],
+                    "totals": {"articles": 1, "contributions": 1, "authorities": 1}}
+    delta = {"status": "CANDIDAT_NON_VALIDE", "authorities": [
+        {"id": new, "identifiers": {"idref": "222222222"}, "contributions_count": 0}],
+        "articles": [copy.deepcopy(article)],
+        "contributions": [{"article_id": article["id"], "person_id": new, "role": "auteur", "position_in_role": 2}],
+        "sources": [{"id": "test-source", "citation": "Source fictive, 1952, p. 1",
+                     "url": "https://example.org/source", "publication_year": 1952}],
+        "attestations": [{"id": "TERR-CA09-A-9999", "person_id": new, "source_id": "test-source",
+                          "page": "1", "source_name": "A. Exemple", "source_scope": "Ressort fictif",
+                          "function_code": "director_listed", "series": "P", "institution_id": None,
+                          "territory_id": None, "validation": "candidate"}]}
+    return people, bibliography, delta
+
+
+class TestProjectionCA09(unittest.TestCase):
+    def test_reuse_article_and_keep_base(self):
+        p, b, d = fixture()
+        before = copy.deepcopy((p, b, d))
+        result = project(p, b, d)
+        self.assertEqual((p, b, d), before)
+        self.assertEqual(result["personnes"]["authorities"][:1], p["authorities"])
+        self.assertEqual(result["personnes_articles"]["articles"], b["articles"])
+        self.assertEqual(result["personnes_articles"]["contributions"][:1], b["contributions"])
+        self.assertEqual(result["rapport"]["articles_reutilises"], 1)
+        self.assertEqual(result["rapport"]["bibliographie"]["contributions"], 2)
+        self.assertEqual(result["personnes_fonctions"]["attestations"][0]["validation"], "candidate")
+        self.assertTrue(all(result[k]["publication_status"] == "CANDIDAT_NON_VALIDE"
+                            for k in ("personnes", "personnes_articles", "personnes_fonctions")))
+
+    def test_function_only(self):
+        p, b, d = fixture()
+        d["articles"] = []
+        d["contributions"] = []
+        result = project(p, b, d)
+        self.assertEqual(result["rapport"]["personnes"]["authorities"], 2)
+        self.assertEqual(result["rapport"]["bibliographie"]["authorities"], 1)
+
+    def test_unqualified_only_refused(self):
+        p, b, d = fixture()
+        d["articles"], d["contributions"] = [], []
+        d["attestations"][0]["function_code"] = "named_contact_unqualified"
+        with self.assertRaisesRegex(ValueError, "sans preuve"):
+            project(p, b, d)
+
+    def test_differing_metadata_refused(self):
+        p, b, d = fixture()
+        d["articles"][0]["journal"] = "gallia_prehistoire"
+        with self.assertRaisesRegex(ValueError, "Métadonnées divergentes"):
+            project(p, b, d)
+
+    def test_ppn_collision_refused(self):
+        p, b, d = fixture()
+        d["authorities"][0]["identifiers"]["idref"] = p["authorities"][0]["identifiers"]["idref"]
+        with self.assertRaisesRegex(ValueError, "Collision identifiant"):
+            project(p, b, d)
+
+    def test_doi_collision_refused(self):
+        p, b, d = fixture()
+        d["articles"][0]["id"] = "autre-id"
+        with self.assertRaisesRegex(ValueError, "Collision doi"):
+            project(p, b, d)
+
+    def test_already_promoted_refused(self):
+        p, b, d = fixture()
+        d["attestations"][0]["validation"] = "validated"
+        with self.assertRaisesRegex(ValueError, "déjà promue"):
+            project(p, b, d)
+
+
+if __name__ == "__main__":
+    unittest.main()
