@@ -33,7 +33,8 @@ def main():
                 report["catalogue"]={"url":url,"sha256":hashlib.sha256(raw).hexdigest()}
                 break
             except Exception as e: report["attempts"].append({"host":host,"stage":"catalogue","error":str(e)})
-        else: raise RuntimeError("No checksum catalogue available")
+        else: report["acquisition_status"]="CATALOGUE_UNAVAILABLE"
+            return
         for code in ("977","978"):
             candidates=sorted({(md5,path) for md5,path in entries if re.search(r"D"+code+r"(?![0-9])",path,re.I) and path.lower().endswith(".7z") and "SHP" in path.upper()})
             report["sources"][code]={"candidates":candidates,"status":"UNRESOLVED"}
@@ -56,7 +57,9 @@ def main():
                     target.unlink(missing_ok=True)
                     report["attempts"].append({"url":url,"error":str(e)})
         if any(report["sources"].get(c,{}).get("status")!="ACQUIRED_MD5_MATCH" for c in ("977","978")):
-            raise RuntimeError("Incomplete acquisition; inspect report before fallback")
+            report["acquisition_status"]="INCOMPLETE"
+        else:
+            report["acquisition_status"]="COMPLETE"
     finally:
         (a.output/"rapport_CA09_4B_2B.json").write_text(json.dumps(report,indent=2,ensure_ascii=False)+"\n")
         print(json.dumps(report,indent=2,ensure_ascii=False))
