@@ -33,7 +33,8 @@ def main():
                 report["catalogue"]={"url":url,"sha256":hashlib.sha256(raw).hexdigest()}
                 break
             except Exception as e: report["attempts"].append({"host":host,"stage":"catalogue","error":str(e)})
-        else: report["acquisition_status"]="CATALOGUE_UNAVAILABLE"
+        else:
+            report["acquisition_status"]="CATALOGUE_UNAVAILABLE"
             return
         for code in ("977","978"):
             candidates=sorted({(md5,path) for md5,path in entries if re.search(r"D"+code+r"(?![0-9])",path,re.I) and path.lower().endswith(".7z") and "SHP" in path.upper()})
