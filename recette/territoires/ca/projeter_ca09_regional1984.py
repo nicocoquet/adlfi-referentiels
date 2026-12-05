@@ -47,6 +47,8 @@ def area(g):return transform(PROJECT,g).area
 def compositions(reg,src,rows):
     names={key(f["properties"]["nom"]):f["properties"]["code"] for f in src["features"]}
     require(len(names)==101,"Libellés source")
+    require(names[key("La Réunion")]=="974","Libellé Réunion")
+    names[key("Réunion")]="974"
     groups={};all_codes=[]
     for r in reg["regions"]:
         codes=[names[key(n)] for n in r["departements"]]
