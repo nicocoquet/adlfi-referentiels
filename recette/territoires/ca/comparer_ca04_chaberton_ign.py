@@ -26,6 +26,18 @@ DIR=Path(__file__).resolve().parent
 CHRONO=DIR/"ca04-chaberton-chronologie-CANDIDAT.json"
 PRODUCT_SHA="cfa27298bc982d95f03f9e4c0a7524dbdc7b785457d1317b689691d96a0a8a29"
 
+# Reference canonical digest computed independently from artifacts 15921734293
+# and 15923846445. Only the run-specific calibration report hash is excluded.
+CANONICAL_SHA="e62bcdf4fbee1f1192eeeebb2af3912d68a782c8592935c9f5ee546d78edcf31"
+
+def canonical_sha(candidate):
+    normalized=dict(candidate)
+    provenance=dict(candidate["provenance"])
+    del provenance["calage_sha256"]
+    normalized["provenance"]=provenance
+    return hashlib.sha256(json.dumps(normalized,sort_keys=True,separators=(",",":"),
+        ensure_ascii=False,allow_nan=False).encode("utf-8")).hexdigest()
+
 def read_native(archive,root):
     require(sha(archive)==ARCHIVE_SHA,"Archive IGN divergente")
     with SevenZipFile(archive,"r") as arc:
@@ -103,7 +115,9 @@ def main():
         candidate=json.loads(a.candidate.read_bytes())
         previous=json.loads(a.polygon_report.read_bytes())
         chrono=json.loads(CHRONO.read_bytes())
-        require(sha(a.candidate)==previous["product_sha256"]==PRODUCT_SHA,"Produit CA04.5B divergent")
+        require(sha(a.candidate)==previous["product_sha256"],"Intégrité binaire CA04.5B")
+        require(candidate["provenance"]==previous["provenance"],"Provenance CA04.5B divergente")
+        require(canonical_sha(candidate)==CANONICAL_SHA,"Produit canonique CA04.5B divergent")
         require(previous["status"]=="EXPERIMENTAL_NON_VALIDE_NON_PUBLIABLE" and previous["polygons_generated"]==1
             and not previous["mask_integration_authorized"],"Statut candidat")
         require(chrono["events"][1]["entry_into_force"]=="1973-06-30","Chronologie")
@@ -134,7 +148,8 @@ def main():
                 require(not transform(project,g).intersects(window),"Autre département dans la fenêtre "+code)
         gn,mn=compare(poly,new,old,native["05"],project)
         gg,mg=compare(poly,new,old,generalized["05"],project)
-        report.update({"candidate_sha256":PRODUCT_SHA,"polygon_report_sha256":sha(a.polygon_report),
+        report.update({"candidate_sha256":sha(a.candidate),"reference_binary_sha256":PRODUCT_SHA,
+            "candidate_canonical_sha256":canonical_sha(candidate),"polygon_report_sha256":sha(a.polygon_report),
             "chronology_sha256":sha(CHRONO),"source_native":native_prov,
             "source_generalized":{"commit":SOURCE_COMMIT,"path":SOURCE_PATH,"blob":SOURCE_BLOB,
                 "sha256":ssha,"provenance":prov},"metric_crs":2154,"department":"05",
