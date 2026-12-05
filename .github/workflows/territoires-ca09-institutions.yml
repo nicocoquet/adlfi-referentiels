@@ -28,3 +28,9 @@ jobs:
       - name: Contrôler l'audit d'intégrabilité des assertions
         run: |
           python recette/territoires/ca/recette_ca09_5H_integrabilite.py --self-test
+      - name: Contrôler les mentions nominatives et les rapprochements Personnes
+        run: |
+          if [ "$(git hash-object docs/data/personnes.json)" != "3430d0640594279310a0e4455ac42759d0532416" ] || [ "$(git hash-object docs/data/personnes-articles.json)" != "493816b7354ffa80509d3727a3a90275ed9f8f22" ]; then
+            git fetch --no-tags --depth=1 origin 38cd0c2967943eab31d3401e3777df2237f79aca
+          fi
+          python recette/territoires/ca/recette_ca09_5I_personnes.py --self-test
