@@ -5,7 +5,7 @@ import hashlib
 import json
 from pathlib import Path, PurePosixPath
 import sqlite3
-import urllib.request
+import subprocess
 from py7zr import SevenZipFile
 from pyproj import CRS
 from shapely import from_wkb
@@ -82,11 +82,13 @@ def main():
         name = f"ADMIN-EXPRESS-COG_4-0__GPKG_RGAF09UTM20_{zone}_2025-01-01"
         url = BASE + name + "/" + name + ".7z"
         archive = a.output / (name + ".7z")
-        with urllib.request.urlopen(url,timeout=90) as response:
-            data = response.read(source["size"] + 1)
+        subprocess.run(["curl", "--fail", "--location", "--show-error", "--silent",
+                        "--retry", "2", "--connect-timeout", "20", "--max-time", "90",
+                        "--max-filesize", str(source["size"]),
+                        "--output", str(archive), url], check=True)
+        data = archive.read_bytes()
         require(len(data)==source["size"], "Taille archive divergente "+zone)
         require(hashlib.md5(data).hexdigest()==source["md5"], "MD5 IGN divergent "+zone)
-        archive.write_bytes(data)
         folder = a.output / zone
         folder.mkdir()
         with SevenZipFile(archive,"r") as z:
