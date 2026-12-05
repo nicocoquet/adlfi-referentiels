@@ -19,3 +19,6 @@ jobs:
       - name: Contrôler la matrice et les mutations négatives
         run: |
           python recette/territoires/ca/recette_ca09_5D_institutions.py --self-test
+      - name: Contrôler les pilotes institutionnels et les mutations négatives
+        run: |
+          python recette/territoires/ca/recette_ca09_5F_pilotes.py --self-test
