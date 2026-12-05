@@ -47,7 +47,7 @@ def main():
             "local_dates_certified":False,"historical_boundary_certified":False,"masks_generated":0,
             "limits":["Fenêtres de prospection choisies manuellement; couverture effective à contrôler.",
                 "BD ORTHO Historique: années de prise de vue locales à documenter; périodes nominales distinctes.",
-                "Résolution de rendu 5 m, ni résolution native ni précision historique.",
+                f"Résolution de rendu {PIXEL} m, ni résolution native ni précision historique.",
                 "BD TOPO contemporaine: le canal de Givors et le Gier doivent rester distincts.",
                 "Tracé de 1942 et choix de l'axe du cours d'eau non établis.",
                 "Reconstituer le Rhône antérieur aux rattachements de 1967; contrôler les transferts et les enclaves.",
