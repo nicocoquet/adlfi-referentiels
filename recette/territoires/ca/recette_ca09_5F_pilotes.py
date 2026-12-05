@@ -88,9 +88,9 @@ def validate(documents, matrix, recon):
                             require(all(nodes[n]["authority_id"] is None for n in participants), "Observation locale assimilée à un SRA")
                             for original, projected in (("label","literal_label"),("name_P","name_P"),("name_H","name_H"),("person_name","person_name"),("adjoint_name_candidate","adjoint_name_candidate")):
                                 require(x.get(projected)==evidence[0].get(original), f"Forme ou nom altéré : {x['id']}/{projected}")
-                            for key, source_keys in date_keys.items():
-                                if any(evidence[0].get(sk) is not None for sk in source_keys):
-                                    require(key in x, f"Date source perdue : {x['id']}/{key}")
+                            for sk in {sk for keys in date_keys.values() for sk in keys}:
+                                if evidence[0].get(sk) is not None:
+                                    require(any(key in x and sk in keys for key, keys in date_keys.items()), f"Date source perdue : {x['id']}/{sk}")
                         if "reported_date" in x:
                             value=x["reported_date"]
                             size={"DAY":10,"MONTH":7}.get(x.get("precision"))
