@@ -1,0 +1,21 @@
+name: CA09.5D — matrice institutionnelle nationale
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+      - feat/ca-corpus-documentaire-v01
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  recette:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Contrôler la matrice et les mutations négatives
+        run: |
+          python recette/territoires/ca/recette_ca09_5D_institutions.py --self-test
