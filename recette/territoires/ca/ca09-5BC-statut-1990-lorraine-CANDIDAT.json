@@ -1,0 +1,185 @@
+{
+  "schema": "adlfi.ca.ca09.institutions.complement.v1",
+  "status": "DOCUMENTATION_CANDIDATE_NON_PUBLIABLE",
+  "publication_authorized": false,
+  "sources": [
+    {
+      "id": "CA09-5-D06",
+      "uri": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000707994",
+      "title": "Décret 90-404 du 16 mai 1990",
+      "nor": "MCCB9000273D",
+      "date_acte": "1990-05-16",
+      "date_publication": "1990-05-17",
+      "date_effet": "1990-01-01",
+      "qualification": "VERSION_INITIALE_LEGIFRANCE_CONSULTEE_ARTICLES_CIBLES_TABLEAUX_NON_COLLATIONNES",
+      "articles": [
+        1,
+        3,
+        5,
+        28,
+        30,
+        31,
+        33,
+        34,
+        35,
+        36,
+        42,
+        43
+      ]
+    },
+    {
+      "id": "CA09-5-D12",
+      "title": "Julien Trapp, L’archéologie à Metz : institutions, pratiques et résultats : des travaux de Johann Baptist Keune à l’archéologie préventive (1896-2008), thèse, Université de Lorraine, 2012, vol. 1",
+      "uri": "https://docnum.univ-lorraine.fr/public/DDOC_T_2012_0368_TRAPP_vol_1.pdf",
+      "hal": "tel-01749669",
+      "pages": [
+        189,
+        190,
+        194
+      ],
+      "pdf_pages": [
+        190,
+        191,
+        195
+      ],
+      "qualification": "ETUDE_RETROSPECTIVE_PASSAGES_COLLATIONNES_VISUELLEMENT"
+    },
+    {
+      "id": "CA09-5-D13",
+      "title": "Jean-Luc Massy, Autopsie archéologique d’une région : la Lorraine, Les Nouvelles de l’archéologie 27, printemps 1987",
+      "page_cited": 26,
+      "qualification": "REFERENCE_CITEE_PAR_TRAPP_NON_COLLATIONNEE",
+      "uri": "https://www.persee.fr/issue/nda_0242-7702_1987_num_27_1"
+    },
+    {
+      "id": "CA09-5-D14",
+      "title": "Marc Gauthier, Organisation et réglementation de la recherche archéologique en France, Archéologie de la France. 30 ans de découvertes, RMN, 1989",
+      "page_cited": 463,
+      "qualification": "REFERENCE_CITEE_PAR_TRAPP_NON_COLLATIONNEE"
+    },
+    {
+      "id": "CA09-5-D15",
+      "title": "Décret 90-405 du 16 mai 1990 portant statut particulier des conservateurs généraux du patrimoine",
+      "uri": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000524911",
+      "nor": "MCCB9000274D",
+      "date_acte": "1990-05-16",
+      "date_publication": "1990-05-17",
+      "qualification": "VERSION_INITIALE_ARTICLES_CIBLES_CONSULTES",
+      "articles": [
+        1,
+        2,
+        3,
+        14
+      ]
+    }
+  ],
+  "assertions": [
+    {
+      "id": "CA09-5-A11",
+      "type": "REFORME_STATUTAIRE",
+      "source": "CA09-5-D06",
+      "locator": "art. 1, 3, 5, 43",
+      "note": "Corps interministériel de catégorie A, spécialité Archéologie, vocation aux fonctions de direction; effet explicite au 1er janvier 1990."
+    },
+    {
+      "id": "CA09-5-A12",
+      "type": "INTEGRATION_STATUTAIRE",
+      "source": "CA09-5-D06",
+      "locator": "art. 28, 30, 31, 42",
+      "note": "Intégration des conservateurs de l’inventaire général et des fouilles archéologiques suivant leur classe; abrogation du décret 76-840. Tableaux de reclassement non reproduits dans la version HTML."
+    },
+    {
+      "id": "CA09-5-A13",
+      "type": "INTEGRATION_INDIVIDUELLE_FACULTATIVE",
+      "source": "CA09-5-D06",
+      "locator": "art. 33-36",
+      "note": "Directeurs de circonscription: demande dans les trois mois de la publication, avis de commission spéciale, décision ministérielle; reclassement distinct fonctionnaires et non titulaires. Aucun mandat CRA inféré."
+    },
+    {
+      "id": "CA09-5-A14",
+      "type": "REUNION_EFFECTIVE_P_H_RAPPORTEE",
+      "region": "CA09-REG-14",
+      "source": "CA09-5-D12",
+      "locator": "p.189 et 194",
+      "date_text": "fin de l’année 1983",
+      "year": 1983,
+      "month": null,
+      "day": null,
+      "qualification": "ETUDE_RETROSPECTIVE_SOURCE_PRIMAIRE_A_COLLATIONNER",
+      "note": "Michel Colardelle arrive en novembre 1983; ne pas assimiler arrivée et date exacte de fusion. Jean-Luc Massy lui succède en janvier 1985. Aucun alignement personne ni autorité créé."
+    },
+    {
+      "id": "CA09-5-A15",
+      "type": "EFFECTIF_AGREGE_REORGANISATIONS_RAPPORTE",
+      "source": "CA09-5-D12",
+      "locator": "p.189 n.504",
+      "reported_count": 10,
+      "period_start_year": 1983,
+      "period_end_year": 1988,
+      "qualification": "CHIFFRE_SECONDAIRE_A_VERIFIER_D14",
+      "note": "Pas de liste des dix régions ni de dates individuelles. Ne pas extrapoler aux autres régions."
+    },
+    {
+      "id": "CA09-5-A16",
+      "type": "CORPS_CONSERVATEURS_GENERAUX",
+      "source": "CA09-5-D15",
+      "locator": "art.1-3",
+      "note": "Corps distinct, vocation aux fonctions de direction; aucune nomination CRA ou intégration directe des directeurs de circonscription déduite."
+    }
+  ],
+  "regional_additions": [
+    {
+      "region": "CA09-REG-14",
+      "fusion_reported_year": 1983,
+      "fusion_reported_precision": "FIN_ANNEE_NON_BORNEE",
+      "fusion_effective_exact": null,
+      "source_assertions": [
+        "CA09-5-A14"
+      ],
+      "primary_confirmation": false
+    }
+  ],
+  "lacunes": [
+    {
+      "id": "CA09-5-L01",
+      "document": "Décret 86-538 du 14 mars 1986",
+      "status": "VERSION_INITIALE_NON_COLLATIONNEE",
+      "blocking": false
+    },
+    {
+      "id": "CA09-5-L02",
+      "document": "Circulaire du 14 mars 1986",
+      "status": "NON_ACQUISE",
+      "blocking": false
+    },
+    {
+      "id": "CA09-5-L03",
+      "document": "Circulaire du 7 octobre 1991 originale et organigramme",
+      "status": "TRANSCRIPTION_DISPONIBLE_ANNEXE_NON_ACQUISE",
+      "blocking": false
+    },
+    {
+      "id": "CA09-5-L04",
+      "document": "Delestre dir., Les Services régionaux de l’archéologie 1991-2021",
+      "status": "OUVRAGE_NON_ACCES",
+      "blocking": false
+    },
+    {
+      "id": "CA09-5-L05",
+      "document": "Décret 90-404, tableaux de reclassement JORF 17 mai 1990",
+      "status": "FACSIMILE_NON_COLLATIONNE",
+      "blocking": false
+    },
+    {
+      "id": "CA09-5-L06",
+      "document": "Massy 1987, p.26 et Gauthier 1989, p.463",
+      "status": "REFERENCES_A_COLLATIONNER",
+      "blocking": false
+    }
+  ],
+  "limits": [
+    "Conserver le registre CA09.5A et distinguer ses attestations contemporaines des observations rétrospectives.",
+    "Ne pas coder une date journalière ou mensuelle non attestée.",
+    "Aucun changement des autorités, des géométries ni du site."
+  ]
+}
