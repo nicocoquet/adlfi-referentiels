@@ -9,6 +9,7 @@ from recette_ca09_5D_institutions import load, require, dates
 BASE = "recette/territoires/ca/"
 PILOT = BASE + "ca09-5F-pilotes-successions-CANDIDAT.json"
 EXT = BASE + "ca09-5F-extension-quatre-regions-CANDIDAT.json"
+AMB = BASE + "ca09-5F-situations-ambigues-CANDIDAT.json"
 MATRIX = BASE + "ca09-5D-matrice-nationale-CANDIDAT.json"
 RECON = BASE + "ca09-5E-rapprochement-organismes-CANDIDAT.json"
 
@@ -29,6 +30,7 @@ def validate(documents, matrix, recon):
         "through_year": ("through_year",),
         "bibliographic_year": ("bibliographic_year",),
         "act_date": ("date_acte",),
+        "observation_date": ("observation_date",),
     }
     fusion_types = {"REUNION_EFFECTIVE_P_H","REUNION_EFFECTIVE_P_H_RAPPORTEE","REUNION_EFFECTIVE_P_H_ATTESTEE"}
     def unique(key):
@@ -37,6 +39,7 @@ def validate(documents, matrix, recon):
     for doc in documents:
         require(doc["publication_authorized"] is False and doc["status"]=="DOCUMENTATION_CANDIDATE_NON_PUBLIABLE","Publication interdite")
         count = {k:0 for k in totals}
+        ambiguous = doc["schema"]=="adlfi.ca.ca09.institutions.ambiguous-pilots.v1"
         covered = set()
         for d in doc["dossiers"]:
             unique(d["id"])
@@ -54,9 +57,15 @@ def validate(documents, matrix, recon):
                 else:
                     require(n["kind"]=="ANALYTICAL_PLACEHOLDER" and n["authority_id"] is None, f"Autorité inventée : {n['id']}")
                     count["analytical_placeholders"]+=1
+                    if ambiguous:
+                        require(n.get("analytical_role") in {"FUNCTION_OR_SPECIALTY","MENTION_DENOMINATION"}, f"Participant ambigu promu en service : {n['id']}")
             require({n["region"] for n in nodes.values() if n["authority_id"]}==rids, "SRA existants manquants")
             expected_rel = {x["relation"]["id"] for r in rids for field in ("administrative_attachments","existing_successions") for x in rows[r][field]}
             require(set(d["existing_relation_ids"])==expected_rel and len(d["existing_relation_ids"])==len(expected_rel),"Relations existantes")
+            if ambiguous:
+                expected = sorted(k for k,v in a.items() if v.get("region") in rids)
+                observed = sorted(k for x in d["events"] if x["type"]!="DENOMINATION_NATIONALE" for k in x["assertion_ids"])
+                require(expected==observed, f"Perte ou duplication de preuve locale : {d['id']}")
             for field in ("events","hypotheses"):
                 for x in d[field]:
                     unique(x["id"]); count[field]+=1
@@ -74,6 +83,14 @@ def validate(documents, matrix, recon):
                         for key, source_keys in date_keys.items():
                             if key in x:
                                 require(any(ev.get(sk)==x[key] for ev in evidence for sk in source_keys), f"Date non justifiée : {x['id']}/{key}")
+                        if ambiguous and x["type"]!="DENOMINATION_NATIONALE":
+                            require(len(evidence)==1 and x["type"]==(evidence[0].get("type") or evidence[0].get("qualification")), f"Requalification non justifiée : {x['id']}")
+                            require(all(nodes[n]["authority_id"] is None for n in participants), "Observation locale assimilée à un SRA")
+                            for original, projected in (("label","literal_label"),("name_P","name_P"),("name_H","name_H"),("person_name","person_name"),("adjoint_name_candidate","adjoint_name_candidate")):
+                                require(x.get(projected)==evidence[0].get(original), f"Forme ou nom altéré : {x['id']}/{projected}")
+                            for key, source_keys in date_keys.items():
+                                if any(evidence[0].get(sk) is not None for sk in source_keys):
+                                    require(key in x, f"Date source perdue : {x['id']}/{key}")
                         if "reported_date" in x:
                             value=x["reported_date"]
                             size={"DAY":10,"MONTH":7}.get(x.get("precision"))
@@ -98,14 +115,14 @@ def validate(documents, matrix, recon):
             require(l["blocking"] is False and set(l["regions"])<=set(rows), "Lacune bloquante ou région inconnue")
         dates(doc)
         for k,v in count.items(): totals[k]+=v
-    require(totals==dict(dossiers=7,regions=8,events=26,hypotheses=20,supplementary_observations=4,existing_ser_references=8,analytical_placeholders=19,authorized_master_changes=0), "Périmètre des pilotes")
+    require(totals==dict(dossiers=13,regions=14,events=48,hypotheses=32,supplementary_observations=4,existing_ser_references=14,analytical_placeholders=32,authorized_master_changes=0), "Périmètre des pilotes")
     return totals
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--self-test",action="store_true")
     args=parser.parse_args()
-    docs=[load(PILOT),load(EXT)]
+    docs=[load(PILOT),load(EXT),load(AMB)]
     for doc in docs:
         for ref in doc["inputs"]: load(ref["path"],ref["blob"])
     m,r=load(MATRIX),load(RECON)
@@ -121,6 +138,11 @@ def main():
         bad=copy.deepcopy(docs); bad[0]["dossiers"][2]["events"][4]["region_ids"].pop(); mutations.append(bad)
         bad=copy.deepcopy(docs); bad[1]["dossiers"][0]["existing_relation_ids"]=[]; mutations.append(bad)
         bad=copy.deepcopy(docs); bad[1]["acquisition_followup"][0]["blocking"]=True; mutations.append(bad)
+        bad=copy.deepcopy(docs); bad[2]["dossiers"][0]["events"][0]["type"]="MEME_NOM_MENTIONNE"; mutations.append(bad)
+        bad=copy.deepcopy(docs); bad[2]["dossiers"][2]["events"][0]["literal_label"]="SRA Poitou-Charentes"; mutations.append(bad)
+        bad=copy.deepcopy(docs); bad[2]["dossiers"][3]["nodes"][0]["analytical_role"]="INSTITUTION"; mutations.append(bad)
+        bad=copy.deepcopy(docs); del bad[2]["dossiers"][0]["events"][0]["bibliographic_year"]; mutations.append(bad)
+        bad=copy.deepcopy(docs); bad[2]["dossiers"][2]["events"][2]["participants"]=["POI-SRA"]; mutations.append(bad)
         for i,bad in enumerate(mutations):
             try: validate(bad,m,r)
             except ValueError: continue
