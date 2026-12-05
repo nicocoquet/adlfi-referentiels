@@ -27,7 +27,7 @@ def main():
                 entries=[]
                 for line in raw.decode("utf-8-sig").splitlines():
                     m=re.match(r"^([0-9a-fA-F]{32})\s+\*?(.+)$",line)
-                    if m and EDITION in m[2]: entries.append((m[1].lower(),m[2]))
+                    if m and EDITION in m[2]: entries.append((m[1].lower(),m[2].removeprefix("./")))
                 if not entries: raise ValueError("No matching edition in checksum catalogue")
                 (a.output/"all.md5").write_bytes(raw)
                 report["catalogue"]={"url":url,"sha256":hashlib.sha256(raw).hexdigest()}
@@ -35,7 +35,7 @@ def main():
             except Exception as e: report["attempts"].append({"host":host,"stage":"catalogue","error":str(e)})
         else: raise RuntimeError("No checksum catalogue available")
         for code in ("977","978"):
-            candidates=[(md5,path) for md5,path in entries if re.search(r"D"+code+r"(?![0-9])",path,re.I) and path.lower().endswith(".7z") and "SHP" in path.upper()]
+            candidates=sorted({(md5,path) for md5,path in entries if re.search(r"D"+code+r"(?![0-9])",path,re.I) and path.lower().endswith(".7z") and "SHP" in path.upper()})
             report["sources"][code]={"candidates":candidates,"status":"UNRESOLVED"}
             if len(candidates)!=1: continue
             md5,path=candidates[0]
