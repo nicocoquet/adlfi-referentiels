@@ -1,0 +1,1090 @@
+{
+  "schema": "adlfi.ca.ca09.institutions.remaining-pilots.v1",
+  "status": "DOCUMENTATION_CANDIDATE_NON_PUBLIABLE",
+  "publication_authorized": false,
+  "input_commit": "7724d2481052a91e46ba2f1920e6c493bcfac966",
+  "inputs": [
+    {
+      "path": "recette/territoires/ca/ca09-5D-matrice-nationale-CANDIDAT.json",
+      "blob": "441ba3d5c052e5fd1275cced7b9e1b70f7a2edfa"
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5E-rapprochement-organismes-CANDIDAT.json",
+      "blob": "9eeec51592bdcc4f9428d4d647434f6399be36a7"
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5F-pilotes-successions-CANDIDAT.json",
+      "blob": "79c21e0e0a70bac2cab69dec59da18e47e0de085"
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5F-extension-quatre-regions-CANDIDAT.json",
+      "blob": "7dade6940ee9a58a848f020d1251329f02d66c11"
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5F-situations-ambigues-CANDIDAT.json",
+      "blob": "3694184b2ae4480b5a4167057c3f28bbc403d038"
+    }
+  ],
+  "source_review_policy": "Reprise des assertions déposées, sans nouvelle collation ni vérification bibliographique externe.",
+  "dossiers": [
+    {
+      "id": "CA09-5F-IDF",
+      "regions": [
+        "CA09-REG-03"
+      ],
+      "nodes": [
+        {
+          "id": "IDF-H",
+          "label": "Fonction ou spécialité H",
+          "region": "CA09-REG-03",
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "analytical_role": "MENTION_DENOMINATION",
+          "authority_id": null,
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "IDF-SRA",
+          "label": "Service régional de l’archéologie Île-de-France",
+          "region": "CA09-REG-03",
+          "kind": "EXISTING_SER_REFERENCE",
+          "analytical_role": "EXISTING_AUTHORITY",
+          "authority_id": "SER-0007",
+          "authority_creation_authorized": false
+        }
+      ],
+      "events": [
+        {
+          "id": "IDF-E01",
+          "type": "DENOMINATION_H_ATTESTEE_NOTICE",
+          "assertion_ids": [
+            "CA09-5-A67"
+          ],
+          "legal_effective_date": null,
+          "participants": [
+            "IDF-H"
+          ],
+          "note": "Direction H mentionnée dans la notice des journées; original non consulté.",
+          "event_start": "1990-05-18",
+          "event_end": "1990-05-19"
+        },
+        {
+          "id": "IDF-E90",
+          "type": "DENOMINATION_NATIONALE",
+          "assertion_ids": [
+            "CA09-5-A04"
+          ],
+          "legal_effective_date": null,
+          "act_date": "1991-10-07",
+          "participants": [
+            "IDF-SRA"
+          ],
+          "note": "Contexte national ; aucun effet local daté."
+        }
+      ],
+      "hypotheses": [
+        {
+          "id": "IDF-H01",
+          "type": "TRANSITION_VERS_SRA_A_ETABLIR",
+          "participants": [
+            "IDF-H",
+            "IDF-SRA"
+          ],
+          "assertion_ids": [
+            "CA09-5-A67",
+            "CA09-5-A04"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "Aucune date de réunion ni identification du prédécesseur.",
+          "proposed_master_relation": null
+        }
+      ],
+      "supplementary_observations": [],
+      "existing_relation_ids": [
+        "RSE-0007"
+      ],
+      "decision": "Conserver SER-0007 et les dates existantes du catalogue. Aucune modification ni relation proposée."
+    },
+    {
+      "id": "CA09-5F-CEN",
+      "regions": [
+        "CA09-REG-04"
+      ],
+      "nodes": [
+        {
+          "id": "CEN-P",
+          "label": "Fonction ou spécialité P",
+          "region": "CA09-REG-04",
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "analytical_role": "FUNCTION_OR_SPECIALTY",
+          "authority_id": null,
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "CEN-H",
+          "label": "Fonction ou spécialité H",
+          "region": "CA09-REG-04",
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "analytical_role": "FUNCTION_OR_SPECIALTY",
+          "authority_id": null,
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "CEN-SRA",
+          "label": "Service régional de l’archéologie Centre-Val de Loire",
+          "region": "CA09-REG-04",
+          "kind": "EXISTING_SER_REFERENCE",
+          "analytical_role": "EXISTING_AUTHORITY",
+          "authority_id": "SER-0011",
+          "authority_creation_authorized": false
+        }
+      ],
+      "events": [
+        {
+          "id": "CEN-E01",
+          "type": "NOMS_DISTINCTS",
+          "assertion_ids": [
+            "CA09-5-A43"
+          ],
+          "legal_effective_date": null,
+          "participants": [
+            "CEN-P",
+            "CEN-H"
+          ],
+          "note": "Deux noms dans la liste de 1986; pagination précise et date de référence non établies.",
+          "bibliographic_year": 1986,
+          "name_P": "Jackie Despriée",
+          "name_H": "Alain Ferdière",
+          "person_id": null
+        },
+        {
+          "id": "CEN-E90",
+          "type": "DENOMINATION_NATIONALE",
+          "assertion_ids": [
+            "CA09-5-A04"
+          ],
+          "legal_effective_date": null,
+          "act_date": "1991-10-07",
+          "participants": [
+            "CEN-SRA"
+          ],
+          "note": "Contexte national ; aucun effet local daté."
+        }
+      ],
+      "hypotheses": [
+        {
+          "id": "CEN-H01",
+          "type": "TRANSITION_VERS_SRA_A_ETABLIR",
+          "participants": [
+            "CEN-P",
+            "CEN-H",
+            "CEN-SRA"
+          ],
+          "assertion_ids": [
+            "CA09-5-A43",
+            "CA09-5-A04"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "Ne pas déduire deux autorités distinctes de deux fonctions.",
+          "proposed_master_relation": null
+        }
+      ],
+      "supplementary_observations": [],
+      "existing_relation_ids": [
+        "RSE-0011"
+      ],
+      "decision": "Conserver SER-0011 et les dates existantes du catalogue. Aucune modification ni relation proposée."
+    },
+    {
+      "id": "CA09-5F-PDL",
+      "regions": [
+        "CA09-REG-08"
+      ],
+      "nodes": [
+        {
+          "id": "PDL-P",
+          "label": "Fonction ou spécialité P",
+          "region": "CA09-REG-08",
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "analytical_role": "FUNCTION_OR_SPECIALTY",
+          "authority_id": null,
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "PDL-H",
+          "label": "Fonction ou spécialité H",
+          "region": "CA09-REG-08",
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "analytical_role": "FUNCTION_OR_SPECIALTY",
+          "authority_id": null,
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "PDL-SRA",
+          "label": "Service régional de l’archéologie Pays de la Loire",
+          "region": "CA09-REG-08",
+          "kind": "EXISTING_SER_REFERENCE",
+          "analytical_role": "EXISTING_AUTHORITY",
+          "authority_id": "SER-0005",
+          "authority_creation_authorized": false
+        }
+      ],
+      "events": [
+        {
+          "id": "PDL-E01",
+          "type": "NOMS_DISTINCTS",
+          "assertion_ids": [
+            "CA09-5-A44"
+          ],
+          "legal_effective_date": null,
+          "participants": [
+            "PDL-P",
+            "PDL-H"
+          ],
+          "note": "Deux titulaires mentionnés en 1986.",
+          "bibliographic_year": 1986,
+          "name_P": "Jean L'Helgouach",
+          "name_H": "Gérard Aubin",
+          "person_id": null
+        },
+        {
+          "id": "PDL-E02",
+          "type": "FIN_FONCTION_P_RAPPORTEE",
+          "assertion_ids": [
+            "CA09-5-A40"
+          ],
+          "legal_effective_date": null,
+          "participants": [
+            "PDL-P"
+          ],
+          "note": "Fin de fonction de Jean L'Helgouac'h en 1989, non disparition d'une institution.",
+          "reported_year": 1989,
+          "person_name": "Jean L'Helgouac'h",
+          "person_id": null
+        },
+        {
+          "id": "PDL-E90",
+          "type": "DENOMINATION_NATIONALE",
+          "assertion_ids": [
+            "CA09-5-A04"
+          ],
+          "legal_effective_date": null,
+          "act_date": "1991-10-07",
+          "participants": [
+            "PDL-SRA"
+          ],
+          "note": "Contexte national ; aucun effet local daté."
+        }
+      ],
+      "hypotheses": [
+        {
+          "id": "PDL-H01",
+          "type": "TRANSITION_VERS_SRA_A_ETABLIR",
+          "participants": [
+            "PDL-P",
+            "PDL-H",
+            "PDL-SRA"
+          ],
+          "assertion_ids": [
+            "CA09-5-A40",
+            "CA09-5-A44",
+            "CA09-5-A04"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "La fin du mandat P ne date pas la fusion.",
+          "proposed_master_relation": null
+        }
+      ],
+      "supplementary_observations": [],
+      "existing_relation_ids": [
+        "RSE-0005"
+      ],
+      "decision": "Conserver SER-0005 et les dates existantes du catalogue. Aucune modification ni relation proposée."
+    },
+    {
+      "id": "CA09-5F-LIM",
+      "regions": [
+        "CA09-REG-10"
+      ],
+      "nodes": [
+        {
+          "id": "LIM-P",
+          "label": "Fonction ou spécialité P",
+          "region": "CA09-REG-10",
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "analytical_role": "FUNCTION_OR_SPECIALTY",
+          "authority_id": null,
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "LIM-SRA",
+          "label": "Service régional de l’archéologie Limousin",
+          "region": "CA09-REG-10",
+          "kind": "EXISTING_SER_REFERENCE",
+          "analytical_role": "EXISTING_AUTHORITY",
+          "authority_id": "SER-0017",
+          "authority_creation_authorized": false
+        }
+      ],
+      "events": [
+        {
+          "id": "LIM-E01",
+          "type": "FONCTION_P_ATTESTEE_EN_PUBLICATION",
+          "assertion_ids": [
+            "CA09-5-A51"
+          ],
+          "legal_effective_date": null,
+          "participants": [
+            "LIM-P"
+          ],
+          "note": "Affiliation bibliographique, pas intervalle de mandat.",
+          "bibliographic_year": 1989,
+          "person_name": "Dominique Vuaillat",
+          "person_id": null
+        },
+        {
+          "id": "LIM-E90",
+          "type": "DENOMINATION_NATIONALE",
+          "assertion_ids": [
+            "CA09-5-A04"
+          ],
+          "legal_effective_date": null,
+          "act_date": "1991-10-07",
+          "participants": [
+            "LIM-SRA"
+          ],
+          "note": "Contexte national ; aucun effet local daté."
+        }
+      ],
+      "hypotheses": [
+        {
+          "id": "LIM-H01",
+          "type": "TRANSITION_VERS_SRA_A_ETABLIR",
+          "participants": [
+            "LIM-P",
+            "LIM-SRA"
+          ],
+          "assertion_ids": [
+            "CA09-5-A51",
+            "CA09-5-A04"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "Le ressort et l'identité du service antérieur restent à documenter.",
+          "proposed_master_relation": null
+        }
+      ],
+      "supplementary_observations": [],
+      "existing_relation_ids": [
+        "RSE-0017",
+        "RSE-0033"
+      ],
+      "decision": "Conserver SER-0017 et les dates existantes du catalogue. Aucune modification ni relation proposée."
+    },
+    {
+      "id": "CA09-5F-AQU",
+      "regions": [
+        "CA09-REG-11"
+      ],
+      "nodes": [
+        {
+          "id": "AQU-P",
+          "label": "Fonction ou spécialité P",
+          "region": "CA09-REG-11",
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "analytical_role": "FUNCTION_OR_SPECIALTY",
+          "authority_id": null,
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "AQU-H",
+          "label": "Fonction ou spécialité H",
+          "region": "CA09-REG-11",
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "analytical_role": "FUNCTION_OR_SPECIALTY",
+          "authority_id": null,
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "AQU-U",
+          "label": "Service rapporté — identité non résolue",
+          "region": "CA09-REG-11",
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "analytical_role": "REPORTED_SERVICE",
+          "authority_id": null,
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "AQU-SRA",
+          "label": "Service régional de l’archéologie Aquitaine",
+          "region": "CA09-REG-11",
+          "kind": "EXISTING_SER_REFERENCE",
+          "analytical_role": "EXISTING_AUTHORITY",
+          "authority_id": "SER-0016",
+          "authority_creation_authorized": false
+        }
+      ],
+      "events": [
+        {
+          "id": "AQU-E01",
+          "type": "NOMS_DISTINCTS",
+          "assertion_ids": [
+            "CA09-5-A41"
+          ],
+          "legal_effective_date": null,
+          "participants": [
+            "AQU-P",
+            "AQU-H"
+          ],
+          "note": "Deux noms distincts en 1986.",
+          "bibliographic_year": 1986,
+          "name_P": "Jean-Philippe Rigaud",
+          "name_H": "Pierre Garmy",
+          "person_id": null
+        },
+        {
+          "id": "AQU-E02",
+          "type": "SERVICE_UNIFIE_ATTESTE_AU_PLUS_TARD",
+          "assertion_ids": [
+            "CA09-5-A39"
+          ],
+          "legal_effective_date": null,
+          "participants": [
+            "AQU-U"
+          ],
+          "note": "Service unifié attesté au plus tard en 1992; la valeur 1991 d'Organismes reste compatible.",
+          "terminus_ante_quem_year": 1992
+        },
+        {
+          "id": "AQU-E90",
+          "type": "DENOMINATION_NATIONALE",
+          "assertion_ids": [
+            "CA09-5-A04"
+          ],
+          "legal_effective_date": null,
+          "act_date": "1991-10-07",
+          "participants": [
+            "AQU-SRA"
+          ],
+          "note": "Contexte national ; aucun effet local daté."
+        }
+      ],
+      "hypotheses": [
+        {
+          "id": "AQU-H01",
+          "type": "DATE_REUNION_A_ETABLIR",
+          "participants": [
+            "AQU-P",
+            "AQU-H",
+            "AQU-U",
+            "AQU-SRA"
+          ],
+          "assertion_ids": [
+            "CA09-5-A39",
+            "CA09-5-A41"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "Ne pas déduire un intervalle juridique 1986–1992 de deux types d'observation.",
+          "proposed_master_relation": null
+        },
+        {
+          "id": "AQU-H02",
+          "type": "IDENTITE_SERVICE_UNIFIE_SRA_A_ETABLIR",
+          "participants": [
+            "AQU-P",
+            "AQU-H",
+            "AQU-U",
+            "AQU-SRA"
+          ],
+          "assertion_ids": [
+            "CA09-5-A39",
+            "CA09-5-A04"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "Ne pas assimiler automatiquement l'état unifié rapporté à l'autorité SRA.",
+          "proposed_master_relation": null
+        }
+      ],
+      "supplementary_observations": [],
+      "existing_relation_ids": [
+        "RSE-0016",
+        "RSE-0032"
+      ],
+      "decision": "Conserver SER-0016 et les dates existantes du catalogue. Aucune modification ni relation proposée."
+    },
+    {
+      "id": "CA09-5F-MIP",
+      "regions": [
+        "CA09-REG-12"
+      ],
+      "nodes": [
+        {
+          "id": "MIP-CTX",
+          "label": "Rappel de réforme nationale",
+          "region": "CA09-REG-12",
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "analytical_role": "NATIONAL_CONTEXT",
+          "authority_id": null,
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "MIP-SRA",
+          "label": "Service régional de l’archéologie Midi-Pyrénées",
+          "region": "CA09-REG-12",
+          "kind": "EXISTING_SER_REFERENCE",
+          "analytical_role": "EXISTING_AUTHORITY",
+          "authority_id": "SER-0015",
+          "authority_creation_authorized": false
+        }
+      ],
+      "events": [
+        {
+          "id": "MIP-E01",
+          "type": "REFORME_NATIONALE_RAPPELEE_DANS_BSR_REGIONAL",
+          "assertion_ids": [
+            "CA09-5-A50"
+          ],
+          "legal_effective_date": null,
+          "participants": [
+            "MIP-CTX"
+          ],
+          "note": "Rappel général de la réforme dans le BSR 2014; aucun événement local déduit.",
+          "reported_period": "vers 1991"
+        },
+        {
+          "id": "MIP-E90",
+          "type": "DENOMINATION_NATIONALE",
+          "assertion_ids": [
+            "CA09-5-A04"
+          ],
+          "legal_effective_date": null,
+          "act_date": "1991-10-07",
+          "participants": [
+            "MIP-SRA"
+          ],
+          "note": "Contexte national ; aucun effet local daté."
+        }
+      ],
+      "hypotheses": [
+        {
+          "id": "MIP-H01",
+          "type": "DOCUMENTATION_LOCALE_A_ACQUERIR",
+          "participants": [
+            "MIP-CTX",
+            "MIP-SRA"
+          ],
+          "assertion_ids": [
+            "CA09-5-A50",
+            "CA09-5-A04"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "Le BSR régional rappelle une évolution nationale; aucune date de fusion locale.",
+          "proposed_master_relation": null
+        }
+      ],
+      "supplementary_observations": [],
+      "existing_relation_ids": [
+        "RSE-0015",
+        "RSE-0031"
+      ],
+      "decision": "Conserver SER-0015 et les dates existantes du catalogue. Aucune modification ni relation proposée."
+    },
+    {
+      "id": "CA09-5F-CHA",
+      "regions": [
+        "CA09-REG-13"
+      ],
+      "nodes": [
+        {
+          "id": "CHA-P",
+          "label": "Fonction ou spécialité P",
+          "region": "CA09-REG-13",
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "analytical_role": "FUNCTION_OR_SPECIALTY",
+          "authority_id": null,
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "CHA-SRA",
+          "label": "Service régional de l’archéologie Champagne-Ardenne",
+          "region": "CA09-REG-13",
+          "kind": "EXISTING_SER_REFERENCE",
+          "analytical_role": "EXISTING_AUTHORITY",
+          "authority_id": "SER-0020",
+          "authority_creation_authorized": false
+        }
+      ],
+      "events": [
+        {
+          "id": "CHA-E01",
+          "type": "PRISE_FONCTION_P_RAPPORTEE",
+          "assertion_ids": [
+            "CA09-5-A65"
+          ],
+          "legal_effective_date": null,
+          "participants": [
+            "CHA-P"
+          ],
+          "note": "Prise de fonction P en 1986; aucune période des autres titulaires inférée.",
+          "reported_year": 1986,
+          "person_name": "Guy Mazière",
+          "person_id": null
+        },
+        {
+          "id": "CHA-E90",
+          "type": "DENOMINATION_NATIONALE",
+          "assertion_ids": [
+            "CA09-5-A04"
+          ],
+          "legal_effective_date": null,
+          "act_date": "1991-10-07",
+          "participants": [
+            "CHA-SRA"
+          ],
+          "note": "Contexte national ; aucun effet local daté."
+        }
+      ],
+      "hypotheses": [
+        {
+          "id": "CHA-H01",
+          "type": "TRANSITION_VERS_SRA_A_ETABLIR",
+          "participants": [
+            "CHA-P",
+            "CHA-SRA"
+          ],
+          "assertion_ids": [
+            "CA09-5-A65",
+            "CA09-5-A04"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "Ne pas déduire la fusion de la prise de fonction.",
+          "proposed_master_relation": null
+        }
+      ],
+      "supplementary_observations": [],
+      "existing_relation_ids": [
+        "RSE-0020",
+        "RSE-0036"
+      ],
+      "decision": "Conserver SER-0020 et les dates existantes du catalogue. Aucune modification ni relation proposée."
+    },
+    {
+      "id": "CA09-5F-AUV",
+      "regions": [
+        "CA09-REG-18"
+      ],
+      "nodes": [
+        {
+          "id": "AUV-L",
+          "label": "Mention de dénomination",
+          "region": "CA09-REG-18",
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "analytical_role": "MENTION_DENOMINATION",
+          "authority_id": null,
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "AUV-SRA",
+          "label": "Service régional de l’archéologie Auvergne",
+          "region": "CA09-REG-18",
+          "kind": "EXISTING_SER_REFERENCE",
+          "analytical_role": "EXISTING_AUTHORITY",
+          "authority_id": "SER-0028",
+          "authority_creation_authorized": false
+        }
+      ],
+      "events": [
+        {
+          "id": "AUV-E01",
+          "type": "DENOMINATION_COMMUNE_CATALOGUE",
+          "assertion_ids": [
+            "CA09-5-A48"
+          ],
+          "legal_effective_date": null,
+          "participants": [
+            "AUV-L"
+          ],
+          "note": "Dénomination commune issue du catalogue; original à acquérir.",
+          "reported_year": 1990
+        },
+        {
+          "id": "AUV-E90",
+          "type": "DENOMINATION_NATIONALE",
+          "assertion_ids": [
+            "CA09-5-A04"
+          ],
+          "legal_effective_date": null,
+          "act_date": "1991-10-07",
+          "participants": [
+            "AUV-SRA"
+          ],
+          "note": "Contexte national ; aucun effet local daté."
+        }
+      ],
+      "hypotheses": [
+        {
+          "id": "AUV-H01",
+          "type": "PORTEE_DENOMINATION_A_ETABLIR",
+          "participants": [
+            "AUV-L",
+            "AUV-SRA"
+          ],
+          "assertion_ids": [
+            "CA09-5-A48",
+            "CA09-5-A04"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "La notice seule ne permet pas de dater une fusion ou d'établir la continuité.",
+          "proposed_master_relation": null
+        }
+      ],
+      "supplementary_observations": [],
+      "existing_relation_ids": [
+        "RSE-0028",
+        "RSE-0044"
+      ],
+      "decision": "Conserver SER-0028 et les dates existantes du catalogue. Aucune modification ni relation proposée."
+    },
+    {
+      "id": "CA09-5F-RHA",
+      "regions": [
+        "CA09-REG-19"
+      ],
+      "nodes": [
+        {
+          "id": "RHA-LEAD",
+          "label": "Piste documentaire non validée",
+          "region": "CA09-REG-19",
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "analytical_role": "RESEARCH_LEAD",
+          "authority_id": null,
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "RHA-SRA",
+          "label": "Service régional de l’archéologie Rhône-Alpes",
+          "region": "CA09-REG-19",
+          "kind": "EXISTING_SER_REFERENCE",
+          "analytical_role": "EXISTING_AUTHORITY",
+          "authority_id": "SER-0029",
+          "authority_creation_authorized": false
+        }
+      ],
+      "events": [
+        {
+          "id": "RHA-E01",
+          "type": "PISTE_FUSION_NON_VALIDEE",
+          "assertion_ids": [
+            "CA09-5-A49"
+          ],
+          "legal_effective_date": null,
+          "participants": [
+            "RHA-LEAD"
+          ],
+          "note": "Piste secondaire non validée; 1989 exclu des dates de fusion établies.",
+          "reported_year": 1989
+        },
+        {
+          "id": "RHA-E90",
+          "type": "DENOMINATION_NATIONALE",
+          "assertion_ids": [
+            "CA09-5-A04"
+          ],
+          "legal_effective_date": null,
+          "act_date": "1991-10-07",
+          "participants": [
+            "RHA-SRA"
+          ],
+          "note": "Contexte national ; aucun effet local daté."
+        }
+      ],
+      "hypotheses": [
+        {
+          "id": "RHA-H01",
+          "type": "VERIFICATION_PISTE_1989",
+          "participants": [
+            "RHA-LEAD",
+            "RHA-SRA"
+          ],
+          "assertion_ids": [
+            "CA09-5-A49"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "Retrouver la preuve documentaire originale avant toute qualification d'événement.",
+          "proposed_master_relation": null
+        }
+      ],
+      "supplementary_observations": [],
+      "existing_relation_ids": [
+        "RSE-0029",
+        "RSE-0045"
+      ],
+      "decision": "Conserver SER-0029 et les dates existantes du catalogue. Aucune modification ni relation proposée."
+    },
+    {
+      "id": "CA09-5F-GUA",
+      "regions": [
+        "CA09-REG-22"
+      ],
+      "nodes": [
+        {
+          "id": "GUA-U",
+          "label": "Service rapporté — identité non résolue",
+          "region": "CA09-REG-22",
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "analytical_role": "REPORTED_SERVICE",
+          "authority_id": null,
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "GUA-SRA",
+          "label": "Service régional de l’archéologie Guadeloupe",
+          "region": "CA09-REG-22",
+          "kind": "EXISTING_SER_REFERENCE",
+          "analytical_role": "EXISTING_AUTHORITY",
+          "authority_id": "SER-0033",
+          "authority_creation_authorized": false
+        }
+      ],
+      "events": [
+        {
+          "id": "GUA-E01",
+          "type": "CREATION_SRA_RAPPORTEE",
+          "assertion_ids": [
+            "CA09-5-A60"
+          ],
+          "legal_effective_date": null,
+          "participants": [
+            "GUA-U"
+          ],
+          "note": "Création du SRA rapportée pour 1992 par calcul à partir du BSR 1997; pas de jour, mois ni fusion P/H établis.",
+          "reported_year": 1992
+        }
+      ],
+      "hypotheses": [
+        {
+          "id": "GUA-H01",
+          "type": "IDENTITE_DIRECTION_ANTERIEURE_SRA_A_ETABLIR",
+          "participants": [
+            "GUA-U",
+            "GUA-SRA"
+          ],
+          "assertion_ids": [
+            "CA09-5-A60"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "Le bilan mentionne l'ancienne direction; nature de la transition non déterminée.",
+          "proposed_master_relation": null
+        }
+      ],
+      "supplementary_observations": [],
+      "existing_relation_ids": [
+        "RSE-0049"
+      ],
+      "decision": "Conserver SER-0033 et les dates existantes du catalogue. Aucune modification ni relation proposée."
+    },
+    {
+      "id": "CA09-5F-REU",
+      "regions": [
+        "CA09-REG-24"
+      ],
+      "nodes": [
+        {
+          "id": "REU-DIR",
+          "label": "Direction rapportée — identité non résolue",
+          "region": "CA09-REG-24",
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "analytical_role": "REPORTED_SERVICE",
+          "authority_id": null,
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "REU-U",
+          "label": "Service rapporté — identité non résolue",
+          "region": "CA09-REG-24",
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "analytical_role": "REPORTED_SERVICE",
+          "authority_id": null,
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "REU-SRA",
+          "label": "Service régional de l’archéologie de La Réunion",
+          "region": "CA09-REG-24",
+          "kind": "EXISTING_SER_REFERENCE",
+          "analytical_role": "EXISTING_AUTHORITY",
+          "authority_id": "SER-0094",
+          "authority_creation_authorized": false
+        }
+      ],
+      "events": [
+        {
+          "id": "REU-E01",
+          "type": "CREATION_DIRECTION_RAPPORTEE",
+          "assertion_ids": [
+            "CA09-5-A61"
+          ],
+          "legal_effective_date": null,
+          "participants": [
+            "REU-DIR"
+          ],
+          "note": "Création de direction rapportée par le rapport budgétaire de 1973; acte et fonctionnement non établis.",
+          "reported_year": 1973
+        },
+        {
+          "id": "REU-E02",
+          "type": "CREATION_SRA_RAPPORTEE",
+          "assertion_ids": [
+            "CA09-5-A62"
+          ],
+          "legal_effective_date": null,
+          "participants": [
+            "REU-U"
+          ],
+          "note": "Création du SRA rapportée pour 2010; compatible avec SER-0094, sans preuve de continuité depuis 1973.",
+          "reported_year": 2010
+        }
+      ],
+      "hypotheses": [
+        {
+          "id": "REU-H01",
+          "type": "CONTINUITE_OU_DISCONTINUITE_A_ETABLIR",
+          "participants": [
+            "REU-DIR",
+            "REU-U",
+            "REU-SRA"
+          ],
+          "assertion_ids": [
+            "CA09-5-A61",
+            "CA09-5-A62"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "Ni continuité sur 37 ans ni absence d'activité pendant cet intervalle ne peuvent être déduites.",
+          "proposed_master_relation": null
+        },
+        {
+          "id": "REU-H02",
+          "type": "MODALITES_EXERCICE_COMPETENCE_A_ETABLIR",
+          "participants": [
+            "REU-DIR",
+            "REU-U",
+            "REU-SRA"
+          ],
+          "assertion_ids": [
+            "CA09-5-A61",
+            "CA09-5-A62"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "Documenter l'exercice de la compétence entre les deux jalons indépendamment de l'identité de service.",
+          "proposed_master_relation": null
+        }
+      ],
+      "supplementary_observations": [],
+      "existing_relation_ids": [
+        "RSE-0118"
+      ],
+      "decision": "Conserver SER-0094 et les dates existantes du catalogue. Aucune modification ni relation proposée."
+    },
+    {
+      "id": "CA09-5F-COR",
+      "regions": [
+        "CA09-REG-26"
+      ],
+      "nodes": [
+        {
+          "id": "COR-P",
+          "label": "Fonction ou spécialité P",
+          "region": "CA09-REG-26",
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "analytical_role": "FUNCTION_OR_SPECIALTY",
+          "authority_id": null,
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "COR-SRA",
+          "label": "Service régional de l’archéologie Corse",
+          "region": "CA09-REG-26",
+          "kind": "EXISTING_SER_REFERENCE",
+          "analytical_role": "EXISTING_AUTHORITY",
+          "authority_id": "SER-0002",
+          "authority_creation_authorized": false
+        }
+      ],
+      "events": [
+        {
+          "id": "COR-E01",
+          "type": "MANDAT_P_RAPPORTE",
+          "assertion_ids": [
+            "CA09-5-A66"
+          ],
+          "legal_effective_date": null,
+          "participants": [
+            "COR-P"
+          ],
+          "note": "Période de mandat P rapportée; pas de date de fusion ni rétroprojection du périmètre.",
+          "reported_start_year": 1980,
+          "reported_end_year": 1992,
+          "person_name": "Eugène Bonifay",
+          "person_id": null
+        },
+        {
+          "id": "COR-E90",
+          "type": "DENOMINATION_NATIONALE",
+          "assertion_ids": [
+            "CA09-5-A04"
+          ],
+          "legal_effective_date": null,
+          "act_date": "1991-10-07",
+          "participants": [
+            "COR-SRA"
+          ],
+          "note": "Contexte national ; aucun effet local daté."
+        }
+      ],
+      "hypotheses": [
+        {
+          "id": "COR-H01",
+          "type": "TRANSITION_VERS_SRA_A_ETABLIR",
+          "participants": [
+            "COR-P",
+            "COR-SRA"
+          ],
+          "assertion_ids": [
+            "CA09-5-A66",
+            "CA09-5-A04"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "Le mandat P rapporté jusqu'en 1992 ne suffit pas à réfuter le début SRA 1991.",
+          "proposed_master_relation": null
+        }
+      ],
+      "supplementary_observations": [],
+      "existing_relation_ids": [
+        "RSE-0002"
+      ],
+      "decision": "Conserver SER-0002 et les dates existantes du catalogue. Aucune modification ni relation proposée."
+    }
+  ],
+  "counts": {
+    "dossiers": 12,
+    "regions": 12,
+    "events": 25,
+    "hypotheses": 14,
+    "supplementary_observations": 0,
+    "existing_ser_references": 12,
+    "analytical_placeholders": 17,
+    "authorized_master_changes": 0
+  },
+  "national_coverage": {
+    "regions": 26,
+    "distinct_regional_assertions": 52,
+    "missing_assertions": [],
+    "duplicated_assertions": []
+  },
+  "limits": [
+    "Une piste de recherche ou un rappel national ne constitue pas un événement local établi.",
+    "Le terminus ante quem aquitain n'est pas une date de fusion.",
+    "Les créations rapportées de Guadeloupe et La Réunion ne prouvent ni fusion P/H ni continuité avec les directions antérieures.",
+    "Aucun contexte national de 1991 projeté comme événement local pour les deux DROM de ce lot.",
+    "Les hypothèses ne constituent pas des relations à exporter.",
+    "Aucune publication ni changement d'autorité."
+  ]
+}
