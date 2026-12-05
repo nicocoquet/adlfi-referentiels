@@ -312,6 +312,15 @@
           "authority_creation_authorized": false
         },
         {
+          "id": "POI-L-SR",
+          "label": "Mention de l'équipe du service régional (bilan 1991)",
+          "region": "CA09-REG-09",
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "analytical_role": "MENTION_DENOMINATION",
+          "authority_id": null,
+          "authority_creation_authorized": false
+        },
+        {
           "id": "POI-SRA",
           "label": "Service régional de l’archéologie Poitou-Charentes",
           "region": "CA09-REG-09",
@@ -360,7 +369,7 @@
           ],
           "legal_effective_date": null,
           "participants": [
-            "POI-L-COM"
+            "POI-L-SR"
           ],
           "note": "Activité rapportée pour novembre 1991 ; dénomination rétrospective possible. Le participant désigne ici une mention de service non alignée, pas le SRA identifié.",
           "reported_date": "1991-11",
@@ -827,7 +836,7 @@
     "hypotheses": 12,
     "supplementary_observations": 0,
     "existing_ser_references": 6,
-    "analytical_placeholders": 12,
+    "analytical_placeholders": 13,
     "authorized_master_changes": 0
   },
   "limits": [
