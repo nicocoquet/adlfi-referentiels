@@ -1,0 +1,39 @@
+name: CA07.2D — compléments orthophotographiques du Gier
+on:
+  pull_request:
+    paths:
+      - 'recette/territoires/ca/acquerir_ca07_gier_complements.py'
+      - 'recette/territoires/ca/acquerir_ca07_gier.py'
+      - 'recette/territoires/ca/acquerir_ca04_clavieres_reperes.py'
+      - '.github/workflows/territoires-ca07-gier-complements.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  acquisition:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Dépendances
+        run: python3 -m pip install 'pyproj==3.7.2' 'Pillow==11.3.0'
+      - name: Acquérir les fenêtres complémentaires
+        run: |
+          set -euo pipefail
+          for mode in amont bifurcation; do
+            python3 recette/territoires/ca/acquerir_ca07_gier_complements.py --mode "$mode" --output "$RUNNER_TEMP/ca07-gier-$mode"
+          done
+          git diff --exit-code -- docs/
+          test -z "$(git status --porcelain -- docs/)"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: CA07-2D-Gier-complements-A-INSPECTER
+          path: |
+            ${{ runner.temp }}/ca07-gier-amont/
+            ${{ runner.temp }}/ca07-gier-bifurcation/
+          if-no-files-found: warn
+          retention-days: 30
