@@ -1,0 +1,171 @@
+{
+  "schema": "adlfi.ca.documentation.delestre2023.v1",
+  "status": "DOCUMENTATION_CANDIDATE_NON_PUBLIABLE",
+  "source": {
+    "id": "CA09-5-D08",
+    "author": "Xavier Delestre",
+    "title": "Histoire de l’archéologie française : le syndicat des directeurs de circonscriptions (1955-1963)",
+    "publisher": "DRAC Provence-Alpes-Côte d’Azur",
+    "year": 2023,
+    "printed_pages": 144,
+    "pdf_pages": 146,
+    "hal": "hal-04081918",
+    "uri": "https://hal.science/hal-04081918v1",
+    "isbn": "978-2-11-172258-3",
+    "pdf_sha256": "c4329df372a0e9048e65fde36b8d16d97138a35f7362d386256f4e33d3c996e5",
+    "qualification": "PDF_TRANSMIS_PAR_EDITEUR; PASSAGES_CIBLES_CONSULTES; FIGURE_CARTE_ET_PAGE_140_COLLATIONNEES_VISUELLEMENT"
+  },
+  "observations": [
+    {
+      "id": "DEL23-01",
+      "pages": [
+        13
+      ],
+      "pdf_pages": [
+        15
+      ],
+      "type": "RECIT_RETROSPECTIF_ET_CORRESPONDANCE_CITEE",
+      "date": "1965",
+      "note": "Courrier de Marcel Le Glay à Fernand Benoit sur demande administrative de rapprochement Lyon/Grenoble; opposition des directeurs. Delestre situe la modification de certaines grandes circonscriptions à compter du renouvellement de 1969. Ne pas en déduire une date effective générale.",
+      "next": "Confronter aux arrêtés, nominations et chroniques 1965-1969."
+    },
+    {
+      "id": "DEL23-02",
+      "pages": [
+        14
+      ],
+      "pdf_pages": [
+        16
+      ],
+      "type": "REFERENCE_REGLEMENTAIRE_A_ACQUERIR",
+      "date_acte": "1978-03-06",
+      "date_publication": "1978-03-26",
+      "note": "Note 13: institution de la conférence des directeurs des antiquités. Texte original non consulté."
+    },
+    {
+      "id": "DEL23-03",
+      "pages": [
+        15
+      ],
+      "pdf_pages": [
+        17
+      ],
+      "type": "RECIT_RETROSPECTIF",
+      "date": "1946-01-08",
+      "note": "Confirmation de Fernand Benoit à la XIIe circonscription historique, cinq départements indiqués (Bouches-du-Rhône, Var, Alpes-Maritimes, Basses-Alpes, Corse). Confronter à la nomination originale et au passage p.8 sur Henri Rolland; aucune attribution automatique."
+    },
+    {
+      "id": "DEL23-04",
+      "pages": [
+        59,
+        60
+      ],
+      "pdf_pages": [
+        61,
+        62
+      ],
+      "type": "PROJET_NON_REALISATION_ATTESTEE",
+      "date": "1956-06-10",
+      "note": "Courrier d’Ernest Will: projet de 17 circonscriptions avec directeur et adjoint de compétence scientifique égale. Ne pas créer un état effectif."
+    },
+    {
+      "id": "DEL23-05",
+      "pages": [
+        63,
+        65
+      ],
+      "pdf_pages": [
+        65,
+        67
+      ],
+      "type": "CORRESPONDANCE_CONTEMPORAINE_EDITION",
+      "date": "1957-02-25",
+      "note": "Lucien Lerat accepte le ressort historique de l'académie de Besançon et mentionne la perte de la Côte-d'Or. Pas de date d'effet déduite."
+    },
+    {
+      "id": "DEL23-06",
+      "pages": [
+        64
+      ],
+      "pdf_pages": [
+        66
+      ],
+      "type": "CARTE_REPRODUITE_COLLATIONNEE",
+      "note": "Fig. 9, reproduction de Gallia 1957, p.350, carte des Antiquités nationales coïncidant avec les 16 académies. Fond commun ne prouve pas l'identité des mandats P/H. Source intermédiaire; original à collationner.",
+      "next": "Comparer les 16 ressorts cartographiques et leurs chefs-lieux aux compositions CA03 1957; consigner les écarts."
+    },
+    {
+      "id": "DEL23-07",
+      "pages": [
+        90,
+        91
+      ],
+      "pdf_pages": [
+        92,
+        93
+      ],
+      "type": "PROPOSITION",
+      "date": "1961-04-17",
+      "note": "Hatt propose de scinder Clermont-Ferrand et évoque des laboratoires interrégionaux; aucune application déduite."
+    },
+    {
+      "id": "DEL23-08",
+      "pages": [
+        120,
+        121,
+        123,
+        127,
+        140
+      ],
+      "pdf_pages": [
+        122,
+        123,
+        125,
+        129,
+        142
+      ],
+      "type": "DIAGNOSTIC_ET_PROJET_DISTINCTS",
+      "date_source": "1962",
+      "date_observation": "1961",
+      "counts": [
+        {
+          "count": 34,
+          "unit": "indemnités de directeur",
+          "page": 121,
+          "scope": "diagnostic état 1961"
+        },
+        {
+          "count": 35,
+          "unit": "circonscriptions",
+          "page": 123,
+          "scope": "diagnostic organisation existante"
+        },
+        {
+          "count": 17,
+          "unit": "directeurs à temps plein",
+          "page": 140,
+          "scope": "budget proposé"
+        },
+        {
+          "count": 18,
+          "unit": "directeurs cumulants",
+          "page": 140,
+          "scope": "budget proposé"
+        }
+      ],
+      "note": "Ne pas assimiler 34 indemnités à 34 circonscriptions; 35 circonscriptions ne vaut pas inventaire nominatif; 17+18 sont des effectifs proposés. Rapport favorable au maintien de la correspondance avec les académies p.127."
+    }
+  ],
+  "limits": [
+    "Pas de dépouillement exhaustif des 144 pages.",
+    "Aucune date de fusion SRA ajoutée à la matrice régionale.",
+    "Aucune modification des géométries ni des autorités.",
+    "L'annexe réglementaire p.143 est un instrument de repérage, à confronter aux originaux; dates potentiellement divergentes de celles du corps du texte.",
+    "Conserver le PDF comme source documentaire externe; ne pas redistribuer le fac-similé sans examen des conditions de réutilisation."
+  ],
+  "next": [
+    "CA03 : confrontation de la carte 1957 à la restitution candidate.",
+    "CA09.5B : acquisition de l'arrêté du 6 mars 1978 et analyse de la conférence.",
+    "CA09.5C : recherche régionale 1986–1992 à poursuivre indépendamment."
+  ]
+}

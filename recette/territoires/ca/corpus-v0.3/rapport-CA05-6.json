@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "fichier": "AdlFI_CA_v0-3_qualification_editoriale_vuNC.xlsx",
+    "sha256": "dde6252ee1fe37761aaf90d1d4abb7cb709950ee5f40297707d7d1791458faa2",
+    "onglet": "Signataires",
+    "plage": "K2:R59",
+    "date_retour": "2026-12-02",
+    "validation": "éditoriale, non recollation individuelle indépendante par assistant",
+    "base_commit": "39fdf7c39400e36fa8e63aa14db2a82164015565"
+  },
+  "controle": {
+    "cles_identiques": true,
+    "ppn_cles": true,
+    "identifiants_uniques": true,
+    "concordance_ppn_existants": true,
+    "concordance_bnf_existants": true,
+    "signatures_preservees": true,
+    "cellules_modifiees": 395,
+    "autres_onglets_modifies": 0
+  },
+  "couverture": {
+    "idref": 58,
+    "bnf": 55,
+    "wikidata": 58,
+    "persee": 50
+  },
+  "total_alignements": 221,
+  "personnes_valides": 58,
+  "comparaison_personnes": {
+    "commit": "a3d732cb5605555e94ac95b7cd682623b0e0d041",
+    "path": "docs/data/personnes.json",
+    "effectif": 1522,
+    "matches": [],
+    "nameMatches": [],
+    "methodes": [
+      "égalité identifiants idref/bnf/wikidata/persee",
+      "égalité nom normalisé et variantes textuelles"
+    ],
+    "limite": "Catalogue public uniquement ; aucune création PER ni exclusion d'homonymie générale."
+  },
+  "lacunes": {
+    "bnf": [
+      "CA-P-SIG-007",
+      "CA-P-SIG-023",
+      "CA-P-SIG-024"
+    ],
+    "persee": [
+      "CA-P-SIG-007",
+      "CA-P-SIG-009",
+      "CA-P-SIG-020",
+      "CA-P-SIG-021",
+      "CA-P-SIG-031",
+      "CA-P-SIG-033",
+      "CA-P-SIG-037",
+      "CA-P-SIG-058"
+    ]
+  },
+  "decision": "Conserver CA-P-SIG, ne pas introduire les signataires dans Personnes dont le périmètre actuel est bibliographique ; utiliser le même schéma identifiers dont persee. Cellules vides non interprétées comme absence de notice externe."
+}

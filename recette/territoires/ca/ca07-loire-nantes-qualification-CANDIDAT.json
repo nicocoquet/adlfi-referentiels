@@ -1,0 +1,132 @@
+{
+  "schema": "adlfi.recette.ca07.loire.nantes.qualification.v1",
+  "status": "PREFERENCE_TECHNIQUE_NON_PUBLIABLE",
+  "historical_boundary_certified": false,
+  "source_runs": {
+    "acquisition_and_emprise": 47483270281,
+    "acquisition_artifact": 15917840103,
+    "emprise_artifact": 15917137854
+  },
+  "input_sha256": {
+    "segments": "884ed269402962cfacdadeda7d8e50383af38d7ddcf45680cdd7bc705c75e780",
+    "separator": "f91399b1318b6487474be3ace91704df0e799b0285795f49f3177907c3fe8a8e",
+    "partition": "09b5e93ce623fcb65fd42ab44de1549de0baac2d91d9cb83a40edd20223d9a4e",
+    "emprise": "b3ad12022e3fd0cee78d01c49832eb1b1e36a2484b24cf9590f68b4ab9327713",
+    "sources": "70cf2b5fcbaaea7be763e70031db736cc6a8218a0245944d95e216ada4686095"
+  },
+  "documentary_references": [
+    {
+      "uri": "https://patrimonia.nantes.fr/fiches-encyclopediques/pont-de-pirmil-4-4/",
+      "qualification": "En 1924, Madeleine seule voie navigable reliant port et partie fluviale de la Loire; ne démontre pas une délimitation archéologique."
+    },
+    {
+      "uri": "https://patrimonia.nantes.fr/fiches-encyclopediques/de-la-digue-au-comblement-une-histoire-du-fleuve-sur-le-territoire-de-nantes-metropole-3-3/",
+      "qualification": "Dragages réguliers, attention particulière à Madeleine et Pirmil."
+    },
+    {
+      "uri": "https://patrimonia.nantes.fr/fiches-encyclopediques/iles-et-atterrissements-2-2/",
+      "qualification": "Boires de Toussaint et des Récollets disparues définitivement avec le plan d'urbanisme d'après-guerre."
+    }
+  ],
+  "window_lonlat": [
+    -1.62,
+    47.17,
+    -1.47,
+    47.25
+  ],
+  "endpoints": [
+    [
+      -1.48095187,
+      47.22534191
+    ],
+    [
+      -1.57700997,
+      47.19858434
+    ]
+  ],
+  "graph_edges": 41,
+  "paths": 3,
+  "variants": {
+    "A": {
+      "qualification": "Itinéraire principal par Madeleine",
+      "edges": 12,
+      "types": {
+        "Principal": 12
+      },
+      "fictif": 12,
+      "length_m": 8273.36369372224,
+      "north_m2": 4712362143.021235,
+      "south_m2": 2221976738.206834,
+      "delta_north_m2": 0,
+      "topological_parity_CA07_4D_C": true
+    },
+    "B": {
+      "qualification": "Itinéraire mixte",
+      "edges": 16,
+      "types": {
+        "Principal": 5,
+        "Secondaire": 7,
+        "Inconnu": 4
+      },
+      "fictif": 16,
+      "length_m": 8251.56565488478,
+      "north_m2": 4716924345.5507345,
+      "south_m2": 2217414535.677335,
+      "delta_north_m2": 4562202.529499454
+    },
+    "C": {
+      "qualification": "Itinéraire méridional par Pirmil",
+      "edges": 15,
+      "types": {
+        "Secondaire": 11,
+        "Inconnu": 4
+      },
+      "fictif": 15,
+      "length_m": 8698.811519921901,
+      "north_m2": 4718396365.965089,
+      "south_m2": 2215942515.2629824,
+      "delta_north_m2": 6034222.943852144
+    }
+  },
+  "B_C_difference_m2": 1472020.414352693,
+  "technical_preference": "A",
+  "historical_preference": null,
+  "checks": {
+    "all_variants": {
+      "exact_union": true,
+      "exact_outer_boundary": true,
+      "overlap_deg2": 0,
+      "valid_coverage": true,
+      "after_serialization": true
+    },
+    "local_reproducibility": {
+      "runs": 2,
+      "identical_files": 13,
+      "raster_hashes_verified": 4,
+      "shapely": "2.1.2",
+      "networkx": "3.6.1"
+    }
+  },
+  "visual_review": "Comparaison des fenêtres Indre et Nantes pour les deux périodes; les corridors nord et sud sont reconnaissables. Les variantes concernent également des espaces en amont et aval de l'île de Nantes; pas de délimitation de cette seule île.",
+  "products_sha256": {
+    "Nantes-A-partition-EXPERIMENTALE.geojson": "c595219105fce1815cc898abd945fd5c117767a1799782f90c1688e19a3e67c9",
+    "Nantes-A-separateur-EXPERIMENTAL.geojson": "ec9b383a5245a14bf80c3c8475bc239060d24e58bac49232c808b4613bea1a8b",
+    "Nantes-B-partition-EXPERIMENTALE.geojson": "f71f1b8d8bf3b3dfeecce7eb7721e0351090c3613575321589ee467daf4d2e38",
+    "Nantes-B-separateur-EXPERIMENTAL.geojson": "1231ec60661bf9e641c9793a3b8ce7358ae2fc27f62f453fc68b5017c911bcd3",
+    "Nantes-C-partition-EXPERIMENTALE.geojson": "482cf79dffda46b749d2dbc99e411b070636c1208cf552c41143b2d3a43218da",
+    "Nantes-C-separateur-EXPERIMENTAL.geojson": "ab959884dcaf702d5e2e248dff3c01a0f07492eb3edfbf7c5a44047be71b46c5",
+    "Nantes-chemins-DIAGNOSTIC.geojson": "e1c3d3e6215ea2bfba88c9cde0d30f4ceb557fe51b1cf7b2e5ea8361ca318073",
+    "Nantes-sensibilites-DIAGNOSTIC.geojson": "64693c69d36e39f22229a8b16d14d742c7cfbe809aaebb79b2fdd26d22f2625e"
+  },
+  "report_sha256": "3054155a23731b2a321b1058b4c157aa32ca8920dc480e1e46f15717ab0dbc49",
+  "script_sha256": "fcaa73179814d35d886e4d99149cf8fc56580510d28b918df7c6eeeeec929097",
+  "local_archive": "CA07-4E-Nantes-variantes.zip",
+  "limits": [
+    "Graphe contemporain des 41 tronçons sélectionnés, non inventaire historique exhaustif.",
+    "Tous les tronçons des trois itinéraires sont fictifs.",
+    "Le choix du bras principal contemporain ne démontre pas la limite archéologique de 1942.",
+    "Raccord estuarien central, fragments amont et affectation insulaire de CA07.4D conservés comme conventions candidates.",
+    "Orthophotos postérieures, dates locales non établies.",
+    "Automatisation GitHub à réaliser; aucune publication."
+  ]
+}

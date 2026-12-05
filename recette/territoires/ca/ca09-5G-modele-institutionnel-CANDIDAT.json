@@ -1,0 +1,923 @@
+{
+  "schema": "adlfi.ca.ca09.institutions.model.v1",
+  "status": "PROPOSITION_METHODOLOGIQUE_NON_PUBLIABLE",
+  "publication_authorized": false,
+  "input_commit": "38611fc73f1e562e0aaa8292e758b9b6f5fcab47",
+  "inputs": [
+    {
+      "path": "recette/territoires/ca/ca09-5D-matrice-nationale-CANDIDAT.json",
+      "blob": "441ba3d5c052e5fd1275cced7b9e1b70f7a2edfa"
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5E-rapprochement-organismes-CANDIDAT.json",
+      "blob": "9eeec51592bdcc4f9428d4d647434f6399be36a7"
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5F-pilotes-successions-CANDIDAT.json",
+      "blob": "79c21e0e0a70bac2cab69dec59da18e47e0de085"
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5F-extension-quatre-regions-CANDIDAT.json",
+      "blob": "7dade6940ee9a58a848f020d1251329f02d66c11"
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5F-situations-ambigues-CANDIDAT.json",
+      "blob": "3694184b2ae4480b5a4167057c3f28bbc403d038"
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5F-generalisation-nationale-CANDIDAT.json",
+      "blob": "f92872582c248f1024a8ff0ce161c074f470b792"
+    }
+  ],
+  "objects": {
+    "source": "Document ou référence bibliographique ; identifiant distinct de son état de consultation.",
+    "assertion": "Énoncé sourcé, avec portée, précision et qualification originales ; immutable dans la projection.",
+    "observation": "Représentation analytique d'une ou plusieurs assertions ; peut être un événement rapporté, une mention ou une piste.",
+    "authority": "Identité institutionnelle pérenne, distincte du territoire, de la fonction et du nom.",
+    "institutional_state": "Configuration rapportée ou établie, dont l'identité institutionnelle peut rester indéterminée.",
+    "denomination": "Forme littérale datée par observation, avec période d'usage distincte si documentée.",
+    "person": "Autorité Personnes indépendante des chaînes nominales de la source.",
+    "mandate": "Relation personne–fonction–service/ressort, datée et sourcée, sans implication d'identité du service.",
+    "territorial_competence": "Relation entre autorité ou fonction et un ou plusieurs ressorts versionnés, avec type de compétence et période.",
+    "hypothesis": "Proposition d'interprétation non validée ; jamais exportée comme relation établie."
+  },
+  "categories": {
+    "MATERIAL_ORGANIZATION": {
+      "definition": "Implantation, regroupement des locaux, sans effet organique déduit."
+    },
+    "ORGANIC_REORGANIZATION": {
+      "definition": "Réunion ou existence de services réunis ; ne décide pas de l'identité des prédécesseurs ni de la date juridique."
+    },
+    "SERVICE_ESTABLISHMENT": {
+      "definition": "Création ou installation rapportée d'un service ; acte constitutif, identité et date juridique à établir."
+    },
+    "POST_OR_MANDATE": {
+      "definition": "Poste, prise ou fin de fonction, mandat, intérim, cumul ou titre ; ne démontre pas la fusion des unités."
+    },
+    "NOMINAL_OBSERVATION": {
+      "definition": "Mention de nom(s) ou d'adjoint(s) dans une source ; date de référence, fonction et identité à vérifier."
+    },
+    "DENOMINATION": {
+      "definition": "Libellé institutionnel en contexte documentaire ; ni identité, ni début ou fin de validité déduits."
+    },
+    "SHARED_COMPETENCE": {
+      "definition": "Organisation commune ou rattachement rapporté ; ni hiérarchie exacte, ni union de ressorts déduites."
+    },
+    "NATIONAL_FRAMEWORK": {
+      "definition": "Cadre normatif ou administratif général ; ne vaut pas événement local automatique."
+    },
+    "ACTIVITY_OBSERVATION": {
+      "definition": "Activité rapportée ; ni création ni continuité déduites."
+    },
+    "RESEARCH_LEAD": {
+      "definition": "Piste à vérifier ; exclue des faits établis et des chronologies affirmatives."
+    },
+    "PROPOSAL": {
+      "definition": "Projet, recommandation ou proposition ; aucune réalisation déduite."
+    },
+    "HISTORICAL_CONTEXT": {
+      "definition": "Observation contextuelle ou donnée agrégée, conservée sans projection régionale automatique."
+    }
+  },
+  "types": {
+    "COLOCALISATION_PROGRESSIVE": {
+      "category": "MATERIAL_ORGANIZATION",
+      "event_count": 1,
+      "assertion_count": 0
+    },
+    "COLOCALISATION": {
+      "category": "MATERIAL_ORGANIZATION",
+      "event_count": 1,
+      "assertion_count": 0
+    },
+    "COLOCALISATION_P_H_RAPPORTEE": {
+      "category": "MATERIAL_ORGANIZATION",
+      "event_count": 0,
+      "assertion_count": 1
+    },
+    "REGROUPEMENT_MATERIEL_PROGRESSIF": {
+      "category": "MATERIAL_ORGANIZATION",
+      "event_count": 0,
+      "assertion_count": 1
+    },
+    "REUNION_SERVICES": {
+      "category": "ORGANIC_REORGANIZATION",
+      "event_count": 2,
+      "assertion_count": 0
+    },
+    "REUNION_SERVICES_RAPPORTEE": {
+      "category": "ORGANIC_REORGANIZATION",
+      "event_count": 4,
+      "assertion_count": 0
+    },
+    "REUNION_EFFECTIVE_P_H": {
+      "category": "ORGANIC_REORGANIZATION",
+      "event_count": 0,
+      "assertion_count": 1
+    },
+    "REUNION_EFFECTIVE_P_H_RAPPORTEE": {
+      "category": "ORGANIC_REORGANIZATION",
+      "event_count": 0,
+      "assertion_count": 3
+    },
+    "REUNION_EFFECTIVE_P_H_ATTESTEE": {
+      "category": "ORGANIC_REORGANIZATION",
+      "event_count": 0,
+      "assertion_count": 2
+    },
+    "SERVICE_UNIFIE_ATTESTE_AU_PLUS_TARD": {
+      "category": "ORGANIC_REORGANIZATION",
+      "event_count": 1,
+      "assertion_count": 1,
+      "specific_rule": "Borne supérieure de présence du service, non date de création ou fusion."
+    },
+    "CREATION_DIRECTION_RAPPORTEE": {
+      "category": "SERVICE_ESTABLISHMENT",
+      "event_count": 3,
+      "assertion_count": 3,
+      "specific_rule": "Création rapportée ; fonctionnement effectif non déduit."
+    },
+    "CREATION_SRA_RAPPORTEE": {
+      "category": "SERVICE_ESTABLISHMENT",
+      "event_count": 2,
+      "assertion_count": 2,
+      "specific_rule": "Création rapportée ; année non équivalente à date juridique exacte."
+    },
+    "INSTALLATION_SERVICE_PROPRE_RAPPORTEE": {
+      "category": "SERVICE_ESTABLISHMENT",
+      "event_count": 1,
+      "assertion_count": 1
+    },
+    "PRISE_FONCTION_DIRECTION_UNIQUE": {
+      "category": "POST_OR_MANDATE",
+      "event_count": 1,
+      "assertion_count": 1
+    },
+    "CHANGEMENT_TITULAIRE_CRA": {
+      "category": "POST_OR_MANDATE",
+      "event_count": 1,
+      "assertion_count": 0
+    },
+    "CHANGEMENT_TITULAIRE_CRA_ATTESTE": {
+      "category": "POST_OR_MANDATE",
+      "event_count": 0,
+      "assertion_count": 1
+    },
+    "DIRECTION_COMMUNE_ATTESTEE": {
+      "category": "POST_OR_MANDATE",
+      "event_count": 2,
+      "assertion_count": 1,
+      "specific_rule": "Titre ou fonction attesté ; ne vaut pas fusion."
+    },
+    "DIRECTION_COMMUNE_RAPPORTEE": {
+      "category": "POST_OR_MANDATE",
+      "event_count": 1,
+      "assertion_count": 1
+    },
+    "FUSION_POSTES_RAPPORTEE": {
+      "category": "POST_OR_MANDATE",
+      "event_count": 1,
+      "assertion_count": 1,
+      "specific_rule": "Transformation de postes seulement."
+    },
+    "PRISE_FONCTION_H_RAPPORTEE": {
+      "category": "POST_OR_MANDATE",
+      "event_count": 1,
+      "assertion_count": 1
+    },
+    "PRISE_FONCTION_P_RAPPORTEE": {
+      "category": "POST_OR_MANDATE",
+      "event_count": 1,
+      "assertion_count": 1
+    },
+    "FIN_FONCTION_P_RAPPORTEE": {
+      "category": "POST_OR_MANDATE",
+      "event_count": 1,
+      "assertion_count": 1
+    },
+    "MANDAT_P_RAPPORTE": {
+      "category": "POST_OR_MANDATE",
+      "event_count": 1,
+      "assertion_count": 1
+    },
+    "FONCTION_P_ATTESTEE_EN_PUBLICATION": {
+      "category": "POST_OR_MANDATE",
+      "event_count": 1,
+      "assertion_count": 1
+    },
+    "INTERIM_P_EXPLICITE": {
+      "category": "POST_OR_MANDATE",
+      "event_count": 2,
+      "assertion_count": 2,
+      "specific_rule": "Mention d'intérim ponctuelle, pas intervalle continu."
+    },
+    "DIRECTION_COMMUNE_MENTIONNEE": {
+      "category": "NOMINAL_OBSERVATION",
+      "event_count": 2,
+      "assertion_count": 0
+    },
+    "TITULAIRES_DISTINCTS_MENTIONNES": {
+      "category": "NOMINAL_OBSERVATION",
+      "event_count": 1,
+      "assertion_count": 0
+    },
+    "MEME_NOM_MENTIONNE": {
+      "category": "NOMINAL_OBSERVATION",
+      "event_count": 4,
+      "assertion_count": 5,
+      "specific_rule": "Chaîne nominale commune, non identité personnelle vérifiée ni unité organique."
+    },
+    "MEME_NOM_MENTIONNE_ADJOINT_A_COLLATIONNER": {
+      "category": "NOMINAL_OBSERVATION",
+      "event_count": 1,
+      "assertion_count": 2
+    },
+    "NOMS_DISTINCTS": {
+      "category": "NOMINAL_OBSERVATION",
+      "event_count": 4,
+      "assertion_count": 5
+    },
+    "DENOMINATION_COMMUNE_ATTESTEE": {
+      "category": "DENOMINATION",
+      "event_count": 2,
+      "assertion_count": 1
+    },
+    "DENOMINATION_COMMUNE_ATTESTEE_DANS_AFFILIATION": {
+      "category": "DENOMINATION",
+      "event_count": 0,
+      "assertion_count": 1
+    },
+    "DENOMINATION_COMMUNE_RETROSPECTIVE": {
+      "category": "DENOMINATION",
+      "event_count": 1,
+      "assertion_count": 1,
+      "specific_rule": "Forme rétrospective, non attestation contemporaine du libellé."
+    },
+    "DENOMINATION_COMMUNE_CATALOGUE": {
+      "category": "DENOMINATION",
+      "event_count": 1,
+      "assertion_count": 1,
+      "specific_rule": "Notice bibliographique, pas collation du document original."
+    },
+    "DENOMINATION_H_ATTESTEE_NOTICE": {
+      "category": "DENOMINATION",
+      "event_count": 1,
+      "assertion_count": 1,
+      "specific_rule": "Mention dans une notice, pas attestation de date de mandat."
+    },
+    "DENOMINATION_SPECIALISEE_ET_FONCTION_ATTESTEES": {
+      "category": "DENOMINATION",
+      "event_count": 1,
+      "assertion_count": 1,
+      "specific_rule": "Assertion mixte ; conserve les dimensions dénomination et fonction."
+    },
+    "DENOMINATION_SRA_ET_TITULAIRE_ATTESTES": {
+      "category": "DENOMINATION",
+      "event_count": 0,
+      "assertion_count": 1,
+      "specific_rule": "Assertion mixte ; conserve les dimensions dénomination et fonction."
+    },
+    "RATTACHEMENT_INTERREGIONAL_RAPPORTE": {
+      "category": "SHARED_COMPETENCE",
+      "event_count": 1,
+      "assertion_count": 1
+    },
+    "GESTION_DEPUIS_MARTINIQUE_RAPPORTEE": {
+      "category": "SHARED_COMPETENCE",
+      "event_count": 1,
+      "assertion_count": 1
+    },
+    "DIRECTION_UNIQUE_INTERREGIONALE_ATTESTEE": {
+      "category": "SHARED_COMPETENCE",
+      "event_count": 0,
+      "assertion_count": 1,
+      "specific_rule": "Deux ressorts conservés ; un mandat commun ne prouve pas une autorité unique."
+    },
+    "DENOMINATION_NATIONALE": {
+      "category": "NATIONAL_FRAMEWORK",
+      "event_count": 22,
+      "assertion_count": 0,
+      "specific_rule": "Date de l'acte national, non date de mise en œuvre locale."
+    },
+    "DENOMINATION_ET_ORGANISATION_SRA": {
+      "category": "NATIONAL_FRAMEWORK",
+      "event_count": 0,
+      "assertion_count": 1
+    },
+    "REFORME_NATIONALE_RAPPELEE_DANS_BSR_REGIONAL": {
+      "category": "NATIONAL_FRAMEWORK",
+      "event_count": 1,
+      "assertion_count": 1,
+      "specific_rule": "Rappel national dans une source régionale, non événement local."
+    },
+    "ABROGATION_CADRE_1945": {
+      "category": "NATIONAL_FRAMEWORK",
+      "event_count": 0,
+      "assertion_count": 1
+    },
+    "REGIME_INDEMNITAIRE_TRANSITOIRE": {
+      "category": "NATIONAL_FRAMEWORK",
+      "event_count": 0,
+      "assertion_count": 1
+    },
+    "INSTITUTION_INSTANCE_COLLECTIVE": {
+      "category": "NATIONAL_FRAMEWORK",
+      "event_count": 0,
+      "assertion_count": 1
+    },
+    "PLACEMENT_AUPRES": {
+      "category": "NATIONAL_FRAMEWORK",
+      "event_count": 0,
+      "assertion_count": 1
+    },
+    "COMPETENCES_INSTANCE": {
+      "category": "NATIONAL_FRAMEWORK",
+      "event_count": 0,
+      "assertion_count": 1
+    },
+    "CADRE_HIERARCHIQUE_DRAC": {
+      "category": "NATIONAL_FRAMEWORK",
+      "event_count": 0,
+      "assertion_count": 1
+    },
+    "PLURALITE_ORGANISATIONNELLE_ADMISE": {
+      "category": "NATIONAL_FRAMEWORK",
+      "event_count": 0,
+      "assertion_count": 1
+    },
+    "SUBSTITUTION_CIRCULAIRE": {
+      "category": "NATIONAL_FRAMEWORK",
+      "event_count": 0,
+      "assertion_count": 1
+    },
+    "REFORME_STATUTAIRE": {
+      "category": "NATIONAL_FRAMEWORK",
+      "event_count": 0,
+      "assertion_count": 1
+    },
+    "INTEGRATION_STATUTAIRE": {
+      "category": "NATIONAL_FRAMEWORK",
+      "event_count": 0,
+      "assertion_count": 1
+    },
+    "INTEGRATION_INDIVIDUELLE_FACULTATIVE": {
+      "category": "NATIONAL_FRAMEWORK",
+      "event_count": 0,
+      "assertion_count": 1
+    },
+    "CORPS_CONSERVATEURS_GENERAUX": {
+      "category": "NATIONAL_FRAMEWORK",
+      "event_count": 0,
+      "assertion_count": 1
+    },
+    "ACTIVITE_SERVICE_REGIONAL_RAPPORTEE": {
+      "category": "ACTIVITY_OBSERVATION",
+      "event_count": 1,
+      "assertion_count": 1
+    },
+    "PISTE_FUSION_NON_VALIDEE": {
+      "category": "RESEARCH_LEAD",
+      "event_count": 1,
+      "assertion_count": 1,
+      "specific_rule": "Ne jamais promouvoir en événement de fusion par transformation de format."
+    },
+    "REFERENCE_REGLEMENTAIRE_A_ACQUERIR": {
+      "category": "RESEARCH_LEAD",
+      "event_count": 0,
+      "assertion_count": 1
+    },
+    "PROPOSITION_FUSION_NATIONALE": {
+      "category": "PROPOSAL",
+      "event_count": 0,
+      "assertion_count": 1
+    },
+    "PROPOSITION": {
+      "category": "PROPOSAL",
+      "event_count": 0,
+      "assertion_count": 1
+    },
+    "PROJET_NON_REALISATION_ATTESTEE": {
+      "category": "PROPOSAL",
+      "event_count": 0,
+      "assertion_count": 1
+    },
+    "RECIT_RETROSPECTIF_ET_CORRESPONDANCE_CITEE": {
+      "category": "HISTORICAL_CONTEXT",
+      "event_count": 0,
+      "assertion_count": 1
+    },
+    "RECIT_RETROSPECTIF": {
+      "category": "HISTORICAL_CONTEXT",
+      "event_count": 0,
+      "assertion_count": 1
+    },
+    "CORRESPONDANCE_CONTEMPORAINE_EDITION": {
+      "category": "HISTORICAL_CONTEXT",
+      "event_count": 0,
+      "assertion_count": 1
+    },
+    "CARTE_REPRODUITE_COLLATIONNEE": {
+      "category": "HISTORICAL_CONTEXT",
+      "event_count": 0,
+      "assertion_count": 1
+    },
+    "DIAGNOSTIC_ET_PROJET_DISTINCTS": {
+      "category": "HISTORICAL_CONTEXT",
+      "event_count": 0,
+      "assertion_count": 1
+    },
+    "EFFECTIF_AGREGE_REORGANISATIONS_RAPPORTE": {
+      "category": "HISTORICAL_CONTEXT",
+      "event_count": 0,
+      "assertion_count": 1
+    }
+  },
+  "hypothesis_types": {
+    "CONTINUITE_AVEC_CHANGEMENT_DENOMINATION": {
+      "count": 5,
+      "status": "HYPOTHESIS_UNRESOLVED",
+      "export_authorized": false
+    },
+    "SUCCESSION_ENTRE_SERVICES_DISTINCTS": {
+      "count": 5,
+      "status": "HYPOTHESIS_UNRESOLVED",
+      "export_authorized": false
+    },
+    "REUNION_ORGANIQUE_IDENTITES_PREDECESSEURS_A_QUALIFIER": {
+      "count": 5,
+      "status": "HYPOTHESIS_UNRESOLVED",
+      "export_authorized": false
+    },
+    "DECALAGE_DENOMINATION_ET_REUNION_EFFECTIVE": {
+      "count": 1,
+      "status": "HYPOTHESIS_UNRESOLVED",
+      "export_authorized": false
+    },
+    "DEBUT_LOCAL_SRA_A_REQUALIFIER": {
+      "count": 1,
+      "status": "HYPOTHESIS_UNRESOLVED",
+      "export_authorized": false
+    },
+    "CONTINUITE_DIRECTION_MARTINIQUE_SRA": {
+      "count": 1,
+      "status": "HYPOTHESIS_UNRESOLVED",
+      "export_authorized": false
+    },
+    "CONTINUITE_OU_SUCCESSION_DIRECTION_GUYANE_SRA": {
+      "count": 1,
+      "status": "HYPOTHESIS_UNRESOLVED",
+      "export_authorized": false
+    },
+    "NATURE_RATTACHEMENT_INTERREGIONAL": {
+      "count": 1,
+      "status": "HYPOTHESIS_UNRESOLVED",
+      "export_authorized": false
+    },
+    "MAINTIEN_INTERIM_OU_CUMUL": {
+      "count": 1,
+      "status": "HYPOTHESIS_UNRESOLVED",
+      "export_authorized": false
+    },
+    "REORGANISATION_ORGANIQUE_A_ETABLIR": {
+      "count": 1,
+      "status": "HYPOTHESIS_UNRESOLVED",
+      "export_authorized": false
+    },
+    "CUMUL_FONCTIONS_OU_DIRECTION_ORGANIQUEMENT_UNIQUE": {
+      "count": 3,
+      "status": "HYPOTHESIS_UNRESOLVED",
+      "export_authorized": false
+    },
+    "TRANSITION_VERS_SRA_A_ETABLIR": {
+      "count": 9,
+      "status": "HYPOTHESIS_UNRESOLVED",
+      "export_authorized": false
+    },
+    "VARIATION_TERMINOLOGIQUE_MEME_ENTITE": {
+      "count": 1,
+      "status": "HYPOTHESIS_UNRESOLVED",
+      "export_authorized": false
+    },
+    "COEXISTENCE_ORGANIQUE_POSSIBLE": {
+      "count": 1,
+      "status": "HYPOTHESIS_UNRESOLVED",
+      "export_authorized": false
+    },
+    "FUSION_LIMITEE_AUX_POSTES": {
+      "count": 1,
+      "status": "HYPOTHESIS_UNRESOLVED",
+      "export_authorized": false
+    },
+    "REUNION_ORGANIQUE_A_ETABLIR": {
+      "count": 1,
+      "status": "HYPOTHESIS_UNRESOLVED",
+      "export_authorized": false
+    },
+    "DATE_REUNION_A_ETABLIR": {
+      "count": 1,
+      "status": "HYPOTHESIS_UNRESOLVED",
+      "export_authorized": false
+    },
+    "IDENTITE_SERVICE_UNIFIE_SRA_A_ETABLIR": {
+      "count": 1,
+      "status": "HYPOTHESIS_UNRESOLVED",
+      "export_authorized": false
+    },
+    "DOCUMENTATION_LOCALE_A_ACQUERIR": {
+      "count": 1,
+      "status": "HYPOTHESIS_UNRESOLVED",
+      "export_authorized": false
+    },
+    "PORTEE_DENOMINATION_A_ETABLIR": {
+      "count": 1,
+      "status": "HYPOTHESIS_UNRESOLVED",
+      "export_authorized": false
+    },
+    "VERIFICATION_PISTE_1989": {
+      "count": 1,
+      "status": "HYPOTHESIS_UNRESOLVED",
+      "export_authorized": false
+    },
+    "IDENTITE_DIRECTION_ANTERIEURE_SRA_A_ETABLIR": {
+      "count": 1,
+      "status": "HYPOTHESIS_UNRESOLVED",
+      "export_authorized": false
+    },
+    "CONTINUITE_OU_DISCONTINUITE_A_ETABLIR": {
+      "count": 1,
+      "status": "HYPOTHESIS_UNRESOLVED",
+      "export_authorized": false
+    },
+    "MODALITES_EXERCICE_COMPETENCE_A_ETABLIR": {
+      "count": 1,
+      "status": "HYPOTHESIS_UNRESOLVED",
+      "export_authorized": false
+    }
+  },
+  "access_classes": {
+    "VISUAL_COLLATION_REPORTED": "Collation visuelle déclarée dans le registre ; ne certifie pas l'intégralité ni la valeur probante.",
+    "INITIAL_TEXT_CONSULTATION_REPORTED": "Version initiale ou articles ciblés consultés selon le registre ; annexes potentiellement manquantes.",
+    "DIRECT_WEB_TEXT_REPORTED": "Texte ou notice institutionnelle directement consultée selon le registre.",
+    "PARTIAL_OR_TRANSCRIBED_TEXT_REPORTED": "Texte partiel, indexé, transcrit, reproduit ou capture indisponible ; préserver restrictions exactes.",
+    "METADATA_OR_INDEX_ONLY": "Notice, sommaire ou métadonnées ; n'atteste pas le contenu du document original.",
+    "REFERENCE_OR_LEAD_ONLY": "Référence non acquise ou piste ; pas de preuve autonome de l'assertion cible."
+  },
+  "access_qualification_mapping": {
+    "PDF_TRANSMIS_PAR_EDITEUR; PASSAGES_CIBLES_CONSULTES; FIGURE_CARTE_ET_PAGE_140_COLLATIONNEES_VISUELLEMENT": {
+      "access_class": "VISUAL_COLLATION_REPORTED",
+      "source_record_count": 1
+    },
+    "FACSIMILE_COLLATIONNE": {
+      "access_class": "VISUAL_COLLATION_REPORTED",
+      "source_record_count": 3
+    },
+    "VERSION_INITIALE_LEGIFRANCE_CONSULTEE": {
+      "access_class": "INITIAL_TEXT_CONSULTATION_REPORTED",
+      "source_record_count": 1
+    },
+    "TRANSCRIPTION_CONSULTEE_ORIGINAL_ET_ANNEXE_A_ACQUERIR": {
+      "access_class": "PARTIAL_OR_TRANSCRIBED_TEXT_REPORTED",
+      "source_record_count": 1
+    },
+    "TEXTE_INDEXE_CONSULTE_FACSIMILE_NON_COLLATIONNE": {
+      "access_class": "PARTIAL_OR_TRANSCRIBED_TEXT_REPORTED",
+      "source_record_count": 1
+    },
+    "REFERENCE_ATTESTEE_PAR_VISAS_1991_VERSION_INITIALE_A_COLLATIONNER": {
+      "access_class": "REFERENCE_OR_LEAD_ONLY",
+      "source_record_count": 1
+    },
+    "NOTICE_ET_EXTRAITS_REPERES_ANALYSE_COMPLETE_A_FAIRE": {
+      "access_class": "PARTIAL_OR_TRANSCRIBED_TEXT_REPORTED",
+      "source_record_count": 1
+    },
+    "VERSION_INITIALE_LEGIFRANCE_CONSULTEE_ARTICLES_CIBLES_TABLEAUX_NON_COLLATIONNES": {
+      "access_class": "INITIAL_TEXT_CONSULTATION_REPORTED",
+      "source_record_count": 1
+    },
+    "NOTICE_EDITORIALE_REPEREE_OUVRAGE_NON_CONSULTE": {
+      "access_class": "METADATA_OR_INDEX_ONLY",
+      "source_record_count": 1
+    },
+    "FACSIMILE_JORF_COLLATIONNE": {
+      "access_class": "VISUAL_COLLATION_REPORTED",
+      "source_record_count": 1
+    },
+    "FACSIMILE_JORF_TEXTE_ET_ANNEXE_COLLATIONNES": {
+      "access_class": "VISUAL_COLLATION_REPORTED",
+      "source_record_count": 1
+    },
+    "RENVOI_EXPLICITE_DANS_D10_TEXTE_NON_ACQUIS": {
+      "access_class": "REFERENCE_OR_LEAD_ONLY",
+      "source_record_count": 1
+    },
+    "ETUDE_RETROSPECTIVE_PASSAGES_COLLATIONNES_VISUELLEMENT": {
+      "access_class": "VISUAL_COLLATION_REPORTED",
+      "source_record_count": 1
+    },
+    "REFERENCE_CITEE_PAR_TRAPP_NON_COLLATIONNEE": {
+      "access_class": "REFERENCE_OR_LEAD_ONLY",
+      "source_record_count": 2
+    },
+    "VERSION_INITIALE_ARTICLES_CIBLES_CONSULTES": {
+      "access_class": "INITIAL_TEXT_CONSULTATION_REPORTED",
+      "source_record_count": 1
+    },
+    "TEMOIGNAGE_RETROSPECTIF_DIRECT_HTML_CONSULTE": {
+      "access_class": "DIRECT_WEB_TEXT_REPORTED",
+      "source_record_count": 1
+    },
+    "TEXTE_EDITEUR_REPRODUIT_CONSULTE_SUR_RESEARCHGATE_ORIGINAL_WEB_BLOQUE": {
+      "access_class": "PARTIAL_OR_TRANSCRIBED_TEXT_REPORTED",
+      "source_record_count": 1
+    },
+    "PDF_MINISTERE_PAGE_37_COLLATIONNEE_VISUELLEMENT": {
+      "access_class": "VISUAL_COLLATION_REPORTED",
+      "source_record_count": 1
+    },
+    "EXTRAIT_INDEXE_P438_FACSIMILE_NON_COLLATIONNE": {
+      "access_class": "PARTIAL_OR_TRANSCRIBED_TEXT_REPORTED",
+      "source_record_count": 1
+    },
+    "TRANSCRIPTION_EDITEUR_CONSULTEE": {
+      "access_class": "PARTIAL_OR_TRANSCRIBED_TEXT_REPORTED",
+      "source_record_count": 1
+    },
+    "PAGE_7_CONSULTEE_PAGE_8_NON_ACCESSIBLE": {
+      "access_class": "PARTIAL_OR_TRANSCRIBED_TEXT_REPORTED",
+      "source_record_count": 1
+    },
+    "FACSIMILE_PAGE_11_COLLATIONNE": {
+      "access_class": "VISUAL_COLLATION_REPORTED",
+      "source_record_count": 1
+    },
+    "FACSIMILE_PAGES_2_ET_7_COLLATIONNE": {
+      "access_class": "VISUAL_COLLATION_REPORTED",
+      "source_record_count": 1
+    },
+    "NOTICE_CATALOGUE_DRAC_SEULE": {
+      "access_class": "METADATA_OR_INDEX_ONLY",
+      "source_record_count": 1
+    },
+    "PISTE_SECONDAIRE_NON_VALIDEE": {
+      "access_class": "REFERENCE_OR_LEAD_ONLY",
+      "source_record_count": 1
+    },
+    "REFERENCE_CITEE_D44_ACCES_ECHOUE": {
+      "access_class": "REFERENCE_OR_LEAD_ONLY",
+      "source_record_count": 1
+    },
+    "TEXTE_PDF_CONSULTE_CAPTURE_ECHOUEE": {
+      "access_class": "PARTIAL_OR_TRANSCRIBED_TEXT_REPORTED",
+      "source_record_count": 3
+    },
+    "TEXTE_PAGE_55_CONSULTE_IMAGE_NON_COLLATIONNEE": {
+      "access_class": "PARTIAL_OR_TRANSCRIBED_TEXT_REPORTED",
+      "source_record_count": 1
+    },
+    "PAGE_21_CONSULTEE_RESTE_NON_COLLATIONNE": {
+      "access_class": "PARTIAL_OR_TRANSCRIBED_TEXT_REPORTED",
+      "source_record_count": 1
+    },
+    "LIEN_CATALOGUE_OFFICIEL_ACCES_ECHOUE": {
+      "access_class": "REFERENCE_OR_LEAD_ONLY",
+      "source_record_count": 1
+    },
+    "PUBLICATION_RETROSPECTIVE_PDF_EDITEUR_NOTE_8_COLLATIONNEE_VISUELLEMENT": {
+      "access_class": "VISUAL_COLLATION_REPORTED",
+      "source_record_count": 1
+    },
+    "EXTRAIT_INDEXE_AFFILIATION_FACSIMILE_NON_COLLATIONNE": {
+      "access_class": "PARTIAL_OR_TRANSCRIBED_TEXT_REPORTED",
+      "source_record_count": 1
+    },
+    "COMPTE_RENDU_CONTEMPORAIN_TEXTE_INDEXE_P52_CONSULTE": {
+      "access_class": "PARTIAL_OR_TRANSCRIBED_TEXT_REPORTED",
+      "source_record_count": 1
+    },
+    "OUVRAGE_CITE_NON_CONSULTE": {
+      "access_class": "REFERENCE_OR_LEAD_ONLY",
+      "source_record_count": 1
+    },
+    "NOTICE_ET_PREMIERE_PAGE_CONSULTEES_EXTRAIT_INDEXE_SUR_FUSION_A_LOCALISER": {
+      "access_class": "PARTIAL_OR_TRANSCRIBED_TEXT_REPORTED",
+      "source_record_count": 1
+    },
+    "FACSIMILE_EDITEUR_COLLATIONNE": {
+      "access_class": "VISUAL_COLLATION_REPORTED",
+      "source_record_count": 2
+    },
+    "TEXTE_PAGE_CONSULTE_FACSIMILE_NON_COLLATIONNE": {
+      "access_class": "PARTIAL_OR_TRANSCRIBED_TEXT_REPORTED",
+      "source_record_count": 1
+    },
+    "TEXTE_EDITEUR_CONSULTE": {
+      "access_class": "DIRECT_WEB_TEXT_REPORTED",
+      "source_record_count": 1
+    },
+    "NOTICE_INSTITUTIONNELLE_CONSULTEE": {
+      "access_class": "DIRECT_WEB_TEXT_REPORTED",
+      "source_record_count": 2
+    },
+    "NOTICE_INDEXEE_REOUVERTURE_NON_CONCLUANTE": {
+      "access_class": "METADATA_OR_INDEX_ONLY",
+      "source_record_count": 1
+    },
+    "TEXTE_INDEXE_PARTIEL_FACSIMILE_NON_COLLATIONNE": {
+      "access_class": "PARTIAL_OR_TRANSCRIBED_TEXT_REPORTED",
+      "source_record_count": 2
+    },
+    "TEXTE_INDEXE_PARTIEL": {
+      "access_class": "PARTIAL_OR_TRANSCRIBED_TEXT_REPORTED",
+      "source_record_count": 2
+    },
+    "NOTICE_SOMMAIRE_SEULE": {
+      "access_class": "METADATA_OR_INDEX_ONLY",
+      "source_record_count": 1
+    },
+    "NOTICE_ET_LEGENDE_CARTE_SEULE": {
+      "access_class": "METADATA_OR_INDEX_ONLY",
+      "source_record_count": 1
+    },
+    "SOMMAIRE_CATALOGUE_MUCEM_CHAPITRE_NON_CONSULTE": {
+      "access_class": "METADATA_OR_INDEX_ONLY",
+      "source_record_count": 1
+    },
+    "TEMOIGNAGE_CONTEMPORAIN_TEXTE_INDEXE_P31_CONSULTE_FACSIMILE_NON_COLLATIONNE": {
+      "access_class": "PARTIAL_OR_TRANSCRIBED_TEXT_REPORTED",
+      "source_record_count": 1
+    },
+    "TEXTE_ADMINISTRATIF_CONTEMPORAIN_TRANSCRIPTION_TIERS_FACSIMILE_NON_ACQUIS": {
+      "access_class": "PARTIAL_OR_TRANSCRIBED_TEXT_REPORTED",
+      "source_record_count": 1
+    },
+    "TEMOIGNAGE_RETROSPECTIF_PDF_EDITEUR_PAGE_COLLATIONNEE": {
+      "access_class": "VISUAL_COLLATION_REPORTED",
+      "source_record_count": 1
+    },
+    "TEXTE_PDF_OFFICIEL_CONSULTE_IMAGE_NON_ACCESSIBLE": {
+      "access_class": "PARTIAL_OR_TRANSCRIBED_TEXT_REPORTED",
+      "source_record_count": 1
+    },
+    "NOTICE_INSTITUTIONNELLE_RETROSPECTIVE_HTML_CONSULTEE": {
+      "access_class": "DIRECT_WEB_TEXT_REPORTED",
+      "source_record_count": 1
+    },
+    "NOTICE_CATALOGUE_SEULE": {
+      "access_class": "METADATA_OR_INDEX_ONLY",
+      "source_record_count": 1
+    },
+    "NOTICE_CATALOGUE_SERIE_SEULE": {
+      "access_class": "METADATA_OR_INDEX_ONLY",
+      "source_record_count": 1
+    }
+  },
+  "proof_axes": {
+    "access": "Qualification littérale conservée ; regroupement analytique non ordinal.",
+    "source_nature": {
+      "values": [
+        "NORMATIVE_ACT",
+        "CONTEMPORARY_ADMINISTRATIVE_RECORD",
+        "CONTEMPORARY_PUBLICATION",
+        "RETROSPECTIVE_TESTIMONY",
+        "RETROSPECTIVE_STUDY",
+        "BIBLIOGRAPHIC_METADATA",
+        "OTHER",
+        "UNRESOLVED"
+      ],
+      "rule": "À qualifier par assertion, pas par access_class seul ; ne pas assigner automatiquement."
+    },
+    "scope": {
+      "values": [
+        "NATIONAL",
+        "REGIONAL",
+        "INTERREGIONAL",
+        "UNRESOLVED"
+      ],
+      "rule": "Ne pas propager national vers local."
+    },
+    "support": {
+      "values": [
+        "EXPLICIT_ASSERTION",
+        "CORROBORATION",
+        "INDIRECT_INDICATION",
+        "UNVERIFIED_LEAD",
+        "UNRESOLVED"
+      ],
+      "rule": "Qualifie ce que le passage soutient précisément ; la collation visuelle ne garantit pas la vérité."
+    },
+    "review_status": {
+      "values": [
+        "RECORDED",
+        "TO_COLLATE",
+        "TO_ARBITRATE",
+        "EDITORIALLY_VALIDATED",
+        "REJECTED"
+      ],
+      "rule": "Pas de promotion automatique à EDITORIALLY_VALIDATED ; décision documentée par assertion."
+    }
+  },
+  "temporal_rules": {
+    "kinds": {
+      "act_date": "Date de signature ou adoption",
+      "publication_date": "Date de publication",
+      "legal_effective_date": "Date d'effet juridique explicitement établie",
+      "reported_event_date": "Date rapportée par la source",
+      "observation_date": "Date de l'observation",
+      "bibliographic_year": "Millésime bibliographique, pas date de référence",
+      "reported_interval": "Intervalle rapporté, bornes inclusives/exclusives à qualifier",
+      "terminus_ante_quem": "Borne supérieure attestée, non date d'événement",
+      "reported_text": "Formulation temporelle littérale conservée"
+    },
+    "precision": [
+      "DAY",
+      "MONTH",
+      "YEAR",
+      "SEASON",
+      "TEXT",
+      "UNRESOLVED"
+    ],
+    "rules": [
+      "Ne jamais compléter artificiellement une date partielle.",
+      "Conserver le texte fin de l'année sans transformer en décembre.",
+      "Une mention à deux dates ne crée pas un intervalle continu.",
+      "Des observations concurrentes peuvent coexister ; pas d'arbitrage silencieux.",
+      "Un acte national ne date pas une fusion locale."
+    ]
+  },
+  "identity_decision_rules": {
+    "CONTINUITY": "Preuve explicite de maintien du service à travers la transformation, avec dénomination/rattachement datés si attestés ; ne pas assimiler homonymie, même titulaire ou même ressort à continuité.",
+    "SUCCESSION": "Preuve d'une transition entre deux identités distinctes ; qualifier nature, direction et dates ; pas de lien si les identités restent indéterminées.",
+    "ABSORPTION_OR_NEW_ENTITY": "Fusion attestée ne tranche pas absorption ou création ; exiger preuve organique et identification des participants.",
+    "SHARED_MANDATE": "Mandat commun distinct de fusion des services et des ressorts.",
+    "UNRESOLVED": "Conserver hypothèses alternatives et participants analytiques ; aucune autorité créée."
+  },
+  "projection_policy": {
+    "Organismes": {
+      "allowed_now": [
+        "Référencer en recette les 26 SER existants et leurs relations déjà enregistrées"
+      ],
+      "blocked": [
+        "Création d'autorité historique",
+        "Modification d'activité.start",
+        "Ajout d'ancienne dénomination non identifiée",
+        "Ajout de relation de succession"
+      ],
+      "requirements": [
+        "Contrôle du XLSX maître courant",
+        "Preuve de l'identité et du type de relation",
+        "Validation éditoriale explicite",
+        "Recette de parité XLSX/JSON et non-régression"
+      ]
+    },
+    "Personnes": {
+      "allowed_now": [
+        "Chaînes nominales conservées en documentation"
+      ],
+      "blocked": [
+        "Alignement automatique",
+        "Création de mandat à partir d'une simple mention nominale"
+      ],
+      "requirements": [
+        "Identité personnelle vérifiée",
+        "Fonction et ressort documentés",
+        "Dates et précision justifiées"
+      ]
+    },
+    "Territoires": {
+      "allowed_now": [
+        "Référencer les ressorts candidats CA09-REG"
+      ],
+      "blocked": [
+        "Union géométrique fondée sur un mandat partagé",
+        "Datation d'une compétence par seule date de dénomination",
+        "Publication des pistes comme faits"
+      ],
+      "requirements": [
+        "Ressort et période documentés",
+        "Relation de compétence qualifiée",
+        "Recette géométrique indépendante",
+        "Validation éditoriale"
+      ]
+    }
+  },
+  "counts": {
+    "categories": 12,
+    "controlled_types": 67,
+    "event_types": 35,
+    "assertion_types": 59,
+    "hypothesis_types": 24,
+    "access_qualifications": 52,
+    "source_records": 61,
+    "events": 73,
+    "assertions": 75,
+    "hypotheses": 46
+  },
+  "limits": [
+    "Classification méthodologique proposée à partir des registres, non recollation externe.",
+    "Les catégories sont analytiques et non une ontologie formellement alignée à un standard externe.",
+    "Le classement primaire ne supprime pas les dimensions secondaires ni la qualification littérale.",
+    "Les axes nature, soutien et revue sont à renseigner au niveau assertion dans une étape ultérieure ; aucune note de confiance automatique.",
+    "Aucune publication et aucune modification du maître."
+  ]
+}

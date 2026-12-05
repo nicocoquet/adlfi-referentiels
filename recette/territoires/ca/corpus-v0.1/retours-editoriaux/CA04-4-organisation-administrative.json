@@ -1,0 +1,995 @@
+{
+  "base_commit": "4c6c154fb770d14d7dd94b126f15698a6f03a107",
+  "statut": "couche_documentaire_non_publication",
+  "assets": [
+    {
+      "filename": "Décret n° 64-94 du 29 janvier 1964.pdf",
+      "sha256": "3f1e13f0fe341ea024968fa87deca85fa6f002e7b4fe5648bf88a915e60de42a",
+      "pages": 1,
+      "source_ids": [
+        "CA-S46",
+        "CA-S47",
+        "CA-S48"
+      ],
+      "pagination": "1196"
+    },
+    {
+      "filename": "Décret n° 64-358 du 23 avril 1964.pdf",
+      "sha256": "541886211586526f731250a9685195116ed6d9c88bd2f8e2df5bdde2fc99afc5",
+      "pages": 3,
+      "source_ids": [
+        "CA-S49",
+        "CA-S50"
+      ],
+      "pagination": "3668–3670"
+    },
+    {
+      "filename": "Décret n° 77-1515 du 27 décembre 1977.pdf",
+      "sha256": "6dcc3cea9ec11c38a4e59bbe329b557968fceb974ae69025b547222b2f82bc9e",
+      "pages": 1,
+      "source_ids": [
+        "CA-S51"
+      ],
+      "pagination": "151"
+    },
+    {
+      "filename": "Décret n° 86-538 du 14 mars 1986.pdf",
+      "sha256": "b8415b7f17b54a5a10a2de21a70659de6f6405c7dc91500dd085501668ff252d",
+      "pages": 2,
+      "source_ids": [
+        "CA-S52"
+      ],
+      "pagination": "4428–4429"
+    }
+  ],
+  "sources_nouvelles": [
+    {
+      "id": "CA-S46",
+      "acte_id": "CA-A46",
+      "type": "decret",
+      "numero": "64-94",
+      "titre": "Décret n° 64-94 du 29 janvier 1964 créant à l'administration centrale du ministère des affaires culturelles un bureau des fouilles et antiquités et portant transfert d'attributions",
+      "date_acte": "1964-01-29",
+      "date_publication": "1964-02-02",
+      "numero_jo": null,
+      "pagination": "1196",
+      "periodique": "Journal officiel de la République française",
+      "rubrique_jo": "Ministère d'État chargé des Affaires culturelles",
+      "autorite_emettrice": "Président de la République",
+      "lieu": "Paris",
+      "date_effet": null,
+      "statut": "fac_simile_acquis_collation_ciblee",
+      "localisation": "art. 1–4",
+      "assets": [
+        "3f1e13f0fe341ea024968fa87deca85fa6f002e7b4fe5648bf88a915e60de42a"
+      ],
+      "signature_statut": "signature_lue"
+    },
+    {
+      "id": "CA-S47",
+      "acte_id": "CA-A47",
+      "type": "arrete",
+      "numero": null,
+      "titre": "Bureau des fouilles et antiquités à l'administration centrale",
+      "date_acte": "1964-01-29",
+      "date_publication": "1964-02-02",
+      "numero_jo": null,
+      "pagination": "1196",
+      "periodique": "Journal officiel de la République française",
+      "rubrique_jo": "Ministère d'État chargé des Affaires culturelles",
+      "autorite_emettrice": "Ministre d'État chargé des affaires culturelles",
+      "lieu": "Paris",
+      "date_effet": null,
+      "statut": "fac_simile_acquis_collation_ciblee",
+      "localisation": "art. 1–5",
+      "assets": [
+        "3f1e13f0fe341ea024968fa87deca85fa6f002e7b4fe5648bf88a915e60de42a"
+      ],
+      "signature_statut": "signature_lue"
+    },
+    {
+      "id": "CA-S48",
+      "acte_id": "CA-A48",
+      "type": "arrete",
+      "numero": null,
+      "titre": "[Nomination du chef du bureau des fouilles et antiquités]",
+      "date_acte": "1964-01-29",
+      "date_publication": "1964-02-02",
+      "numero_jo": null,
+      "pagination": "1196",
+      "periodique": "Journal officiel de la République française",
+      "rubrique_jo": "Ministère d'État chargé des Affaires culturelles",
+      "autorite_emettrice": "Ministre d'État chargé des affaires culturelles",
+      "lieu": null,
+      "date_effet": null,
+      "statut": "fac_simile_acquis_collation_ciblee",
+      "localisation": "notice de nomination, colonne droite",
+      "assets": [
+        "3f1e13f0fe341ea024968fa87deca85fa6f002e7b4fe5648bf88a915e60de42a"
+      ],
+      "signature_statut": "non_reproduite"
+    },
+    {
+      "id": "CA-S49",
+      "acte_id": "CA-A49",
+      "type": "decret",
+      "numero": "64-357",
+      "titre": "Décret n° 64-357 du 23 avril 1964 portant règlement d'administration publique et relatif au conseil supérieur de la recherche archéologique",
+      "date_acte": "1964-04-23",
+      "date_publication": "1964-04-25",
+      "numero_jo": null,
+      "pagination": "3668–3669",
+      "periodique": "Journal officiel de la République française",
+      "rubrique_jo": "Ministère d'État chargé des Affaires culturelles",
+      "autorite_emettrice": "Premier ministre",
+      "lieu": "Paris",
+      "date_effet": null,
+      "statut": "fac_simile_acquis_collation_ciblee",
+      "localisation": "art. 1–16",
+      "assets": [
+        "541886211586526f731250a9685195116ed6d9c88bd2f8e2df5bdde2fc99afc5"
+      ],
+      "signature_statut": "signature_lue"
+    },
+    {
+      "id": "CA-S50",
+      "acte_id": "CA-A50",
+      "type": "decret",
+      "numero": "64-358",
+      "titre": "Décret n° 64-358 du 23 avril 1964 modifiant les articles 3 et 6 du décret du 13 septembre 1945 portant règlement d'administration publique pour l'application de la loi validée du 27 septembre 1941 réglementant les fouilles archéologiques",
+      "date_acte": "1964-04-23",
+      "date_publication": "1964-04-25",
+      "numero_jo": null,
+      "pagination": "3669–3670",
+      "periodique": "Journal officiel de la République française",
+      "rubrique_jo": "Ministère d'État chargé des Affaires culturelles",
+      "autorite_emettrice": "Premier ministre",
+      "lieu": "Paris",
+      "date_effet": null,
+      "statut": "fac_simile_acquis_collation_ciblee",
+      "localisation": "art. 1–3",
+      "assets": [
+        "541886211586526f731250a9685195116ed6d9c88bd2f8e2df5bdde2fc99afc5"
+      ],
+      "signature_statut": "signature_lue"
+    },
+    {
+      "id": "CA-S51",
+      "acte_id": "CA-A51",
+      "type": "decret",
+      "numero": "77-1515",
+      "titre": "Décret n° 77-1515 du 27 décembre 1977 relatif aux directions régionales des affaires culturelles",
+      "date_acte": "1977-12-27",
+      "date_publication": "1978-01-03",
+      "numero_jo": null,
+      "pagination": "151",
+      "periodique": "Journal officiel de la République française",
+      "rubrique_jo": "Ministère de la Culture et de l'Environnement",
+      "autorite_emettrice": "Premier ministre",
+      "lieu": "Paris",
+      "date_effet": null,
+      "statut": "fac_simile_acquis_collation_ciblee",
+      "localisation": "art. 1–3",
+      "assets": [
+        "6dcc3cea9ec11c38a4e59bbe329b557968fceb974ae69025b547222b2f82bc9e"
+      ],
+      "signature_statut": "signature_lue"
+    },
+    {
+      "id": "CA-S52",
+      "acte_id": "CA-A52",
+      "type": "decret",
+      "numero": "86-538",
+      "titre": "Décret n° 86-538 du 14 mars 1986 relatif aux attributions et à l'organisation des directions régionales des affaires culturelles",
+      "date_acte": "1986-03-14",
+      "date_publication": "1986-03-16",
+      "numero_jo": null,
+      "pagination": "4428–4429",
+      "periodique": "Journal officiel de la République française",
+      "rubrique_jo": null,
+      "autorite_emettrice": "Premier ministre",
+      "lieu": "Paris",
+      "date_effet": null,
+      "statut": "fac_simile_acquis_collation_ciblee",
+      "localisation": "art. 1–7",
+      "assets": [
+        "b8415b7f17b54a5a10a2de21a70659de6f6405c7dc91500dd085501668ff252d"
+      ],
+      "signature_statut": "signature_lue"
+    }
+  ],
+  "acteurs_signataires_nouveaux": [
+    {
+      "id": "CA-P-SIG-043",
+      "nom_normalise_propose": "Robert Boulin",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "wikidata": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-044",
+      "nom_normalise_propose": "André Holleaux",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "wikidata": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-045",
+      "nom_normalise_propose": "Christian Fouchet",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "wikidata": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-046",
+      "nom_normalise_propose": "Maurice Ligot",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "wikidata": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-047",
+      "nom_normalise_propose": "Pierre Joxe",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "wikidata": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-048",
+      "nom_normalise_propose": "Henri Emmanuelli",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "wikidata": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    }
+  ],
+  "signatures": [
+    {
+      "source_id": "CA-S46",
+      "person_id": "CA-P-SIG-005",
+      "nom_normalise_propose": "Charles de Gaulle",
+      "forme_imprimee": "C. DE GAULLE",
+      "role": "signature",
+      "qualite_source": "Président de la République",
+      "localisation": "p.1196",
+      "statut": "collation_sur_fac_simile"
+    },
+    {
+      "source_id": "CA-S46",
+      "person_id": "CA-P-SIG-010",
+      "nom_normalise_propose": "Georges Pompidou",
+      "forme_imprimee": "GEORGES POMPIDOU",
+      "role": "contresignature",
+      "qualite_source": "Premier ministre",
+      "localisation": "p.1196",
+      "statut": "collation_sur_fac_simile"
+    },
+    {
+      "source_id": "CA-S46",
+      "person_id": "CA-P-SIG-011",
+      "nom_normalise_propose": "André Malraux",
+      "forme_imprimee": "ANDRÉ MALRAUX",
+      "role": "contresignature",
+      "qualite_source": "Ministre d'État chargé des affaires culturelles",
+      "localisation": "p.1196",
+      "statut": "collation_sur_fac_simile"
+    },
+    {
+      "source_id": "CA-S46",
+      "person_id": "CA-P-SIG-012",
+      "nom_normalise_propose": "Louis Joxe",
+      "forme_imprimee": "LOUIS JOXE",
+      "role": "contresignature",
+      "qualite_source": "Ministre d'État chargé de la réforme administrative",
+      "localisation": "p.1196",
+      "statut": "collation_sur_fac_simile"
+    },
+    {
+      "source_id": "CA-S46",
+      "person_id": "CA-P-SIG-040",
+      "nom_normalise_propose": "Valéry Giscard d’Estaing",
+      "forme_imprimee": "VALÉRY GISCARD D'ESTAING",
+      "role": "contresignature",
+      "qualite_source": "Ministre des finances et des affaires économiques",
+      "localisation": "p.1196",
+      "statut": "collation_sur_fac_simile"
+    },
+    {
+      "source_id": "CA-S46",
+      "person_id": "CA-P-SIG-043",
+      "nom_normalise_propose": "Robert Boulin",
+      "forme_imprimee": "ROBERT BOULIN",
+      "role": "contresignature",
+      "qualite_source": "Secrétaire d'État au budget",
+      "localisation": "p.1196",
+      "statut": "collation_sur_fac_simile"
+    },
+    {
+      "source_id": "CA-S47",
+      "person_id": "CA-P-SIG-044",
+      "nom_normalise_propose": "André Holleaux",
+      "forme_imprimee": "ANDRÉ HOLLEAUX",
+      "role": "signature_par_delegation",
+      "qualite_source": "Directeur du cabinet, pour le ministre et par délégation",
+      "localisation": "p.1196",
+      "statut": "collation_sur_fac_simile"
+    },
+    {
+      "source_id": "CA-S49",
+      "person_id": "CA-P-SIG-010",
+      "nom_normalise_propose": "Georges Pompidou",
+      "forme_imprimee": "GEORGES POMPIDOU",
+      "role": "signature",
+      "qualite_source": "Premier ministre",
+      "localisation": "p.3669",
+      "statut": "collation_sur_fac_simile"
+    },
+    {
+      "source_id": "CA-S49",
+      "person_id": "CA-P-SIG-011",
+      "nom_normalise_propose": "André Malraux",
+      "forme_imprimee": "ANDRÉ MALRAUX",
+      "role": "contresignature",
+      "qualite_source": "Ministre d'État chargé des affaires culturelles",
+      "localisation": "p.3669",
+      "statut": "collation_sur_fac_simile"
+    },
+    {
+      "source_id": "CA-S49",
+      "person_id": "CA-P-SIG-045",
+      "nom_normalise_propose": "Christian Fouchet",
+      "forme_imprimee": "CHRISTIAN FOUCHET",
+      "role": "contresignature",
+      "qualite_source": "Ministre de l'éducation nationale",
+      "localisation": "p.3669",
+      "statut": "collation_sur_fac_simile"
+    },
+    {
+      "source_id": "CA-S50",
+      "person_id": "CA-P-SIG-010",
+      "nom_normalise_propose": "Georges Pompidou",
+      "forme_imprimee": "GEORGES POMPIDOU",
+      "role": "signature",
+      "qualite_source": "Premier ministre",
+      "localisation": "p.3670",
+      "statut": "collation_sur_fac_simile"
+    },
+    {
+      "source_id": "CA-S50",
+      "person_id": "CA-P-SIG-011",
+      "nom_normalise_propose": "André Malraux",
+      "forme_imprimee": "ANDRÉ MALRAUX",
+      "role": "contresignature",
+      "qualite_source": "Ministre d'État chargé des affaires culturelles",
+      "localisation": "p.3670",
+      "statut": "collation_sur_fac_simile"
+    },
+    {
+      "source_id": "CA-S50",
+      "person_id": "CA-P-SIG-012",
+      "nom_normalise_propose": "Louis Joxe",
+      "forme_imprimee": "LOUIS JOXE",
+      "role": "contresignature",
+      "qualite_source": "Ministre d'État chargé de la réforme administrative",
+      "localisation": "p.3670",
+      "statut": "collation_sur_fac_simile"
+    },
+    {
+      "source_id": "CA-S51",
+      "person_id": "CA-P-SIG-036",
+      "nom_normalise_propose": "Raymond Barre",
+      "forme_imprimee": "RAYMOND BARRE",
+      "role": "signature",
+      "qualite_source": "Premier ministre",
+      "localisation": "p.151",
+      "statut": "collation_sur_fac_simile"
+    },
+    {
+      "source_id": "CA-S51",
+      "person_id": "CA-P-SIG-028",
+      "nom_normalise_propose": "Michel d’Ornano",
+      "forme_imprimee": "MICHEL D'ORNANO",
+      "role": "contresignature",
+      "qualite_source": "Ministre de la culture et de l'environnement",
+      "localisation": "p.151",
+      "statut": "collation_sur_fac_simile"
+    },
+    {
+      "source_id": "CA-S51",
+      "person_id": "CA-P-SIG-017",
+      "nom_normalise_propose": "Christian Bonnet",
+      "forme_imprimee": "CHRISTIAN BONNET",
+      "role": "contresignature",
+      "qualite_source": "Ministre de l'intérieur",
+      "localisation": "p.151",
+      "statut": "collation_sur_fac_simile"
+    },
+    {
+      "source_id": "CA-S51",
+      "person_id": "CA-P-SIG-043",
+      "nom_normalise_propose": "Robert Boulin",
+      "forme_imprimee": "ROBERT BOULIN",
+      "role": "contresignature",
+      "qualite_source": "Ministre délégué à l'économie et aux finances",
+      "localisation": "p.151",
+      "statut": "collation_sur_fac_simile"
+    },
+    {
+      "source_id": "CA-S51",
+      "person_id": "CA-P-SIG-046",
+      "nom_normalise_propose": "Maurice Ligot",
+      "forme_imprimee": "MAURICE LIGOT",
+      "role": "contresignature",
+      "qualite_source": "Secrétaire d'État auprès du Premier ministre (Fonction publique)",
+      "localisation": "p.151",
+      "statut": "collation_sur_fac_simile"
+    },
+    {
+      "source_id": "CA-S52",
+      "person_id": "CA-P-SIG-013",
+      "nom_normalise_propose": "Laurent Fabius",
+      "forme_imprimee": "LAURENT FABIUS",
+      "role": "signature",
+      "qualite_source": "Premier ministre",
+      "localisation": "p.4429",
+      "statut": "collation_sur_fac_simile"
+    },
+    {
+      "source_id": "CA-S52",
+      "person_id": "CA-P-SIG-014",
+      "nom_normalise_propose": "Jack Lang",
+      "forme_imprimee": "JACK LANG",
+      "role": "contresignature",
+      "qualite_source": "Ministre de la culture",
+      "localisation": "p.4429",
+      "statut": "collation_sur_fac_simile"
+    },
+    {
+      "source_id": "CA-S52",
+      "person_id": "CA-P-SIG-032",
+      "nom_normalise_propose": "Pierre Bérégovoy",
+      "forme_imprimee": "PIERRE BÉRÉGOVOY",
+      "role": "contresignature",
+      "qualite_source": "Ministre de l'économie, des finances et du budget",
+      "localisation": "p.4429",
+      "statut": "collation_sur_fac_simile"
+    },
+    {
+      "source_id": "CA-S52",
+      "person_id": "CA-P-SIG-047",
+      "nom_normalise_propose": "Pierre Joxe",
+      "forme_imprimee": "PIERRE JOXE",
+      "role": "contresignature",
+      "qualite_source": "Ministre de l'intérieur et de la décentralisation",
+      "localisation": "p.4429",
+      "statut": "collation_sur_fac_simile"
+    },
+    {
+      "source_id": "CA-S52",
+      "person_id": "CA-P-SIG-048",
+      "nom_normalise_propose": "Henri Emmanuelli",
+      "forme_imprimee": "HENRI EMMANUELLI",
+      "role": "contresignature",
+      "qualite_source": "Secrétaire d'État auprès du ministre de l'économie, des finances et du budget, chargé du budget et de la consommation",
+      "localisation": "p.4429",
+      "statut": "collation_sur_fac_simile"
+    }
+  ],
+  "fonctions": [
+    {
+      "source_id": "CA-S48",
+      "localisation": "p.1196 colonne droite",
+      "nom_source": "M. Chabert (Jean)",
+      "nom_normalise_propose": "Jean Chabert",
+      "fonction": "Chef du bureau des fouilles et antiquités",
+      "qualite": "Administrateur civil",
+      "type": "nomination",
+      "date_acte": "1964-01-29",
+      "date_effet": null,
+      "person_id": null,
+      "statut": "atteste_identite_a_qualifier"
+    }
+  ],
+  "evenements": [
+    {
+      "id": "CA-E-044-01",
+      "source_id": "CA-S46",
+      "localisation": "art.1",
+      "type": "creation_service",
+      "objet": "Bureau des fouilles et antiquités",
+      "cible": "Administration centrale du ministère des affaires culturelles",
+      "description": "Création ; ajout à l'article 2 du décret 59-889 modifié.",
+      "date_effet": null,
+      "statut": "assertion_documentaire_ciblee"
+    },
+    {
+      "id": "CA-E-044-02",
+      "source_id": "CA-S46",
+      "localisation": "art.2",
+      "type": "transfert_attributions",
+      "objet": "Direction de l'architecture",
+      "cible": "Bureau des fouilles et antiquités",
+      "description": "Attributions concernant les fouilles et antiquités de l'article 3 du décret 45-1890.",
+      "date_effet": null,
+      "statut": "assertion_documentaire_ciblee"
+    },
+    {
+      "id": "CA-E-044-03",
+      "source_id": "CA-S47",
+      "localisation": "art.1",
+      "type": "direction_action",
+      "objet": "Bureau des fouilles et antiquités",
+      "cible": "Directions régionales des antiquités",
+      "description": "Direction de leur action ; pas fusion ni définition de ressort.",
+      "date_effet": null,
+      "statut": "assertion_documentaire_ciblee"
+    },
+    {
+      "id": "CA-E-044-04",
+      "source_id": "CA-S47",
+      "localisation": "art.2",
+      "type": "liaison",
+      "objet": "Bureau des fouilles et antiquités",
+      "cible": "Direction de l'architecture ; Direction des musées de France",
+      "description": "Liaison directe pour les affaires communes.",
+      "date_effet": null,
+      "statut": "assertion_documentaire_ciblee"
+    },
+    {
+      "id": "CA-E-044-05",
+      "source_id": "CA-S47",
+      "localisation": "art.3",
+      "type": "organisation_interne",
+      "objet": "Bureau des fouilles et antiquités",
+      "cible": null,
+      "description": "Quatre sections : Gestion administrative et financière ; Recherches et documentation ; Affaires domaniales ; Restauration et conservation.",
+      "date_effet": null,
+      "statut": "assertion_documentaire_ciblee"
+    },
+    {
+      "id": "CA-E-044-06",
+      "source_id": "CA-S49",
+      "localisation": "art.1",
+      "type": "creation_instance",
+      "objet": "Conseil supérieur de la recherche archéologique",
+      "cible": "Ministre des affaires culturelles",
+      "description": "Création du CSRA.",
+      "date_effet": null,
+      "statut": "assertion_documentaire_ciblee"
+    },
+    {
+      "id": "CA-E-044-07",
+      "source_id": "CA-S49",
+      "localisation": "art.3",
+      "type": "consultation",
+      "objet": "CSRA",
+      "cible": "Nombre et limites des circonscriptions archéologiques",
+      "description": "Avis sur limites ; listes d'aptitude directeurs et assistants.",
+      "date_effet": null,
+      "statut": "assertion_documentaire_ciblee"
+    },
+    {
+      "id": "CA-E-044-08",
+      "source_id": "CA-S49",
+      "localisation": "art.4",
+      "type": "organisation_interne",
+      "objet": "CSRA",
+      "cible": null,
+      "description": "Deux sections : Antiquités préhistoriques ; Antiquités historiques.",
+      "date_effet": null,
+      "statut": "assertion_documentaire_ciblee"
+    },
+    {
+      "id": "CA-E-044-09",
+      "source_id": "CA-S49",
+      "localisation": "art.7 et 13",
+      "type": "secretariat",
+      "objet": "Bureau des fouilles et antiquités",
+      "cible": "CSRA et commission permanente",
+      "description": "Assure le secrétariat.",
+      "date_effet": null,
+      "statut": "assertion_documentaire_ciblee"
+    },
+    {
+      "id": "CA-E-044-10",
+      "source_id": "CA-S49",
+      "localisation": "art.15",
+      "type": "suppression_instances",
+      "objet": "2e et 4e sections de la commission supérieure des monuments historiques ; comité des fouilles archéologiques",
+      "cible": null,
+      "description": "Suppression expresse ; pas suppression de la commission entière.",
+      "date_effet": null,
+      "statut": "assertion_documentaire_ciblee"
+    },
+    {
+      "id": "CA-E-044-11",
+      "source_id": "CA-S49",
+      "localisation": "art.15",
+      "type": "substitution_consultative",
+      "objet": "Commission des monuments historiques (sections compétentes)",
+      "cible": "CSRA",
+      "description": "Substitutions dans les articles 1, 6, 8 et 12 de la loi de 1941 et articles 2 et 4 du décret de 1945.",
+      "date_effet": null,
+      "statut": "assertion_documentaire_ciblee"
+    },
+    {
+      "id": "CA-E-044-12",
+      "source_id": "CA-S50",
+      "localisation": "art.1",
+      "type": "modification_fonctions",
+      "objet": "Directeur des antiquités",
+      "cible": null,
+      "description": "Liste d'aptitude annuelle ; nomination par arrêté ; intérim d'un an par arrêté, directeur limitrophe ou membre du CSRA en cas de liste épuisée ou absence de candidat.",
+      "date_effet": null,
+      "statut": "assertion_documentaire_ciblee"
+    },
+    {
+      "id": "CA-E-044-13",
+      "source_id": "CA-S50",
+      "localisation": "art.2",
+      "type": "personnel",
+      "objet": "Directeurs des antiquités",
+      "cible": "Assistants et correspondants locaux",
+      "description": "Assistants nommés selon art.3 modifié ; correspondants nommés par ministre après avis du CSRA.",
+      "date_effet": null,
+      "statut": "assertion_documentaire_ciblee"
+    },
+    {
+      "id": "CA-E-044-14",
+      "source_id": "CA-S51",
+      "localisation": "art.1",
+      "type": "autorite_hierarchique",
+      "objet": "Directeurs régionaux des affaires culturelles",
+      "cible": "Services relevant du ministre chargé de la culture dont le siège est situé dans le ressort",
+      "description": "Sous réserve des pouvoirs propres des architectes des bâtiments de France ; prépare et organise les comités régionaux.",
+      "date_effet": null,
+      "statut": "assertion_documentaire_ciblee"
+    },
+    {
+      "id": "CA-E-044-15",
+      "source_id": "CA-S51",
+      "localisation": "art.2",
+      "type": "transfert_pouvoirs",
+      "objet": "Chefs des services régionaux dépendant du ministre chargé de la culture",
+      "cible": "Directeurs régionaux des affaires culturelles",
+      "description": "Sous réserve des dispositions transitoires art.3 du décret 77-115 ; aucun service archéologique spécifiquement nommé.",
+      "date_effet": null,
+      "statut": "assertion_documentaire_ciblee"
+    },
+    {
+      "id": "CA-E-044-16",
+      "source_id": "CA-S52",
+      "localisation": "art.1",
+      "type": "qualification_services",
+      "objet": "DRAC",
+      "cible": "Ministère de la culture",
+      "description": "Services extérieurs dans chaque région et ses départements.",
+      "date_effet": null,
+      "statut": "assertion_documentaire_ciblee"
+    },
+    {
+      "id": "CA-E-044-17",
+      "source_id": "CA-S52",
+      "localisation": "art.2 et 4",
+      "type": "autorite_hierarchique",
+      "objet": "Directeur régional des affaires culturelles",
+      "cible": "Services du ministère de la culture dont le siège est dans le ressort",
+      "description": "Sous l'autorité des commissaires de la République de région et de département ; chef de l'ensemble des services.",
+      "date_effet": null,
+      "statut": "assertion_documentaire_ciblee"
+    },
+    {
+      "id": "CA-E-044-18",
+      "source_id": "CA-S52",
+      "localisation": "art.5",
+      "type": "organisation_personnel",
+      "objet": "Directeur régional des affaires culturelles",
+      "cible": "Chefs de services implantés dans la région et conseillers",
+      "description": "Assistance ; adjoint éventuel de catégorie A.",
+      "date_effet": null,
+      "statut": "assertion_documentaire_ciblee"
+    }
+  ],
+  "attributions_directeurs": [
+    {
+      "id": "CA-COMP-1964-01",
+      "source_id": "CA-S50",
+      "localisation": "art.1 (p.3669–3670)",
+      "fonction": "Directeur des antiquités",
+      "type": "nomination",
+      "description": "Liste d'aptitude dressée chaque année sur proposition du CSRA ; arrêté du ministre."
+    },
+    {
+      "id": "CA-COMP-1964-02",
+      "source_id": "CA-S50",
+      "localisation": "art.1 (p.3669–3670)",
+      "fonction": "Directeur des antiquités",
+      "type": "interim",
+      "description": "Un an par arrêté ; directeur d'une circonscription limitrophe ou membre du CSRA si liste épuisée ou aucun inscrit candidat."
+    },
+    {
+      "id": "CA-COMP-1964-03",
+      "source_id": "CA-S50",
+      "localisation": "art.1 (p.3669–3670)",
+      "fonction": "Directeur des antiquités",
+      "type": "application_reglementation",
+      "description": "Veille à l'application de la législation et de la réglementation dans sa circonscription."
+    },
+    {
+      "id": "CA-COMP-1964-04",
+      "source_id": "CA-S50",
+      "localisation": "art.1 (p.3669–3670)",
+      "fonction": "Directeur des antiquités",
+      "type": "rapport",
+      "description": "Rapport annuel au ministre des affaires culturelles."
+    },
+    {
+      "id": "CA-COMP-1964-05",
+      "source_id": "CA-S50",
+      "localisation": "art.1 (p.3669–3670)",
+      "fonction": "Directeur des antiquités",
+      "type": "autorisation_sondage",
+      "description": "Délivre des autorisations de sondage valables un mois."
+    },
+    {
+      "id": "CA-COMP-1964-06",
+      "source_id": "CA-S50",
+      "localisation": "art.1 (p.3669–3670)",
+      "fonction": "Directeur des antiquités",
+      "type": "autorisation_sauvetage",
+      "description": "Autorise les fouilles de sauvetage urgentes."
+    },
+    {
+      "id": "CA-COMP-1964-07",
+      "source_id": "CA-S50",
+      "localisation": "art.1 (p.3669–3670)",
+      "fonction": "Directeur des antiquités",
+      "type": "instruction_controle",
+      "description": "Instruit les demandes, contrôle les fouilles autorisées, reçoit et centralise les déclarations de découvertes fortuites."
+    },
+    {
+      "id": "CA-COMP-1964-08",
+      "source_id": "CA-S50",
+      "localisation": "art.1 (p.3669–3670)",
+      "fonction": "Directeur des antiquités",
+      "type": "programmation",
+      "description": "Programme de restauration et entretien des vestiges ; prévisions annuelles de fouilles et prospections."
+    },
+    {
+      "id": "CA-COMP-1964-09",
+      "source_id": "CA-S50",
+      "localisation": "art.1 (p.3669–3670)",
+      "fonction": "Directeur des antiquités",
+      "type": "prospection",
+      "description": "Peut habiliter certaines personnes à faire des prospections systématiques sans fouilles ni sondages."
+    },
+    {
+      "id": "CA-COMP-1964-10",
+      "source_id": "CA-S50",
+      "localisation": "art.1 (p.3669–3670)",
+      "fonction": "Directeur des antiquités",
+      "type": "fouilles_clandestines",
+      "description": "Signale aux autorités compétentes les fouilles clandestines."
+    },
+    {
+      "id": "CA-COMP-1964-11",
+      "source_id": "CA-S50",
+      "localisation": "art.1 (p.3669–3670)",
+      "fonction": "Directeur des antiquités",
+      "type": "documentation",
+      "description": "Tient à jour le fichier des archéologues et la carte des gisements et fouilles."
+    },
+    {
+      "id": "CA-COMP-1964-12",
+      "source_id": "CA-S50",
+      "localisation": "art.1 (p.3669–3670)",
+      "fonction": "Directeur des antiquités",
+      "type": "depots_collections",
+      "description": "Contrôle les dépôts ; concours à la conservation et l'étude des collections."
+    },
+    {
+      "id": "CA-COMP-1964-13",
+      "source_id": "CA-S50",
+      "localisation": "art.1 (p.3669–3670)",
+      "fonction": "Directeur des antiquités",
+      "type": "publication",
+      "description": "Veille à la publication régulière des résultats de fouilles."
+    },
+    {
+      "id": "CA-COMP-1964-14",
+      "source_id": "CA-S50",
+      "localisation": "art.1 (p.3669–3670)",
+      "fonction": "Directeur des antiquités",
+      "type": "correspondants",
+      "description": "Présente les candidats aux postes de correspondants locaux."
+    },
+    {
+      "id": "CA-COMP-1964-15",
+      "source_id": "CA-S50",
+      "localisation": "art.1 (p.3669–3670)",
+      "fonction": "Directeur des antiquités",
+      "type": "societes_locales",
+      "description": "Oriente et coordonne leur activité de recherche archéologique."
+    }
+  ],
+  "relations_actes": [
+    {
+      "id": "CA-REL-044-01",
+      "source_id": "CA-S46",
+      "cible_id": null,
+      "cible_texte": "59-889 du 24 juillet 1959 modifié",
+      "relation": "complete",
+      "preuve": "art.1",
+      "statut": "cible_non_integree_ou_designation"
+    },
+    {
+      "id": "CA-REL-044-02",
+      "source_id": "CA-S46",
+      "cible_id": null,
+      "cible_texte": "45-1890 du 18 août 1945",
+      "relation": "transfert_attributions",
+      "preuve": "art.2",
+      "statut": "cible_non_integree_ou_designation"
+    },
+    {
+      "id": "CA-REL-044-03",
+      "source_id": "CA-S47",
+      "cible_id": "CA-S46",
+      "cible_texte": null,
+      "relation": "application",
+      "preuve": "visa et art.1",
+      "statut": "atteste"
+    },
+    {
+      "id": "CA-REL-044-04",
+      "source_id": "CA-S48",
+      "cible_id": null,
+      "cible_texte": "Bureau des fouilles et antiquités",
+      "relation": "nomination_chef",
+      "preuve": "notice p.1196",
+      "statut": "cible_non_integree_ou_designation"
+    },
+    {
+      "id": "CA-REL-044-05",
+      "source_id": "CA-S49",
+      "cible_id": "CA-S39",
+      "cible_texte": null,
+      "relation": "modifie_terminologie_consultative",
+      "preuve": "art.15",
+      "statut": "atteste"
+    },
+    {
+      "id": "CA-REL-044-06",
+      "source_id": "CA-S49",
+      "cible_id": "CA-S16",
+      "cible_texte": null,
+      "relation": "modifie_et_abroge_partiellement",
+      "preuve": "art.15 : modifie art.2 et 4 ; abroge art.1 et 7",
+      "statut": "atteste"
+    },
+    {
+      "id": "CA-REL-044-07",
+      "source_id": "CA-S50",
+      "cible_id": "CA-S16",
+      "cible_texte": null,
+      "relation": "modifie",
+      "preuve": "art.1–2 : modifie art.3 sauf première phrase et remplace art.6",
+      "statut": "atteste"
+    },
+    {
+      "id": "CA-REL-044-08",
+      "source_id": "CA-S50",
+      "cible_id": "CA-S49",
+      "cible_texte": null,
+      "relation": "vise",
+      "preuve": "préambule",
+      "statut": "atteste"
+    },
+    {
+      "id": "CA-REL-044-09",
+      "source_id": "CA-S44",
+      "cible_id": "CA-S49",
+      "cible_texte": null,
+      "relation": "abroge",
+      "preuve": "art.17 du décret 78-1063, p.3798",
+      "statut": "atteste"
+    },
+    {
+      "id": "CA-REL-044-10",
+      "source_id": "CA-S44",
+      "cible_id": "CA-S50",
+      "cible_texte": null,
+      "relation": "vise",
+      "preuve": "préambule p.3797",
+      "statut": "atteste"
+    },
+    {
+      "id": "CA-REL-044-11",
+      "source_id": "CA-S44",
+      "cible_id": "CA-S51",
+      "cible_texte": null,
+      "relation": "vise",
+      "preuve": "préambule p.3797",
+      "statut": "atteste"
+    },
+    {
+      "id": "CA-REL-044-12",
+      "source_id": "CA-S51",
+      "cible_id": null,
+      "cible_texte": "77-115 du 3 février 1977",
+      "relation": "modifie",
+      "preuve": "art.1 remplace art.1 ; art.2 réserve art.3",
+      "statut": "cible_non_integree_ou_designation"
+    },
+    {
+      "id": "CA-REL-044-13",
+      "source_id": "CA-S52",
+      "cible_id": null,
+      "cible_texte": "77-115 du 3 février 1977 modifié",
+      "relation": "abroge",
+      "preuve": "art.6 p.4429",
+      "statut": "cible_non_integree_ou_designation"
+    },
+    {
+      "id": "CA-REL-044-14",
+      "source_id": "CA-S41",
+      "cible_id": "CA-S52",
+      "cible_texte": null,
+      "relation": "vise",
+      "preuve": "préambule p.10958",
+      "statut": "atteste"
+    }
+  ],
+  "recherches": [
+    {
+      "priorite": "prioritaire",
+      "texte": "Décret 77-115 du 3 février 1977",
+      "raison": "Original JO ; dispositions transitoires art.3. Transcription PDF externe consultée, original à acquérir.",
+      "piste": "https://drop.philharmoniedeparis.fr/content/GPM/Pdf/03ViePro04/D%C3%A9cret%2077-115_3f%C3%A9v1977.pdf",
+      "limite": "Capture web indisponible ; transcription non fac-similé JO."
+    },
+    {
+      "priorite": "haute",
+      "texte": "JORF 2 février 1964 p.1197",
+      "raison": "Fin de l'arrêté Suppression et création de bureau à la direction de l'architecture, commencé p.1196 : supprimer bureau de documentation générale, des fouilles et antiquités et remplacer par bureau de documentation générale et objets mobiliers. Ne pas intégrer comme acte complet tant que suite non acquise."
+    },
+    {
+      "priorite": "haute",
+      "texte": "Décret 82-394 du 10 mai 1982",
+      "raison": "Organisation du ministère de la culture ; cité au visa de 86-538 ; chaîne administration centrale et hypothèse de réorganisation 1982."
+    },
+    {
+      "priorite": "haute",
+      "texte": "Décret 71-244 du 31 mars 1971",
+      "raison": "Indemnité des directeurs ; cité dans le décret de 1991 ; distinguer statut, indemnité et emploi."
+    }
+  ],
+  "controle": {
+    "sources": 7,
+    "acteurs_signataires": 6,
+    "signatures": 23,
+    "evenements": 18,
+    "attributions": 15,
+    "relations": 14,
+    "integrite_references": true
+  },
+  "limites": [
+    "Numéros d'édition non visibles, laissés vides ; dates d'effet non explicitement fixées dans ces actes.",
+    "Pas d'alignements IdRef/BnF ni PER/ORG/SER définitifs.",
+    "Pas de fusion des deux séries ni de création nationale des SRA déduite des décrets DRAC.",
+    "Les actes voisins non pertinents sont exclus ; arrêté de suppression/création de bureau incomplet non intégré.",
+    "Source CA-S48 est une notice de nomination, pas un arrêté signé reproduit.",
+    "Tables maîtresses et classeurs éditoriaux préexistants inchangés."
+  ]
+}

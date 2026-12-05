@@ -1,0 +1,470 @@
+[
+  {
+    "id": "CA-EM-001",
+    "source_id": "CA-S32",
+    "institution_id": "CA-I-001",
+    "role": "autorité promulgatrice",
+    "forme_source": "État français",
+    "origine": "CA04.0/v0.1",
+    "statut": "relation candidate"
+  },
+  {
+    "id": "CA-EM-002",
+    "source_id": "CA-S33",
+    "institution_id": "CA-I-002",
+    "role": "émetteur",
+    "forme_source": "Secrétariat d'État à l'Éducation nationale et à la Jeunesse",
+    "origine": "CA04.0/v0.1",
+    "statut": "relation candidate"
+  },
+  {
+    "id": "CA-EM-003",
+    "source_id": "CA-S34",
+    "institution_id": "CA-I-002",
+    "role": "émetteur",
+    "forme_source": "Secrétariat d'État à l'Éducation nationale et à la Jeunesse",
+    "origine": "CA04.0/v0.1",
+    "statut": "relation candidate"
+  },
+  {
+    "id": "CA-EM-004",
+    "source_id": "CA-S35",
+    "institution_id": "CA-I-002",
+    "role": "rubrique / autorité",
+    "forme_source": "Secrétariat d'État à l'Éducation nationale et à la Jeunesse",
+    "origine": "CA04.0/v0.1",
+    "statut": "relation candidate"
+  },
+  {
+    "id": "CA-EM-005",
+    "source_id": "CA-S36",
+    "institution_id": "CA-I-002",
+    "role": "émetteur",
+    "forme_source": "Secrétariat d'État à l'Éducation nationale et à la Jeunesse",
+    "origine": "CA04.0/v0.1",
+    "statut": "relation candidate"
+  },
+  {
+    "id": "CA-EM-006",
+    "source_id": "CA-S16",
+    "institution_id": "CA-I-005",
+    "role": "émetteur",
+    "forme_source": "Gouvernement provisoire de la République française",
+    "origine": "CA04.0/v0.1",
+    "statut": "relation candidate"
+  },
+  {
+    "id": "CA-EM-007",
+    "source_id": "CA-S16",
+    "institution_id": "CA-I-006",
+    "role": "ministère rapporteur",
+    "forme_source": "Ministère de l'Éducation nationale",
+    "origine": "CA04.0/v0.1",
+    "statut": "relation candidate"
+  },
+  {
+    "id": "CA-EM-008",
+    "source_id": "CA-S19",
+    "institution_id": "CA-I-006",
+    "role": "émetteur",
+    "forme_source": "Ministère de l'Éducation nationale",
+    "origine": "CA04.0/v0.1",
+    "statut": "relation candidate"
+  },
+  {
+    "id": "CA-EM-009",
+    "source_id": "CA-S20",
+    "institution_id": "CA-I-006",
+    "role": "émetteur",
+    "forme_source": "Ministère de l'Éducation nationale",
+    "origine": "CA04.0/v0.1",
+    "statut": "relation candidate"
+  },
+  {
+    "id": "CA-EM-010",
+    "source_id": "CA-S21",
+    "institution_id": "CA-I-006",
+    "role": "émetteur",
+    "forme_source": "Ministère de l'Éducation nationale",
+    "origine": "CA04.0/v0.1",
+    "statut": "relation candidate"
+  },
+  {
+    "id": "CA-EM-011",
+    "source_id": "CA-S22",
+    "institution_id": "CA-I-006",
+    "role": "émetteur",
+    "forme_source": "Ministère de l'Éducation nationale",
+    "origine": "CA04.0/v0.1",
+    "statut": "relation candidate"
+  },
+  {
+    "id": "CA-EM-012",
+    "source_id": "CA-S15",
+    "institution_id": "CA-I-008",
+    "role": "émetteur",
+    "forme_source": "Présidence de la République",
+    "origine": "CA04.0/v0.1",
+    "statut": "relation candidate"
+  },
+  {
+    "id": "CA-EM-013",
+    "source_id": "CA-S37",
+    "institution_id": "CA-I-012",
+    "role": "émetteur explicitement mentionné",
+    "forme_source": "Ministre des Affaires culturelles",
+    "origine": "CA04.0/v0.1",
+    "statut": "relation candidate"
+  },
+  {
+    "id": "CA-EM-014",
+    "source_id": "CA-S38",
+    "institution_id": "CA-I-009",
+    "role": "émetteur",
+    "forme_source": "Premier ministre",
+    "origine": "CA04.0/v0.1",
+    "statut": "relation candidate"
+  },
+  {
+    "id": "CA-EM-015",
+    "source_id": "CA-S38",
+    "institution_id": "CA-I-013",
+    "role": "rubrique JO",
+    "forme_source": "Ministère de la Culture",
+    "origine": "CA04.0/v0.1",
+    "statut": "relation candidate"
+  },
+  {
+    "id": "CA-EM-016",
+    "source_id": "CA-S38",
+    "institution_id": "CA-I-014",
+    "role": "ministre rapporteur",
+    "forme_source": "Ministre délégué à la Culture",
+    "origine": "CA04.0/v0.1",
+    "statut": "relation candidate"
+  },
+  {
+    "id": "CA-EM-017",
+    "source_id": "CA-S39",
+    "institution_id": "CA-I-015",
+    "role": "rubrique de publication",
+    "forme_source": "Lois",
+    "origine": "CA04.3",
+    "statut": "désignation de rubrique, non preuve de signature"
+  },
+  {
+    "id": "CA-EM-018",
+    "source_id": "CA-S41",
+    "institution_id": "CA-I-016",
+    "role": "rubrique de publication",
+    "forme_source": "Ministère de la Culture et de la Communication",
+    "origine": "CA04.3",
+    "statut": "désignation de rubrique, non preuve de signature"
+  },
+  {
+    "id": "CA-EM-019",
+    "source_id": "CA-S42",
+    "institution_id": "CA-I-017",
+    "role": "rubrique de publication",
+    "forme_source": "Ministère de l’Éducation nationale",
+    "origine": "CA04.3",
+    "statut": "désignation de rubrique, non preuve de signature"
+  },
+  {
+    "id": "CA-EM-020",
+    "source_id": "CA-S43",
+    "institution_id": "CA-I-017",
+    "role": "rubrique de publication",
+    "forme_source": "Ministère de l’Éducation nationale",
+    "origine": "CA04.3",
+    "statut": "désignation de rubrique, non preuve de signature"
+  },
+  {
+    "id": "CA-EM-021",
+    "source_id": "CA-S44",
+    "institution_id": "CA-I-016",
+    "role": "rubrique de publication",
+    "forme_source": "Ministère de la Culture et de la Communication",
+    "origine": "CA04.3",
+    "statut": "désignation de rubrique, non preuve de signature"
+  },
+  {
+    "id": "CA-EM-022",
+    "source_id": "CA-S46",
+    "institution_id": "CA-I-018",
+    "role": "rubrique de publication",
+    "forme_source": "Ministère d'État chargé des Affaires culturelles",
+    "origine": "CA04.4",
+    "statut": "désignation de rubrique, non preuve de signature"
+  },
+  {
+    "id": "CA-EM-023",
+    "source_id": "CA-S46",
+    "institution_id": "CA-I-019",
+    "role": "autorité émettrice",
+    "forme_source": "Président de la République",
+    "origine": "CA04.4",
+    "statut": "qualité d'autorité, non identité d'organisme"
+  },
+  {
+    "id": "CA-EM-024",
+    "source_id": "CA-S47",
+    "institution_id": "CA-I-018",
+    "role": "rubrique de publication",
+    "forme_source": "Ministère d'État chargé des Affaires culturelles",
+    "origine": "CA04.4",
+    "statut": "désignation de rubrique, non preuve de signature"
+  },
+  {
+    "id": "CA-EM-025",
+    "source_id": "CA-S47",
+    "institution_id": "CA-I-020",
+    "role": "autorité émettrice",
+    "forme_source": "Ministre d'État chargé des affaires culturelles",
+    "origine": "CA04.4",
+    "statut": "qualité d'autorité, non identité d'organisme"
+  },
+  {
+    "id": "CA-EM-026",
+    "source_id": "CA-S48",
+    "institution_id": "CA-I-018",
+    "role": "rubrique de publication",
+    "forme_source": "Ministère d'État chargé des Affaires culturelles",
+    "origine": "CA04.4",
+    "statut": "désignation de rubrique, non preuve de signature"
+  },
+  {
+    "id": "CA-EM-027",
+    "source_id": "CA-S48",
+    "institution_id": "CA-I-020",
+    "role": "autorité émettrice",
+    "forme_source": "Ministre d'État chargé des affaires culturelles",
+    "origine": "CA04.4",
+    "statut": "qualité d'autorité, non identité d'organisme"
+  },
+  {
+    "id": "CA-EM-028",
+    "source_id": "CA-S49",
+    "institution_id": "CA-I-018",
+    "role": "rubrique de publication",
+    "forme_source": "Ministère d'État chargé des Affaires culturelles",
+    "origine": "CA04.4",
+    "statut": "désignation de rubrique, non preuve de signature"
+  },
+  {
+    "id": "CA-EM-029",
+    "source_id": "CA-S49",
+    "institution_id": "CA-I-021",
+    "role": "autorité émettrice",
+    "forme_source": "Premier ministre",
+    "origine": "CA04.4",
+    "statut": "qualité d'autorité, non identité d'organisme"
+  },
+  {
+    "id": "CA-EM-030",
+    "source_id": "CA-S50",
+    "institution_id": "CA-I-018",
+    "role": "rubrique de publication",
+    "forme_source": "Ministère d'État chargé des Affaires culturelles",
+    "origine": "CA04.4",
+    "statut": "désignation de rubrique, non preuve de signature"
+  },
+  {
+    "id": "CA-EM-031",
+    "source_id": "CA-S50",
+    "institution_id": "CA-I-021",
+    "role": "autorité émettrice",
+    "forme_source": "Premier ministre",
+    "origine": "CA04.4",
+    "statut": "qualité d'autorité, non identité d'organisme"
+  },
+  {
+    "id": "CA-EM-032",
+    "source_id": "CA-S51",
+    "institution_id": "CA-I-022",
+    "role": "rubrique de publication",
+    "forme_source": "Ministère de la Culture et de l'Environnement",
+    "origine": "CA04.4",
+    "statut": "désignation de rubrique, non preuve de signature"
+  },
+  {
+    "id": "CA-EM-033",
+    "source_id": "CA-S51",
+    "institution_id": "CA-I-021",
+    "role": "autorité émettrice",
+    "forme_source": "Premier ministre",
+    "origine": "CA04.4",
+    "statut": "qualité d'autorité, non identité d'organisme"
+  },
+  {
+    "id": "CA-EM-034",
+    "source_id": "CA-S52",
+    "institution_id": "CA-I-021",
+    "role": "autorité émettrice",
+    "forme_source": "Premier ministre",
+    "origine": "CA04.4",
+    "statut": "qualité d'autorité, non identité d'organisme"
+  },
+  {
+    "id": "CA-EM-035",
+    "source_id": "CA-S53",
+    "institution_id": "CA-I-023",
+    "role": "rubrique de publication",
+    "forme_source": "Secrétariat d’État à la Culture",
+    "origine": "CA04.5",
+    "statut": "désignation de rubrique, non preuve de signature"
+  },
+  {
+    "id": "CA-EM-036",
+    "source_id": "CA-S53",
+    "institution_id": "CA-I-021",
+    "role": "autorité émettrice",
+    "forme_source": "Premier ministre",
+    "origine": "CA04.5",
+    "statut": "qualité d'autorité, non identité d'organisme"
+  },
+  {
+    "id": "CA-EM-037",
+    "source_id": "CA-S54",
+    "institution_id": "CA-I-024",
+    "role": "rubrique de publication",
+    "forme_source": "Ministère de la Culture",
+    "origine": "CA04.5",
+    "statut": "désignation de rubrique, non preuve de signature"
+  },
+  {
+    "id": "CA-EM-038",
+    "source_id": "CA-S54",
+    "institution_id": "CA-I-021",
+    "role": "autorité émettrice",
+    "forme_source": "Premier ministre",
+    "origine": "CA04.5",
+    "statut": "qualité d'autorité, non identité d'organisme"
+  },
+  {
+    "id": "CA-EM-039",
+    "source_id": "CA-S55",
+    "institution_id": "CA-I-019",
+    "role": "autorité émettrice",
+    "forme_source": "Président de la République",
+    "origine": "CA04.5",
+    "statut": "qualité d'autorité, non identité d'organisme"
+  },
+  {
+    "id": "CA-EM-040",
+    "source_id": "CA-S56",
+    "institution_id": "CA-I-018",
+    "role": "rubrique de publication",
+    "forme_source": "Ministère d'État chargé des Affaires culturelles",
+    "origine": "CA04.5",
+    "statut": "désignation de rubrique, non preuve de signature"
+  },
+  {
+    "id": "CA-EM-041",
+    "source_id": "CA-S56",
+    "institution_id": "CA-I-020",
+    "role": "autorité émettrice",
+    "forme_source": "Ministre d'État chargé des affaires culturelles",
+    "origine": "CA04.5",
+    "statut": "qualité d'autorité, non identité d'organisme"
+  },
+  {
+    "id": "CA-EM-042",
+    "source_id": "CA-S57",
+    "institution_id": "CA-I-018",
+    "role": "rubrique de publication",
+    "forme_source": "Ministère d'État chargé des Affaires culturelles",
+    "origine": "CA04.6",
+    "statut": "désignation de rubrique, non preuve de signature"
+  },
+  {
+    "id": "CA-EM-043",
+    "source_id": "CA-S57",
+    "institution_id": "CA-I-019",
+    "role": "autorité émettrice",
+    "forme_source": "Président de la République",
+    "origine": "CA04.6",
+    "statut": "qualité d'autorité, non identité d'organisme"
+  },
+  {
+    "id": "CA-EM-044",
+    "source_id": "CA-S58",
+    "institution_id": "CA-I-019",
+    "role": "autorité émettrice",
+    "forme_source": "Président de la République",
+    "origine": "CA04.6",
+    "statut": "qualité d'autorité, non identité d'organisme"
+  },
+  {
+    "id": "CA-EM-045",
+    "source_id": "CA-S59",
+    "institution_id": "CA-I-019",
+    "role": "autorité émettrice",
+    "forme_source": "Président de la République",
+    "origine": "CA04.6",
+    "statut": "qualité d'autorité, non identité d'organisme"
+  },
+  {
+    "id": "CA-EM-046",
+    "source_id": "CA-S60",
+    "institution_id": "CA-I-016",
+    "role": "rubrique de publication",
+    "forme_source": "Ministère de la Culture et de la Communication",
+    "origine": "CA04.6",
+    "statut": "désignation de rubrique, non preuve de signature"
+  },
+  {
+    "id": "CA-EM-047",
+    "source_id": "CA-S60",
+    "institution_id": "CA-I-019",
+    "role": "autorité émettrice",
+    "forme_source": "Président de la République",
+    "origine": "CA04.6",
+    "statut": "qualité d'autorité, non identité d'organisme"
+  },
+  {
+    "id": "CA-EM-048",
+    "source_id": "CA-S61",
+    "institution_id": "CA-I-018",
+    "role": "rubrique de publication",
+    "forme_source": "Ministère d'État chargé des Affaires culturelles",
+    "origine": "CA04.7",
+    "statut": "désignation de rubrique, non preuve de signature"
+  },
+  {
+    "id": "CA-EM-049",
+    "source_id": "CA-S61",
+    "institution_id": "CA-I-019",
+    "role": "autorité émettrice",
+    "forme_source": "Président de la République",
+    "origine": "CA04.7",
+    "statut": "qualité d'autorité, non identité d'organisme"
+  },
+  {
+    "id": "CA-EM-050",
+    "source_id": "CA-S08",
+    "institution_id": "CA-I-025",
+    "role": "rubrique proposée",
+    "forme_source": "Ministère de l’Éducation nationale, de la Jeunesse et des Sports",
+    "origine": "vuNCv2",
+    "statut": "proposition éditoriale à collationner"
+  },
+  {
+    "id": "CA-EM-051",
+    "source_id": "CA-S09",
+    "institution_id": "CA-I-025",
+    "role": "rubrique proposée",
+    "forme_source": "Ministère de l’Éducation nationale, de la Jeunesse et des Sports",
+    "origine": "vuNCv2",
+    "statut": "proposition éditoriale à collationner"
+  },
+  {
+    "id": "CA-EM-052",
+    "source_id": "CA-S22",
+    "institution_id": "CA-I-017",
+    "role": "rubrique proposée",
+    "forme_source": "Ministère de l’Éducation nationale",
+    "origine": "vuNCv2",
+    "statut": "proposition éditoriale à collationner"
+  }
+]

@@ -1,0 +1,118 @@
+{
+  "schema": "adlfi.recette.ca07.gier.masques.v1",
+  "status": "CANDIDAT_NON_PUBLIABLE",
+  "historical_boundary_certified": false,
+  "technical_preference": "A",
+  "historical_preference": null,
+  "states": [
+    "1942-02-12/H",
+    "1942-03-27/H"
+  ],
+  "reference_sha256": "87fcec8db416bad8683ece95fdc627a2efef14e41132bdfd709df642d5a5851a",
+  "qualification_sha256": "3914b9ec8935eab6bb86d57c3ee0edfad97572b41ea1fc393e3e9a1d2c2715e1",
+  "method": {
+    "crs": "EPSG:4326 natif",
+    "grid": null,
+    "repair": false,
+    "simplification": false,
+    "description": "Dernière section intérieure CA07.2D, extrémités raccordées explicitement aux sommets existants les plus proches des deux intersections. Remplacement du premier sommet extérieur et des deux derniers sommets de la ligne prolongée; contrôle de deux contacts seulement, ligne simple incluse, partage exact du contour.",
+    "raccords": [
+      {
+        "side": "ouest",
+        "intersection": [
+          4.6863390930257225,
+          45.55710973166315
+        ],
+        "vertex": [
+          4.686359200812053,
+          45.55706513251054
+        ],
+        "distance_m": 5.195353098403922
+      },
+      {
+        "side": "est",
+        "intersection": [
+          4.7768420607317745,
+          45.58660107012453
+        ],
+        "vertex": [
+          4.776842060450225,
+          45.58660107177898
+        ],
+        "distance_m": 0.00018503673671519405
+      }
+    ],
+    "delta_surface_sud_CA07_2D_m2": 15.353381016126585
+  },
+  "reference_area_m2": 2861274942.80589,
+  "variants": {
+    "A": {
+      "nord": {
+        "observation_id": "CA-S33-H-13",
+        "area_m2": 2710899019.199059
+      },
+      "sud": {
+        "observation_id": "CA-S33-H-12",
+        "area_m2": 150375923.60684195
+      },
+      "line_length_m": 8659.610107189526
+    },
+    "B": {
+      "nord": {
+        "observation_id": "CA-S33-H-13",
+        "area_m2": 2710899833.507291
+      },
+      "sud": {
+        "observation_id": "CA-S33-H-12",
+        "area_m2": 150375109.29860955
+      },
+      "line_length_m": 8654.62928011485
+    }
+  },
+  "checks": {
+    "both_variants": {
+      "pieces": 2,
+      "valid": true,
+      "coverage_is_valid": true,
+      "overlap_deg2": 0,
+      "exact_union": true,
+      "exact_outer_boundary": true,
+      "shared_boundary_equals_line": true,
+      "after_serialization": true
+    },
+    "local_reproducibility": {
+      "runs": 2,
+      "identical_files": 6
+    }
+  },
+  "sensitivity": {
+    "branch_difference_m2": 814.3082323147753,
+    "west": {
+      "full_paths": 16,
+      "distinct_fragments_by_normalized_wkb": 24,
+      "union_area_m2": 12540.517042957255,
+      "min_path_area_m2": 7962.648085550611,
+      "max_path_area_m2": 12540.532231375752,
+      "interpretation": "Fragments du découpage brut, non emprises historiques attestées. Affectation par point représentatif en A: 16 sud et 8 nord. Les variantes peuvent se recouvrir; aucun transfert automatique."
+    }
+  },
+  "products_sha256": {
+    "Gier-A-masques-CANDIDATS.geojson": "634576fce77c9f02e6a3bc72a309a010215250e076571f8e72bed6386aab2632",
+    "Gier-A-separateur-CANDIDAT.geojson": "8100ef13c467adb89f8c26dd1c9f08a3424614b851d7fad35a13376c35454f01",
+    "Gier-B-masques-CANDIDATS.geojson": "d4b0341d9e34a8ec336a765501d2eaad9e0a3040dcec2157e8bf3572ff5fcd37",
+    "Gier-B-separateur-CANDIDAT.geojson": "409544987106c70b8d290dc1eca4194ffc1e494ba9fa4a71d18031bf46a69b55",
+    "Gier-zones-sensibilite-CANDIDATES.geojson": "047e31b9c0ab6abf0bc96dbe4ef5ecbab8cb7ce1c5e4c0c3f4ef0ec91b851437"
+  },
+  "rapport_sha256": "a3162cd5985a118e31d08b86b74b1a9799e1fba1d6692f008d7dc7f8f9e5628e",
+  "script_sha256": "5991403a78442b0635c0792809f301f89d90e939fab8ae355421b92cda8c4688",
+  "execution": "Locale; archive CA07-2F-Gier-masques-candidats.zip fournie séparément. Script et produits à pérenniser dans une recette automatisée.",
+  "limits": [
+    "Préférence technique A fondée sur le bras principal contemporain, non historique.",
+    "Raccord occidental de 5,195 m et choix du dernier franchissement non validés historiquement.",
+    "Le contour ancien est une projection IGN 2020 corrigée des rattachements, non une emprise de 1942 certifiée.",
+    "Les fragments amont restent classés implicitement par la séparation terminale; aucun arbitrage historique.",
+    "Les zones de sensibilité ne constituent pas une enveloppe exhaustive des incertitudes.",
+    "Carte de 1939 et dates locales des clichés non acquises.",
+    "Aucune publication."
+  ]
+}
