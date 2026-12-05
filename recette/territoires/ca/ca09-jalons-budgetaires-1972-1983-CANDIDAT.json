@@ -1,0 +1,114 @@
+{
+  "schema": "adlfi.ca.ca09.budget.v1",
+  "status": "DOCUMENTATION_CANDIDATE_NON_PUBLIABLE",
+  "sources": [
+    {
+      "id": "CA09-3-D01",
+      "title": "Avis sur le projet de loi de finances pour 1973, Affaires culturelles — Arts et Lettres",
+      "author": "Jean de Bagneux",
+      "number": "67",
+      "volume": "I",
+      "date": "1972-11-21",
+      "page": 56,
+      "pdf_page": 53,
+      "uri": "https://www.senat.fr/rap/1972-1973/i1972_1973_0067_01.pdf#page=53",
+      "access": "FACSIMILE_LU",
+      "observations": {
+        "circonscriptions_P": 22,
+        "circonscriptions_H": 23,
+        "additional_directions": [
+          "Direction des recherches archéologiques sous-marines",
+          "Guadeloupe",
+          "Martinique",
+          "Guyane"
+        ],
+        "scope_additional": "compétence préhistoire et histoire",
+        "Reunion": "projet de création"
+      }
+    },
+    {
+      "id": "CA09-3-D02",
+      "title": "Rapport général sur le projet de loi de finances pour 1974, Affaires culturelles",
+      "author": "Gaston Monnerville (rapporteur spécial)",
+      "number": "39",
+      "volume": "III, annexe 1",
+      "date": "1973-11-21",
+      "page": 70,
+      "pdf_page": 67,
+      "uri": "https://www.senat.fr/rap/1973-1974/i1973_1974_0039_03_01.pdf#page=67",
+      "access": "FACSIMILE_LU",
+      "observations": {
+        "creation_Reunion_year": 1973,
+        "regional_harmonisation_reported_complete": true,
+        "renewal_directors": "début 1973"
+      },
+      "qualification": "Déclaration contemporaine d'achèvement administratif. Ne prouve pas l'égalité de chaque ressort P/H avec les régions; à confronter à la liste Gallia 1974 et au décret 1984."
+    },
+    {
+      "id": "CA09-3-D03",
+      "title": "Avis budgétaire, Sénat 1983-1984, n° 63, tome I",
+      "page": 40,
+      "pdf_page": 38,
+      "uri": "https://www.senat.fr/rap/1983-1984/i1983_1984_0063_01.pdf#page=38",
+      "access": "FACSIMILE_LU",
+      "observations": {
+        "staff_research_directors": {
+          "1981": 22,
+          "1982": 24,
+          "1983": 24
+        },
+        "staff_research_conservators": {
+          "1981": 44,
+          "1982": 47,
+          "1983": 52
+        }
+      },
+      "qualification": "Effectifs de personnel sous rubrique Recherche, non dénombrement exhaustif de circonscriptions ou preuve de fusion."
+    }
+  ],
+  "observations": [
+    {
+      "territory": "Guadeloupe",
+      "attested_by": "1972-11-21",
+      "series": [
+        "P",
+        "H"
+      ],
+      "source": "CA09-3-D01",
+      "date_creation": null
+    },
+    {
+      "territory": "Martinique",
+      "attested_by": "1972-11-21",
+      "series": [
+        "P",
+        "H"
+      ],
+      "source": "CA09-3-D01",
+      "date_creation": null
+    },
+    {
+      "territory": "Guyane",
+      "attested_by": "1972-11-21",
+      "series": [
+        "P",
+        "H"
+      ],
+      "source": "CA09-3-D01",
+      "date_creation": null
+    },
+    {
+      "territory": "Réunion",
+      "year_creation_reported": 1973,
+      "date_creation": null,
+      "series": null,
+      "source": "CA09-3-D02"
+    }
+  ],
+  "limits": [
+    "Les effectifs 1972 ne sont pas un inventaire nominatif.",
+    "La déclaration d'harmonisation 1973 ne remplace ni les actes ni les listes détaillées.",
+    "Aucun rattachement rétroactif aux SRA actuels et aucune date de création précise déduite.",
+    "Persée indisponible."
+  ]
+}
