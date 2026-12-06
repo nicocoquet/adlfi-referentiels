@@ -13,7 +13,6 @@ import json
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
-from jsonschema import Draft202012Validator
 from valider_personnes_fonctions import validate
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -35,6 +34,7 @@ def require(condition, message):
 
 def prepare_projection(envelope, root=ROOT):
     """Contrôle des contrats et adaptation strictement en mémoire."""
+    from jsonschema import Draft202012Validator
     require(envelope.get("status") == "CANDIDAT_NON_VALIDE", "Projection candidate attendue")
     report = envelope.get("rapport", {})
     require(report.get("json_schema_validation") == "OK", "Rapport de validation absent ou incomplet")
