@@ -23,8 +23,8 @@ jobs:
           node-version: '22'
       - name: Installer la dépendance de validation JSON Schema
         run: python3 -m pip install 'jsonschema==4.23.0'
-      - name: Valider les catalogues Personnes (recette transitoire CA09)
-        run: python3 scripts/valider_catalogues_personnes.py --recette-base-ca09
+      - name: Valider les trois catalogues Personnes publiés
+        run: python3 scripts/valider_catalogues_personnes.py
       - name: Tester le schéma et l'export des médias
         run: python3 -m unittest discover -s tests -v
       - name: Contrôler la syntaxe JavaScript

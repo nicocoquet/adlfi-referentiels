@@ -10,6 +10,7 @@ from unittest.mock import Mock, patch
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 from previsualiser_personnes_ca09 import PreviewHandler, prepare_projection, CATALOGUES
+from auditer_transition_personnes_ca09 import read_base
 from projeter_personnes_fonctions_ca09 import regulariser_bnf_base, regulariser_doi_base
 
 
@@ -60,8 +61,8 @@ class TestPreviewRouting(unittest.TestCase):
 class TestPreviewProjection(unittest.TestCase):
     def fixture(self):
         # Base publique, régularisée en mémoire ; aucune identité candidate réelle.
-        p, _ = regulariser_bnf_base(json.loads((ROOT / "docs/data/personnes.json").read_text()))
-        b, _ = regulariser_doi_base(json.loads((ROOT / "docs/data/personnes-articles.json").read_text()))
+        p, _ = regulariser_bnf_base(read_base("personnes.json"))
+        b, _ = regulariser_doi_base(read_base("personnes-articles.json"))
         p["schema_version"] = "0.6.0"
         f = {"schema_version": "0.1.0", "dataset": "adlfi-referentiels/personnes-fonctions",
              "scope_note": "Fixture de recette", "sources": [], "attestations": [],

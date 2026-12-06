@@ -60,7 +60,7 @@ class TestPilote40PersonnesHeuristPublication(unittest.TestCase):
 
     def test_catalogue_et_roles_autorises_sans_collision(self):
         d, a = self.persons, self.articles
-        self.assertEqual(d["schema_version"], "0.5.0")
+        self.assertEqual(d["schema_version"], "0.6.0")
         self.assertEqual(a["schema_version"], "0.1.0")
         self.assertEqual(d["publication_status"], "PUBLIC_PILOT")
         self.assertEqual(a["publication_status"], "PUBLIC_PILOT")

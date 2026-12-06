@@ -85,7 +85,7 @@ class TestTroisiemePiloteHeuristPublication(unittest.TestCase):
 
     def test_integrite_globale_les_roles_et_l_unicite(self):
         p, a = self.persons, self.works
-        self.assertEqual((p["schema_version"], a["schema_version"]), ("0.5.0", "0.1.0"))
+        self.assertEqual((p["schema_version"], a["schema_version"]), ("0.6.0", "0.1.0"))
         self.assertEqual((p["publication_status"], a["publication_status"]),
                          ("PUBLIC_PILOT", "PUBLIC_PILOT"))
         self.assertEqual(a["source_sha256"], SOURCE_SHA256)

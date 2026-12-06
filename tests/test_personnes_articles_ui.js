@@ -232,7 +232,8 @@ async function renderWith(optional, status=200, profile=base, functions=null){
   // Recette d'intégration sur les données effectivement publiées, en complément des fixtures.
   const realPeople=JSON.parse(fs.readFileSync(path.join(__dirname,'../docs/data/personnes.json'),'utf8'));
   const realArticles=JSON.parse(fs.readFileSync(path.join(__dirname,'../docs/data/personnes-articles.json'),'utf8'));
-  const live=await renderWith(realArticles,200,()=>realPeople);
+  const realFunctions=JSON.parse(fs.readFileSync(path.join(__dirname,'../docs/data/personnes-fonctions.json'),'utf8'));
+  const live=await renderWith(realArticles,200,()=>realPeople,realFunctions);
   const liveCards=live.get('#per-cards');
   // Les effectifs affichés doivent suivre les catalogues publiés et non rester
   // figés sur le troisième lot ; les jalons antérieurs restent contrôlés ci-dessous.

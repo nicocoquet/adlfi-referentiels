@@ -161,7 +161,8 @@ class TestRegularisationDOI(unittest.TestCase):
 
     def test_real_base_exact_changes(self):
         import json
-        b = json.loads((ROOT / "docs/data/personnes-articles.json").read_text(encoding="utf-8"))
+        from auditer_transition_personnes_ca09 import read_base
+        b = read_base("personnes-articles.json")
         corrected, changes = regulariser_doi_base(b)
         self.assertEqual(len(changes), 41)
         self.assertEqual(corrected["totals"], b["totals"])

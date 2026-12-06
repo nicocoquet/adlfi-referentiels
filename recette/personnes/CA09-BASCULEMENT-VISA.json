@@ -1,0 +1,337 @@
+{
+  "base_commit": "c378b16e8ab4c608d2f5ea63ba6ad24cd4654f07",
+  "preservation_historique": "OK",
+  "corrections_bnf": [
+    {
+      "person_id": "PER-000742",
+      "field": "identifiers.bnf",
+      "before": "cb248148",
+      "after": "cb12587653w",
+      "qualification": "alignement_corrige"
+    },
+    {
+      "person_id": "PER-001482",
+      "field": "identifiers.bnf",
+      "before": "130910220",
+      "after": "cb130910220",
+      "qualification": "prefixe_heurist_confirme_par_editeur",
+      "qualification_avant_visa": "prefixe_heurist_notice_a_confirmer"
+    },
+    {
+      "person_id": "PER-001515",
+      "field": "identifiers.bnf",
+      "before": "16926260t",
+      "after": "cb16926260t",
+      "qualification": "prefixe_heurist_corrobore"
+    }
+  ],
+  "corrections_doi": [
+    {
+      "article_id": "heurist:1519:73:41587",
+      "field": "doi",
+      "before": "",
+      "after": null,
+      "qualification": "normalisation_valeur_absente"
+    },
+    {
+      "article_id": "heurist:1519:73:41590",
+      "field": "doi",
+      "before": "",
+      "after": null,
+      "qualification": "normalisation_valeur_absente"
+    },
+    {
+      "article_id": "heurist:1519:73:41608",
+      "field": "doi",
+      "before": "",
+      "after": null,
+      "qualification": "normalisation_valeur_absente"
+    },
+    {
+      "article_id": "heurist:1519:73:41631",
+      "field": "doi",
+      "before": "",
+      "after": null,
+      "qualification": "normalisation_valeur_absente"
+    },
+    {
+      "article_id": "heurist:1519:73:41640",
+      "field": "doi",
+      "before": "",
+      "after": null,
+      "qualification": "normalisation_valeur_absente"
+    },
+    {
+      "article_id": "heurist:1519:73:41660",
+      "field": "doi",
+      "before": "",
+      "after": null,
+      "qualification": "normalisation_valeur_absente"
+    },
+    {
+      "article_id": "heurist:1519:73:41673",
+      "field": "doi",
+      "before": "",
+      "after": null,
+      "qualification": "normalisation_valeur_absente"
+    },
+    {
+      "article_id": "heurist:1519:73:41679",
+      "field": "doi",
+      "before": "",
+      "after": null,
+      "qualification": "normalisation_valeur_absente"
+    },
+    {
+      "article_id": "heurist:1519:73:41789",
+      "field": "doi",
+      "before": "",
+      "after": null,
+      "qualification": "normalisation_valeur_absente"
+    },
+    {
+      "article_id": "heurist:1519:73:41793",
+      "field": "doi",
+      "before": "",
+      "after": null,
+      "qualification": "normalisation_valeur_absente"
+    },
+    {
+      "article_id": "heurist:1519:73:579",
+      "field": "doi",
+      "before": "",
+      "after": null,
+      "qualification": "normalisation_valeur_absente"
+    },
+    {
+      "article_id": "heurist:1519:73:582",
+      "field": "doi",
+      "before": "",
+      "after": null,
+      "qualification": "normalisation_valeur_absente"
+    },
+    {
+      "article_id": "heurist:1519:73:733",
+      "field": "doi",
+      "before": "",
+      "after": null,
+      "qualification": "normalisation_valeur_absente"
+    },
+    {
+      "article_id": "heurist:1519:73:1042",
+      "field": "doi",
+      "before": "",
+      "after": null,
+      "qualification": "normalisation_valeur_absente"
+    },
+    {
+      "article_id": "heurist:1519:73:1183",
+      "field": "doi",
+      "before": "",
+      "after": null,
+      "qualification": "normalisation_valeur_absente"
+    },
+    {
+      "article_id": "heurist:1519:73:1332",
+      "field": "doi",
+      "before": "",
+      "after": null,
+      "qualification": "normalisation_valeur_absente"
+    },
+    {
+      "article_id": "heurist:1519:73:1334",
+      "field": "doi",
+      "before": "",
+      "after": null,
+      "qualification": "normalisation_valeur_absente"
+    },
+    {
+      "article_id": "heurist:1519:73:1440",
+      "field": "doi",
+      "before": "",
+      "after": null,
+      "qualification": "normalisation_valeur_absente"
+    },
+    {
+      "article_id": "heurist:1519:73:1499",
+      "field": "doi",
+      "before": "",
+      "after": null,
+      "qualification": "normalisation_valeur_absente"
+    },
+    {
+      "article_id": "heurist:1519:73:1569",
+      "field": "doi",
+      "before": "",
+      "after": null,
+      "qualification": "normalisation_valeur_absente"
+    },
+    {
+      "article_id": "heurist:1519:73:3162",
+      "field": "doi",
+      "before": "",
+      "after": null,
+      "qualification": "normalisation_valeur_absente"
+    },
+    {
+      "article_id": "heurist:1519:73:3163",
+      "field": "doi",
+      "before": "",
+      "after": null,
+      "qualification": "normalisation_valeur_absente"
+    },
+    {
+      "article_id": "heurist:1519:73:3177",
+      "field": "doi",
+      "before": "",
+      "after": null,
+      "qualification": "normalisation_valeur_absente"
+    },
+    {
+      "article_id": "heurist:1519:73:3178",
+      "field": "doi",
+      "before": "",
+      "after": null,
+      "qualification": "normalisation_valeur_absente"
+    },
+    {
+      "article_id": "heurist:1519:73:3179",
+      "field": "doi",
+      "before": "",
+      "after": null,
+      "qualification": "normalisation_valeur_absente"
+    },
+    {
+      "article_id": "heurist:1519:73:3180",
+      "field": "doi",
+      "before": "",
+      "after": null,
+      "qualification": "normalisation_valeur_absente"
+    },
+    {
+      "article_id": "heurist:1519:73:3181",
+      "field": "doi",
+      "before": "",
+      "after": null,
+      "qualification": "normalisation_valeur_absente"
+    },
+    {
+      "article_id": "heurist:1519:73:3261",
+      "field": "doi",
+      "before": "",
+      "after": null,
+      "qualification": "normalisation_valeur_absente"
+    },
+    {
+      "article_id": "heurist:1519:73:3262",
+      "field": "doi",
+      "before": "",
+      "after": null,
+      "qualification": "normalisation_valeur_absente"
+    },
+    {
+      "article_id": "heurist:1519:73:3263",
+      "field": "doi",
+      "before": "",
+      "after": null,
+      "qualification": "normalisation_valeur_absente"
+    },
+    {
+      "article_id": "heurist:1519:73:4063",
+      "field": "doi",
+      "before": "",
+      "after": null,
+      "qualification": "normalisation_valeur_absente"
+    },
+    {
+      "article_id": "heurist:1519:73:4064",
+      "field": "doi",
+      "before": "",
+      "after": null,
+      "qualification": "normalisation_valeur_absente"
+    },
+    {
+      "article_id": "heurist:1519:73:4065",
+      "field": "doi",
+      "before": "",
+      "after": null,
+      "qualification": "normalisation_valeur_absente"
+    },
+    {
+      "article_id": "heurist:1519:73:4066",
+      "field": "doi",
+      "before": "",
+      "after": null,
+      "qualification": "normalisation_valeur_absente"
+    },
+    {
+      "article_id": "heurist:1519:73:4746",
+      "field": "doi",
+      "before": "",
+      "after": null,
+      "qualification": "normalisation_valeur_absente"
+    },
+    {
+      "article_id": "heurist:1519:73:4747",
+      "field": "doi",
+      "before": "",
+      "after": null,
+      "qualification": "normalisation_valeur_absente"
+    },
+    {
+      "article_id": "heurist:1519:73:4748",
+      "field": "doi",
+      "before": "",
+      "after": null,
+      "qualification": "normalisation_valeur_absente"
+    },
+    {
+      "article_id": "heurist:1519:73:4749",
+      "field": "doi",
+      "before": "",
+      "after": null,
+      "qualification": "normalisation_valeur_absente"
+    },
+    {
+      "article_id": "heurist:1519:73:4798",
+      "field": "doi",
+      "before": "",
+      "after": null,
+      "qualification": "normalisation_valeur_absente"
+    },
+    {
+      "article_id": "heurist:1519:73:4799",
+      "field": "doi",
+      "before": "",
+      "after": null,
+      "qualification": "normalisation_valeur_absente"
+    },
+    {
+      "article_id": "heurist:1519:73:4800",
+      "field": "doi",
+      "before": "",
+      "after": null,
+      "qualification": "normalisation_valeur_absente"
+    }
+  ],
+  "empreintes_historiques": {
+    "authorities": "56e060cad8c73bdd03fb17173d87ed155269def111dc4d4979efa58b46d6ab67",
+    "articles": "8655678392ece88878a7f4d4b4ce1eb37de57e9e398294741320d7a22ef349bc",
+    "contributions_adlfi": "a3702aa0b75446add146f9c907bd2ebad5112a5ab9e5aa833fdfbbae601aea76",
+    "contributions_bibliographiques": "4305d9e69f379a869fb314d4f6a12ed9fa07bd56cda643d54f599dfa9f5f4a2f"
+  },
+  "delta": {
+    "authorities": 10,
+    "articles": 16,
+    "contributions": 17,
+    "sources": 9,
+    "attestations": 22
+  },
+  "mandats": 0,
+  "status": "VISA_EDITORIAL",
+  "visa_bnf_herve_richard": {
+    "status": "CONFIRME_PAR_EDITEUR",
+    "ark": "http://ark.bnf.fr/ark:/12148/cb130910220"
+  },
+  "delta_sha256": "9bb4307ade568b21bd013a00649b2251d1b7c7e394e2cd96f36cd3a088ff4093"
+}

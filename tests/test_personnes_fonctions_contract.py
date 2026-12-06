@@ -8,6 +8,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 from valider_personnes_fonctions import validate, ROLES, ADMISSION_ROLES
+from auditer_transition_personnes_ca09 import read_base
 
 
 def load(relative):
@@ -65,8 +66,8 @@ class TestFonctionsContract(unittest.TestCase):
         self.assertNotIn("mandate_start", s["$defs"]["attestation"]["properties"])
 
     def test_existing_catalogues_admissible_without_functions(self):
-        p = load("docs/data/personnes.json")
-        b = load("docs/data/personnes-articles.json")
+        p = read_base("personnes.json")
+        b = read_base("personnes-articles.json")
         # Projection en mémoire uniquement : les données et le schéma publics ne changent pas.
         p["schema_version"] = "0.6.0"
         self.assertEqual(validate(p, b, empty_functions()),
