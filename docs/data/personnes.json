@@ -4,7 +4,7 @@
   "publication_status": "PUBLIC_PILOT",
   "scope_note": "Catalogue pilote : autorités documentées par AdlFI, les articles de Gallia et Gallia Préhistoire ou des attestations institutionnelles ; couverture non exhaustive.",
   "totals": {
-    "authorities": 1533,
+    "authorities": 1534,
     "contributions": 1980,
     "notices": 1779
   },
@@ -22215,6 +22215,18 @@
       "contributions_count": 0,
       "name_variants": [],
       "id": "PER-001533"
+    },
+    {
+      "id": "PER-001534",
+      "name": "Hubert Gerbeau",
+      "family_name": "Gerbeau",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "03053688X",
+        "persee": "256258"
+      },
+      "contributions_count": 0,
+      "name_variants": []
     }
   ],
   "contributions": [

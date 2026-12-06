@@ -799,7 +799,7 @@
       "status": "pilote",
       "data": "data/personnes.json",
       "data_schema": "0.6.0",
-      "autorites_validees": 1533,
+      "autorites_validees": 1534,
       "contributions_adlfi": 1980,
       "notices_adlfi": 1779,
       "page": "personnes/",
@@ -823,9 +823,9 @@
         "status": "pilote",
         "data": "data/personnes-fonctions.json",
         "data_schema": "0.1.0",
-        "sources": 18,
-        "attestations": 382,
-        "autorites_reliees": 92,
+        "sources": 20,
+        "attestations": 473,
+        "autorites_reliees": 110,
         "perimetre": "Attestations institutionnelles validées, non mandats"
       }
     },

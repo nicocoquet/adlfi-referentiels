@@ -99,6 +99,16 @@ PERSONNES_CA09_HISTORIQUE_MANIFEST = copy.deepcopy(PERSONNES_CA09_ANNUAIRES_MANI
 PERSONNES_CA09_HISTORIQUE_MANIFEST["autorites_validees"] = 1533
 PERSONNES_CA09_HISTORIQUE_MANIFEST["fonctions_liees"].update(sources=18, attestations=382, autorites_reliees=92)
 
+# Quatrième livraison CA09 : annuaires 1979 et 1981 (visa éditorial).
+PERSONNES_CA09_1979_1981_BLOBS = dict(PERSONNES_CA09_HISTORIQUE_BLOBS)
+PERSONNES_CA09_1979_1981_BLOBS.update({
+    "docs/data/personnes.json": "6bac9177fde07e742cedb1f0f02b50c02901543d",
+    "docs/data/personnes-fonctions.json": "8ee775f3eea74f6f3b397222670af7584d646344",
+})
+PERSONNES_CA09_1979_1981_MANIFEST = copy.deepcopy(PERSONNES_CA09_HISTORIQUE_MANIFEST)
+PERSONNES_CA09_1979_1981_MANIFEST["autorites_validees"] = 1534
+PERSONNES_CA09_1979_1981_MANIFEST["fonctions_liees"].update(sources=20, attestations=473, autorites_reliees=110)
+
 def qualified_personnes_blobs(module):
     if module == PERSONNES_CA09_MANIFEST:
         return PERSONNES_CA09_BLOBS
@@ -106,6 +116,8 @@ def qualified_personnes_blobs(module):
         return PERSONNES_CA09_ANNUAIRES_BLOBS
     if module == PERSONNES_CA09_HISTORIQUE_MANIFEST:
         return PERSONNES_CA09_HISTORIQUE_BLOBS
+    if module == PERSONNES_CA09_1979_1981_MANIFEST:
+        return PERSONNES_CA09_1979_1981_BLOBS
     return None
 
 
