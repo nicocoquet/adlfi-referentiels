@@ -1,0 +1,202 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nicocoquet.github.io/adlfi-referentiels/schemas/personnes-fonctions.schema.json",
+  "title": "Personnes — attestations institutionnelles",
+  "description": "Attestations documentaires validées, non mandats. Le millésime de publication ne vaut ni prise de fonctions ni cessation. Les mentions non qualifiées ne sont pas un motif autonome d'admission.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "dataset",
+    "publication_status",
+    "scope_note",
+    "totals",
+    "sources",
+    "attestations"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.1.0"
+    },
+    "dataset": {
+      "const": "adlfi-referentiels/personnes-fonctions"
+    },
+    "publication_status": {
+      "const": "PUBLIC_PILOT"
+    },
+    "scope_note": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "totals": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sources",
+        "attestations",
+        "authorities"
+      ],
+      "properties": {
+        "sources": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "attestations": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "authorities": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/source"
+      }
+    },
+    "attestations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/attestation"
+      }
+    }
+  },
+  "$defs": {
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "citation",
+        "url",
+        "publication_year"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "citation": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "url": {
+          "type": "string",
+          "pattern": "^https://[^\\s]+$",
+          "format": "uri"
+        },
+        "publication_year": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9999
+        },
+        "evidence_group": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      }
+    },
+    "attestation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "person_id",
+        "source_id",
+        "page",
+        "source_name",
+        "function_code",
+        "source_scope",
+        "series",
+        "institution_id",
+        "territory_id",
+        "validation"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^(TERR|NAT)-CA09-A-[0-9]{4}$"
+        },
+        "person_id": {
+          "type": "string",
+          "pattern": "^PER-[0-9]{6}$"
+        },
+        "source_id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "page": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "source_name": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "function_code": {
+          "enum": [
+            "director_explicit",
+            "director_listed",
+            "acting_director",
+            "deputy_director",
+            "honorary_director",
+            "director_unqualified",
+            "delegated_powers",
+            "conservator",
+            "assistant",
+            "named_contact_unqualified"
+          ]
+        },
+        "source_scope": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "series": {
+          "enum": [
+            "P",
+            "H",
+            "national",
+            null
+          ]
+        },
+        "institution_id": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "pattern": "^(ORG|SER)-[0-9]{4}$"
+            }
+          ]
+        },
+        "territory_id": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            }
+          ]
+        },
+        "validation": {
+          "const": "validated"
+        }
+      }
+    }
+  }
+}

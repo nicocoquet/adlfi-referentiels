@@ -17,6 +17,7 @@ class Element {
   setAttribute(name,value){this[name]=value;}
   addEventListener(name,fn){this.events[name]=fn;}
   remove(){}
+  focus(){}
 }
 const collectText=e=>(e.textContent||'')+e.children.map(collectText).join(' ');
 const collectNodes=(e,tag)=>[...(e.tag===tag?[e]:[]),...e.children.flatMap(n=>collectNodes(n,tag))];
@@ -60,7 +61,7 @@ const supplement=()=>({
     {article_id:'heurist:1519:73:718',person_id:'PER-000001',role:'collaborateur',position_in_role:1}
   ]
 });
-async function renderWith(optional, status=200, profile=base){
+async function renderWith(optional, status=200, profile=base, functions=null){
   const nodes=new Map();
   const document={
     querySelector(selector){
@@ -78,6 +79,7 @@ async function renderWith(optional, status=200, profile=base){
       ok:status!==404,status,
       json:async()=>optional
     };
+    if(url.endsWith('/personnes-fonctions.json'))return {ok:!!functions,status:functions?200:404,json:async()=>functions};
     throw new Error('URL fetch inattendue : '+url);
   };
   vm.runInNewContext(source,{document,fetch,URL,Intl,Promise,Set,Map,console});
@@ -143,10 +145,95 @@ async function renderWith(optional, status=200, profile=base){
   const absent=await renderWith(null,404);
   assert.match(absent.get('#per-results').textContent,/1 contribution/);
   assert.doesNotMatch(collectText(absent.get('#per-cards')),/Article de test/);
+  // Catalogue fonctionnel facultatif, seulement pour la version 0.6 et les données visées.
+  const functionalPeople=()=>{
+    const p=galliaOnlyPersons();
+    p.schema_version='0.6.0';
+    p.authorities[1].name='Personne Fonction uniquement';
+    return p;
+  };
+  const functionalData=()=>({
+    schema_version:'0.1.0',dataset:'adlfi-referentiels/personnes-fonctions',
+    publication_status:'PUBLIC_PILOT',totals:{sources:1,attestations:1,authorities:1},
+    sources:[{id:'src-test',citation:'Source fictive, 1952',url:'https://example.org/source',publication_year:1952}],
+    attestations:[{id:'TERR-CA09-A-9999',person_id:'PER-000203',source_id:'src-test',page:'1',
+      source_name:'F. Exemple',source_scope:'Ressort fictif',series:'P',function_code:'director_listed',
+      institution_id:null,territory_id:null,validation:'validated'}]
+  });
+  const functional=await renderWith(supplement(),200,functionalPeople,functionalData());
+  assert.equal(functional.get('#per-cards').children.length,2);
+  assert.match(collectText(functional.get('#per-cards')),/Fonctions institutionnelles attestées/);
+  assert.match(collectText(functional.get('#per-cards')),/Ressort fictif/);
+  assert.match(functional.get('#per-results').textContent,/3 contributions.*1 attestations fonctionnelles/);
+  assert.equal(functional.get('#per-function-field').hidden,false);
+  assert.match(functional.get('#per-intro-counts').textContent,/2 autorités documentées/);
+  const toggle=functional.get('#per-functions-only');
+  toggle.events.change({target:{checked:true}});
+  assert.equal(functional.get('#per-cards').children.length,1);
+  assert.match(collectText(functional.get('#per-cards')),/Personne Fonction uniquement/);
+  assert.match(functional.get('#per-results').textContent,/0 contribution/);
+  const role=collectNodes(functional.get('#per-role-facets'),'input').find(x=>x.value==='adlfi:');
+  role.checked=true;role.events.change();
+  assert.match(functional.get('#per-results').textContent,/0 autorité/);
+  functional.get('#per-reset').events.click();
+  assert.equal(functional.get('#per-cards').children.length,2);
+  functional.get('#per-query').events.input({target:{value:'ressort fictif'}});
+  assert.equal(functional.get('#per-cards').children.length,1);
+  // Le résumé regroupe les mêmes fonctions documentaires, jamais les mandats.
+  const summaryData=functionalData();
+  const first=summaryData.attestations[0];
+  first.source_scope='8';
+  summaryData.sources.push(
+    {id:'src-copy',citation:'Source répétée, 1952',url:'https://example.org/copy',publication_year:1952},
+    {id:'src-later',citation:'Source ultérieure, 1956',url:'https://example.org/later',publication_year:1956},
+    {id:'src-contact',citation:'Annuaire, 1980',url:'https://example.org/contact',publication_year:1980}
+  );
+  summaryData.attestations.push(
+    {...first,id:'TERR-CA09-A-9998',source_id:'src-copy'},
+    {...first,id:'TERR-CA09-A-9997',source_id:'src-later',function_code:'director_explicit'},
+    {...first,id:'TERR-CA09-A-9996',series:'H'},
+    {...first,id:'TERR-CA09-A-9995',source_id:'src-later',function_code:'deputy_director'},
+    {...first,id:'NAT-CA09-A-9994',source_id:'src-contact',series:'national',
+      source_scope:'Contact non qualifié',function_code:'named_contact_unqualified'}
+  );
+  summaryData.totals={sources:4,attestations:6,authorities:1};
+  const summarized=await renderWith(supplement(),200,functionalPeople,summaryData);
+  const summaryCards=summarized.get('#per-cards').children;
+  const summaryCard=summaryCards.find(x=>collectText(x).includes('Personne Fonction uniquement'));
+  const summaryZone=summaryCard.children.find(x=>x.className==='per-function-summary');
+  assert.ok(summaryZone,'Le résumé doit être directement accessible sous le nom');
+  assert.ok(summaryCard.children.indexOf(summaryZone)<summaryCard.children.findIndex(x=>x.className==='per-idlogos'));
+  assert.equal(summaryZone.children.length,3,'Séries et rôles distincts ; mentions non qualifiées exclues');
+  const summaryLines=summaryZone.children.map(x=>x.children.map(n=>n.textContent).join(''));
+  assert.ok(summaryLines.includes('Directeur de la 8ᵉ circonscription préhistorique (publ. 1952, 1956)'));
+  assert.ok(summaryLines.includes('Directeur de la 8ᵉ circonscription historique (publ. 1952)'));
+  assert.ok(summaryLines.includes('Adjoint au directeur de la 8ᵉ circonscription préhistorique (publ. 1956)'));
+  assert.doesNotMatch(collectText(summaryZone),/1980|1952[–-]1956/);
+  assert.match(collectText(summaryCard),/Fonctions institutionnelles attestées.*6/);
+  assert.match(collectText(summaryCard),/Contact non qualifié/);
+  const ordinaryCard=summaryCards.find(x=>x!==summaryCard);
+  assert.ok(!ordinaryCard.children.some(x=>x.className==='per-function-summary'));
+  const mentionOnly=functionalData();
+  mentionOnly.attestations[0].function_code='named_contact_unqualified';
+  const mentioned=await renderWith(supplement(),200,functionalPeople,mentionOnly);
+  assert.ok(mentioned.get('#per-cards').children.every(x=>!x.children.some(n=>n.className==='per-function-summary')));
+  const candidate=functionalData();candidate.publication_status='CANDIDAT_NON_VALIDE';
+  const excludedFunctions=await renderWith(supplement(),200,functionalPeople,candidate);
+  assert.equal(excludedFunctions.get('#per-cards').children.length,1);
+  assert.equal(excludedFunctions.get('#per-function-field').hidden,true);
+  const invalidFunction=functionalData();invalidFunction.attestations[0].validation='candidate';
+  const invalidFunctions=await renderWith(supplement(),200,functionalPeople,invalidFunction);
+  assert.equal(invalidFunctions.get('#per-cards').children.length,1);
+  const unsafeSource=functionalData();unsafeSource.sources[0].url='javascript:alert(1)';
+  const unsafeFunctions=await renderWith(supplement(),200,functionalPeople,unsafeSource);
+  assert.equal(unsafeFunctions.get('#per-cards').children.length,1);
+  const oldContract=await renderWith(supplement(),200,galliaOnlyPersons,functionalData());
+  assert.equal(oldContract.get('#per-cards').children.length,1);
   // Recette d'intégration sur les données effectivement publiées, en complément des fixtures.
   const realPeople=JSON.parse(fs.readFileSync(path.join(__dirname,'../docs/data/personnes.json'),'utf8'));
   const realArticles=JSON.parse(fs.readFileSync(path.join(__dirname,'../docs/data/personnes-articles.json'),'utf8'));
-  const live=await renderWith(realArticles,200,()=>realPeople);
+  const realFunctions=JSON.parse(fs.readFileSync(path.join(__dirname,'../docs/data/personnes-fonctions.json'),'utf8'));
+  const live=await renderWith(realArticles,200,()=>realPeople,realFunctions);
   const liveCards=live.get('#per-cards');
   // Les effectifs affichés doivent suivre les catalogues publiés et non rester
   // figés sur le troisième lot ; les jalons antérieurs restent contrôlés ci-dessous.

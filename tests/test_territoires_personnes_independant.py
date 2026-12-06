@@ -1,0 +1,54 @@
+"""Non-régression intermodules : une livraison Personnes ne neutralise pas G07-G14."""
+import copy
+import json
+from pathlib import Path
+import unittest
+from unittest.mock import patch
+
+from recette.territoires import verifier_organismes_independant as verifier
+
+
+class TestPersonnesIndependant(unittest.TestCase):
+    def setUp(self):
+        self.manifest = json.loads((verifier.ROOT / "docs/data/manifest.json").read_bytes())
+        self.historical = copy.deepcopy(self.manifest)
+        old = json.loads(verifier.historical_personnes_file("docs/data/manifest.json"))
+        self.historical["modules"]["personnes"] = old["modules"]["personnes"]
+
+    def test_exact_delivery(self):
+        self.assertEqual(verifier.verify_personnes(), set(verifier.PERSONNES_CA09_BLOBS))
+        self.assertEqual(len(verifier.PERSONNES_CA09_BLOBS), 8)
+        with patch.object(verifier, "verify_organismes"):
+            self.assertTrue(verifier.manifest_territoires_equal(self.manifest, self.historical))
+
+    def test_unknown_manifest_refused(self):
+        bad = copy.deepcopy(self.manifest)
+        bad["modules"]["personnes"]["autorites_validees"] += 1
+        with patch.object(verifier, "verify_organismes"):
+            self.assertFalse(verifier.manifest_territoires_equal(bad, self.historical))
+
+    def test_other_module_change_refused(self):
+        bad = copy.deepcopy(self.manifest)
+        bad["modules"]["lieux"]["unexpected"] = True
+        with patch.object(verifier, "verify_organismes"):
+            self.assertFalse(verifier.manifest_territoires_equal(bad, self.historical))
+
+    def test_unqualified_resource_refused(self):
+        target = verifier.ROOT / "docs/data/personnes-fonctions.json"
+        read = Path.read_bytes
+        def tampered(path):
+            result = read(path)
+            return result + b" " if path == target else result
+        with patch.object(Path, "read_bytes", tampered):
+            with self.assertRaisesRegex(ValueError, "Ressource Personnes non qualifiée"):
+                verifier.verify_personnes()
+
+    def test_historical_files_still_controlled(self):
+        for path in ("docs/data/personnes.json", "docs/data/personnes-articles.json"):
+            historical = verifier.historical_personnes_file(path)
+            self.assertTrue(verifier.personnes_original_equal(path, historical))
+            self.assertFalse(verifier.personnes_original_equal(path, historical + b" "))
+
+
+if __name__ == "__main__":
+    unittest.main()

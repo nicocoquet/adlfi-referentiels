@@ -84,7 +84,7 @@ class TestHeuristPilote80Publication(unittest.TestCase):
 
     def test_identifiants_articles_et_liens_uniques(self):
         p, a = self.persons, self.works
-        self.assertEqual(p["schema_version"], "0.5.0")
+        self.assertEqual(p["schema_version"], "0.6.0")
         self.assertEqual(a["schema_version"], "0.1.0")
         self.assertEqual(p["publication_status"], "PUBLIC_PILOT")
         self.assertEqual(a["publication_status"], "PUBLIC_PILOT")

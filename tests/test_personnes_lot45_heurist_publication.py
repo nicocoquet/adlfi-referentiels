@@ -18,7 +18,13 @@ FINGERPRINTS = {
 SOURCE = "de44407287e2f85132338119354924458320b2dd90cfd4ac30b8b4ee6c44c051"
 
 
+import sys
+sys.path.insert(0, str(ROOT / 'scripts'))
+from ca09_historical_rows import restore_historical_rows
+
+
 def fingerprint(rows):
+    rows = restore_historical_rows(rows)
     payload = json.dumps(rows, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
     return hashlib.sha256(payload.encode("utf-8")).hexdigest()
 

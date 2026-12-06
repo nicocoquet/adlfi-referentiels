@@ -137,8 +137,8 @@ class TestCatalogueArticlesPublic(unittest.TestCase):
     def test_schema_personnes_v05_zero_adlfi(self):
         persons_schema = json.loads((ROOT / "docs/schemas/personnes.schema.json").read_text())
         data = json.loads(PERSONS.read_text(encoding="utf-8"))
-        self.assertEqual(persons_schema["properties"]["schema_version"]["const"], "0.5.0")
-        self.assertEqual(data["schema_version"], "0.5.0")
+        self.assertEqual(persons_schema["properties"]["schema_version"]["const"], "0.6.0")
+        self.assertEqual(data["schema_version"], "0.6.0")
         authority = persons_schema["$defs"]["authority"]
         self.assertEqual(authority["properties"]["contributions_count"]["minimum"], 0)
         self.assertIn("idref", authority["properties"]["identifiers"]["required"])
@@ -247,16 +247,19 @@ class TestPiloteGalliaV02Publication(unittest.TestCase):
         from collections import Counter
         published_adlfi = Counter(c["person_id"] for c in self.persons["contributions"])
         gallia_people = {c["person_id"] for c in self.articles["contributions"]}
+        functions = json.loads((ROOT / "docs/data/personnes-fonctions.json").read_text(encoding="utf-8"))
+        qualified = {a["person_id"] for a in functions["attestations"]
+                     if a["validation"] == "validated" and a["function_code"] != "named_contact_unqualified"}
         all_people = {a["id"] for a in self.persons["authorities"]}
         self.assertEqual(len(all_people), len(self.persons["authorities"]))
-        self.assertEqual(self.persons["schema_version"], "0.5.0")
+        self.assertEqual(self.persons["schema_version"], "0.6.0")
         for authority in self.persons["authorities"]:
             per = authority["id"]
             count = published_adlfi.get(per, 0)
             with self.subTest(per=per):
                 self.assertEqual(authority["contributions_count"], count)
                 if count == 0:
-                    self.assertIn(per, gallia_people)
+                    self.assertIn(per, gallia_people | qualified)
 
     def test_manifest_bibliographique(self):
         obj = self.articles

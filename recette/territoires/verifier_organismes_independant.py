@@ -5,6 +5,7 @@ La parité G06 et le lien entre commissions et ressorts restent vérifiés.
 """
 import hashlib
 import json
+import subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -60,10 +61,64 @@ def verify_organismes():
             raise ValueError("Autorité territoriale masquée : " + ident)
 
 
+
+# Livraison Personnes CA09 contrôlée indépendamment (visa éditorial, audit
+# historique et parité des trois catalogues). Aucun préfixe de chemins ouvert.
+PERSONNES_BASE = "c378b16e8ab4c608d2f5ea63ba6ad24cd4654f07"
+PERSONNES_CA09_BLOBS = {
+    "docs/assets/personnes.css": "d53deba31dce1731b602a8b7a60d85eead538704",
+    "docs/assets/personnes.js": "f8ac4dd2f2d23939493fcfaa0343304fd3fe674f",
+    "docs/data/personnes-articles.json": "20f4afaf74fce3de7d589236ea865c5c8fdd4d80",
+    "docs/data/personnes-fonctions.json": "3b525044098f37e6100da9ae89df81be4a9ee88e",
+    "docs/data/personnes.json": "694a7f879ea11690d23e2d8fa730d54233a553dd",
+    "docs/personnes/index.html": "a5064f306c350d1bf9ababfd11fa703a1d317aea",
+    "docs/schemas/personnes-fonctions.schema.json": "e73b1566865e8b5ab56721393eaabec25ee489bf",
+    "docs/schemas/personnes.schema.json": "66d019286427dd888aca4c412d4f536b1c2498fe"
+}
+PERSONNES_CA09_MANIFEST = json.loads("{\"status\":\"pilote\",\"data\":\"data/personnes.json\",\"data_schema\":\"0.6.0\",\"autorites_validees\":1532,\"contributions_adlfi\":1980,\"notices_adlfi\":1779,\"page\":\"personnes/\",\"articles_lies\":{\"status\":\"pilote\",\"data\":\"data/personnes-articles.json\",\"data_schema\":\"0.1.0\",\"source\":\"Heurist, export du 27 novembre 2026\",\"autorites_reliees\":1516,\"articles\":2334,\"contributions\":4041,\"auteurs\":3602,\"collaborateurs\":439,\"par_revue\":{\"gallia\":1600,\"gallia_prehistoire\":734},\"perimetre\":\"Contributions bibliographiques des auteurs et collaborateurs aux articles ; couverture non exhaustive\"},\"fonctions_liees\":{\"status\":\"pilote\",\"data\":\"data/personnes-fonctions.json\",\"data_schema\":\"0.1.0\",\"sources\":9,\"attestations\":22,\"autorites_reliees\":10,\"perimetre\":\"Attestations institutionnelles validées, non mandats\"}}")
+
+
+def historical_personnes_file(path):
+    return subprocess.check_output(["git", "show", PERSONNES_BASE + ":" + path], cwd=ROOT)
+
+
+def verify_personnes():
+    """Autorise uniquement les ressources publiques CA09 exactement qualifiées."""
+    actual = json.loads((ROOT / "docs/data/manifest.json").read_bytes())["modules"]["personnes"]
+    old = json.loads(historical_personnes_file("docs/data/manifest.json"))["modules"]["personnes"]
+    if actual == old:
+        return set()
+    if actual != PERSONNES_CA09_MANIFEST:
+        raise ValueError("Manifeste Personnes non qualifié")
+    for path, expected in PERSONNES_CA09_BLOBS.items():
+        raw = (ROOT / path).read_bytes()
+        digest = hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest()
+        if digest != expected:
+            raise ValueError("Ressource Personnes non qualifiée : " + path)
+    return set(PERSONNES_CA09_BLOBS)
+
+
+def personnes_original_equal(path, historical):
+    """Conserve le témoin ancien et contrôle toute livraison indépendante."""
+    if (ROOT / path).read_bytes() == historical:
+        return True
+    return (path in ("docs/data/personnes.json", "docs/data/personnes-articles.json")
+            and historical_personnes_file(path) == historical
+            and path in verify_personnes())
+
+
 def manifest_territoires_equal(actual, expected):
     # Le module Organismes est contrôlé indépendamment et intégralement.
     verify_organismes()
+    excluded = {"organismes"}
+    if actual["modules"]["personnes"] != expected["modules"]["personnes"]:
+        old = json.loads(historical_personnes_file("docs/data/manifest.json"))["modules"]["personnes"]
+        if (expected["modules"]["personnes"] != old
+                or actual["modules"]["personnes"] != PERSONNES_CA09_MANIFEST
+                or not verify_personnes()):
+            return False
+        excluded.add("personnes")
     def scoped(value):
         return dict(value, modules={k: v for k, v in value["modules"].items()
-                                    if k != "organismes"})
+                                    if k not in excluded})
     return scoped(actual) == scoped(expected)

@@ -1,0 +1,357 @@
+{
+  "schema_version": "0.1.0",
+  "dataset": "adlfi-referentiels/personnes-fonctions",
+  "publication_status": "PUBLIC_PILOT",
+  "scope_note": "Corpus pilote non exhaustif d’attestations institutionnelles documentées et validées ; les années de publication ne constituent pas des bornes de mandat. Les ressorts sont transcrits des sources ; les alignements restent à instruire.",
+  "sources": [
+    {
+      "id": "CULTURE-RECHERCHE-1987-10-P4",
+      "citation": "Henri Galinié, « Le Centre national d’archéologie urbaine », Culture et Recherche, n° 10, avril 1987, p. 4.",
+      "url": "https://www.culture.gouv.fr/Media/Thematiques/Enseignement-superieur-et-recherche/Culture-et-recherche/Files/culture-et-recherche-n-10#page=4",
+      "publication_year": 1987
+    },
+    {
+      "id": "PERSEE-anami_0003-4398_1942_num_54_213_5613",
+      "citation": "Chronique, Annales du Midi, 54, 213-214, 1942, p. 155-157",
+      "url": "https://www.persee.fr/doc/anami_0003-4398_1942_num_54_213_5613",
+      "publication_year": 1942
+    },
+    {
+      "id": "PERSEE-anami_0003-4398_1949_num_61_5_5670",
+      "citation": "Chronique, Annales du Midi, 61, 5-6, 1949, p. 334-344",
+      "url": "https://www.persee.fr/doc/anami_0003-4398_1949_num_61_5_5670",
+      "publication_year": 1949
+    },
+    {
+      "id": "PERSEE-bspf_0249-7638_1952_num_49_8_5077",
+      "citation": "Guy Gaudron, Services officiels français et préhistoire (II). Compléments et errata, BSPF, 49, 8, 1952, p. 353-363",
+      "url": "https://www.persee.fr/doc/bspf_0249-7638_1952_num_49_8_5077",
+      "publication_year": 1952
+    },
+    {
+      "id": "PERSEE-galia_0016-4119_1986_num_44_2_2874",
+      "citation": "Liste des Directeurs et carte des circonscriptions des Antiquités historiques et préhistoriques, Gallia, 44-2, 1986, p. 484-487",
+      "url": "https://www.persee.fr/doc/galia_0016-4119_1986_num_44_2_2874",
+      "publication_year": 1986,
+      "evidence_group": "ANNUAIRES-GALLIA-GP-1986"
+    },
+    {
+      "id": "PERSEE-galip_0016-4127_1984_num_27_2_2219",
+      "citation": "Liste des Directeurs de circonscriptions des Antiquités préhistoriques et historiques, Gallia Préhistoire, 27-2, 1984, p. 414-417",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1984_num_27_2_2219",
+      "publication_year": 1984
+    },
+    {
+      "id": "PERSEE-galip_0016-4127_1985_num_28_2_2238",
+      "citation": "Liste des Directeurs de circonscriptions des Antiquités préhistoriques et historiques, Gallia Préhistoire, 28-2, 1985, p. 423-425",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1985_num_28_2_2238",
+      "publication_year": 1985
+    },
+    {
+      "id": "PERSEE-galip_0016-4127_1986_num_29_2_2390",
+      "citation": "Liste des directeurs de circonscriptions archéologiques, Gallia Préhistoire, 29-2, 1986, p. 497-499",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1986_num_29_2_2390",
+      "publication_year": 1986,
+      "evidence_group": "ANNUAIRES-GALLIA-GP-1986"
+    },
+    {
+      "id": "PERSEE-nda_0242-7702_1988_num_30_1_2197",
+      "citation": "Jean-Claude Blanchet, Autopsie archéologique d’une région (2) : la Picardie, Les Nouvelles de l’archéologie, 30, 1988, p. 31-48",
+      "url": "https://www.persee.fr/doc/nda_0242-7702_1988_num_30_1_2197",
+      "publication_year": 1988
+    }
+  ],
+  "attestations": [
+    {
+      "id": "NAT-CA09-A-0232",
+      "person_id": "PER-001529",
+      "source_id": "PERSEE-galip_0016-4127_1984_num_27_2_2219",
+      "page": "417",
+      "source_name": "Henri Galinié",
+      "function_code": "named_contact_unqualified",
+      "source_scope": "Centre national d'Archéologie urbaine",
+      "series": "national",
+      "institution_id": null,
+      "territory_id": null,
+      "validation": "validated"
+    },
+    {
+      "id": "NAT-CA09-A-0236",
+      "person_id": "PER-001529",
+      "source_id": "PERSEE-galip_0016-4127_1985_num_28_2_2238",
+      "page": "425",
+      "source_name": "Henri Galinié",
+      "function_code": "named_contact_unqualified",
+      "source_scope": "Centre national d'Archéologie urbaine",
+      "series": "national",
+      "institution_id": null,
+      "territory_id": null,
+      "validation": "validated"
+    },
+    {
+      "id": "NAT-CA09-A-0240",
+      "person_id": "PER-001529",
+      "source_id": "PERSEE-galip_0016-4127_1986_num_29_2_2390",
+      "page": "499",
+      "source_name": "Henri Galinié",
+      "function_code": "named_contact_unqualified",
+      "source_scope": "Centre national d'Archéologie urbaine",
+      "series": "national",
+      "institution_id": null,
+      "territory_id": null,
+      "validation": "validated"
+    },
+    {
+      "id": "NAT-CA09-A-0283",
+      "person_id": "PER-001529",
+      "source_id": "CULTURE-RECHERCHE-1987-10-P4",
+      "page": "4",
+      "source_name": "Henri Galinié",
+      "function_code": "director_explicit",
+      "source_scope": "Centre national d’archéologie urbaine",
+      "series": "national",
+      "institution_id": null,
+      "territory_id": null,
+      "validation": "validated"
+    },
+    {
+      "id": "TERR-CA09-A-0001",
+      "person_id": "PER-001531",
+      "source_id": "PERSEE-galip_0016-4127_1984_num_27_2_2219",
+      "page": "415",
+      "source_name": "André Thé venin",
+      "function_code": "director_listed",
+      "source_scope": "Alsace",
+      "series": "P",
+      "institution_id": null,
+      "territory_id": null,
+      "validation": "validated"
+    },
+    {
+      "id": "TERR-CA09-A-0046",
+      "person_id": "PER-001531",
+      "source_id": "PERSEE-galip_0016-4127_1985_num_28_2_2238",
+      "page": "423",
+      "source_name": "André Thé venin",
+      "function_code": "director_listed",
+      "source_scope": "Alsace",
+      "series": "P",
+      "institution_id": null,
+      "territory_id": null,
+      "validation": "validated"
+    },
+    {
+      "id": "TERR-CA09-A-0051",
+      "person_id": "PER-001532",
+      "source_id": "PERSEE-galip_0016-4127_1985_num_28_2_2238",
+      "page": "423",
+      "source_name": "Luc Tixier",
+      "function_code": "director_listed",
+      "source_scope": "Auvergne",
+      "series": "H",
+      "institution_id": null,
+      "territory_id": null,
+      "validation": "validated"
+    },
+    {
+      "id": "TERR-CA09-A-0089",
+      "person_id": "PER-001527",
+      "source_id": "PERSEE-galip_0016-4127_1985_num_28_2_2238",
+      "page": "425",
+      "source_name": "André d'Anna",
+      "function_code": "deputy_director",
+      "source_scope": "Provence-Alpes-Côte d'Azur",
+      "series": "P",
+      "institution_id": null,
+      "territory_id": null,
+      "validation": "validated"
+    },
+    {
+      "id": "TERR-CA09-A-0097",
+      "person_id": "PER-001532",
+      "source_id": "PERSEE-galip_0016-4127_1986_num_29_2_2390",
+      "page": "497",
+      "source_name": "Luc Tixier",
+      "function_code": "director_listed",
+      "source_scope": "Auvergne",
+      "series": "P",
+      "institution_id": null,
+      "territory_id": null,
+      "validation": "validated"
+    },
+    {
+      "id": "TERR-CA09-A-0098",
+      "person_id": "PER-001528",
+      "source_id": "PERSEE-galip_0016-4127_1986_num_29_2_2390",
+      "page": "497",
+      "source_name": "Jean-Pierre Daugas",
+      "function_code": "deputy_director",
+      "source_scope": "Auvergne",
+      "series": "P",
+      "institution_id": null,
+      "territory_id": null,
+      "validation": "validated"
+    },
+    {
+      "id": "TERR-CA09-A-0099",
+      "person_id": "PER-001532",
+      "source_id": "PERSEE-galip_0016-4127_1986_num_29_2_2390",
+      "page": "497",
+      "source_name": "Luc Tixier",
+      "function_code": "director_listed",
+      "source_scope": "Auvergne",
+      "series": "H",
+      "institution_id": null,
+      "territory_id": null,
+      "validation": "validated"
+    },
+    {
+      "id": "TERR-CA09-A-0137",
+      "person_id": "PER-001527",
+      "source_id": "PERSEE-galip_0016-4127_1986_num_29_2_2390",
+      "page": "499",
+      "source_name": "André D'Anna",
+      "function_code": "deputy_director",
+      "source_scope": "Provence-Alpes-Côte d'Azur",
+      "series": "P",
+      "institution_id": null,
+      "territory_id": null,
+      "validation": "validated"
+    },
+    {
+      "id": "TERR-CA09-A-0145",
+      "person_id": "PER-001532",
+      "source_id": "PERSEE-galia_0016-4119_1986_num_44_2_2874",
+      "page": "485",
+      "source_name": "Luc Tixier",
+      "function_code": "director_listed",
+      "source_scope": "Auvergne",
+      "series": "P",
+      "institution_id": null,
+      "territory_id": null,
+      "validation": "validated"
+    },
+    {
+      "id": "TERR-CA09-A-0146",
+      "person_id": "PER-001528",
+      "source_id": "PERSEE-galia_0016-4119_1986_num_44_2_2874",
+      "page": "485",
+      "source_name": "Jean-Pierre Daugas",
+      "function_code": "deputy_director",
+      "source_scope": "Auvergne",
+      "series": "P",
+      "institution_id": null,
+      "territory_id": null,
+      "validation": "validated"
+    },
+    {
+      "id": "TERR-CA09-A-0147",
+      "person_id": "PER-001532",
+      "source_id": "PERSEE-galia_0016-4119_1986_num_44_2_2874",
+      "page": "485",
+      "source_name": "Luc Tixier",
+      "function_code": "director_listed",
+      "source_scope": "Auvergne",
+      "series": "H",
+      "institution_id": null,
+      "territory_id": null,
+      "validation": "validated"
+    },
+    {
+      "id": "TERR-CA09-A-0185",
+      "person_id": "PER-001527",
+      "source_id": "PERSEE-galia_0016-4119_1986_num_44_2_2874",
+      "page": "487",
+      "source_name": "André d'Anna",
+      "function_code": "deputy_director",
+      "source_scope": "Provence-Alpes-Côte d'Azur",
+      "series": "P",
+      "institution_id": null,
+      "territory_id": null,
+      "validation": "validated"
+    },
+    {
+      "id": "TERR-CA09-A-0195",
+      "person_id": "PER-001524",
+      "source_id": "PERSEE-bspf_0249-7638_1952_num_49_8_5077",
+      "page": "359",
+      "source_name": "S. Blanc",
+      "function_code": "director_listed",
+      "source_scope": "7",
+      "series": "P",
+      "institution_id": null,
+      "territory_id": null,
+      "validation": "validated"
+    },
+    {
+      "id": "TERR-CA09-A-0225",
+      "person_id": "PER-001524",
+      "source_id": "PERSEE-anami_0003-4398_1949_num_61_5_5670",
+      "page": "334",
+      "source_name": "S. Blanc",
+      "function_code": "director_explicit",
+      "source_scope": "7",
+      "series": "P",
+      "institution_id": null,
+      "territory_id": null,
+      "validation": "validated"
+    },
+    {
+      "id": "TERR-CA09-A-0231",
+      "person_id": "PER-001523",
+      "source_id": "PERSEE-anami_0003-4398_1942_num_54_213_5613",
+      "page": "156",
+      "source_name": "M. le Comte Henri Begouen",
+      "function_code": "director_explicit",
+      "source_scope": "Midi",
+      "series": "P",
+      "institution_id": null,
+      "territory_id": null,
+      "validation": "validated"
+    },
+    {
+      "id": "TERR-CA09-A-0235",
+      "person_id": "PER-001525",
+      "source_id": "PERSEE-anami_0003-4398_1942_num_54_213_5613",
+      "page": "157",
+      "source_name": "M. Boyancé",
+      "function_code": "director_explicit",
+      "source_scope": "7",
+      "series": "H",
+      "institution_id": null,
+      "territory_id": null,
+      "validation": "validated"
+    },
+    {
+      "id": "TERR-CA09-A-0236",
+      "person_id": "PER-001530",
+      "source_id": "PERSEE-anami_0003-4398_1942_num_54_213_5613",
+      "page": "157",
+      "source_name": "M. Seston",
+      "function_code": "director_explicit",
+      "source_scope": "8",
+      "series": "H",
+      "institution_id": null,
+      "territory_id": null,
+      "validation": "validated"
+    },
+    {
+      "id": "TERR-CA09-A-0262",
+      "person_id": "PER-001526",
+      "source_id": "PERSEE-nda_0242-7702_1988_num_30_1_2197",
+      "page": "32",
+      "source_name": "Jean-Luc COLLART",
+      "function_code": "conservator",
+      "source_scope": "Picardie",
+      "series": "H",
+      "institution_id": null,
+      "territory_id": null,
+      "validation": "validated"
+    }
+  ],
+  "totals": {
+    "sources": 9,
+    "attestations": 22,
+    "authorities": 10
+  }
+}

@@ -1,10 +1,10 @@
 {
-  "schema_version": "0.5.0",
+  "schema_version": "0.6.0",
   "dataset": "adlfi-referentiels/personnes",
   "publication_status": "PUBLIC_PILOT",
-  "scope_note": "Catalogue pilote du référentiel Personnes : 1 522 autorités validées, dont 202 liées à 1 980 contributions aux notices AdlFI (1 779 notices) et 1 320 autorités supplémentaires issues de Heurist avec des articles dans Gallia et Gallia Préhistoire. Les liens aux articles sont documentés dans le catalogue bibliographique distinct.",
+  "scope_note": "Catalogue pilote : autorités documentées par AdlFI, les articles de Gallia et Gallia Préhistoire ou des attestations institutionnelles ; couverture non exhaustive.",
   "totals": {
-    "authorities": 1522,
+    "authorities": 1532,
     "contributions": 1980,
     "notices": 1779
   },
@@ -11293,7 +11293,7 @@
         "orcid": "0000-0002-5228-7838",
         "wikidata": "Q124564682",
         "persee": "248148",
-        "bnf": "cb248148"
+        "bnf": "cb12587653w"
       },
       "contributions_count": 0,
       "name_variants": []
@@ -21549,7 +21549,7 @@
       "family_name": "Richard",
       "name_idref": "",
       "identifiers": {
-        "bnf": "130910220",
+        "bnf": "cb130910220",
         "idref": "057483604",
         "persee": "76748",
         "wikidata": "Q112550017"
@@ -21979,7 +21979,7 @@
       "family_name": "Dreier",
       "name_idref": "",
       "identifiers": {
-        "bnf": "16926260t",
+        "bnf": "cb16926260t",
         "idref": "156532034",
         "wikidata": "Q112444030"
       },
@@ -22076,6 +22076,131 @@
       },
       "contributions_count": 0,
       "name_variants": []
+    },
+    {
+      "name": "Henri Bégouën",
+      "family_name": "Bégouën",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "08239637X",
+        "persee": "175483"
+      },
+      "contributions_count": 0,
+      "name_variants": [],
+      "id": "PER-001523"
+    },
+    {
+      "name": "Séverin Blanc",
+      "family_name": "Blanc",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "067236820",
+        "persee": "170484",
+        "wikidata": "Q138572096",
+        "bnf": "cb13488977x"
+      },
+      "contributions_count": 0,
+      "name_variants": [],
+      "id": "PER-001524"
+    },
+    {
+      "name": "Pierre Boyancé",
+      "family_name": "Boyancé",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "031877532",
+        "persee": "388997",
+        "wikidata": "Q2093229",
+        "bnf": "cb12301026w"
+      },
+      "contributions_count": 0,
+      "name_variants": [],
+      "id": "PER-001525"
+    },
+    {
+      "name": "Jean-Luc Collart",
+      "family_name": "Collart",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "057592071"
+      },
+      "contributions_count": 0,
+      "name_variants": [],
+      "id": "PER-001526"
+    },
+    {
+      "name": "André D'Anna",
+      "family_name": "D'Anna",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "026687372"
+      },
+      "contributions_count": 0,
+      "name_variants": [
+        {
+          "value": "André d'Anna",
+          "kind": "variante_graphique",
+          "source": "Annuaires des directeurs des circonscriptions archéologiques, 1985-1986"
+        }
+      ],
+      "id": "PER-001527"
+    },
+    {
+      "name": "Jean-Pierre Daugas",
+      "family_name": "Daugas",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "059406038"
+      },
+      "contributions_count": 0,
+      "name_variants": [],
+      "id": "PER-001528"
+    },
+    {
+      "name": "Henri Galinié",
+      "family_name": "Galinié",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "026879301",
+        "persee": "274946"
+      },
+      "contributions_count": 0,
+      "name_variants": [],
+      "id": "PER-001529"
+    },
+    {
+      "name": "William Seston",
+      "family_name": "Seston",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "031571387",
+        "persee": "279215"
+      },
+      "contributions_count": 0,
+      "name_variants": [],
+      "id": "PER-001530"
+    },
+    {
+      "name": "André Thévenin",
+      "family_name": "Thévenin",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "030015316"
+      },
+      "contributions_count": 0,
+      "name_variants": [],
+      "id": "PER-001531"
+    },
+    {
+      "name": "Luc Tixier",
+      "family_name": "Tixier",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "027164446"
+      },
+      "contributions_count": 0,
+      "name_variants": [],
+      "id": "PER-001532"
     }
   ],
   "contributions": [

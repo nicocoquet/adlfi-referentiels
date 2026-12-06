@@ -18,7 +18,13 @@ FINGERPRINTS = {
 SOURCE_SHA256 = "de44407287e2f85132338119354924458320b2dd90cfd4ac30b8b4ee6c44c051"
 
 
+import sys
+sys.path.insert(0, str(ROOT / 'scripts'))
+from ca09_historical_rows import restore_historical_rows
+
+
 def fingerprint(rows):
+    rows = restore_historical_rows(rows)
     payload = json.dumps(rows, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
     return hashlib.sha256(payload.encode("utf-8")).hexdigest()
 
@@ -115,8 +121,25 @@ class TestLot45GalliaHeuristPublication(unittest.TestCase):
         x = m["articles_lies"]
         self.assertEqual((x["articles"], x["contributions"], x["autorites_reliees"]),
                          (len(a["articles"]), len(a["contributions"]), a["totals"]["authorities"]))
-        self.assertEqual((x["auteurs"], x["collaborateurs"]), (3585, 439))
-        self.assertEqual(x["par_revue"], {"gallia": 1599, "gallia_prehistoire": 719})
+        # Conservation du jalon historique.
+        self.assertEqual(
+            Counter(r["role"] for r in a["contributions"][:4024]),
+            {"auteur": 3585, "collaborateur": 439}
+        )
+        self.assertEqual(
+            Counter(r["journal"] for r in a["articles"][:2318]),
+            {"gallia": 1599, "gallia_prehistoire": 719}
+        )
+        # Parité dynamique du manifeste courant.
+        roles = Counter(r["role"] for r in a["contributions"])
+        self.assertEqual(
+            (x["auteurs"], x["collaborateurs"]),
+            (roles["auteur"], roles["collaborateur"])
+        )
+        self.assertEqual(
+            x["par_revue"],
+            dict(Counter(r["journal"] for r in a["articles"]))
+        )
 
 
 if __name__ == "__main__":

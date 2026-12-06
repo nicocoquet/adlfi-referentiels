@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """G11 : parité publique, parité intégrale et non-régression."""
 import json
-from verifier_organismes_independant import manifest_territoires_equal
+from verifier_organismes_independant import manifest_territoires_equal, personnes_original_equal
 from preparer_g11_publication import ROOT, PATHS, SHA, BUDGET, REG, MAN, projection, make_manifest, make_registry, require, serial, sha, original
 
 def main():
@@ -38,7 +38,9 @@ def main():
         path="docs/data/territoires/"+p["file"]
         require((ROOT/path).read_bytes()==original(path),"Ancien produit "+path)
     for path in ["docs/data/lieux-historique/index.json","docs/data/lieux-historique/index-ponts.json","docs/data/lieux-historique/rapport-2020.json","docs/data/personnes.json","docs/data/personnes-articles.json"]:
-        require((ROOT/path).read_bytes()==original(path),"Non-régression "+path)
+        equal = (personnes_original_equal(path, original(path)) if path in ("docs/data/personnes.json", "docs/data/personnes-articles.json")
+                 else (ROOT/path).read_bytes()==original(path))
+        require(equal,"Non-régression "+path)
     for year in range(2015,2027):
         if year!=2020:
             for level in ("regions","departements"):

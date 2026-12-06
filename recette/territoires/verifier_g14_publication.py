@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """G14 : vérifier la projection publique et la conservation des témoins antérieurs."""
 import json
-from verifier_organismes_independant import manifest_territoires_equal
+from verifier_organismes_independant import manifest_territoires_equal, verify_personnes
 import subprocess
 from preparer_g14_publication import ROOT,BASE,QUAL,PATHS,SHA,BUDGET,COUNTS,REG,MAN,INDEX,UI,KEY,projection,make_registry,make_manifest,require,serial,sha,original
 
@@ -42,6 +42,7 @@ def main():
     # sauf registre, manifeste et trois fichiers d'interface explicitement modifiés.
     changed=set(subprocess.check_output(["git","diff","--name-only",BASE,"--","docs"],cwd=ROOT,text=True).splitlines())
     allowed={REG,MAN,INDEX,*UI,*PATHS.values(),"docs/data/organismes.json"}  # Export qualifié contrôlé ci-dessus.
+    allowed.update(verify_personnes())  # Huit fichiers CA09, chacun contrôlé par son empreinte.
     # G16.2 : autorisation limitée à la livraison qualifiée, jamais à un préfixe ouvert.
     # Les 28 fichiers sont de plus vérifiés intégralement par la CI G16.
     dist="docs/data/territoires-diffusion/"

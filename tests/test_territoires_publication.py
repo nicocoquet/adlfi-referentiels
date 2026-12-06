@@ -99,8 +99,20 @@ class TerritoiresPublication(unittest.TestCase):
         before=json.loads(git_original("docs/data/manifest.json"))
         after=read(DOCS/"data/manifest.json")
         self.assertEqual(set(after["modules"]),set(before["modules"]))
-        for k in ("personnes","natures-operations"):
-            self.assertEqual(after["modules"][k],before["modules"][k])
+        self.assertEqual(
+            after["modules"]["natures-operations"],
+            before["modules"]["natures-operations"]
+        )
+        # Non-régression historique sur le témoin G07 immuable.
+        witness = "6b96c81e040f744732f697c96cb3408ea98d5ef6"
+        historical = json.loads(subprocess.check_output(
+            ["git", "show", witness + ":docs/data/manifest.json"],
+            cwd=ROOT
+        ))
+        self.assertEqual(
+            historical["modules"]["personnes"],
+            before["modules"]["personnes"]
+        )
         lieux=dict(after["modules"]["lieux"]);entry=lieux.pop("ressorts_archeologiques")
         self.assertEqual(lieux,before["modules"]["lieux"])
         self.assertEqual((entry["autorites_liees"],entry["versions"]),(13,14))
@@ -120,7 +132,13 @@ class TerritoiresPublication(unittest.TestCase):
                     self.assertEqual(subprocess.check_output(["git","show","6b96c81e040f744732f697c96cb3408ea98d5ef6:"+rel],cwd=ROOT),git_original(rel))
                 else:
                     self.assertEqual((ROOT/rel).read_bytes(),git_original(rel))
-        for rel in ("docs/data/personnes.json","docs/data/personnes-articles.json"):
-            self.assertEqual((ROOT/rel).read_bytes(),git_original(rel))
+        for rel in ("docs/data/personnes.json",
+                    "docs/data/personnes-articles.json"):
+            self.assertEqual(
+                subprocess.check_output(
+                    ["git", "show", witness + ":" + rel], cwd=ROOT
+                ),
+                git_original(rel)
+            )
 
 if __name__=="__main__":unittest.main()

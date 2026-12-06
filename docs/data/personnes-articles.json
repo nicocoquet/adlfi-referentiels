@@ -2,12 +2,12 @@
   "schema_version": "0.1.0",
   "dataset": "adlfi-referentiels/personnes-articles",
   "publication_status": "PUBLIC_PILOT",
-  "scope_note": "Corpus bibliographique pilote non exhaustif de Gallia et Gallia Préhistoire, issu de l'export Heurist du 27 novembre 2026 : 2 318 articles et 4 024 relations (3 585 auteur, 439 collaborateur) associées à 1 513 autorités Personnes. Les rôles proviennent des champs de contribution de chaque article.",
+  "scope_note": "Corpus bibliographique pilote non exhaustif de Gallia et Gallia Préhistoire, export Heurist du 27 novembre 2026.",
   "source_sha256": "de44407287e2f85132338119354924458320b2dd90cfd4ac30b8b4ee6c44c051",
   "totals": {
-    "articles": 2318,
-    "contributions": 4024,
-    "authorities": 1513
+    "articles": 2334,
+    "contributions": 4041,
+    "authorities": 1516
   },
   "articles": [
     {
@@ -24340,7 +24340,7 @@
       "first_page": "375",
       "last_page": "395",
       "url": "https://www.persee.fr/doc/galip_0016-4127_1983_num_26_2_1725",
-      "doi": ""
+      "doi": null
     },
     {
       "id": "heurist:1519:73:41590",
@@ -24351,7 +24351,7 @@
       "first_page": "311",
       "last_page": "356",
       "url": "https://www.persee.fr/doc/galip_0016-4127_1982_num_25_2_1701",
-      "doi": ""
+      "doi": null
     },
     {
       "id": "heurist:1519:73:41608",
@@ -24362,7 +24362,7 @@
       "first_page": "439",
       "last_page": "476",
       "url": "https://www.persee.fr/doc/galip_0016-4127_1981_num_24_2_1682",
-      "doi": ""
+      "doi": null
     },
     {
       "id": "heurist:1519:73:41631",
@@ -24373,7 +24373,7 @@
       "first_page": "573",
       "last_page": "604",
       "url": "https://www.persee.fr/doc/galip_0016-4127_1978_num_21_2_1603",
-      "doi": ""
+      "doi": null
     },
     {
       "id": "heurist:1519:73:41640",
@@ -24384,7 +24384,7 @@
       "first_page": "515",
       "last_page": "546",
       "url": "https://www.persee.fr/doc/galip_0016-4127_1978_num_21_2_1601",
-      "doi": ""
+      "doi": null
     },
     {
       "id": "heurist:1519:73:41660",
@@ -24395,7 +24395,7 @@
       "first_page": "445",
       "last_page": "478",
       "url": "https://www.persee.fr/doc/galip_0016-4127_1976_num_19_2_1538",
-      "doi": ""
+      "doi": null
     },
     {
       "id": "heurist:1519:73:41673",
@@ -24406,7 +24406,7 @@
       "first_page": "561",
       "last_page": "587",
       "url": "https://www.persee.fr/doc/galip_0016-4127_1974_num_17_2_1479",
-      "doi": ""
+      "doi": null
     },
     {
       "id": "heurist:1519:73:41679",
@@ -24417,7 +24417,7 @@
       "first_page": "503",
       "last_page": "539",
       "url": "https://www.persee.fr/doc/galip_0016-4127_1974_num_17_2_1477",
-      "doi": ""
+      "doi": null
     },
     {
       "id": "heurist:1519:73:41789",
@@ -24428,7 +24428,7 @@
       "first_page": "321",
       "last_page": "336",
       "url": "https://www.persee.fr/doc/galip_0016-4127_1986_num_29_2_2255",
-      "doi": ""
+      "doi": null
     },
     {
       "id": "heurist:1519:73:41793",
@@ -24439,7 +24439,7 @@
       "first_page": "171",
       "last_page": "210",
       "url": "https://www.persee.fr/doc/galip_0016-4127_1985_num_28_2_2229",
-      "doi": ""
+      "doi": null
     },
     {
       "id": "heurist:1519:73:41929",
@@ -24868,7 +24868,7 @@
       "first_page": "233",
       "last_page": "241",
       "url": "https://www.persee.fr/doc/galia_0016-4119_1948_num_6_1_2087",
-      "doi": ""
+      "doi": null
     },
     {
       "id": "heurist:1519:73:582",
@@ -24879,7 +24879,7 @@
       "first_page": "359",
       "last_page": "363",
       "url": "https://www.persee.fr/doc/galia_0016-4119_1959_num_17_2_2276",
-      "doi": ""
+      "doi": null
     },
     {
       "id": "heurist:1519:73:606",
@@ -24956,7 +24956,7 @@
       "first_page": "331",
       "last_page": "338",
       "url": "https://www.persee.fr/doc/galia_0016-4119_1976_num_34_2_1630",
-      "doi": ""
+      "doi": null
     },
     {
       "id": "heurist:1519:73:768",
@@ -25066,7 +25066,7 @@
       "first_page": "281",
       "last_page": "295",
       "url": "https://www.persee.fr/doc/galia_0016-4119_1985_num_43_2_2835",
-      "doi": ""
+      "doi": null
     },
     {
       "id": "heurist:1519:73:1061",
@@ -25121,7 +25121,7 @@
       "first_page": "295",
       "last_page": "313",
       "url": "https://www.persee.fr/doc/galia_0016-4119_1978_num_36_2_1646",
-      "doi": ""
+      "doi": null
     },
     {
       "id": "heurist:1519:73:1233",
@@ -25165,7 +25165,7 @@
       "first_page": "327",
       "last_page": "372",
       "url": "https://www.persee.fr/doc/galia_0016-4119_1967_num_25_2_2482",
-      "doi": ""
+      "doi": null
     },
     {
       "id": "heurist:1519:73:1334",
@@ -25176,7 +25176,7 @@
       "first_page": "495",
       "last_page": "520",
       "url": "https://www.persee.fr/doc/galia_0016-4119_1979_num_37_2_1618",
-      "doi": ""
+      "doi": null
     },
     {
       "id": "heurist:1519:73:1440",
@@ -25187,7 +25187,7 @@
       "first_page": "275",
       "last_page": "311",
       "url": "https://www.persee.fr/doc/galia_0016-4119_1966_num_24_2_2450",
-      "doi": ""
+      "doi": null
     },
     {
       "id": "heurist:1519:73:1499",
@@ -25198,7 +25198,7 @@
       "first_page": "377",
       "last_page": "409",
       "url": "https://www.persee.fr/doc/galia_0016-4119_1959_num_17_2_2278",
-      "doi": ""
+      "doi": null
     },
     {
       "id": "heurist:1519:73:1559",
@@ -25220,7 +25220,7 @@
       "first_page": "301",
       "last_page": "313",
       "url": "https://www.persee.fr/doc/galia_0016-4119_1946_num_4_1_2006",
-      "doi": ""
+      "doi": null
     },
     {
       "id": "heurist:1519:73:3162",
@@ -25231,7 +25231,7 @@
       "first_page": "473",
       "last_page": "503",
       "url": "https://www.persee.fr/doc/galia_0016-4119_1983_num_41_2_1904",
-      "doi": ""
+      "doi": null
     },
     {
       "id": "heurist:1519:73:3163",
@@ -25242,7 +25242,7 @@
       "first_page": "309",
       "last_page": "333",
       "url": "https://www.persee.fr/doc/galia_0016-4119_1986_num_44_2_2870",
-      "doi": ""
+      "doi": null
     },
     {
       "id": "heurist:1519:73:3177",
@@ -25253,7 +25253,7 @@
       "first_page": "373",
       "last_page": "407",
       "url": "https://www.persee.fr/doc/galia_0016-4119_1968_num_26_2_2507",
-      "doi": ""
+      "doi": null
     },
     {
       "id": "heurist:1519:73:3178",
@@ -25264,7 +25264,7 @@
       "first_page": "281",
       "last_page": "315",
       "url": "https://www.persee.fr/doc/galia_0016-4119_1970_num_28_2_2559",
-      "doi": ""
+      "doi": null
     },
     {
       "id": "heurist:1519:73:3179",
@@ -25275,7 +25275,7 @@
       "first_page": "349",
       "last_page": "377",
       "url": "https://www.persee.fr/doc/galia_0016-4119_1972_num_30_2_2615",
-      "doi": ""
+      "doi": null
     },
     {
       "id": "heurist:1519:73:3180",
@@ -25286,7 +25286,7 @@
       "first_page": "335",
       "last_page": "366",
       "url": "https://www.persee.fr/doc/galia_0016-4119_1974_num_32_2_2673",
-      "doi": ""
+      "doi": null
     },
     {
       "id": "heurist:1519:73:3181",
@@ -25297,7 +25297,7 @@
       "first_page": "351",
       "last_page": "377",
       "url": "https://www.persee.fr/doc/galia_0016-4119_1976_num_34_2_1632",
-      "doi": ""
+      "doi": null
     },
     {
       "id": "heurist:1519:73:3261",
@@ -25308,7 +25308,7 @@
       "first_page": "369",
       "last_page": "398",
       "url": "https://www.persee.fr/doc/galia_0016-4119_1961_num_19_2_2339",
-      "doi": ""
+      "doi": null
     },
     {
       "id": "heurist:1519:73:3262",
@@ -25319,7 +25319,7 @@
       "first_page": "505",
       "last_page": "536",
       "url": "https://www.persee.fr/doc/galia_0016-4119_1963_num_21_2_2405",
-      "doi": ""
+      "doi": null
     },
     {
       "id": "heurist:1519:73:3263",
@@ -25330,7 +25330,7 @@
       "first_page": "413",
       "last_page": "442",
       "url": "https://www.persee.fr/doc/galia_0016-4119_1965_num_23_2_2429",
-      "doi": ""
+      "doi": null
     },
     {
       "id": "heurist:1519:73:4063",
@@ -25341,7 +25341,7 @@
       "first_page": "343",
       "last_page": "380",
       "url": "https://www.persee.fr/doc/galia_0016-4119_1969_num_27_2_2537",
-      "doi": ""
+      "doi": null
     },
     {
       "id": "heurist:1519:73:4064",
@@ -25352,7 +25352,7 @@
       "first_page": "333",
       "last_page": "367",
       "url": "https://www.persee.fr/doc/galia_0016-4119_1971_num_29_2_2587",
-      "doi": ""
+      "doi": null
     },
     {
       "id": "heurist:1519:73:4065",
@@ -25363,7 +25363,7 @@
       "first_page": "451",
       "last_page": "473",
       "url": "https://www.persee.fr/doc/galia_0016-4119_1973_num_31_2_2645",
-      "doi": ""
+      "doi": null
     },
     {
       "id": "heurist:1519:73:4066",
@@ -25374,7 +25374,7 @@
       "first_page": "461",
       "last_page": "490",
       "url": "https://www.persee.fr/doc/galia_0016-4119_1975_num_33_2_1536",
-      "doi": ""
+      "doi": null
     },
     {
       "id": "heurist:1519:73:4746",
@@ -25385,7 +25385,7 @@
       "first_page": "159",
       "last_page": "163",
       "url": "https://www.persee.fr/doc/galia_0016-4119_1950_num_8_1_1940",
-      "doi": ""
+      "doi": null
     },
     {
       "id": "heurist:1519:73:4747",
@@ -25396,7 +25396,7 @@
       "first_page": "141",
       "last_page": "148",
       "url": "https://www.persee.fr/doc/galia_0016-4119_1953_num_11_1_1332",
-      "doi": ""
+      "doi": null
     },
     {
       "id": "heurist:1519:73:4748",
@@ -25407,7 +25407,7 @@
       "first_page": "477",
       "last_page": "485",
       "url": "https://www.persee.fr/doc/galia_0016-4119_1954_num_12_2_1413",
-      "doi": ""
+      "doi": null
     },
     {
       "id": "heurist:1519:73:4749",
@@ -25418,7 +25418,7 @@
       "first_page": "289",
       "last_page": "293",
       "url": "https://www.persee.fr/doc/galia_0016-4119_1956_num_14_2_1481",
-      "doi": ""
+      "doi": null
     },
     {
       "id": "heurist:1519:73:4798",
@@ -25429,7 +25429,7 @@
       "first_page": "240",
       "last_page": "256",
       "url": "https://www.persee.fr/doc/galia_0016-4119_1957_num_15_2_1505",
-      "doi": ""
+      "doi": null
     },
     {
       "id": "heurist:1519:73:4799",
@@ -25440,7 +25440,7 @@
       "first_page": "190",
       "last_page": "202",
       "url": "https://www.persee.fr/doc/galia_0016-4119_1955_num_13_2_1448",
-      "doi": ""
+      "doi": null
     },
     {
       "id": "heurist:1519:73:4800",
@@ -25451,7 +25451,7 @@
       "first_page": "201",
       "last_page": "211",
       "url": "https://www.persee.fr/doc/galia_0016-4119_1954_num_12_1_1387",
-      "doi": ""
+      "doi": null
     },
     {
       "id": "heurist:1519:73:42851",
@@ -25507,6 +25507,182 @@
       "last_page": "460",
       "url": "https://journals.openedition.org/gallia/8680",
       "doi": "10.4000/11udn"
+    },
+    {
+      "id": "heurist:1519:73:622",
+      "journal": "gallia",
+      "title": "VIIe Circonscription [préhistorique]",
+      "year": 1948,
+      "volume": "Gallia, 6-2",
+      "first_page": "395",
+      "last_page": "400",
+      "url": "https://www.persee.fr/doc/galia_0016-4119_1948_num_6_2_2102",
+      "doi": null
+    },
+    {
+      "id": "heurist:1519:73:41711",
+      "journal": "gallia_prehistoire",
+      "title": "Circonscription [préhistorique] d'Alsace",
+      "year": 1970,
+      "volume": "Gallia Préhistoire, 13-2",
+      "first_page": "393",
+      "last_page": "410",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1970_num_13_2_1365",
+      "doi": null
+    },
+    {
+      "id": "heurist:1519:73:41693",
+      "journal": "gallia_prehistoire",
+      "title": "Circonscription [préhistorique] d'Alsace",
+      "year": 1972,
+      "volume": "Gallia Préhistoire, 15-2",
+      "first_page": "413",
+      "last_page": "426",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1972_num_15_2_1427",
+      "doi": null
+    },
+    {
+      "id": "heurist:1519:73:41674",
+      "journal": "gallia_prehistoire",
+      "title": "Circonscription [préhistorique] d'Alsace",
+      "year": 1974,
+      "volume": "Gallia Préhistoire, 17-2",
+      "first_page": "541",
+      "last_page": "560",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1974_num_17_2_1478",
+      "doi": null
+    },
+    {
+      "id": "heurist:1519:73:41665",
+      "journal": "gallia_prehistoire",
+      "title": "Circonscription [préhistorique] de Lorraine",
+      "year": 1975,
+      "volume": "Gallia Préhistoire, 18-2",
+      "first_page": "563",
+      "last_page": "581",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1975_num_18_2_1508",
+      "doi": null
+    },
+    {
+      "id": "heurist:1519:73:41654",
+      "journal": "gallia_prehistoire",
+      "title": "Circonscription [préhistorique] d'Alsace",
+      "year": 1976,
+      "volume": "Gallia Préhistoire, 19-2",
+      "first_page": "479",
+      "last_page": "502",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1976_num_19_2_1539",
+      "doi": null
+    },
+    {
+      "id": "heurist:1519:73:41645",
+      "journal": "gallia_prehistoire",
+      "title": "Circonscription [préhistorique] de Lorraine",
+      "year": 1977,
+      "volume": "Gallia Préhistoire, 20-2",
+      "first_page": "457",
+      "last_page": "477",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1977_num_20_2_1572",
+      "doi": null
+    },
+    {
+      "id": "heurist:1519:73:41632",
+      "journal": "gallia_prehistoire",
+      "title": "Circonscription [préhistorique] d'Alsace",
+      "year": 1978,
+      "volume": "Gallia Préhistoire, 21-2",
+      "first_page": "547",
+      "last_page": "572",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1978_num_21_2_1602",
+      "doi": null
+    },
+    {
+      "id": "heurist:1519:73:41622",
+      "journal": "gallia_prehistoire",
+      "title": "Circonscription [préhistorique] de Lorraine",
+      "year": 1979,
+      "volume": "Gallia Préhistoire, 22-2",
+      "first_page": "585",
+      "last_page": "609",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1979_num_22_2_2419",
+      "doi": null
+    },
+    {
+      "id": "heurist:1519:73:41611",
+      "journal": "gallia_prehistoire",
+      "title": "Circonscription [préhistorique] d'Alsace",
+      "year": 1980,
+      "volume": "Gallia Préhistoire, 23-2",
+      "first_page": "317",
+      "last_page": "336",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1980_num_23_2_1656",
+      "doi": null
+    },
+    {
+      "id": "heurist:1519:73:41601",
+      "journal": "gallia_prehistoire",
+      "title": "Circonscription [préhistorique] de Lorraine",
+      "year": 1981,
+      "volume": "Gallia Préhistoire, 24-2",
+      "first_page": "477",
+      "last_page": "499",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1981_num_24_2_1683",
+      "doi": null
+    },
+    {
+      "id": "heurist:1519:73:41591",
+      "journal": "gallia_prehistoire",
+      "title": "Circonscription [préhistorique] d'Alsace",
+      "year": 1982,
+      "volume": "Gallia Préhistoire, 25-2",
+      "first_page": "293",
+      "last_page": "310",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1982_num_25_2_1700",
+      "doi": null
+    },
+    {
+      "id": "heurist:1519:73:41579",
+      "journal": "gallia_prehistoire",
+      "title": "Circonscription [préhistorique] de Lorraine",
+      "year": 1983,
+      "volume": "Gallia Préhistoire, 26-2",
+      "first_page": "397",
+      "last_page": "418",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1983_num_26_2_1726",
+      "doi": null
+    },
+    {
+      "id": "heurist:1519:73:41988",
+      "journal": "gallia_prehistoire",
+      "title": "Les galets gravés et peints de l'abri de Rochedane (Doubs) et le problème de l'art azilien",
+      "year": 1983,
+      "volume": "Gallia Préhistoire, 26-1",
+      "first_page": "139",
+      "last_page": "188",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1983_num_26_1_1714",
+      "doi": "10.3406/galip.1983.1714"
+    },
+    {
+      "id": "heurist:1519:73:41802",
+      "journal": "gallia_prehistoire",
+      "title": "Circonscription [préhistorique] d'Alsace",
+      "year": 1984,
+      "volume": "Gallia Préhistoire, 27-2",
+      "first_page": "255",
+      "last_page": "268",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1984_num_27_2_2213",
+      "doi": null
+    },
+    {
+      "id": "heurist:1519:73:41780",
+      "journal": "gallia_prehistoire",
+      "title": "Circonscription [préhistorique] d'Alsace",
+      "year": 1986,
+      "volume": "Gallia Préhistoire, 29-2",
+      "first_page": "217",
+      "last_page": "231",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1986_num_29_2_2251",
+      "doi": null
     }
   ],
   "contributions": [
@@ -49651,6 +49827,108 @@
     {
       "article_id": "heurist:1519:73:43277",
       "person_id": "PER-001490",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:41579",
+      "person_id": "PER-001531",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:41591",
+      "person_id": "PER-001531",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:41601",
+      "person_id": "PER-001531",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:41611",
+      "person_id": "PER-001531",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:41622",
+      "person_id": "PER-001531",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:41632",
+      "person_id": "PER-001531",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:41645",
+      "person_id": "PER-001531",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:41654",
+      "person_id": "PER-001531",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:41665",
+      "person_id": "PER-001531",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:41674",
+      "person_id": "PER-001531",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:41693",
+      "person_id": "PER-001531",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:41711",
+      "person_id": "PER-001531",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:41780",
+      "person_id": "PER-001531",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:41802",
+      "person_id": "PER-001531",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:41988",
+      "person_id": "PER-001531",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:42060",
+      "person_id": "PER-001527",
+      "role": "auteur",
+      "position_in_role": 3
+    },
+    {
+      "article_id": "heurist:1519:73:622",
+      "person_id": "PER-001524",
       "role": "auteur",
       "position_in_role": 1
     }
