@@ -1,0 +1,61 @@
+{
+  "status": "VISA_EDITORIAL",
+  "date": "2026-12-06",
+  "jalon": "CA09.5I.5b.6",
+  "base_commit": "de7e5937beacb6846e71a57bbf073542f9787374",
+  "recette_independante": {
+    "status": "CANDIDAT_NON_VALIDE",
+    "base_commit": "de7e5937beacb6846e71a57bbf073542f9787374",
+    "base_blobs": {
+      "personnes.json": "694a7f879ea11690d23e2d8fa730d54233a553dd",
+      "personnes-articles.json": "20f4afaf74fce3de7d589236ea865c5c8fdd4d80",
+      "personnes-fonctions.json": "3b525044098f37e6100da9ae89df81be4a9ee88e",
+      "manifest.json": "75a793b45d47f31fecee96d7013ae19b9ef32faf"
+    },
+    "delta_sha256": "39da0f3fc8e973971aa5bcd082c1b207b9ea3c6a8e5378ad38cdcde15e878215",
+    "validation_stricte_simulation": {
+      "mode": "PUBLIC_STRICT",
+      "personnes": {
+        "authorities": 1532,
+        "contributions": 1980,
+        "notices": 1779
+      },
+      "bibliographie": {
+        "articles": 2334,
+        "contributions": 4041,
+        "authorities": 1516
+      },
+      "fonctions": {
+        "sources": 9,
+        "attestations": 207,
+        "authorities": 51
+      }
+    },
+    "conservation": "OK",
+    "delta_attestations": 185,
+    "corrections_historiques": 2,
+    "mandats_inferes": 0,
+    "projection_fonctions_sha256_simulation": "ec380bb6fa95119a0840ce540f9ee2134cdadef8011f912d9d716912eab836e2",
+    "projection_fonctions_blob_simulation": "97ec5f12e53d7889445b57571b482a52cdbe4fda",
+    "projection_manifest_sha256_simulation": "14cb296f95f275ee34a178cc38f03817d93210d12dc8715d397f0acefe0c140c"
+  },
+  "archive_sha256": "39da0f3fc8e973971aa5bcd082c1b207b9ea3c6a8e5378ad38cdcde15e878215",
+  "corrections_historiques": [
+    {
+      "id": "TERR-CA09-A-0001",
+      "field": "source_name",
+      "before": "André Thé venin",
+      "after": "André Thévenin",
+      "page": "415"
+    },
+    {
+      "id": "TERR-CA09-A-0046",
+      "field": "source_name",
+      "before": "André Thé venin",
+      "after": "André Thévenin",
+      "page": "423"
+    }
+  ],
+  "perimetre": "185 attestations des quatre annuaires 1984-1986, deux corrections OCR ; aucun mandat, aucun alignement de ressort ajouté",
+  "deploiement": "Soumis à recette CI et fusion de la PR"
+}
