@@ -142,6 +142,12 @@ def restore_historical_rows(rows):
          '        all_people = {a["id"] for a in self.persons["authorities"]}'),
         ('self.assertIn(per, gallia_people)', 'self.assertIn(per, gallia_people | qualified)'),
     ])
+    edit("tests/test_personnes_fonctions_contract.py", [
+        ("from valider_personnes_fonctions import validate, ROLES, ADMISSION_ROLES",
+         "from valider_personnes_fonctions import validate, ROLES, ADMISSION_ROLES\nfrom auditer_transition_personnes_ca09 import read_base"),
+        ('p = load("docs/data/personnes.json")', 'p = read_base("personnes.json")'),
+        ('b = load("docs/data/personnes-articles.json")', 'b = read_base("personnes-articles.json")'),
+    ])
     edit("tests/test_personnes_ca09_preview.py", [
         ("from previsualiser_personnes_ca09 import PreviewHandler, prepare_projection, CATALOGUES",
          "from previsualiser_personnes_ca09 import PreviewHandler, prepare_projection, CATALOGUES\nfrom auditer_transition_personnes_ca09 import read_base"),
