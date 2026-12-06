@@ -3,6 +3,7 @@
 Une nouvelle version n'est admise que si son export a été qualifié séparément.
 La parité G06 et le lien entre commissions et ressorts restent vérifiés.
 """
+import copy
 import hashlib
 import json
 import subprocess
@@ -78,6 +79,23 @@ PERSONNES_CA09_BLOBS = {
 PERSONNES_CA09_MANIFEST = json.loads("{\"status\":\"pilote\",\"data\":\"data/personnes.json\",\"data_schema\":\"0.6.0\",\"autorites_validees\":1532,\"contributions_adlfi\":1980,\"notices_adlfi\":1779,\"page\":\"personnes/\",\"articles_lies\":{\"status\":\"pilote\",\"data\":\"data/personnes-articles.json\",\"data_schema\":\"0.1.0\",\"source\":\"Heurist, export du 27 novembre 2026\",\"autorites_reliees\":1516,\"articles\":2334,\"contributions\":4041,\"auteurs\":3602,\"collaborateurs\":439,\"par_revue\":{\"gallia\":1600,\"gallia_prehistoire\":734},\"perimetre\":\"Contributions bibliographiques des auteurs et collaborateurs aux articles ; couverture non exhaustive\"},\"fonctions_liees\":{\"status\":\"pilote\",\"data\":\"data/personnes-fonctions.json\",\"data_schema\":\"0.1.0\",\"sources\":9,\"attestations\":22,\"autorites_reliees\":10,\"perimetre\":\"Attestations institutionnelles validées, non mandats\"}}")
 
 
+
+# Deuxième livraison CA09 : lot des quatre annuaires 1984-1986.
+# Les huit ressources du premier pilote restent qualifiées à leurs empreintes initiales.
+PERSONNES_CA09_ANNUAIRES_BLOBS = dict(PERSONNES_CA09_BLOBS)
+PERSONNES_CA09_ANNUAIRES_BLOBS["docs/data/personnes-fonctions.json"] = "97ec5f12e53d7889445b57571b482a52cdbe4fda"
+PERSONNES_CA09_ANNUAIRES_MANIFEST = copy.deepcopy(PERSONNES_CA09_MANIFEST)
+PERSONNES_CA09_ANNUAIRES_MANIFEST["fonctions_liees"].update(attestations=207, autorites_reliees=51)
+
+
+def qualified_personnes_blobs(module):
+    if module == PERSONNES_CA09_MANIFEST:
+        return PERSONNES_CA09_BLOBS
+    if module == PERSONNES_CA09_ANNUAIRES_MANIFEST:
+        return PERSONNES_CA09_ANNUAIRES_BLOBS
+    return None
+
+
 def historical_personnes_file(path):
     return subprocess.check_output(["git", "show", PERSONNES_BASE + ":" + path], cwd=ROOT)
 
@@ -88,14 +106,15 @@ def verify_personnes():
     old = json.loads(historical_personnes_file("docs/data/manifest.json"))["modules"]["personnes"]
     if actual == old:
         return set()
-    if actual != PERSONNES_CA09_MANIFEST:
+    qualified = qualified_personnes_blobs(actual)
+    if qualified is None:
         raise ValueError("Manifeste Personnes non qualifié")
-    for path, expected in PERSONNES_CA09_BLOBS.items():
+    for path, expected in qualified.items():
         raw = (ROOT / path).read_bytes()
         digest = hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest()
         if digest != expected:
             raise ValueError("Ressource Personnes non qualifiée : " + path)
-    return set(PERSONNES_CA09_BLOBS)
+    return set(qualified)
 
 
 def personnes_original_equal(path, historical):
@@ -114,7 +133,7 @@ def manifest_territoires_equal(actual, expected):
     if actual["modules"]["personnes"] != expected["modules"]["personnes"]:
         old = json.loads(historical_personnes_file("docs/data/manifest.json"))["modules"]["personnes"]
         if (expected["modules"]["personnes"] != old
-                or actual["modules"]["personnes"] != PERSONNES_CA09_MANIFEST
+                or qualified_personnes_blobs(actual["modules"]["personnes"]) is None
                 or not verify_personnes()):
             return False
         excluded.add("personnes")
