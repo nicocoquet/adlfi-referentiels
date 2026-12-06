@@ -15,8 +15,18 @@ class TestPublicationCA09(unittest.TestCase):
         self.assertEqual(check()["mode"], "PUBLIC_STRICT")
 
     def test_historical_conservation(self):
-        p, b = [json.loads((ROOT / "docs/data" / filename).read_text(encoding="utf-8"))
-                for filename in ("personnes.json", "personnes-articles.json")]
+        # Le premier pilote est un témoin historique fermé, pour les trois catalogues.
+        import hashlib
+        historical = {}
+        for filename, expected in (
+            ("personnes.json", "694a7f879ea11690d23e2d8fa730d54233a553dd"),
+            ("personnes-articles.json", "20f4afaf74fce3de7d589236ea865c5c8fdd4d80"),
+        ):
+            data = subprocess.check_output(["git", "show",
+                "de7e5937beacb6846e71a57bbf073542f9787374:docs/data/" + filename], cwd=ROOT)
+            self.assertEqual(hashlib.sha1(b"blob " + str(len(data)).encode() + b"\0" + data).hexdigest(), expected)
+            historical[filename] = json.loads(data)
+        p, b = historical["personnes.json"], historical["personnes-articles.json"]
         # Le contrat d'audit 5I.4 reste inchangé : rejouer sur le témoin immuable
         # des 22 attestations ; le catalogue fonctionnel courant a son propre test.
         raw = subprocess.check_output(["git", "show",

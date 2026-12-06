@@ -4,7 +4,7 @@
   "publication_status": "PUBLIC_PILOT",
   "scope_note": "Catalogue pilote : autorités documentées par AdlFI, les articles de Gallia et Gallia Préhistoire ou des attestations institutionnelles ; couverture non exhaustive.",
   "totals": {
-    "authorities": 1532,
+    "authorities": 1533,
     "contributions": 1980,
     "notices": 1779
   },
@@ -22201,6 +22201,20 @@
       "contributions_count": 0,
       "name_variants": [],
       "id": "PER-001532"
+    },
+    {
+      "name": "Henri Gauthier",
+      "family_name": "Gauthier",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "076934578",
+        "persee": "651189",
+        "bnf": "cb16143291d",
+        "wikidata": "Q138572307"
+      },
+      "contributions_count": 0,
+      "name_variants": [],
+      "id": "PER-001533"
     }
   ],
   "contributions": [

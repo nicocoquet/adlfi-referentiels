@@ -1,0 +1,62 @@
+{
+  "status": "VISA_EDITORIAL",
+  "base_commit": "540399a06f42a042c2a4e0aaaeee945b6f035ae5",
+  "base_blobs": {
+    "personnes.json": "694a7f879ea11690d23e2d8fa730d54233a553dd",
+    "personnes-articles.json": "20f4afaf74fce3de7d589236ea865c5c8fdd4d80",
+    "personnes-fonctions.json": "97ec5f12e53d7889445b57571b482a52cdbe4fda",
+    "manifest.json": "58fe37f4143e2ca087bf635606ca7c1a446018da"
+  },
+  "archive_sha256": "9387d6ded04925c318235e3d55222f67bf253ff1d39937ea0bbae6c6fb286924",
+  "conservation": "OK",
+  "delta_attestations": 175,
+  "delta_sources": 9,
+  "delta_autorites": 1,
+  "mandats_inferes": 0,
+  "validation_stricte_simulation": {
+    "mode": "PUBLIC_STRICT",
+    "personnes": {
+      "authorities": 1533,
+      "contributions": 1980,
+      "notices": 1779
+    },
+    "bibliographie": {
+      "articles": 2334,
+      "contributions": 4041,
+      "authorities": 1516
+    },
+    "fonctions": {
+      "sources": 18,
+      "attestations": 382,
+      "authorities": 92
+    }
+  },
+  "projection_blobs_simulation": {
+    "personnes.json": "d30f86291ef2ee3314171fec258d38aa6ea6c75b",
+    "personnes-fonctions.json": "12e36c95f9d926e067bd3ed73cd44e6a1aa9b147",
+    "manifest.json": "3fbb2cee2555b1210dc13361b25cb5b888ce2331",
+    "personnes-articles.json": "20f4afaf74fce3de7d589236ea865c5c8fdd4d80"
+  },
+  "projection_sha256_simulation": {
+    "personnes.json": "7562d6747904b4f6a41ec037e07d70b8b4eb0e53547948118cbc128e20ae6231",
+    "personnes-fonctions.json": "2f2da5d6e3e873d805436a27b48307371c13fae6e563fbe8a4c382a4900cf948",
+    "manifest.json": "854f6cf757bb79f27b435cd821ce4ac0f6615ebdfaa82b1a7183f4a52edc78c8",
+    "personnes-articles.json": "6a31d0f70d33bffd6b398036bf4b66961a4378030598c9b2a457136fb3718723"
+  },
+  "par_source": {
+    "PERSEE-bspf_0249-7638_1952_num_49_8_5077": 31,
+    "PERSEE-galia_0016-4119_1946_num_4_1_2009": 4,
+    "PERSEE-anami_0003-4398_1942_num_54_213_5613": 8,
+    "PERSEE-bspf_0249-7638_1951_num_48_9_2931": 1,
+    "PERSEE-galia_0016-4119_1948_num_6_2_2112": 32,
+    "PERSEE-galia_0016-4119_1950_num_8_1_1286": 1,
+    "PERSEE-galia_0016-4119_1947_num_5_1_2037": 30,
+    "PERSEE-galia_0016-4119_1956_num_14_2_1485": 32,
+    "PERSEE-galia_0016-4119_1952_num_10_1_3401": 1,
+    "PERSEE-galia_0016-4119_1953_num_11_2_1355": 32,
+    "PERSEE-galia_0016-4119_1954_num_12_2_1418": 3
+  },
+  "visa_date": "2026-12-06",
+  "visa_perimetre": "175 attestations et Henri Gauthier PER-001533",
+  "reservations": "Autres identités, événements réglementaires et mandats hors livraison"
+}

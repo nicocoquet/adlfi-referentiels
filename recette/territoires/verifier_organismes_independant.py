@@ -88,11 +88,24 @@ PERSONNES_CA09_ANNUAIRES_MANIFEST = copy.deepcopy(PERSONNES_CA09_MANIFEST)
 PERSONNES_CA09_ANNUAIRES_MANIFEST["fonctions_liees"].update(attestations=207, autorites_reliees=51)
 
 
+
+# Troisième livraison CA09 : corpus historique 1942-1956.
+PERSONNES_CA09_HISTORIQUE_BLOBS = dict(PERSONNES_CA09_ANNUAIRES_BLOBS)
+PERSONNES_CA09_HISTORIQUE_BLOBS.update({
+    "docs/data/personnes.json": "d30f86291ef2ee3314171fec258d38aa6ea6c75b",
+    "docs/data/personnes-fonctions.json": "12e36c95f9d926e067bd3ed73cd44e6a1aa9b147",
+})
+PERSONNES_CA09_HISTORIQUE_MANIFEST = copy.deepcopy(PERSONNES_CA09_ANNUAIRES_MANIFEST)
+PERSONNES_CA09_HISTORIQUE_MANIFEST["autorites_validees"] = 1533
+PERSONNES_CA09_HISTORIQUE_MANIFEST["fonctions_liees"].update(sources=18, attestations=382, autorites_reliees=92)
+
 def qualified_personnes_blobs(module):
     if module == PERSONNES_CA09_MANIFEST:
         return PERSONNES_CA09_BLOBS
     if module == PERSONNES_CA09_ANNUAIRES_MANIFEST:
         return PERSONNES_CA09_ANNUAIRES_BLOBS
+    if module == PERSONNES_CA09_HISTORIQUE_MANIFEST:
+        return PERSONNES_CA09_HISTORIQUE_BLOBS
     return None
 
 

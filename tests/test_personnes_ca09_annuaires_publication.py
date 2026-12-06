@@ -22,16 +22,27 @@ def read_base(name):
     return raw
 
 
+DELIVERY = '540399a06f42a042c2a4e0aaaeee945b6f035ae5'
+DELIVERY_BLOBS = {'personnes.json': '694a7f879ea11690d23e2d8fa730d54233a553dd', 'personnes-articles.json': '20f4afaf74fce3de7d589236ea865c5c8fdd4d80', 'personnes-fonctions.json': '97ec5f12e53d7889445b57571b482a52cdbe4fda', 'manifest.json': '58fe37f4143e2ca087bf635606ca7c1a446018da'}
+
+def read_delivery(name):
+    raw = subprocess.check_output(["git", "show", DELIVERY + ":docs/data/" + name], cwd=ROOT)
+    actual = hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest()
+    if actual != DELIVERY_BLOBS[name]:
+        raise ValueError("Témoin annuaires divergent : " + name)
+    return raw
+
+
 class TestCA09AnnuairesPublication(unittest.TestCase):
     def test_exact_delivery_and_unchanged_catalogues(self):
         for name in ("personnes.json", "personnes-articles.json"):
-            self.assertEqual((ROOT / "docs/data" / name).read_bytes(), read_base(name))
-        raw = (ROOT / "docs/data/personnes-fonctions.json").read_bytes()
+            self.assertEqual(read_delivery(name), read_base(name))
+        raw = read_delivery('personnes-fonctions.json')
         self.assertEqual(hashlib.sha256(raw).hexdigest(), EXPECTED_FUNCTIONS)
 
     def test_historical_attestations_and_sources(self):
         old = json.loads(read_base("personnes-fonctions.json"))
-        new = json.loads((ROOT / "docs/data/personnes-fonctions.json").read_bytes())
+        new = json.loads(read_delivery('personnes-fonctions.json'))
         self.assertEqual(new["sources"], old["sources"])
         before = {a["id"]: a for a in old["attestations"]}
         after = {a["id"]: a for a in new["attestations"]}
@@ -61,7 +72,7 @@ class TestCA09AnnuairesPublication(unittest.TestCase):
         # Le manifeste entier est contrôlé à la livraison par le préparateur ;
         # ce test pérenne ne doit pas interdire une évolution indépendante d'un autre module.
         old = json.loads(read_base("manifest.json"))["modules"]["personnes"]
-        new = json.loads((ROOT / "docs/data/manifest.json").read_bytes())["modules"]["personnes"]
+        new = json.loads(read_delivery('manifest.json'))["modules"]["personnes"]
         old["fonctions_liees"].update(attestations=207, autorites_reliees=51)
         self.assertEqual(new, old)
 
