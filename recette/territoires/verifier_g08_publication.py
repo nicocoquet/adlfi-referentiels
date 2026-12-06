@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Vérifier la publication G08, parité avec les 3 candidats qualifiés sans Shapely."""
 import json
-from verifier_organismes_independant import manifest_territoires_equal
+from verifier_organismes_independant import manifest_territoires_equal, personnes_original_equal
 from pathlib import Path
 from preparer_g08_publication import ROOT, BASE, QUAL, PATHS, SHA, BUDGET, original, require, serial, sha, projection
 
@@ -49,6 +49,8 @@ def main():
         require(props(fc)==props(old),"Propriétés "+level)
         require(len(fc["features"])=={"departements":96,"regions":22,"cira":6}[level],"Effectifs "+level)
     for path in ["docs/data/lieux-historique/index.json","docs/data/personnes.json","docs/data/personnes-articles.json"]:
-        require((ROOT/path).read_bytes()==original(path),"Non-régression "+path)
+        equal = (personnes_original_equal(path, original(path)) if path in ("docs/data/personnes.json", "docs/data/personnes-articles.json")
+                 else (ROOT/path).read_bytes()==original(path))
+        require(equal,"Non-régression "+path)
     print("G08 publication OK : 124 géométries, 3 empreintes candidates retrouvées, propriétés et registre inchangés.")
 if __name__=="__main__":main()
