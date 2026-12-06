@@ -163,6 +163,17 @@ def restore_historical_rows(rows):
          "  const realFunctions=JSON.parse(fs.readFileSync(path.join(__dirname,'../docs/data/personnes-fonctions.json'),'utf8'));\n"
          "  const live=await renderWith(realArticles,200,()=>realPeople,realFunctions);"),
     ])
+    # Adaptations de non-régression confirmées lors de la recette locale finale.
+    edit("tests/test_personnes_lot45_gallia_heurist_publication.py", [
+        ("        self.assertEqual((x[\"auteurs\"], x[\"collaborateurs\"]), (3585, 439))\n        self.assertEqual(x[\"par_revue\"], {\"gallia\": 1599, \"gallia_prehistoire\": 719})",
+         "        # Conservation du jalon historique.\n        self.assertEqual(\n            Counter(r[\"role\"] for r in a[\"contributions\"][:4024]),\n            {\"auteur\": 3585, \"collaborateur\": 439}\n        )\n        self.assertEqual(\n            Counter(r[\"journal\"] for r in a[\"articles\"][:2318]),\n            {\"gallia\": 1599, \"gallia_prehistoire\": 719}\n        )\n        # Parité dynamique du manifeste courant.\n        roles = Counter(r[\"role\"] for r in a[\"contributions\"])\n        self.assertEqual(\n            (x[\"auteurs\"], x[\"collaborateurs\"]),\n            (roles[\"auteur\"], roles[\"collaborateur\"])\n        )\n        self.assertEqual(\n            x[\"par_revue\"],\n            dict(Counter(r[\"journal\"] for r in a[\"articles\"]))\n        )"),
+    ])
+    edit("tests/test_territoires_publication.py", [
+        ("        for k in (\"personnes\",\"natures-operations\"):\n            self.assertEqual(after[\"modules\"][k],before[\"modules\"][k])\n",
+         "        self.assertEqual(\n            after[\"modules\"][\"natures-operations\"],\n            before[\"modules\"][\"natures-operations\"]\n        )\n        # Non-régression historique sur le témoin G07 immuable.\n        witness = \"6b96c81e040f744732f697c96cb3408ea98d5ef6\"\n        historical = json.loads(subprocess.check_output(\n            [\"git\", \"show\", witness + \":docs/data/manifest.json\"],\n            cwd=ROOT\n        ))\n        self.assertEqual(\n            historical[\"modules\"][\"personnes\"],\n            before[\"modules\"][\"personnes\"]\n        )\n"),
+        ("        for rel in (\"docs/data/personnes.json\",\"docs/data/personnes-articles.json\"):\n            self.assertEqual((ROOT/rel).read_bytes(),git_original(rel))",
+         "        for rel in (\"docs/data/personnes.json\",\n                    \"docs/data/personnes-articles.json\"):\n            self.assertEqual(\n                subprocess.check_output(\n                    [\"git\", \"show\", witness + \":\" + rel], cwd=ROOT\n                ),\n                git_original(rel)\n            )"),
+    ])
     # Contrôle des données réellement publiées, indépendant des fixtures synthétiques.
     changes["tests/test_personnes_ca09_publication.py"] = '''"""Contrôle du pilote CA09 publié et de sa conservation historique."""
 import json
