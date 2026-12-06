@@ -65,6 +65,74 @@ def regulariser_bnf_base(p):
     return result, changes
 
 
+# Liste fermée des références historiques dont le DOI absent est encodé "".
+DOI_ABSENTS_BASE = (
+    "heurist:1519:73:41587",
+    "heurist:1519:73:41590",
+    "heurist:1519:73:41608",
+    "heurist:1519:73:41631",
+    "heurist:1519:73:41640",
+    "heurist:1519:73:41660",
+    "heurist:1519:73:41673",
+    "heurist:1519:73:41679",
+    "heurist:1519:73:41789",
+    "heurist:1519:73:41793",
+    "heurist:1519:73:579",
+    "heurist:1519:73:582",
+    "heurist:1519:73:733",
+    "heurist:1519:73:1042",
+    "heurist:1519:73:1183",
+    "heurist:1519:73:1332",
+    "heurist:1519:73:1334",
+    "heurist:1519:73:1440",
+    "heurist:1519:73:1499",
+    "heurist:1519:73:1569",
+    "heurist:1519:73:3162",
+    "heurist:1519:73:3163",
+    "heurist:1519:73:3177",
+    "heurist:1519:73:3178",
+    "heurist:1519:73:3179",
+    "heurist:1519:73:3180",
+    "heurist:1519:73:3181",
+    "heurist:1519:73:3261",
+    "heurist:1519:73:3262",
+    "heurist:1519:73:3263",
+    "heurist:1519:73:4063",
+    "heurist:1519:73:4064",
+    "heurist:1519:73:4065",
+    "heurist:1519:73:4066",
+    "heurist:1519:73:4746",
+    "heurist:1519:73:4747",
+    "heurist:1519:73:4748",
+    "heurist:1519:73:4749",
+    "heurist:1519:73:4798",
+    "heurist:1519:73:4799",
+    "heurist:1519:73:4800",
+)
+
+
+def regulariser_doi_base(b):
+    """Normalise uniquement les 41 DOI vides attestés dans le blob de base."""
+    result = copy.deepcopy(b)
+    rows = result["articles"]
+    index = {a["id"]: a for a in rows}
+    require(len(index) == len(rows), "Article dupliqué dans la base")
+    expected = set(DOI_ABSENTS_BASE)
+    observed = {a["id"] for a in rows if a.get("doi") == ""}
+    require(observed == expected, "Liste des DOI vides divergente de la liste fermée")
+    changes = []
+    for aid in DOI_ABSENTS_BASE:
+        index[aid]["doi"] = None
+        changes.append({"article_id": aid, "field": "doi", "before": "", "after": None,
+                        "qualification": "normalisation_valeur_absente"})
+    restored = copy.deepcopy(result)
+    restored_index = {a["id"]: a for a in restored["articles"]}
+    for change in changes:
+        restored_index[change["article_id"]]["doi"] = change["before"]
+    require(restored == b, "Différence hors liste fermée de régularisations DOI")
+    return result, changes
+
+
 def project(p, b, delta):
     require(delta.get("status") == "CANDIDAT_NON_VALIDE", "Delta non visé attendu")
     require(p.get("schema_version") == "0.5.0", "Base Personnes 0.5 attendue")
@@ -161,9 +229,13 @@ def main():
     for name, path in paths.items():
         require(blob_sha(path) == d["base_blobs"][name], "Blob de base divergent : " + name)
     people, corrections = regulariser_bnf_base(read(paths["personnes.json"]))
-    result = project(people, read(paths["personnes-articles.json"]), d)
+    bibliography, doi_corrections = regulariser_doi_base(read(paths["personnes-articles.json"]))
+    result = project(people, bibliography, d)
+    result["rapport"]["corrections_base_doi"] = doi_corrections
+    result["rapport"]["nombre_doi_vides_normalises"] = len(doi_corrections)
+    result["rapport"]["visa_correctif_doi"] = "EN_ATTENTE"
     result["rapport"]["corrections_base_bnf"] = corrections
-    result["rapport"]["preservation_prefixes_reference"] = "base apres les trois corrections BnF explicites"
+    result["rapport"]["preservation_prefixes_reference"] = "base apres les trois corrections BnF et les 41 normalisations DOI explicites"
     result["rapport"]["visa_correctif_bnf"] = "EN_ATTENTE"
     # Contrôles de schéma sur copie temporaire, sans promotion persistante.
     from jsonschema import Draft202012Validator
