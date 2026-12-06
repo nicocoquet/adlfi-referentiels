@@ -6,7 +6,8 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from projeter_personnes_fonctions_ca09 import project, regulariser_bnf_base, BNF_CORRECTIONS
+from projeter_personnes_fonctions_ca09 import (project, regulariser_bnf_base, BNF_CORRECTIONS,
+                                             regulariser_doi_base, DOI_ABSENTS_BASE)
 
 
 def fixture():
@@ -121,6 +122,53 @@ class TestRegularisationBNF(unittest.TestCase):
         p["authorities"][-1]["identifiers"]["bnf"] = BNF_CORRECTIONS[0][3]
         with self.assertRaisesRegex(ValueError, "Collision BnF"):
             regulariser_bnf_base(p)
+
+
+
+class TestRegularisationDOI(unittest.TestCase):
+    def base(self):
+        return {"articles": [{"id": aid, "doi": "", "title": "Titre fictif"}
+                             for aid in DOI_ABSENTS_BASE] + [
+                    {"id": "test-null", "doi": None}, {"id": "test-doi", "doi": "10.0000/test"}],
+                "contributions": [{"article_id": DOI_ABSENTS_BASE[0], "person_id": "PER-999999"}]}
+
+    def test_exact_41_changes(self):
+        b = self.base()
+        before = copy.deepcopy(b)
+        corrected, changes = regulariser_doi_base(b)
+        self.assertEqual(len(DOI_ABSENTS_BASE), 41)
+        self.assertEqual(len(set(DOI_ABSENTS_BASE)), 41)
+        self.assertEqual(len(changes), 41)
+        self.assertEqual(b, before)
+        expected = copy.deepcopy(before)
+        for row in expected["articles"][:41]:
+            row["doi"] = None
+        self.assertEqual(corrected, expected)
+        self.assertTrue(all(c["field"] == "doi" and c["before"] == "" and c["after"] is None
+                            for c in changes))
+
+    def test_unexpected_empty_doi_refused(self):
+        b = self.base()
+        b["articles"].append({"id": "unexpected", "doi": ""})
+        with self.assertRaisesRegex(ValueError, "liste fermée"):
+            regulariser_doi_base(b)
+
+    def test_changed_doi_refused(self):
+        b = self.base()
+        b["articles"][0]["doi"] = "10.0000/found"
+        with self.assertRaisesRegex(ValueError, "liste fermée"):
+            regulariser_doi_base(b)
+
+    def test_real_base_exact_changes(self):
+        import json
+        b = json.loads((ROOT / "docs/data/personnes-articles.json").read_text(encoding="utf-8"))
+        corrected, changes = regulariser_doi_base(b)
+        self.assertEqual(len(changes), 41)
+        self.assertEqual(corrected["totals"], b["totals"])
+        self.assertEqual(corrected["contributions"], b["contributions"])
+        self.assertFalse(any(a["doi"] == "" for a in corrected["articles"]))
+        self.assertEqual(sum(a["doi"] is None for a in corrected["articles"]),
+                         sum(a["doi"] is None for a in b["articles"]) + 41)
 
 
 if __name__ == "__main__":
