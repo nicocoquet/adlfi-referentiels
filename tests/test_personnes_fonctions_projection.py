@@ -6,7 +6,7 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from projeter_personnes_fonctions_ca09 import project
+from projeter_personnes_fonctions_ca09 import project, regulariser_bnf_base, BNF_CORRECTIONS
 
 
 def fixture():
@@ -87,6 +87,40 @@ class TestProjectionCA09(unittest.TestCase):
         d["attestations"][0]["validation"] = "validated"
         with self.assertRaisesRegex(ValueError, "déjà promue"):
             project(p, b, d)
+
+
+
+class TestRegularisationBNF(unittest.TestCase):
+    def base(self):
+        return {"authorities": [
+            {"id": pid, "identifiers": {"idref": ppn, "bnf": old}, "other": "conserve"}
+            for pid, ppn, old, _, _ in BNF_CORRECTIONS
+        ] + [{"id": "PER-999999", "identifiers": {"idref": "999999999"}}],
+                "contributions": [{"person_id": "PER-999999"}]}
+
+    def test_exact_three_changes(self):
+        p = self.base()
+        before = copy.deepcopy(p)
+        corrected, changes = regulariser_bnf_base(p)
+        self.assertEqual(p, before)
+        self.assertEqual(len(changes), 3)
+        expected = copy.deepcopy(before)
+        for row, (_, _, _, new, _) in zip(expected["authorities"], BNF_CORRECTIONS):
+            row["identifiers"]["bnf"] = new
+        self.assertEqual(corrected, expected)
+        self.assertIn("a_confirmer", changes[1]["qualification"])
+
+    def test_unexpected_old_value_refused(self):
+        p = self.base()
+        p["authorities"][0]["identifiers"]["bnf"] = "cb999999999"
+        with self.assertRaisesRegex(ValueError, "Précondition"):
+            regulariser_bnf_base(p)
+
+    def test_collision_refused(self):
+        p = self.base()
+        p["authorities"][-1]["identifiers"]["bnf"] = BNF_CORRECTIONS[0][3]
+        with self.assertRaisesRegex(ValueError, "Collision BnF"):
+            regulariser_bnf_base(p)
 
 
 if __name__ == "__main__":
