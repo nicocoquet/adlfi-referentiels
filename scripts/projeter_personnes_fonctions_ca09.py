@@ -31,6 +31,40 @@ def blob_sha(path):
     return hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest()
 
 
+# Liste fermée de régularisations du catalogue de référence.
+# La normalisation ne valide pas en elle-même un alignement externe.
+BNF_CORRECTIONS = (
+    ("PER-000742", "055768342", "cb248148", "cb12587653w", "alignement_corrige"),
+    ("PER-001482", "057483604", "130910220", "cb130910220", "prefixe_heurist_notice_a_confirmer"),
+    ("PER-001515", "156532034", "16926260t", "cb16926260t", "prefixe_heurist_corrobore"),
+)
+
+
+def regulariser_bnf_base(p):
+    """Copie de recette : exactement trois valeurs BnF modifiées, aucun autre champ."""
+    result = copy.deepcopy(p)
+    rows = result["authorities"]
+    index = {a["id"]: a for a in rows}
+    require(len(index) == len(rows), "PER dupliqué dans la base")
+    changes = []
+    for pid, ppn, old, new, qualification in BNF_CORRECTIONS:
+        require(pid in index, "Autorité correctif absente : " + pid)
+        ids = index[pid]["identifiers"]
+        require(ids.get("idref") == ppn and ids.get("bnf") == old,
+                "Précondition correctif BnF divergente : " + pid)
+        require(not any(a["id"] != pid and a["identifiers"].get("bnf") == new for a in rows),
+                "Collision BnF du correctif : " + new)
+        ids["bnf"] = new
+        changes.append({"person_id": pid, "field": "identifiers.bnf",
+                        "before": old, "after": new, "qualification": qualification})
+    restored = copy.deepcopy(result)
+    restored_index = {a["id"]: a for a in restored["authorities"]}
+    for change in changes:
+        restored_index[change["person_id"]]["identifiers"]["bnf"] = change["before"]
+    require(restored == p, "Différence hors liste fermée de régularisations BnF")
+    return result, changes
+
+
 def project(p, b, delta):
     require(delta.get("status") == "CANDIDAT_NON_VALIDE", "Delta non visé attendu")
     require(p.get("schema_version") == "0.5.0", "Base Personnes 0.5 attendue")
@@ -126,9 +160,14 @@ def main():
     paths = {name: ROOT / "docs/data" / name for name in ("personnes.json", "personnes-articles.json")}
     for name, path in paths.items():
         require(blob_sha(path) == d["base_blobs"][name], "Blob de base divergent : " + name)
-    result = project(read(paths["personnes.json"]), read(paths["personnes-articles.json"]), d)
+    people, corrections = regulariser_bnf_base(read(paths["personnes.json"]))
+    result = project(people, read(paths["personnes-articles.json"]), d)
+    result["rapport"]["corrections_base_bnf"] = corrections
+    result["rapport"]["preservation_prefixes_reference"] = "base apres les trois corrections BnF explicites"
+    result["rapport"]["visa_correctif_bnf"] = "EN_ATTENTE"
     # Contrôles de schéma sur copie temporaire, sans promotion persistante.
     from jsonschema import Draft202012Validator
+    schema_errors = []
     for key, path in (
         ("personnes", ROOT / "recette/personnes/schemas/personnes-v06.schema.json"),
         ("personnes_articles", ROOT / "docs/schemas/personnes-articles.schema.json"),
@@ -141,7 +180,11 @@ def main():
         if key == "personnes_fonctions":
             for r in candidate["attestations"]:
                 r["validation"] = "validated"
-        Draft202012Validator(schema).validate(candidate)
+        for error in Draft202012Validator(schema).iter_errors(candidate):
+            location = "/".join(str(part) for part in error.absolute_path)
+            schema_errors.append(f"{key}/{location}: {error.message}")
+    require(not schema_errors, "Validation JSON Schema :\n" + "\n".join(schema_errors))
+    result["rapport"]["json_schema_validation"] = "OK"
     out.mkdir(parents=True)
     (out / "projection_NON_VALIDE.json").write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     (out / "rapport.json").write_text(json.dumps(result["rapport"], ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
