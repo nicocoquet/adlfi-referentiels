@@ -31,6 +31,8 @@ En cas de port occupé, ajouter --port 8766 et utiliser ce port dans l'URL.
 - Recherche par ressort, recherche par nom, intersection du filtre fonctionnel et des rôles
   bibliographiques, effacement des filtres.
 - Les sources et pages sont visibles ; aucun début ou fin de mandat n'est déduit.
+- Sous le nom, les fonctions qualifiées sont résumées par rôle, série et ressort littéral (et cibles éventuelles). Les années de publication sont dédupliquées, jamais transformées en intervalles. Les mentions non qualifiées restent dans la section détaillée uniquement.
+- Vérifier notamment Galinié (seulement 1987 dans le résumé), Tixier (deux lignes P/H), Blanc (1949, 1952, non une durée) et Daugas (1986 une seule fois). Les fonctions éditoriales sont exclues de cette PR.
 - Les compteurs introductifs correspondent aux catalogues chargés et non à des valeurs figées.
 - Vérification responsive et navigation au clavier.
 
