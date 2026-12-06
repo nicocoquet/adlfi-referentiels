@@ -182,6 +182,10 @@ class TestPublicationCA09(unittest.TestCase):
         self.assertEqual(len(report["corrections_doi"]), 41)
 '''
     proof["status"] = "VISA_EDITORIAL"
+    for correction in proof["corrections_bnf"]:
+        if correction["person_id"] == "PER-001482":
+            correction["qualification_avant_visa"] = correction["qualification"]
+            correction["qualification"] = "prefixe_heurist_confirme_par_editeur"
     proof["visa_bnf_herve_richard"] = {"status": "CONFIRME_PAR_EDITEUR",
                                         "ark": "http://ark.bnf.fr/ark:/12148/cb130910220"}
     proof["delta_sha256"] = DELTA_SHA
