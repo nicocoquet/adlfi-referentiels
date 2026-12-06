@@ -20,6 +20,45 @@
   };
   let data;
   let articleWorks=[];
+  let functionWorks=[];
+  const functionLabels={
+    director_explicit:'Directeur',director_listed:'Directeur (annuaire)',
+    acting_director:'Chargé des fonctions de directeur',deputy_director:'Adjoint au directeur',
+    honorary_director:'Directeur honoraire',director_unqualified:'Directeur (qualification non précisée)',
+    delegated_powers:'Délégation de pouvoirs',conservator:'Conservateur',
+    assistant:'Assistant',named_contact_unqualified:'Mention nominative (fonction non précisée)'
+  };
+  const safeSourceUrl=raw=>{
+    try {const u=new URL(raw);return u.protocol==='https:' && u.hostname && !u.username && !u.password ? u.href : null;}
+    catch{return null;}
+  };
+  const nonblank=x=>typeof x==='string' && !!x.trim();
+  const attachPublishedFunctions=payload=>{
+    if(data.schema_version!=='0.6.0' || !payload || payload.publication_status!=='PUBLIC_PILOT' ||
+       payload.dataset!=='adlfi-referentiels/personnes-fonctions' || payload.schema_version!=='0.1.0' ||
+       !Array.isArray(payload.sources) || !Array.isArray(payload.attestations))throw Error('Catalogue fonctionnel non publiable');
+    const sources=new Map(), people=new Set(data.authorities.map(p=>p.id)), keys=new Set(), linked=new Set(), works=[];
+    for(const source of payload.sources){
+      if(!nonblank(source.id) || sources.has(source.id) || !nonblank(source.citation) ||
+         !safeSourceUrl(source.url) || !Number.isInteger(source.publication_year) ||
+         source.publication_year<1 || source.publication_year>9999)throw Error('Source fonctionnelle invalide');
+      sources.set(source.id,source);
+    }
+    for(const a of payload.attestations){
+      const source=sources.get(a.source_id);
+      if(!source || !people.has(a.person_id) || keys.has(a.id) ||
+         !/^(TERR|NAT)-CA09-A-[0-9]{4}$/.test(a.id) || a.validation!=='validated' ||
+         !Object.prototype.hasOwnProperty.call(functionLabels,a.function_code) ||
+         ![a.page,a.source_name,a.source_scope].every(nonblank) ||
+         !['P','H','national',null].includes(a.series))throw Error('Attestation non publiable');
+      keys.add(a.id);linked.add(a.person_id);works.push({...a,source});
+    }
+    if(!payload.totals || payload.totals.sources!==sources.size ||
+       payload.totals.attestations!==works.length || payload.totals.authorities!==linked.size)
+      throw Error('Effectifs fonctionnels incohérents');
+    functionWorks=works;
+  };
+  const formatCount=n=>new Intl.NumberFormat('fr-FR').format(n);
   let iconManifest={};
   // Le catalogue AdlFI reste indépendant des éventuelles contributions aux articles.
   const allContributions = () => data.contributions.concat(articleWorks);
@@ -91,7 +130,7 @@
   const surnameOrder = (a,b) =>
     surnameCollator.compare(familySortKey(a),familySortKey(b)) ||
     surnameCollator.compare(a.name,b.name) || a.id.localeCompare(b.id);
-  const state = {q:'', selected:new Set(), expanded:new Set(['adlfi'])};
+  const state = {q:'', selected:new Set(), expanded:new Set(['adlfi']), functionsOnly:false};
   // Une revue constitue l'union de ses rôles. Les différents filtres sont unis (OU).
   const key = (journal, role='') => journal + ':' + role;
   const isParentSelected = group => state.selected.has(key(group.journal)) || group.roles.every(r => state.selected.has(key(group.journal,r.code)));
@@ -261,7 +300,49 @@
     }
     details.appendChild(list);root.appendChild(details);
   };
-  const renderCard = (person, matchingWorks, allWorks) => {
+  const renderFunctions=(card, functions)=>{
+    if(!functions.length)return;
+    const details=create('details','per-doc-section');
+    const summary=create('summary','per-doc-summary','Fonctions institutionnelles attestées');
+    summary.appendChild(create('span','per-doc-count',' ('+functions.length+')'));
+    details.appendChild(summary);
+    const list=create('ul','per-doc-list');
+    for(const a of [...functions].sort((x,y)=>x.source.publication_year-y.source.publication_year || x.id.localeCompare(y.id))){
+      const li=create('li','per-doc-item');
+      li.appendChild(create('span','per-doc-title',functionLabels[a.function_code]+' · '+a.source_scope));
+      const series={P:'Antiquités préhistoriques',H:'Antiquités historiques',national:'Service national'}[a.series];
+      li.appendChild(create('span','per-doc-biblio',[series,'Publication : '+a.source.publication_year].filter(Boolean).join(' · ')));
+      const source=create('a','per-doc-link',a.source.citation+' · p. '+a.page);
+      source.href=safeSourceUrl(a.source.url);source.target='_blank';source.rel='noopener noreferrer';
+      li.appendChild(source);
+      li.appendChild(create('span','per-doc-role','Forme attestée : '+a.source_name));
+      list.appendChild(li);
+    }
+    details.appendChild(list);
+    details.appendChild(create('p','per-note','États documentaires, non bornes de mandat. Les sources peuvent reproduire un même état.'));
+    card.appendChild(details);
+  };
+  const renderFunctionControls=()=>{
+    const zone=$('#per-function-field'), toggle=$('#per-functions-only');
+    if(zone)zone.hidden=!functionWorks.length;
+    if(toggle){toggle.disabled=!functionWorks.length;toggle.checked=state.functionsOnly;}
+    const summary=$('#per-function-count');
+    if(summary)summary.textContent=formatCount(new Set(functionWorks.map(a=>a.person_id)).size)+' personnes';
+  };
+  const renderIntro=()=>{
+    const intro=$('#per-intro-counts');
+    if(!intro)return;
+    const adlfi=data.contributions;
+    const text='Catalogue pilote : '+formatCount(data.authorities.length)+' autorités documentées ; '+
+      formatCount(new Set(adlfi.map(c=>c.person_id)).size)+' personnes liées à '+
+      formatCount(adlfi.length)+' contributions AdlFI ; '+formatCount(new Set(articleWorks.map(c=>c.handle)).size)+
+      ' articles Gallia et Gallia Préhistoire liés à '+formatCount(new Set(articleWorks.map(c=>c.person_id)).size)+' personnes'+
+      (functionWorks.length?' ; '+formatCount(functionWorks.length)+' attestations fonctionnelles pour '+
+       formatCount(new Set(functionWorks.map(c=>c.person_id)).size)+' personnes':'')+
+      '. La couverture demeure progressive et non exhaustive.';
+    intro.textContent=text;
+  };
+  const renderCard = (person, matchingWorks, allWorks, functions=[]) => {
     const card=create('article','per-card');
     const head=create('div','per-cardhead');
     head.appendChild(create('h2','',person.name));
@@ -278,6 +359,7 @@
     for(const descriptor of iconDefinitions)appendIdentifier(logos,descriptor,person);
     card.appendChild(logos);
     for(const section of data.publication_sections){renderPublicationSection(card,section,allWorks);}
+    renderFunctions(card,functions);
     return card;
   };
   function render() {
@@ -294,16 +376,23 @@
       if(!matchingByPerson.has(c.person_id))matchingByPerson.set(c.person_id,[]);
       matchingByPerson.get(c.person_id).push(c);
     }
+    const functionsByPerson=new Map();
+    for(const a of functionWorks){
+      if(!functionsByPerson.has(a.person_id))functionsByPerson.set(a.person_id,[]);
+      functionsByPerson.get(a.person_id).push(a);
+    }
     const people=data.authorities.filter(person => {
       const matching=matchingByPerson.get(person.id)||[];
-      if(!matching.length)return false;
+      const functions=functionsByPerson.get(person.id)||[];
+      if(state.selected.size ? !matching.length : !matching.length && !functions.length)return false;
+      if(state.functionsOnly && !functions.length)return false;
       if(!state.q)return true;
       const all=allByPerson.get(person.id)||[];
-      const haystack=[person.id,person.name,person.name_idref,...(person.name_variants||[]).map(v=>v.value),...Object.values(person.identifiers),...all.map(c=>c.notice.title)].join(' ');
+      const haystack=[person.id,person.name,person.name_idref,...(person.name_variants||[]).map(v=>v.value),...Object.values(person.identifiers),...all.map(c=>c.notice.title),...functions.flatMap(a=>[functionLabels[a.function_code],a.source_scope,a.source.citation,a.source_name])].join(' ');
       return norm(haystack).includes(norm(state.q));
     }).sort(surnameOrder);
     const visibleContributions=people.reduce((n,p)=>n+(matchingByPerson.get(p.id)||[]).length,0);
-    $('#per-results').textContent=`${people.length} autorité${people.length>1?'s':''} affichée${people.length>1?'s':''} · ${visibleContributions} contribution${visibleContributions>1?'s':''} correspondant aux filtres`;
+    $('#per-results').textContent=`${people.length} autorité${people.length>1?'s':''} affichée${people.length>1?'s':''} · ${visibleContributions} contribution${visibleContributions>1?'s':''} correspondant aux filtres${functionWorks.length?' · '+people.reduce((n,p)=>n+(functionsByPerson.get(p.id)||[]).length,0)+' attestations fonctionnelles':''}`;
     if(!people.length){
       const pending=data.role_taxonomy.filter(g=>g.data_status!=='present' && state.selected.has(key(g.journal)));
       container.appendChild(create('p','per-empty',pending.length && !filtered.length
@@ -311,10 +400,11 @@
         : 'Aucun résultat pour ces critères.'));
       return;
     }
-    for(const person of people) container.appendChild(renderCard(person,matchingByPerson.get(person.id)||[],allByPerson.get(person.id)||[]));
+    for(const person of people) container.appendChild(renderCard(person,matchingByPerson.get(person.id)||[],allByPerson.get(person.id)||[],functionsByPerson.get(person.id)||[]));
   }
   $('#per-query').addEventListener('input',e=>{state.q=e.target.value.trim();render();});
-  $('#per-reset').addEventListener('click',()=>{state.q='';state.selected.clear();$('#per-query').value='';renderFacets();render();$('#per-query').focus();});
+  $('#per-functions-only')?.addEventListener('change',e=>{state.functionsOnly=e.target.checked;render();});
+  $('#per-reset').addEventListener('click',()=>{state.q='';state.selected.clear();state.functionsOnly=false;renderFunctionControls();$('#per-query').value='';renderFacets();render();$('#per-query').focus();});
   document.addEventListener('pointerdown',event=>{const menu=$('#per-role-menu');if(menu.open && !menu.contains(event.target))menu.open=false;});
   document.addEventListener('keydown',event=>{if(event.key==='Escape'){$('#per-role-menu').open=false;$('#per-role-menu-trigger').focus();}});
   Promise.all([
@@ -322,8 +412,10 @@
     fetch('../assets/personnes-identifiants/manifest.json',{cache:'no-store'}).then(r=>r.ok?r.json():{available:{}}).catch(()=>({available:{}})),
     fetch('../data/personnes-articles.json',{cache:'no-store'})
       .then(r=>r.status===404?null:r.ok?r.json():Promise.reject(Error('HTTP '+r.status)))
-      .catch(()=>null)
-  ]).then(([json,icons,articles])=>{
+      .catch(()=>null),
+    fetch('../data/personnes-fonctions.json',{cache:'no-store'})
+      .then(r=>r.ok?r.json():null).catch(()=>null)
+  ]).then(([json,icons,articles,functions])=>{
     iconManifest=icons.available||{};
     if(json.publication_status!=='PUBLIC_PILOT'||json.totals.authorities!==json.authorities.length || json.totals.contributions!==json.contributions.length||!Array.isArray(json.contributions)||!Array.isArray(json.publication_sections))throw Error('Projection de recette inattendue');
     data=json;
@@ -331,6 +423,10 @@
       try {attachPublishedArticles(articles);}
       catch {console.warn('Catalogue bibliographique complémentaire écarté ; données AdlFI conservées.');}
     }
-    renderFacets();render();
+    if(functions){
+      try{attachPublishedFunctions(functions);}
+      catch{console.warn('Catalogue fonctionnel écarté ; données bibliographiques conservées.');}
+    }
+    renderIntro();renderFunctionControls();renderFacets();render();
   }).catch(()=>{$('#per-results').textContent='Données indisponibles. Ouvrez ce prototype depuis un serveur HTTP local.';});
 })();
