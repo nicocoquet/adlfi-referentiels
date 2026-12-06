@@ -179,6 +179,44 @@ async function renderWith(optional, status=200, profile=base, functions=null){
   assert.equal(functional.get('#per-cards').children.length,2);
   functional.get('#per-query').events.input({target:{value:'ressort fictif'}});
   assert.equal(functional.get('#per-cards').children.length,1);
+  // Le résumé regroupe les mêmes fonctions documentaires, jamais les mandats.
+  const summaryData=functionalData();
+  const first=summaryData.attestations[0];
+  first.source_scope='8';
+  summaryData.sources.push(
+    {id:'src-copy',citation:'Source répétée, 1952',url:'https://example.org/copy',publication_year:1952},
+    {id:'src-later',citation:'Source ultérieure, 1956',url:'https://example.org/later',publication_year:1956},
+    {id:'src-contact',citation:'Annuaire, 1980',url:'https://example.org/contact',publication_year:1980}
+  );
+  summaryData.attestations.push(
+    {...first,id:'TERR-CA09-A-9998',source_id:'src-copy'},
+    {...first,id:'TERR-CA09-A-9997',source_id:'src-later',function_code:'director_explicit'},
+    {...first,id:'TERR-CA09-A-9996',series:'H'},
+    {...first,id:'TERR-CA09-A-9995',source_id:'src-later',function_code:'deputy_director'},
+    {...first,id:'NAT-CA09-A-9994',source_id:'src-contact',series:'national',
+      source_scope:'Contact non qualifié',function_code:'named_contact_unqualified'}
+  );
+  summaryData.totals={sources:4,attestations:6,authorities:1};
+  const summarized=await renderWith(supplement(),200,functionalPeople,summaryData);
+  const summaryCards=summarized.get('#per-cards').children;
+  const summaryCard=summaryCards.find(x=>collectText(x).includes('Personne Fonction uniquement'));
+  const summaryZone=summaryCard.children.find(x=>x.className==='per-function-summary');
+  assert.ok(summaryZone,'Le résumé doit être directement accessible sous le nom');
+  assert.ok(summaryCard.children.indexOf(summaryZone)<summaryCard.children.findIndex(x=>x.className==='per-idlogos'));
+  assert.equal(summaryZone.children.length,3,'Séries et rôles distincts ; mentions non qualifiées exclues');
+  const summaryLines=summaryZone.children.map(x=>x.children.map(n=>n.textContent).join(''));
+  assert.ok(summaryLines.includes('Directeur de la 8ᵉ circonscription préhistorique (publ. 1952, 1956)'));
+  assert.ok(summaryLines.includes('Directeur de la 8ᵉ circonscription historique (publ. 1952)'));
+  assert.ok(summaryLines.includes('Adjoint au directeur de la 8ᵉ circonscription préhistorique (publ. 1956)'));
+  assert.doesNotMatch(collectText(summaryZone),/1980|1952[–-]1956/);
+  assert.match(collectText(summaryCard),/Fonctions institutionnelles attestées.*6/);
+  assert.match(collectText(summaryCard),/Contact non qualifié/);
+  const ordinaryCard=summaryCards.find(x=>x!==summaryCard);
+  assert.ok(!ordinaryCard.children.some(x=>x.className==='per-function-summary'));
+  const mentionOnly=functionalData();
+  mentionOnly.attestations[0].function_code='named_contact_unqualified';
+  const mentioned=await renderWith(supplement(),200,functionalPeople,mentionOnly);
+  assert.ok(mentioned.get('#per-cards').children.every(x=>!x.children.some(n=>n.className==='per-function-summary')));
   const candidate=functionalData();candidate.publication_status='CANDIDAT_NON_VALIDE';
   const excludedFunctions=await renderWith(supplement(),200,functionalPeople,candidate);
   assert.equal(excludedFunctions.get('#per-cards').children.length,1);
