@@ -300,6 +300,45 @@
     }
     details.appendChild(list);root.appendChild(details);
   };
+  // Synthèse des attestations, pas une reconstruction des mandats.
+  // Les années sont celles des sources ; aucune plage ni continuité n'est inférée.
+  const summaryRole=code=>code==='director_listed'||code==='director_explicit'?'director':code;
+  const summaryLabel=(role,series,scope)=>{
+    const label=role==='director'?'Directeur':functionLabels[role];
+    const specialty={P:'préhistoriques',H:'historiques'}[series];
+    if(!specialty)return label+' · '+scope;
+    if(/^\d+$/.test(scope)){
+      const ordinal=scope+(scope==='1'?'ʳᵉ':'ᵉ');
+      return label+' de la '+ordinal+' circonscription '+(series==='P'?'préhistorique':'historique');
+    }
+    return label+' · Antiquités '+specialty+' · '+scope;
+  };
+  const renderFunctionSummary=(card,functions)=>{
+    const groups=new Map();
+    for(const a of functions){
+      if(a.function_code==='named_contact_unqualified')continue;
+      const role=summaryRole(a.function_code);
+      // Pas de rapprochement lexical entre ressorts différents, ni entre séries P/H.
+      // Les cibles éventuelles sont aussi conservées dans la clef de regroupement.
+      const scope=a.source_scope.trim();
+      const key=JSON.stringify([role,a.series,scope,a.institution_id??null,a.territory_id??null]);
+      if(!groups.has(key))groups.set(key,{label:summaryLabel(role,a.series,scope),years:new Set()});
+      groups.get(key).years.add(a.source.publication_year);
+    }
+    if(!groups.size)return;
+    const entries=[...groups.values()].map(g=>({...g,years:[...g.years].sort((a,b)=>a-b)}))
+      .sort((a,b)=>a.years[0]-b.years[0] || a.label.localeCompare(b.label,'fr'));
+    const zone=create('div','per-function-summary');
+    zone.setAttribute('aria-label','Résumé des fonctions institutionnelles attestées');
+    for(const g of entries){
+      const line=create('div','per-function-summary-line');
+      line.appendChild(create('span','per-function-summary-label',g.label));
+      const years=create('span','per-function-summary-years',' (publ. '+g.years.join(', ')+')');
+      years.title='Années de publication des sources, non bornes de mandat';
+      line.appendChild(years);zone.appendChild(line);
+    }
+    card.appendChild(zone);
+  };
   const renderFunctions=(card, functions)=>{
     if(!functions.length)return;
     const details=create('details','per-doc-section');
@@ -355,6 +394,7 @@
       variantZone.appendChild(create('span','per-variant-values',variants.map(v=>v.value.trim()).join(' · ')));
       card.appendChild(variantZone);
     }
+    renderFunctionSummary(card,functions);
     const logos=create('div','per-idlogos');logos.setAttribute('aria-label','Identifiants pérennes et bases d’autorité');
     for(const descriptor of iconDefinitions)appendIdentifier(logos,descriptor,person);
     card.appendChild(logos);
