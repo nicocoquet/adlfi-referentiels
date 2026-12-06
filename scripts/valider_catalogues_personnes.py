@@ -10,7 +10,6 @@ from collections import Counter
 import json
 from pathlib import Path
 
-from jsonschema import Draft202012Validator, FormatChecker
 from projeter_personnes_fonctions_ca09 import (
     blob_sha, regulariser_bnf_base, regulariser_doi_base,
 )
@@ -33,6 +32,7 @@ def read(path):
 
 
 def schema_errors(obj, path):
+    from jsonschema import Draft202012Validator, FormatChecker
     schema = read(path)
     Draft202012Validator.check_schema(schema)
     return [f"{path.name}/{'/'.join(map(str, e.absolute_path))}: {e.message}"
