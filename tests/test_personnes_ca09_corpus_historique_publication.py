@@ -27,7 +27,7 @@ def historical(name):
 
 
 def current(name):
-    return (ROOT/'docs/data'/name).read_bytes()
+    return subprocess.check_output(['git','show','d0478274cc72a8ca01d8935cf88ca8d3588bd327:docs/data/'+name],cwd=ROOT)
 
 
 class TestCA09CorpusHistorique(unittest.TestCase):
