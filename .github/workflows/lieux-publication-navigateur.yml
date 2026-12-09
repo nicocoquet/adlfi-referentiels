@@ -50,8 +50,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Vérifier le contrat statique du gabarit Lieux
@@ -86,7 +86,7 @@ jobs:
         run: python3 tests/test_lieux_publication_navigateur.py
       - name: Archiver la capture de recette
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: adlfi-lieux-publication-capture
           path: /tmp/lieux-*.png

@@ -22,10 +22,10 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           path: referentiels
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           repository: frantiq/PACTOLS
           ref: 69bf9697e24cefd645a69465bbd271702786285a
@@ -35,7 +35,7 @@ jobs:
             pactols-latest-version/pactols_lieux_all/Pactols_Lieux_th17_20260722.rdf
           sparse-checkout-cone-mode: false
           persist-credentials: false
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Vérifier la source RDF et les 17 preuves Wikidata figées
@@ -99,7 +99,7 @@ jobs:
           python3 tests/test_lieux_pdl_lot01_cinq_ark_navigateur.py
           python3 tests/test_lieux_corse_pactols_navigateur.py
           python3 tests/test_lieux_bfc_pactols_navigateur.py
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: preuve-pdl-17-wikidata-p374-1212
           path: ${{ runner.temp }}/pdl-wikidata-1212-1.json

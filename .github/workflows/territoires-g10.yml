@@ -22,10 +22,10 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           ref: 'a31c912586d0be74cea7819f887c9fa6ec3d7e38'
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - run: python3 -m pip install --disable-pip-version-check 'shapely==2.1.2' 'py7zr==1.0.0' 'pyshp==2.3.1' 'geopandas==1.1.2' 'pyproj==3.7.2'
@@ -49,14 +49,14 @@ jobs:
           done
           diff -qr "$RUNNER_TEMP/g10-reconstruction" "$RUNNER_TEMP/g10-reproduction"
           git diff --exit-code -- docs
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         if: always()
         with:
           name: territoires-g10-2017-CANDIDATS
           path: ${{ runner.temp }}/g10-reconstruction/
           if-no-files-found: warn
           retention-days: 30
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         if: always()
         with:
           name: territoires-g10-diagnostic-2017
@@ -68,19 +68,19 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           ref: 'a31c912586d0be74cea7819f887c9fa6ec3d7e38'
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
           node-version: '22'
       - run: |
           python3 -m pip install --disable-pip-version-check 'shapely==2.1.2' 'playwright==1.58.0'
           python3 -m playwright install chromium
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v7
         with:
           name: territoires-g10-2017-CANDIDATS
           path: ${{ runner.temp }}/g10-produits
@@ -126,7 +126,7 @@ jobs:
       - name: Comparer poids et rendu des fonds 2017
         run: |
           python3 recette/territoires/mesurer_g10_fonds_2017.py --current docs --candidate "$RUNNER_TEMP/g10-site" --output "$RUNNER_TEMP/performances-g10"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: territoires-g10-performances-2017
           path: ${{ runner.temp }}/performances-g10/
@@ -137,7 +137,7 @@ jobs:
           python3 recette/territoires/test_g10_navigateur.py --site "$RUNNER_TEMP/g10-site" --captures "$RUNNER_TEMP/captures-g10/g10"
           python3 recette/territoires/g06/test_navigation.py --site "$RUNNER_TEMP/g10-site" --captures "$RUNNER_TEMP/captures-g10/g06"
           git diff --exit-code -- docs
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         if: always()
         with:
           name: territoires-g10-integration-captures
@@ -149,16 +149,16 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           fetch-depth: 0
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
           node-version: '22'
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v7
         with:
           name: territoires-g10-2017-CANDIDATS
           path: ${{ runner.temp }}/g10-produits
@@ -204,7 +204,7 @@ jobs:
           python3 recette/territoires/test_g07_navigateur.py --public --site docs --captures "$RUNNER_TEMP/captures-g10-public/g07"
           python3 recette/territoires/g05/test_prototype_navigateur.py --site docs --captures "$RUNNER_TEMP/captures-g10-public/g05"
           python3 recette/territoires/g06/test_navigation.py --site docs --captures "$RUNNER_TEMP/captures-g10-public/g06"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         if: always()
         with:
           name: territoires-g10-projection-captures

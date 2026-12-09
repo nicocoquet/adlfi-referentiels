@@ -16,8 +16,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Installer la version Shapely utilisée pour la qualification Lieux
@@ -32,7 +32,7 @@ jobs:
           diff -qr "$RUNNER_TEMP/g01" "$RUNNER_TEMP/g01-reproduction"
           cat "$RUNNER_TEMP/g01/rapport-g01.json"
           git diff --exit-code -- docs
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: territoires-g01-candidat
           path: ${{ runner.temp }}/g01/

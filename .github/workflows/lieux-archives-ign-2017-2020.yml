@@ -21,8 +21,8 @@ jobs:
           - annee: 2020
             package: ADMIN-EXPRESS-COG_2-1__SHP__FRA_2020-11-20
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Installer le décompresseur 7z pour inventaire
@@ -51,7 +51,7 @@ jobs:
             --sortie "$RUNNER_TEMP/inventaire-${{ matrix.annee }}.json"
       - name: Conserver le rapport et non le paquet de données volumineux
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: adlfi-lieux-paquet-ign-${{ matrix.annee }}
           path: ${{ runner.temp }}/inventaire-${{ matrix.annee }}.json

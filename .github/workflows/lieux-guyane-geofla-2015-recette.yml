@@ -19,8 +19,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Dépendances d'inventaire (Shapely, pyproj, pyshp)
@@ -148,7 +148,7 @@ jobs:
           print("RAPPORT GEOFLA",json.dumps(r["statistiques"],ensure_ascii=False,indent=2))
           PY
       - name: Archiver uniquement le rapport de source
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: adlfi-guyane-geofla-2015-controle-source-tierce
           path: ${{ runner.temp }}/rapport-geofla-guyane-2015.json

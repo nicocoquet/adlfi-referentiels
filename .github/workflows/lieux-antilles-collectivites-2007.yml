@@ -24,8 +24,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Vérifier les gardes-fous MOD 30 et relations juridiques
@@ -111,7 +111,7 @@ jobs:
           print('ANTILLES_2007 : 2 successions légales, aucun successeur COM_AP, aucun nouvel ARK ou contour — OK')
           PY
       - name: Archiver le rapport de vérification (aucune géométrie)
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: adlfi-antilles-977-978-transition-cog-juridique-2007
           path: ${{ runner.temp }}/antilles-1.json

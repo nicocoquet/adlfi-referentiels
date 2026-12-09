@@ -17,8 +17,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - run: python3 -m unittest discover -s tests -p 'test_inventorier_sources_sig_polynesie.py' -v
@@ -41,7 +41,7 @@ jobs:
             --url 'https://www.data.gouv.fr/api/1/datasets/r/f5ec5fb2-c173-4a94-bbd9-c12ec876a4e6' \
             --sortie "$RUNNER_TEMP/ispf-sig-inventaire-b.json"
           cmp "$RUNNER_TEMP/ispf-sig-inventaire-a.json" "$RUNNER_TEMP/ispf-sig-inventaire-b.json"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: adlfi-ispf-archives-sig-inventaire
           path: ${{ runner.temp }}/ispf-sig-inventaire-a.json

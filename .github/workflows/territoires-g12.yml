@@ -13,11 +13,11 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           fetch-depth: 0
           ref: 5467dc790fd1d2ed0f9f8f0c8a778b8a6ea7c252
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - run: python3 -m pip install --disable-pip-version-check 'shapely==2.1.2'
@@ -25,7 +25,7 @@ jobs:
         run: |
           python3 recette/territoires/auditer_g12_publication.py --output "$RUNNER_TEMP/g12-audit"
           git diff --exit-code -- docs
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         if: always()
         with:
           name: territoires-g12-audit
@@ -36,10 +36,10 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           fetch-depth: 0
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - run: |
@@ -49,7 +49,7 @@ jobs:
         run: |
           python3 recette/territoires/test_g12_navigateur.py --site docs --captures "$RUNNER_TEMP/g12-navigation"
           git diff --exit-code -- docs
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         if: always()
         with:
           name: territoires-g12-navigation

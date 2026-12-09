@@ -6,22 +6,22 @@ on:
       - 'tests/test_auditer_insee_uuid_cereste_2026.py'
       - '.github/workflows/lieux-paca-cereste-insee-uuid.yml'
 permissions:
-  contents: write
+  contents: read
 jobs:
   resoudre-insee-uuid:
     if: ${{ github.event.pull_request.head.repo.full_name == github.repository }}
     runs-on: ubuntu-24.04
     timeout-minutes: 12
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
-          ref: ${{ github.head_ref }}
-          persist-credentials: true
-      - uses: actions/setup-python@v5
+          persist-credentials: false
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Tester la valeur probatoire du code INSEE
         run: python3 -m unittest discover -s tests -p 'test_auditer_insee_uuid_cereste_2026.py' -v
+      # La preuve validée reste versionnée ; une acquisition courante est un artefact distinct.
       - name: Interroger exclusivement les services officiels Insee
         run: |
           set -euo pipefail
@@ -40,25 +40,9 @@ jobs:
               assert a['decision_documentaire']=='CORRESPONDANCE_UUID_CODE_NON_DEMONTREE'
           print("CERESTE_UUID_AUDIT_NON_PUBLIANT_OK",a['decision_documentaire'])
           PY
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: lieux-paca-cereste-uuid-officiel-2026
           path: ${{ runner.temp }}/CERESTE-UUID-INSEE-AUDIT-2026.json
           retention-days: 30
           if-no-files-found: error
-      - name: Conserver la recette sans modifier les index publics
-        env:
-          HEAD_REF: ${{ github.head_ref }}
-        run: |
-          set -euo pipefail
-          cp "$RUNNER_TEMP/CERESTE-UUID-INSEE-AUDIT-2026.json" \
-            recette/lieux/PACA-CERESTE-UUID-INSEE-AUDIT-2026.json
-          git add -- recette/lieux/PACA-CERESTE-UUID-INSEE-AUDIT-2026.json
-          if ! git diff --cached --quiet; then
-            git -c user.name='github-actions[bot]' \
-              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
-              commit -m 'Lieux PACA : tracer le resultat du dereferencement UUID Insee'
-            git fetch origin "$HEAD_REF"
-            git rebase "origin/$HEAD_REF"
-            git push origin "HEAD:$HEAD_REF"
-          fi

@@ -23,11 +23,11 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 50
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           ref: ${{ github.head_ref }}
           persist-credentials: true
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Préparer le moteur géométrique
@@ -80,7 +80,7 @@ jobs:
           python3 tests/test_lieux_corse_pactols_navigateur.py
           python3 tests/test_lieux_bfc_pactols_navigateur.py
           python3 tests/test_lieux_pdl_pactols_navigateur.py
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: contours-pf-28-2026-recette
           path: ${{ runner.temp }}/pf-28-1.geojson

@@ -18,10 +18,10 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           ref: '35e0e34f080c7079947c833910aabe85f10ab1b4'
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Installer les versions de recette
@@ -34,7 +34,7 @@ jobs:
           python3 recette/territoires/preparer_compatibilite_g04.py --input recette/territoires/produits-g04/g02b --output "$RUNNER_TEMP/variantes-g08"
           python3 recette/territoires/mesurer_g08_fonds_2015.py --variants "$RUNNER_TEMP/variantes-g08" --output "$RUNNER_TEMP/diagnostic-g08"
           git diff --exit-code -- docs
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         if: always()
         with:
           name: territoires-g08-diagnostic-2015
@@ -45,10 +45,10 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           ref: '35e0e34f080c7079947c833910aabe85f10ab1b4'
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - run: python3 -m pip install --disable-pip-version-check 'shapely==2.1.2' 'pyproj==3.7.2' 'playwright==1.58.0'
@@ -58,7 +58,7 @@ jobs:
           python3 recette/territoires/preparer_compatibilite_g04.py --input recette/territoires/produits-g04/g02b --output "$RUNNER_TEMP/variantes-g08"
           python3 recette/territoires/qualifier_g08_fonds_2015.py --variants "$RUNNER_TEMP/variantes-g08" --output "$RUNNER_TEMP/qualification-g08"
           git diff --exit-code -- docs
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: territoires-g08-2015-qualifies-CANDIDATS
           path: ${{ runner.temp }}/qualification-g08/
@@ -69,16 +69,16 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           fetch-depth: 0
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
           node-version: '22'
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v7
         with:
           name: territoires-g08-2015-qualifies-CANDIDATS
           path: ${{ runner.temp }}/qualification-g08
@@ -102,7 +102,7 @@ jobs:
           python3 recette/territoires/g05/test_prototype_navigateur.py --site docs --captures "$RUNNER_TEMP/captures-g08/g05"
           python3 recette/territoires/g06/test_navigation.py --site docs --captures "$RUNNER_TEMP/captures-g08/g06"
           python3 recette/territoires/test_g07_navigateur.py --public --site docs --captures "$RUNNER_TEMP/captures-g08/g07"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         if: always()
         with:
           name: territoires-g08-projection-captures

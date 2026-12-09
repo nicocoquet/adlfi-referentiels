@@ -13,11 +13,11 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 40
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           ref: ${{ github.head_ref }}
           persist-credentials: true
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - run: python3 -m pip install --disable-pip-version-check pyshp shapely==2.0.7 pyproj==3.7.2
@@ -58,7 +58,7 @@ jobs:
               --sortie /tmp/pf-comparaison-$n.json
           done
           cmp /tmp/pf-comparaison-1.json /tmp/pf-comparaison-2.json
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: lieux-pf-inventaire-geometries-2022-vs-2026
           path: |

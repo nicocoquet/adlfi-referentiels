@@ -17,8 +17,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 35
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - run: python3 -m pip install 'shapely==2.1.2'
@@ -49,7 +49,7 @@ jobs:
           assert {n:c['features'] for n,c in r['couches'].items()}=={
               'Com.GeoJSON':48,'Comas.GeoJSON':116,'Ile.GeoJSON':119}
           PY
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: adlfi-ispf-recouvrements-intracouche
           path: ${{ runner.temp }}/ispf-recouvrements-a.json

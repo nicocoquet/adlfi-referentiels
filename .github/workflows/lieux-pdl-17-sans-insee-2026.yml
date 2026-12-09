@@ -17,10 +17,10 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           path: referentiels
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           repository: frantiq/PACTOLS
           ref: 69bf9697e24cefd645a69465bbd271702786285a
@@ -30,7 +30,7 @@ jobs:
             pactols-latest-version/pactols_lieux_all/Pactols_Lieux_th17_20260722.rdf
           sparse-checkout-cone-mode: false
           persist-credentials: false
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Tester les 1195 liens et la sélection des 17 candidats
@@ -117,7 +117,12 @@ jobs:
           for row in x["dossiers"]:
               expected=bycode[row["code_COG_2026"]]
               assert row["qid"]==expected["qid_wikidata"]
-              assert row["Wikidata_lastrevid"]==expected["revision_wikidata"]
+              # Les révisions historiques restent figées dans le rapport de preuve.
+              # La surveillance courante compare les propriétés, sans exiger une révision identique.
+              assert isinstance(expected["revision_wikidata"],int) and expected["revision_wikidata"]>0
+              assert isinstance(row["Wikidata_lastrevid"],int) and row["Wikidata_lastrevid"]>=expected["revision_wikidata"]
+              if row["Wikidata_lastrevid"]!=expected["revision_wikidata"]:
+                  print("PDL_WIKIDATA_REVISION_EVOLUEE",row["qid"],expected["revision_wikidata"],row["Wikidata_lastrevid"])
               assert row["insee_P374_actifs_2026"]==expected["insee_P374_actif_2026"]
               assert row["dates_P571"]==expected["P571_creation"]
           assert x["groupes"]=={"P374_CONCORDE_COG_2026":17}
@@ -126,7 +131,7 @@ jobs:
              for r in x["dossiers"])
           print("PDL_17_WIKIDATA_P374_QUALIFICATION_NON_VALIDANTE",x["groupes"])
           PY
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: pdl-17-sans-insee-probatoire-2026
           path: |

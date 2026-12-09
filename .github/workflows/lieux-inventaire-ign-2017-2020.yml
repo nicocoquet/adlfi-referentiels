@@ -14,8 +14,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 17
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Inventorier les fichiers vectoriels IGN (pas des rendus WMTS)
@@ -45,7 +45,7 @@ jobs:
             --sortie "$RUNNER_TEMP/rapport-cog-2017-2020.json"
       - name: Archiver l’inventaire et la recette hors site
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: adlfi-lieux-inventaire-ign-cog-2017-2020
           path: |

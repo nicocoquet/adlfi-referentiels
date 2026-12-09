@@ -17,8 +17,8 @@ jobs:
   mesure:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Tests unitaires de mesure
@@ -26,7 +26,7 @@ jobs:
       - name: Mesurer les huit couches communales 2026
         run: python scripts/auditer_charge_carte_lieux.py --sortie "${RUNNER_TEMP}/lieux-charge-2026.json"
       - name: Archiver le rapport sans publication web
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: lieux-audit-charge-2026
           path: ${{ runner.temp }}/lieux-charge-2026.json

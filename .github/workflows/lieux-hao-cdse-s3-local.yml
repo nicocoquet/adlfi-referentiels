@@ -17,8 +17,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Tests synthétiques sans clé ni pixels
@@ -35,7 +35,7 @@ jobs:
           assert len(p['bandes'])==5
           assert p['aucun_pixel_telecharge'] is True
           PY
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: hao-plan-acquisition-s3
           path: ${{ runner.temp }}/plan-s3.json

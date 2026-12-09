@@ -17,8 +17,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Installer les dépendances spatiales
@@ -135,7 +135,7 @@ jobs:
           },ensure_ascii=False,indent=2))
           PY
       - name: Archiver uniquement le rapport numérique de diagnostic (sans polygones)
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: adlfi-guadeloupe-geofla2015-vs-etalab2026-audit
           path: ${{ runner.temp }}/rapport-1.json

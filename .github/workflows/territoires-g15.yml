@@ -23,13 +23,13 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
+      - uses: actions/checkout@v5
         with:
           ref: f5f1ed8be1642e3ccae2cb99a09a681509e2b0a4
           path: corpus-g14
           persist-credentials: false
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - run: python3 -m pip install --disable-pip-version-check 'shapely==2.1.2' 'pyproj==3.7.2'
@@ -38,7 +38,7 @@ jobs:
           python3 recette/territoires/auditer_g15_mutualisation.py --source corpus-g14 --output "$RUNNER_TEMP/g15"
           git -C corpus-g14 diff --exit-code
           git diff --exit-code -- docs
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: territoires-g15-audit-NON-PUBLIABLE
           path: ${{ runner.temp }}/g15/
@@ -49,13 +49,13 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
+      - uses: actions/checkout@v5
         with:
           ref: f5f1ed8be1642e3ccae2cb99a09a681509e2b0a4
           path: corpus-g14
           persist-credentials: false
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Construire deux magasins exacts et mesurer leurs coûts de transfert
@@ -63,7 +63,7 @@ jobs:
           python3 recette/territoires/prototyper_g15_blocs.py --source corpus-g14 --output "$RUNNER_TEMP/g15-blocs"
           git -C corpus-g14 diff --exit-code
           git diff --exit-code -- docs
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: territoires-g15-blocs-rapport-NON-PUBLIABLE
           path: ${{ runner.temp }}/g15-blocs/rapport-g15-blocs.json
@@ -74,16 +74,16 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
+      - uses: actions/checkout@v5
         with:
           ref: f5f1ed8be1642e3ccae2cb99a09a681509e2b0a4
           path: corpus-g14
           persist-credentials: false
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
           node-version: '22'
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - run: |
@@ -104,7 +104,7 @@ jobs:
           NODE_PATH="$RUNNER_TEMP/g15-node/node_modules" python3 recette/territoires/prototyper_g15_topologies_partagees.py --source corpus-g14 --prototype "$RUNNER_TEMP/g15-topologies" --output "$RUNNER_TEMP/g15-partage" --report "$RUNNER_TEMP/g15-partage-rapport/rapport-g15-partage.json"
           git -C corpus-g14 diff --exit-code
           git diff --exit-code -- docs
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: territoires-g15-partage-rapport-NON-PUBLIABLE
           path: ${{ runner.temp }}/g15-partage-rapport/
@@ -118,14 +118,14 @@ jobs:
           python3 recette/territoires/test_g15_navigateur.py --source corpus-g14 --sites "$RUNNER_TEMP/g15-sites" --output "$RUNNER_TEMP/g15-navigateur"
           git -C corpus-g14 diff --exit-code
           git diff --exit-code -- docs
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         if: always()
         with:
           name: territoires-g15-navigateur-NON-PUBLIABLE
           path: ${{ runner.temp }}/g15-navigateur/
           if-no-files-found: warn
           retention-days: 30
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: territoires-g15-topojson-rapport-NON-PUBLIABLE
           path: ${{ runner.temp }}/g15-topo-rapport/

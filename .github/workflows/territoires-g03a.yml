@@ -15,8 +15,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - run: python3 -m pip install --disable-pip-version-check 'shapely==2.1.2'
@@ -27,7 +27,7 @@ jobs:
           python3 recette/territoires/generer_g03a_outre_mer.py --output "$RUNNER_TEMP/g03a-reproduction"
           diff -qr "$RUNNER_TEMP/g03a" "$RUNNER_TEMP/g03a-reproduction"
           git diff --exit-code -- docs
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: territoires-g03a-candidat
           path: ${{ runner.temp }}/g03a/

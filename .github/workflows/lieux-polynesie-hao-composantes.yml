@@ -17,8 +17,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Dépendances géographiques
@@ -57,7 +57,7 @@ jobs:
           assert a['identification_nature_objets']=='NON_ETABLIE'
           assert 17398000 < a['aire_totale_hors_ile_ISPF_m2'] < 17400000
           PY
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: adlfi-hao-composantes-top5
           path: ${{ runner.temp }}/hao-pieces-a.json

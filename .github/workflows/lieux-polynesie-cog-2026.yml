@@ -24,8 +24,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: "Tester les catégories COMER, les dates et les 48 communes"
@@ -122,7 +122,7 @@ jobs:
           print('POLYNESIE_COG_PUBLIC : 48 épisodes, 98 associées non inventées, 212 alignements communaux (48 Polynésie), contours inchangés')
           PY
       - name: Archiver les épisodes historiques pour arbitrage
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: adlfi-polynesie-cog2026-48-communes-preinstruction
           path: ${{ runner.temp }}/polynesie-1.json

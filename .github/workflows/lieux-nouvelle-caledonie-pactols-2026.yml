@@ -17,10 +17,10 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 35
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           path: referentiels
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           repository: frantiq/PACTOLS
           ref: 69bf9697e24cefd645a69465bbd271702786285a
@@ -30,7 +30,7 @@ jobs:
             pactols-latest-version/pactols_lieux_all/Pactols_Lieux_th17_20260722.rdf
           sparse-checkout-cone-mode: false
           persist-credentials: false
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Tests du triage ontologique NC
@@ -60,6 +60,13 @@ jobs:
                   (d/filename).write_bytes(data)
           print("COG_NC_SOURCES_VALIDES",len(SHAS))
           PY
+      - name: Extraire le socle historique 176+4 (PR 73)
+        working-directory: referentiels
+        run: |
+          set -euo pipefail
+          git fetch --no-tags --depth=1 origin 2b90234bc65e80de247cf2a16071d736521a445e
+          git show '2b90234bc65e80de247cf2a16071d736521a445e:docs/data/lieux-outremer/recherche-2026.json' > "$RUNNER_TEMP/index-outremer-176-4.json"
+          test "$(git hash-object "$RUNNER_TEMP/index-outremer-176-4.json")" = 'b9116dd4e2f949dad2fa75965da87150959f4884'
       - name: Audit des 33 communes et reproductibilité
         working-directory: referentiels
         run: |
@@ -68,7 +75,7 @@ jobs:
             python3 scripts/auditer_pactols_nouvelle_caledonie_2026.py \
               --rdf ../pactols/pactols-latest-version/pactols_lieux_all/Pactols_Lieux_th17_20260722.rdf \
               --cog-dir "$RUNNER_TEMP/cog2026" \
-              --index-public docs/data/lieux-outremer/recherche-2026.json \
+              --index-public "$RUNNER_TEMP/index-outremer-176-4.json" \
               --sortie "$RUNNER_TEMP/nouvelle-caledonie-rdf-$n.json" > "$RUNNER_TEMP/nc-summary-$n.log"
           done
           cmp "$RUNNER_TEMP/nouvelle-caledonie-rdf-1.json" "$RUNNER_TEMP/nouvelle-caledonie-rdf-2.json"
@@ -91,7 +98,7 @@ jobs:
                   for r in report['communes_COG_2026'] if r['nombre_concepts_exactMatch']],
           },ensure_ascii=False,sort_keys=True))
           PY
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: nc-33-pactols-cog2026-audit
           path: ${{ runner.temp }}/nouvelle-caledonie-rdf-1.json

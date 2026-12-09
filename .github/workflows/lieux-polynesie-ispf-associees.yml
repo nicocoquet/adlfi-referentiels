@@ -18,8 +18,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Télécharger la source originale ISPF
@@ -45,7 +45,7 @@ jobs:
               --index-cog recette/lieux/SOCLE-PACTOLS-COG-OUTREMER-176-2026.json \
               --sortie "$RUNNER_TEMP/ispf-associees-recette.json"
           fi
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: adlfi-ispf-communes-associees-nomenclature-controle
           path: |

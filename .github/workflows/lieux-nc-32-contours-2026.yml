@@ -19,11 +19,11 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           ref: ${{ github.head_ref }}
           persist-credentials: true
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - run: python3 -m pip install --disable-pip-version-check shapely==2.0.7 pytest
@@ -68,7 +68,7 @@ jobs:
           python3 tests/test_lieux_corse_pactols_navigateur.py
           python3 tests/test_lieux_bfc_pactols_navigateur.py
           python3 tests/test_lieux_pdl_pactols_navigateur.py
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: contours-nc-32-2026-recette
           path: ${{ runner.temp }}/nc-32-1.geojson

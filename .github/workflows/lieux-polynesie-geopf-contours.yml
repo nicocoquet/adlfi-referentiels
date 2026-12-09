@@ -17,8 +17,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 40
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Installer les moteurs géospatiaux
@@ -64,7 +64,7 @@ jobs:
           assert len(r['objets_geographiques_ecartes'])==4
           assert r['unites_comparees']+len(r['unites_exclues'])==116
           PY
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: adlfi-polynesie-geopf-comparaison-contours
           path: ${{ runner.temp }}/comparaison-a.json

@@ -22,8 +22,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 50
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Vérifier la preuve indirecte et l'identité de 2019
@@ -77,7 +77,7 @@ jobs:
           python3 tests/test_lieux_nc_contours_navigateur.py
           python3 tests/test_lieux_spm_contours_navigateur.py
           python3 tests/test_lieux_drom_contours_navigateur.py
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: lieux-paca-abries-ristolas-editorial-2026
           path: ${{ runner.temp }}/paca-abries-ristolas-1.json
