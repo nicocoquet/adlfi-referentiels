@@ -54,6 +54,30 @@ def main():
             assert echelon()=='Non renseigné',(ident,echelon())
             assert modal.locator(f'button.attachment-link[data-detail="{unverified}"]').count()==0
 
+        # Garance 1.68 : liens, absence de ligne vide, recherche et CSV.
+        if VERSION == '1.68':
+            import csv
+            prefix='https://rdf.archives-nationales.culture.gouv.fr/agent/'
+            for ident,code in [('ORG-0315','003970'),('SER-0205','005170'),
+                               ('SER-0207','005406'),('SER-0208','005662')]:
+                modal=consulter(ident)
+                link=modal.locator('a[href="'+prefix+code+'"]')
+                assert link.count()==1,ident
+                assert link.inner_text()==code,ident
+            modal=consulter('ORG-0004')
+            assert modal.locator('dt').filter(has_text='Archives nationales — Garance').count()==0
+            page.locator('#close-details').click()
+            page.locator('#query').fill(prefix+'005170')
+            page.wait_for_function("document.querySelector('#result-count strong')?.textContent.trim()==='1'")
+            assert page.locator('#cards [data-detail="SER-0205"]').count()==1
+            with page.expect_download() as downloaded:
+                page.locator('#csv-export').click()
+            with open(downloaded.value.path(),encoding='utf-8-sig',newline='') as stream:
+                rows=list(csv.DictReader(stream,delimiter=';'))
+            assert len(rows)==1 and rows[0]['Identifiant']=='SER-0205'
+            assert rows[0]['Garance']==prefix+'005170'
+            print('GARANCE_168_NAVIGATEUR_OK')
+
         assert not errors,errors
         print('ORGANISMES_152_NAVIGATEUR_OK : historiques, non applicables, rattachements provisoires')
         browser.close()

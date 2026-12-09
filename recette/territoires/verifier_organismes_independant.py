@@ -16,6 +16,7 @@ REPORTS = {
     "1.66": ROOT / "recette/organismes/hierarchie-centrale-pilote/rapport_parite_166.json",
     "1.67": ROOT / "recette/organismes/hierarchie-historique/rapport_parite_167A.json",
     "1.67B1": ROOT / "recette/organismes/hierarchie-historique/rapport_parite_167B1.json",
+    "1.68": ROOT / "recette/organismes/garance/rapport_parite_168.json",
 }
 
 
@@ -39,6 +40,7 @@ def verify_organismes():
         if data["totals"] != report["candidate_totals"]:
             raise ValueError("Effectifs Organismes incohérents")
     expected = {"version_maitre": version,
+                "data_schema": data["schema_version"],
                 "source_sha256": data["provenance"]["source_sha256"],
                 "relations": len(data["relations"])}
     for k, v in (("autorites", "authorities"), ("organismes", "organismes"),

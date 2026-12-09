@@ -74,6 +74,14 @@ def main():
         "docs/assets/organismes.js":"896a69cc804f1e52080487065b675931e96807da",
         "docs/organismes/index.html":"7138e6f05c6c6ca649c822c4aa826a3335d3d679",
     }
+    # Livraison 1.68 : trois ressources exactement qualifiées par la recette privée.
+    if json.loads((ROOT/MAN).read_bytes())["modules"]["organismes"]["version_maitre"] == "1.68":
+        organismes_ui = {
+            "docs/assets/organismes.js":"cbeb781ebbf08565c99d9b1c253612bd94697fe6",
+            "docs/organismes/index.html":"508fb0d1dd0c7b03116441af764cbd2afff5a441",
+            "docs/schemas/organismes.schema.json":"b18b465a39ef2618acf4211cf75551f8cecba599",
+        }
+        require(set(organismes_ui)<=changed,"Livraison Garance incomplète")
     if changed.intersection(organismes_ui):
         require(set(organismes_ui)<=changed,"Livraison interface Organismes incomplète")
         for path,blob in organismes_ui.items():

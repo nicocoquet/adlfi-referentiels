@@ -6,7 +6,7 @@ import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from jsonschema import Draft202012Validator
-from recette.organismes.garance.preparer_ressources import prepare
+from recette.organismes.garance.preparer_ressources import prepare, BASE
 
 ROOT=Path(__file__).resolve().parents[1]
 PREFIX='https://rdf.archives-nationales.culture.gouv.fr/agent/'
@@ -18,7 +18,7 @@ class GaranceRessources(unittest.TestCase):
         schema=json.loads(cls.resources['docs/schemas/organismes.schema.json'])
         Draft202012Validator.check_schema(schema)
         cls.validator=Draft202012Validator(schema)
-        cls.old=json.loads((ROOT/'docs/data/organismes.json').read_bytes())
+        cls.old=json.loads(subprocess.check_output(['git','show',BASE+':docs/data/organismes.json'],cwd=ROOT))
         cls.new=copy.deepcopy(cls.old)
         cls.new['schema_version']='0.4.0'
         for a in cls.new['authorities']:

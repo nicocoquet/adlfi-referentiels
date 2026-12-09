@@ -13,7 +13,10 @@
   ],
   "properties": {
     "schema_version": {
-      "const": "0.3.0"
+      "enum": [
+        "0.3.0",
+        "0.4.0"
+      ]
     },
     "dataset": {
       "const": "adlfi-referentiels/organismes"
@@ -127,8 +130,14 @@
               ]
             },
             "level_applicability": {
-              "type": ["string", "null"],
-              "enum": ["not_applicable", null]
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "not_applicable",
+                null
+              ]
             },
             "level_origin": {
               "type": [
@@ -158,7 +167,20 @@
           "type": "object"
         },
         "identifiers": {
-          "type": "object"
+          "type": "object",
+          "properties": {
+            "garance": {
+              "oneOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "type": "string",
+                  "pattern": "^https://rdf\\.archives-nationales\\.culture\\.gouv\\.fr/agent/[A-Za-z0-9_-]+(?![\\s\\S])"
+                }
+              ]
+            }
+          }
         },
         "geography": {
           "type": "object"
@@ -230,5 +252,48 @@
         }
       }
     }
-  }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "schema_version": {
+            "const": "0.4.0"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "authorities": {
+            "items": {
+              "properties": {
+                "identifiers": {
+                  "required": [
+                    "garance"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "authorities": {
+            "items": {
+              "properties": {
+                "identifiers": {
+                  "not": {
+                    "required": [
+                      "garance"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
 }
