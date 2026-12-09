@@ -2,20 +2,20 @@
   "schema_version": "0.3.0",
   "dataset": "adlfi-referentiels/organismes",
   "provenance": {
-    "source_filename": "AdlFI_referentiel_1-67_hierarchie_historique_lotA_VALIDE_RECETTE.xlsx",
-    "source_sha256": "64a2feea2d8f25b46e0139ab34e5d11070313385c2f8eceb485da1e5063c7177",
+    "source_filename": "AdlFI_referentiel_1-67B1_services_specialises_VALIDE_RECETTE.xlsx",
+    "source_sha256": "cc8165f9cfafa0d4e9c6a53179cd471e0cf5c1dd05874648f892f2fea19df7b2",
     "exported_at_utc": "2026-12-03T00:00:00+00:00",
     "caution": "Villes déclarées non géocodées ; seules les relations validées sont présentées comme établies. Les statuts historiques non validés sont signalés comme provisoires. Le secteur des SER est déduit des rattachements validés, sauf attribution directe documentée dans le maître pour des services historiques, sans attribuer ce secteur à une date donnée. L’échelon institutionnel des SER est résolu par les rattachements validés applicables, indépendamment du périmètre de compétence."
   },
   "totals": {
-    "authorities": 957,
+    "authorities": 958,
     "organismes": 751,
-    "services": 206,
-    "catalog_included": 704,
+    "services": 207,
+    "catalog_included": 705,
     "catalog_excluded": 253,
     "service_sector_resolution": {
       "prive": 3,
-      "public": 203
+      "public": 204
     },
     "service_sector_unresolved_ids": [],
     "service_level_resolution": {
@@ -24,7 +24,7 @@
       "departemental": 43,
       "intercommunal": 24,
       "metropolitain": 1,
-      "national": 30,
+      "national": 31,
       "not_applicable": 8,
       "provincial": 1,
       "regional": 39,
@@ -50475,7 +50475,8 @@
               "RSE-0267",
               "RSE-0270",
               "RSE-0271",
-              "RSE-0272"
+              "RSE-0272",
+              "RSE-0275"
             ]
           }
         }
@@ -58607,14 +58608,24 @@
               "ORG-0023"
             ],
             "relation_ids": [
-              "RSE-0105"
+              "RSE-0105",
+              "RSE-0261",
+              "RSE-0262",
+              "RSE-0263",
+              "RSE-0264",
+              "RSE-0266",
+              "RSE-0267",
+              "RSE-0270",
+              "RSE-0271",
+              "RSE-0272",
+              "RSE-0276"
             ]
           }
         }
       },
       "activity": {
         "active": true,
-        "start": "1996",
+        "start": "1996-01-11",
         "end": null,
         "catalog": "inclure"
       },
@@ -63863,9 +63874,9 @@
             "label": "Département des recherches archéologiques sous-marines",
             "type": "ancienne_denomination",
             "start": "1991",
-            "end": "1996",
+            "end": "1996-01-10",
             "validation": "valide",
-            "source": "https://archeologie.culture.gouv.fr/archeo-sous-marine/fr/unique-et-indispensable-drassm",
+            "source": "https://archeologie.culture.gouv.fr/archeo-sous-marine/fr/unique-et-indispensable-drassm ; https://www.legifrance.gouv.fr/loda/id/LEGITEXT000005620135",
             "acronym": null
           }
         ],
@@ -63877,13 +63888,8 @@
         "sector": "public",
         "level": "national",
         "level_origin": {
-          "method": "inherited_historical",
-          "org_ids": [
-            "ORG-0023"
-          ],
-          "relation_ids": [
-            "RSE-0259"
-          ]
+          "method": "explicit",
+          "field": "Services.echelon_institutionnel"
         },
         "territorial_competence": null,
         "sector_origin": {
@@ -63894,7 +63900,16 @@
               "ORG-0023"
             ],
             "relation_ids": [
-              "RSE-0259"
+              "RSE-0261",
+              "RSE-0262",
+              "RSE-0263",
+              "RSE-0264",
+              "RSE-0266",
+              "RSE-0267",
+              "RSE-0270",
+              "RSE-0271",
+              "RSE-0272",
+              "RSE-0273"
             ]
           }
         }
@@ -63902,7 +63917,7 @@
       "activity": {
         "active": false,
         "start": "1966-09-30",
-        "end": "1996",
+        "end": "1996-01-10",
         "catalog": "inclure"
       },
       "identifiers": {
@@ -63949,11 +63964,22 @@
         }
       },
       "names": {
-        "preferred": "Centre national de la recherche archéologique subaquatique",
+        "preferred": "Centre national de recherches archéologiques subaquatiques",
         "acronym": "CNRAS",
         "other_acronyms": [],
         "historical_free_text": null,
-        "history": [],
+        "history": [
+          {
+            "id": "HIS-SER-0099",
+            "label": "Centre national de la recherche archéologique subaquatique",
+            "type": "variante",
+            "start": null,
+            "end": null,
+            "validation": "valide",
+            "source": "Catalogue AdlFI 1.67A, commit c378b16e8ab4c608d2f5ea63ba6ad24cd4654f07 ; Arrêté 23/01/1980, JORF 22/02/1980 N.C. p.1989, art.1–3 (fac-similé collationné)",
+            "acronym": null
+          }
+        ],
         "legal_status_history": []
       },
       "classification": {
@@ -63962,13 +63988,8 @@
         "sector": "public",
         "level": "national",
         "level_origin": {
-          "method": "inherited_historical",
-          "org_ids": [
-            "ORG-0023"
-          ],
-          "relation_ids": [
-            "RSE-0260"
-          ]
+          "method": "explicit",
+          "field": "Services.echelon_institutionnel"
         },
         "territorial_competence": null,
         "sector_origin": {
@@ -63979,7 +64000,16 @@
               "ORG-0023"
             ],
             "relation_ids": [
-              "RSE-0260"
+              "RSE-0261",
+              "RSE-0262",
+              "RSE-0263",
+              "RSE-0264",
+              "RSE-0266",
+              "RSE-0267",
+              "RSE-0270",
+              "RSE-0271",
+              "RSE-0272",
+              "RSE-0274"
             ]
           }
         }
@@ -63987,7 +64017,7 @@
       "activity": {
         "active": false,
         "start": "1980",
-        "end": "1996",
+        "end": "1996-01-10",
         "catalog": "inclure"
       },
       "identifiers": {
@@ -68955,6 +68985,96 @@
         "sector_unresolved": false,
         "level_unresolved": false
       }
+    },
+    {
+      "id": "SER-0209",
+      "kind": "SER",
+      "validation": {
+        "status": "valide",
+        "established": true
+      },
+      "presentation": {
+        "catalog": "inclure",
+        "visible": true,
+        "media": {
+          "image": null,
+          "logo": null
+        }
+      },
+      "names": {
+        "preferred": "Centre national d’archéologie urbaine",
+        "acronym": "CNAU",
+        "other_acronyms": [],
+        "historical_free_text": null,
+        "history": [],
+        "legal_status_history": []
+      },
+      "classification": {
+        "type": "service_etat_historique",
+        "bsr": "MC",
+        "sector": "public",
+        "level": "national",
+        "level_origin": {
+          "method": "explicit",
+          "field": "Services.echelon_institutionnel"
+        },
+        "territorial_competence": null,
+        "sector_origin": {
+          "method": "explicit",
+          "field": "Services.secteur_institutionnel",
+          "corroborated_by": {
+            "org_ids": [
+              "ORG-0023"
+            ],
+            "relation_ids": [
+              "RSE-0261",
+              "RSE-0262",
+              "RSE-0263",
+              "RSE-0264",
+              "RSE-0266",
+              "RSE-0267",
+              "RSE-0270",
+              "RSE-0271",
+              "RSE-0272",
+              "RSE-0277",
+              "RSE-0278"
+            ]
+          }
+        }
+      },
+      "activity": {
+        "active": false,
+        "start": "1984",
+        "end": "2016",
+        "catalog": "inclure"
+      },
+      "identifiers": {
+        "ror": null,
+        "rnsr": null,
+        "idref": null,
+        "wikidata": null,
+        "lab": null
+      },
+      "geography": {
+        "institutional_country_iso2": "FR",
+        "cities_label": "Tours",
+        "locations": []
+      },
+      "website": null,
+      "usage": {
+        "affiliations_linked": 0,
+        "affiliations_validated": 0,
+        "source_occurrences_linked": 0
+      },
+      "quality": {
+        "activity_unknown": false,
+        "end_missing": false,
+        "city_unrecorded": false,
+        "country_unrecorded": false,
+        "no_website": true,
+        "sector_unresolved": false,
+        "level_unresolved": false
+      }
     }
   ],
   "relations": [
@@ -73193,7 +73313,7 @@
       "source": "SER-0151",
       "target": "SER-0083",
       "type": "fusion_constitutive",
-      "start": "1996",
+      "start": "1996-01-11",
       "end": null,
       "validation": "valide"
     },
@@ -73202,7 +73322,7 @@
       "source": "SER-0152",
       "target": "SER-0083",
       "type": "fusion_constitutive",
-      "start": "1996",
+      "start": "1996-01-11",
       "end": null,
       "validation": "valide"
     },
@@ -73220,7 +73340,7 @@
       "source": "SER-0118",
       "target": "SER-0037",
       "type": "rattachement_service",
-      "start": null,
+      "start": "2010-01-13",
       "end": null,
       "validation": "valide"
     },
@@ -74353,18 +74473,18 @@
       "id": "RSE-0259",
       "source": "SER-0151",
       "target": "ORG-0023",
-      "type": "rattachement_service",
+      "type": "appartenance_ministerielle",
       "start": "1966",
-      "end": "1996",
+      "end": "1996-01-10",
       "validation": "valide"
     },
     {
       "id": "RSE-0260",
       "source": "SER-0152",
       "target": "ORG-0023",
-      "type": "rattachement_service",
+      "type": "appartenance_ministerielle",
       "start": "1980",
-      "end": "1996",
+      "end": "1996-01-10",
       "validation": "valide"
     },
     {
@@ -74472,6 +74592,60 @@
       "target": "SER-0207",
       "type": "rattachement_service",
       "start": "2001",
+      "end": "2004-11-30",
+      "validation": "valide"
+    },
+    {
+      "id": "RSE-0273",
+      "source": "SER-0151",
+      "target": "SER-0037",
+      "type": "rattachement_service",
+      "start": "1981",
+      "end": "1996-01-10",
+      "validation": "valide"
+    },
+    {
+      "id": "RSE-0274",
+      "source": "SER-0152",
+      "target": "SER-0037",
+      "type": "rattachement_service",
+      "start": "1981",
+      "end": "1996-01-10",
+      "validation": "valide"
+    },
+    {
+      "id": "RSE-0275",
+      "source": "SER-0118",
+      "target": "SER-0037",
+      "type": "rattachement_service",
+      "start": "1981",
+      "end": "2004-11-30",
+      "validation": "valide"
+    },
+    {
+      "id": "RSE-0276",
+      "source": "SER-0083",
+      "target": "SER-0037",
+      "type": "rattachement_service",
+      "start": "1996-01-11",
+      "end": "2004-11-30",
+      "validation": "valide"
+    },
+    {
+      "id": "RSE-0277",
+      "source": "SER-0209",
+      "target": "SER-0037",
+      "type": "rattachement_service",
+      "start": "1984",
+      "end": "1996",
+      "validation": "valide"
+    },
+    {
+      "id": "RSE-0278",
+      "source": "SER-0209",
+      "target": "SER-0037",
+      "type": "rattachement_service",
+      "start": "1998",
       "end": "2004-11-30",
       "validation": "valide"
     }

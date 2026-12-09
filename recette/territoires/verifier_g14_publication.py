@@ -68,6 +68,18 @@ def main():
             require(sha((ROOT/p).read_bytes())==vendor[k],"Client G16 "+p)
         require((ROOT/reader).read_bytes()==(ROOT/"recette/territoires/g16/territoires-diffusion.js").read_bytes(),"Lecteur G16")
         allowed.update({reader,*client_assets})
+    # Organismes 1.67B1 : correction indépendante de la version affichée.
+    # Seuls les deux blobs qualifiés sont admis, pas un préfixe générique.
+    organismes_ui={
+        "docs/assets/organismes.js":"896a69cc804f1e52080487065b675931e96807da",
+        "docs/organismes/index.html":"7138e6f05c6c6ca649c822c4aa826a3335d3d679",
+    }
+    if changed.intersection(organismes_ui):
+        require(set(organismes_ui)<=changed,"Livraison interface Organismes incomplète")
+        for path,blob in organismes_ui.items():
+            actual=subprocess.check_output(["git","hash-object",path],cwd=ROOT,text=True).strip()
+            require(actual==blob,"Interface Organismes non qualifiée : "+path)
+        allowed.update(organismes_ui)
     require(changed<=allowed,"Autres fichiers publics modifiés : "+str(sorted(changed-allowed)))
     for path in UI:require(("20261130-g16" if path.endswith("index.html") and reader in changed else "20261130-g14") in (ROOT/path).read_text(),"Cache "+path)
     print("G14 publication OK : 124 géométries, 118 entrées administratives, 72 associations, 14 produits ; parité exacte et fonds antérieurs inchangés.")

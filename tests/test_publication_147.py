@@ -39,6 +39,8 @@ SOURCES = {
         'fb475d0270ca74757c7d34dc97978897dccdf5b12cc10c2ec8aa3f35a65e8b98',
     'AdlFI_referentiel_1-62_lot01_huit_associations_CANDIDAT.xlsx':
         '430cef30bd9aa2cd0a70e2b6c384f9cbc91cc7aca4e8d70b53de7a666645cc52',
+    'AdlFI_referentiel_1-67B1_services_specialises_VALIDE_RECETTE.xlsx':
+        'cc8165f9cfafa0d4e9c6a53179cd471e0cf5c1dd05874648f892f2fea19df7b2',
     'AdlFI_referentiel_1-67_hierarchie_historique_lotA_VALIDE_RECETTE.xlsx':
         '64a2feea2d8f25b46e0139ab34e5d11070313385c2f8eceb485da1e5063c7177',
     'AdlFI_referentiel_1-66_hierarchie_centrale_VALIDE_RECETTE.xlsx':
@@ -61,17 +63,18 @@ class PublicationSnapshotsTests(unittest.TestCase):
         source = d['provenance']['source_filename']
         self.assertIn(source, SOURCES)
         self.assertEqual(d['provenance']['source_sha256'], SOURCES[source])
-        self.assertEqual(len(self.by_id), 957)
-        self.assertEqual(len(self.relations), 613)
+        self.assertEqual(len(self.by_id), 958)
+        self.assertEqual(len(self.relations), 619)
         self.assertEqual(d['totals']['organismes'], 751)
-        self.assertEqual(d['totals']['services'], 206)
-        self.assertEqual(d['totals']['catalog_included'], 704)
+        self.assertEqual(d['totals']['services'], 207)
+        self.assertEqual(d['totals']['catalog_included'], 705)
 
     def test_historical_publication_and_adera_correction(self):
         # Les historiques enrichis s'appliquent à toutes les versions >= 1.49.
         source = self.data['provenance']['source_filename']
-        match = re.match(r'^AdlFI_referentiel_1-(\d+)_', source)
-        is_149 = bool(match and int(match.group(1)) >= 49)
+        match = re.match(r'^AdlFI_referentiel_1-(\d+)(?:[A-Z]\d*)?_', source)
+        self.assertIsNotNone(match, 'Version du maître non reconnue')
+        is_149 = int(match.group(1)) >= 49
         histories = [
             (a['id'], h)
             for a in self.data['authorities'] if a['kind'] == 'ORG'
@@ -81,7 +84,18 @@ class PublicationSnapshotsTests(unittest.TestCase):
             h for a in self.data['authorities'] if a['kind'] == 'SER'
             for h in a['names']['history']
         ]
-        self.assertEqual(len(service_histories), 98)
+        # Le lot B1 ajoute exactement la variante éditoriale du CNRAS.
+        is_167b1 = source == 'AdlFI_referentiel_1-67B1_services_specialises_VALIDE_RECETTE.xlsx'
+        self.assertEqual(len(service_histories), 99 if is_167b1 else 98)
+        if is_167b1:
+            self.assertEqual(
+                [(a['id'], h['id']) for a in self.data['authorities']
+                 if a['kind'] == 'SER' for h in a['names']['history']
+                 if h['id'] == 'HIS-SER-0099'],
+                [('SER-0152', 'HIS-SER-0099')])
+            history = self.by_id['SER-0152']['names']['history'][0]
+            self.assertEqual(history['type'], 'variante')
+            self.assertEqual((history['start'], history['end']), (None, None))
         if is_149:
             self.assertEqual(len(histories), 144)
             self.assertEqual([(a,h['id']) for a,h in histories if h['id']=='HIS-0144'], [('ORG-0763','HIS-0144')])
