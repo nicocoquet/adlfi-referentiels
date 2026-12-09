@@ -31,11 +31,17 @@ jobs:
             'https://www.ispf.pf/content/uploads/Codes_geographiques_ce46ed21ee.xlsx' \
             --output "$RUNNER_TEMP/ispf-codes.xlsx"
           echo 'd84f9a69f2c64f744ee0719b01c4841953019d45a1fb29b8abb0db2f3f0176e6  '"$RUNNER_TEMP/ispf-codes.xlsx" | sha256sum --check
+      - name: Extraire le socle historique 176+4 (PR 73)
+        run: |
+          set -euo pipefail
+          git fetch --no-tags --depth=1 origin 2b90234bc65e80de247cf2a16071d736521a445e
+          git show '2b90234bc65e80de247cf2a16071d736521a445e:docs/data/lieux-outremer/recherche-2026.json' > "$RUNNER_TEMP/index-outremer-176-4.json"
+          test "$(git hash-object "$RUNNER_TEMP/index-outremer-176-4.json")" = 'b9116dd4e2f949dad2fa75965da87150959f4884'
       - name: Qualifier la nomenclature avant les relations insulaires
         run: |
           python3 scripts/qualifier_communes_associees_ispf.py \
             --source "$RUNNER_TEMP/ispf-codes.xlsx" \
-            --index-cog docs/data/lieux-outremer/recherche-2026.json \
+            --index-cog "$RUNNER_TEMP/index-outremer-176-4.json" \
             --sortie "$RUNNER_TEMP/ispf-associees-audit.json"
       - name: Audit des îles et double génération reproductible
         run: |

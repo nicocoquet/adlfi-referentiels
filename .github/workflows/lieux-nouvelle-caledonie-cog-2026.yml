@@ -44,12 +44,18 @@ jobs:
               (out/name).write_bytes(data)
               print('COG_NOUVELLE_CALEDONIE_SHA',name,sha)
           PY
+      - name: Extraire le socle historique 176+4 (PR 73)
+        run: |
+          set -euo pipefail
+          git fetch --no-tags --depth=1 origin 2b90234bc65e80de247cf2a16071d736521a445e
+          git show '2b90234bc65e80de247cf2a16071d736521a445e:docs/data/lieux-outremer/recherche-2026.json' > "$RUNNER_TEMP/index-outremer-176-4.json"
+          test "$(git hash-object "$RUNNER_TEMP/index-outremer-176-4.json")" = 'b9116dd4e2f949dad2fa75965da87150959f4884'
       - name: Certifier 33 codes COG et inspecter tous les épisodes depuis 1943
         run: |
           for n in 1 2; do
             python3 scripts/auditer_cog_nouvelle_caledonie_2026.py \
               --sources "$RUNNER_TEMP/cog2026" \
-              --index-public docs/data/lieux-outremer/recherche-2026.json \
+              --index-public "$RUNNER_TEMP/index-outremer-176-4.json" \
               --sortie "$RUNNER_TEMP/nouvelle-caledonie-$n.json" \
               > "$RUNNER_TEMP/resume-nc-$n.txt"
           done
