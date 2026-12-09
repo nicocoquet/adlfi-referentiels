@@ -7,6 +7,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'docs/data/organismes.json'
 SOURCES = {
+    'AdlFI_referentiel_1-68_Garance_CANDIDAT_NON_VALIDE.xlsx':
+        '1bf556bfda54344dadcb6e132c60bd2839e82ad89d015d630e02f7fd5e90535c',
     'AdlFI_referentiel_1-47_20261111_echelons_competences_Inrap.xlsx':
         '1138c330f59c91c301d0cb6a5136c1e1347fbf491a75a9bddfe7d9b9fa83df51',
     'AdlFI_referentiel_1-49_20261111_Historique_consolide.xlsx':
@@ -85,7 +87,8 @@ class PublicationSnapshotsTests(unittest.TestCase):
             for h in a['names']['history']
         ]
         # Le lot B1 ajoute exactement la variante éditoriale du CNRAS.
-        is_167b1 = source == 'AdlFI_referentiel_1-67B1_services_specialises_VALIDE_RECETTE.xlsx'
+        is_167b1 = source in ('AdlFI_referentiel_1-67B1_services_specialises_VALIDE_RECETTE.xlsx',
+                              'AdlFI_referentiel_1-68_Garance_CANDIDAT_NON_VALIDE.xlsx')
         self.assertEqual(len(service_histories), 99 if is_167b1 else 98)
         if is_167b1:
             self.assertEqual(

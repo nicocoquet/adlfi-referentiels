@@ -1,0 +1,64 @@
+{
+  "jalon": "CA09.5I.5f.8d",
+  "statut": "PARITE_OK_CANDIDAT_NON_PUBLIE",
+  "base_commit": "aa6fe502f3aaf4b33fd67790d7b838c51c8390d7",
+  "commit_recette": "d985d7bddd3370084f1bd37f5ece178138c4305a",
+  "base_sha256": "cc8165f9cfafa0d4e9c6a53179cd471e0cf5c1dd05874648f892f2fea19df7b2",
+  "candidate_sha256": "1bf556bfda54344dadcb6e132c60bd2839e82ad89d015d630e02f7fd5e90535c",
+  "base_export_sha256": "df5ce400dec157dcdf42ce4e70d74cd6b620483d9883658f2d73ed026e9bc5d0",
+  "export_sha256": "c428c9b74e3ca8e0e8fd8ccf2afacee02d949086755107f6ad0861ec5a27ebf1",
+  "export_git_blob": "9bbe497eb6668c4210c756b0dca345dbbcd61ac8",
+  "candidate_totals": {
+    "authorities": 958,
+    "organismes": 751,
+    "services": 207,
+    "catalog_included": 705,
+    "catalog_excluded": 253,
+    "service_sector_resolution": {
+      "prive": 3,
+      "public": 204
+    },
+    "service_sector_unresolved_ids": [],
+    "service_level_resolution": {
+      "cantonal": 2,
+      "communal": 56,
+      "departemental": 43,
+      "intercommunal": 24,
+      "metropolitain": 1,
+      "national": 31,
+      "not_applicable": 8,
+      "provincial": 1,
+      "regional": 39,
+      "unresolved": 2
+    },
+    "service_level_unresolved_ids": [
+      "SER-0178",
+      "SER-0202"
+    ]
+  },
+  "relations": 619,
+  "locations": 5,
+  "aliases": 3,
+  "alignements_vises": {
+    "ORG-0315": "https://rdf.archives-nationales.culture.gouv.fr/agent/003970",
+    "SER-0205": "https://rdf.archives-nationales.culture.gouv.fr/agent/005170",
+    "SER-0207": "https://rdf.archives-nationales.culture.gouv.fr/agent/005406",
+    "SER-0208": "https://rdf.archives-nationales.culture.gouv.fr/agent/005662"
+  },
+  "garance_null": 954,
+  "resources_git_blobs": {
+    "docs/schemas/organismes.schema.json": "b18b465a39ef2618acf4211cf75551f8cecba599",
+    "docs/assets/organismes.js": "cbeb781ebbf08565c99d9b1c253612bd94697fe6",
+    "docs/organismes/index.html": "508fb0d1dd0c7b03116441af764cbd2afff5a441"
+  },
+  "controles": {
+    "reproduction_b1_octets": "OK",
+    "delta_exact": "OK",
+    "schema_ancien_nouveau": "OK",
+    "syntaxe_js": "OK"
+  },
+  "reserves": [
+    "Contrôle navigateur et contrats de publication intermodules à terminer.",
+    "Aucun maître privé dans le dépôt."
+  ]
+}

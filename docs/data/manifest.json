@@ -832,9 +832,9 @@
     "organismes": {
       "status": "prototype",
       "data": "data/organismes.json",
-      "data_schema": "0.3.0",
-      "version_maitre": "1.67B1",
-      "source_sha256": "cc8165f9cfafa0d4e9c6a53179cd471e0cf5c1dd05874648f892f2fea19df7b2",
+      "data_schema": "0.4.0",
+      "version_maitre": "1.68",
+      "source_sha256": "1bf556bfda54344dadcb6e132c60bd2839e82ad89d015d630e02f7fd5e90535c",
       "autorites": 958,
       "organismes": 751,
       "services": 207,

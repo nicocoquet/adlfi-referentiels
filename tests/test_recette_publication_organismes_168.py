@@ -1,0 +1,64 @@
+"""Garance 1.68 : conservation exacte du témoin 1.67B1 et qualification des quatre ressources."""
+import copy
+import hashlib
+import json
+import subprocess
+import unittest
+from pathlib import Path
+from jsonschema import Draft202012Validator
+from recette.organismes.garance.preparer_ressources import prepare
+
+ROOT=Path(__file__).resolve().parents[1]
+BASE='aa6fe502f3aaf4b33fd67790d7b838c51c8390d7'
+REPORT=ROOT/'recette/organismes/garance/rapport_parite_168.json'
+
+def sha(raw):
+    return hashlib.sha256(raw).hexdigest()
+
+def blob(raw):
+    return hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()
+
+class Publication168(unittest.TestCase):
+    def test_exact_delta(self):
+        proof=json.loads(REPORT.read_bytes())
+        raw=(ROOT/'docs/data/organismes.json').read_bytes()
+        self.assertEqual(sha(raw),'c428c9b74e3ca8e0e8fd8ccf2afacee02d949086755107f6ad0861ec5a27ebf1')
+        self.assertEqual(sha(raw),proof['export_sha256'])
+        self.assertEqual(blob(raw),proof['export_git_blob'])
+        old_raw=subprocess.check_output(['git','show',BASE+':docs/data/organismes.json'],cwd=ROOT)
+        self.assertEqual(sha(old_raw),proof['base_export_sha256'])
+        old=json.loads(old_raw)
+        new=json.loads(raw)
+        self.assertEqual(new['provenance']['source_sha256'],proof['candidate_sha256'])
+        self.assertEqual(new['totals'],proof['candidate_totals'])
+        self.assertEqual(new['schema_version'],'0.4.0')
+        actual={a['id']:a['identifiers']['garance'] for a in new['authorities'] if a['identifiers']['garance'] is not None}
+        self.assertEqual(actual,proof['alignements_vises'])
+        self.assertEqual(len(actual),4)
+        self.assertEqual(len(set(actual.values())),4)
+        self.assertEqual(sum(a['identifiers']['garance'] is None for a in new['authorities']),954)
+        restored=copy.deepcopy(new)
+        restored['schema_version']=old['schema_version']
+        restored['provenance']=old['provenance']
+        for a in restored['authorities']:
+            del a['identifiers']['garance']
+        self.assertEqual(restored,old)
+        self.assertEqual(json.dumps(restored,ensure_ascii=False,indent=2).encode(),old_raw)
+
+    def test_public_resources_and_manifest(self):
+        proof=json.loads(REPORT.read_bytes())
+        resources=prepare(ROOT)
+        for path,expected in proof['resources_git_blobs'].items():
+            raw=(ROOT/path).read_bytes()
+            self.assertEqual(blob(raw),expected,path)
+            self.assertEqual(raw,resources[path].encode('utf-8'),path)
+        schema=json.loads((ROOT/'docs/schemas/organismes.schema.json').read_bytes())
+        Draft202012Validator(schema).validate(json.loads((ROOT/'docs/data/organismes.json').read_bytes()))
+        current=json.loads((ROOT/'docs/data/manifest.json').read_bytes())
+        previous=json.loads(subprocess.check_output(['git','show',BASE+':docs/data/manifest.json'],cwd=ROOT))
+        previous['modules']['organismes'].update(version_maitre='1.68',data_schema='0.4.0',
+                                                 source_sha256=proof['candidate_sha256'])
+        self.assertEqual(current,previous)
+
+if __name__=='__main__':
+    unittest.main()

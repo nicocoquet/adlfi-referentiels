@@ -10,8 +10,8 @@ from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[1]
 PUBLIC=ROOT/'docs/data/organismes.json'
-MASTER='AdlFI_referentiel_1-67B1_services_specialises_VALIDE_RECETTE.xlsx'
-MASTER_SHA='cc8165f9cfafa0d4e9c6a53179cd471e0cf5c1dd05874648f892f2fea19df7b2'
+MASTER='AdlFI_referentiel_1-68_Garance_CANDIDAT_NON_VALIDE.xlsx'
+MASTER_SHA='1bf556bfda54344dadcb6e132c60bd2839e82ad89d015d630e02f7fd5e90535c'
 
 
 class OrganismesPublication920Tests(unittest.TestCase):
@@ -23,7 +23,7 @@ class OrganismesPublication920Tests(unittest.TestCase):
 
     def test_provenance_and_card_counts(self):
         d=self.data
-        self.assertEqual(d['schema_version'],'0.3.0')
+        self.assertEqual(d['schema_version'],'0.4.0')
         self.assertEqual(d['provenance']['source_filename'],MASTER)
         self.assertEqual(d['provenance']['source_sha256'],MASTER_SHA)
         self.assertEqual(len(self.entities),958)

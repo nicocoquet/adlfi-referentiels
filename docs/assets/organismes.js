@@ -436,7 +436,7 @@
     r.id,...(legacyByCanonical.get(r.id)||[]),r.names.preferred,r.names.acronym,r.names.other_acronyms.join(' '),r.names.historical_free_text,
     ...r.names.history.flatMap(h=>[h.label,h.acronym]),r.geography.cities_label,
     country(r.geography.institutional_country_iso2),r.classification.bsr,r.classification.type,
-    r.identifiers.rnsr,r.identifiers.lab,r.identifiers.ror,r.website
+    r.identifiers.rnsr,r.identifiers.lab,r.identifiers.ror,r.website,r.identifiers.garance
   ].filter(Boolean).join(' ').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('fr');
   const textQuery=()=>state.q.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('fr');
   function matches(r,except=null){
@@ -553,6 +553,7 @@
     const extras=r.names.other_acronyms.length?r.names.other_acronyms.join(' · '):null;
     const kind=r.kind;
     let rnsr=r.identifiers.rnsr?link('https://rnsr.adc.education.fr/structure/'+encodeURIComponent(r.identifiers.rnsr),r.identifiers.rnsr):null;
+    const garance = typeof r.identifiers.garance === 'string' && /^https:\/\/rdf\.archives-nationales\.culture\.gouv\.fr\/agent\/[A-Za-z0-9_-]+(?![\s\S])/.test(r.identifiers.garance) ? link(r.identifiers.garance, r.identifiers.garance.split('/').pop()) : null;
     const headerLogo=r.presentation?.media?.logo
       ? `<div class="detail-brand">${assetImg(id,'Logo de '+r.names.preferred,'detail-brand-logo')}</div>` : '';
     const validationNotice=r.validation?.status==='a_verifier'
@@ -569,7 +570,7 @@
     ${territoireBlock(r)}
     <section class="detail-block"><h3>Période d'existence</h3><dl class="detail-dl">${row('Statut',esc(flagLabel(r.activity.active)))}${row('Début',esc(r.activity.start||'Non documenté'))}${row('Fin',esc(r.activity.end||'Non documentée'))}</dl></section>
     <section class="detail-block"><h3>Localisation déclarée</h3><dl class="detail-dl">${row('Pays institutionnel',esc(country(r.geography.institutional_country_iso2)))}${row('Ville(s) d’implantation',esc(r.geography.cities_label||'Non renseignée(s)'))}</dl><p class="detail-desc" style="margin-top:9px">Les villes ne constituent pas une géolocalisation vérifiée. Les établissements multi-sites ne sont pas ramenés à un point unique.</p></section>
-    <section class="detail-block"><h3>Identifiants et site web</h3><dl class="detail-dl">${row('ROR',r.identifiers.ror?link(r.identifiers.ror,r.identifiers.ror)||esc(r.identifiers.ror):'Non renseigné')}${row('RNSR',rnsr||'Non renseigné')}${row('Unité de recherche',esc(r.identifiers.lab||'Non renseigné'))}${row('IdRef',esc(r.identifiers.idref||'Non renseigné'))}${row('Wikidata',esc(r.identifiers.wikidata||'Non renseigné'))}${row('Site officiel',r.website?link(r.website,'Consulter le site officiel'):'Non renseigné')}</dl></section>
+    <section class="detail-block"><h3>Identifiants et site web</h3><dl class="detail-dl">${row('ROR',r.identifiers.ror?link(r.identifiers.ror,r.identifiers.ror)||esc(r.identifiers.ror):'Non renseigné')}${row('RNSR',rnsr||'Non renseigné')}${row('Unité de recherche',esc(r.identifiers.lab||'Non renseigné'))}${row('IdRef',esc(r.identifiers.idref||'Non renseigné'))}${row('Wikidata',esc(r.identifiers.wikidata||'Non renseigné'))}${garance?row('Archives nationales — Garance',garance):''}${row('Site officiel',r.website?link(r.website,'Consulter le site officiel'):'Non renseigné')}</dl></section>
     <section class="detail-block"><h3>Anciennes dénominations et formes historiques</h3>${nameHist||'<p class="detail-desc">Aucune ancienne dénomination validée dans le tableau dédié.</p>'}${others.length?`<p class="detail-desc" style="margin-top:8px">${others.length} autre(s) forme(s) restent documentées avec un statut de validation distinct, sans être présentées ici comme établies.</p>`:''}</section>
     ${organeHist?`<section class="detail-block"><h3>Désignations historiques d’organes</h3><p class="detail-desc">Ces appellations concernent un organe de l’autorité (par exemple son assemblée délibérante), et non un changement d’identité juridique de l’autorité elle-même.</p>${organeHist}</section>`:''}
     ${varianteHist?`<section class="detail-block"><h3>Variantes de dénomination</h3>${varianteHist}</section>`:''}
@@ -585,8 +586,8 @@
   }
   function downloadCSV(){
     const list=sortEntries(baseRecords().filter(matches));
-    const cols=['Identifiant','Nature','Nom retenu','Acronyme','Catégorie BSR','Type','Secteur','Échelon institutionnel','Périmètre de compétence','Actif','Pays institutionnel','Ville(s)','ROR','RNSR','Site officiel'];
-    const dataRows=list.map(x=>[x.id,x.kind,x.names.preferred,x.names.acronym,x.classification.bsr,x.classification.type,x.classification.sector,(x.classification.level_origin?.method==='not_applicable'?'Non applicable':x.classification.level),x.classification.territorial_competence,flagLabel(x.activity.active),x.geography.institutional_country_iso2,x.geography.cities_label,x.identifiers.ror,x.identifiers.rnsr,x.website]);
+    const cols=['Identifiant','Nature','Nom retenu','Acronyme','Catégorie BSR','Type','Secteur','Échelon institutionnel','Périmètre de compétence','Actif','Pays institutionnel','Ville(s)','ROR','RNSR','Site officiel','Garance'];
+    const dataRows=list.map(x=>[x.id,x.kind,x.names.preferred,x.names.acronym,x.classification.bsr,x.classification.type,x.classification.sector,(x.classification.level_origin?.method==='not_applicable'?'Non applicable':x.classification.level),x.classification.territorial_competence,flagLabel(x.activity.active),x.geography.institutional_country_iso2,x.geography.cities_label,x.identifiers.ror,x.identifiers.rnsr,x.website,x.identifiers.garance]);
     const cell=v=>'"'+String(v??'').replaceAll('"','""')+'"';
     const csv='\ufeff'+[cols,...dataRows].map(row=>row.map(cell).join(';')).join('\r\n');
     let url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='adlfi-referentiels-organismes-selection.csv';document.body.append(a);a.click();a.remove();URL.revokeObjectURL(url);
