@@ -30,8 +30,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Valider la syntaxe sans accès à des données géographiques
@@ -345,7 +345,7 @@ jobs:
             --sortie "$RUNNER_TEMP/geofla-2016/recette/reproduction.html"
           cmp "$RUNNER_TEMP/geofla-2016/recette/AdlFI_BFC_IGN_2015_2016.html" "$RUNNER_TEMP/geofla-2016/recette/reproduction.html"
           rm "$RUNNER_TEMP/geofla-2016/recette/reproduction.html"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: adlfi-lieux-catalogue-geofla-departements-2016
           path: ${{ runner.temp }}/geofla-2016/

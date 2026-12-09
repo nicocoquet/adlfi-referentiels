@@ -19,8 +19,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Préparer dépendances de footprint
@@ -43,7 +43,7 @@ jobs:
           assert r['publication']=={'raster':0,'geometrie':0,'autorite':0,'ark':0}
           assert r['classification_geographique']=='NON_ETABLIE'
           PY
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: adlfi-hao-sentinel2-assets
           path: ${{ runner.temp }}/hao-assets-a.json

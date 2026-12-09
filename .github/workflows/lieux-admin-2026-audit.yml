@@ -15,8 +15,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Vérifier le contrat par les tests sans réseau
@@ -102,7 +102,7 @@ jobs:
           done
           echo "COG / contours 2026 : quatre livrables publiés reproductibles à l'octet"
       - name: Archiver la recette 2026 et sa provenance (sans publier)
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: adlfi-lieux-admin-2026-contours-recette
           path: ${{ runner.temp }}/adlfi2026/recette/

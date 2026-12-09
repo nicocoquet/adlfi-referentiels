@@ -14,8 +14,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Télécharger les sources officielles Insee 2015, 2016 et 2026
@@ -118,7 +118,7 @@ jobs:
           print("COG régional audité et reproduit à l'octet")
           PY
       - name: Déposer les originaux de recette sans publier sur Pages
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: adlfi-lieux-cog-regions-2015-2016-2026-originaux
           path: ${{ runner.temp }}/regions-cog/

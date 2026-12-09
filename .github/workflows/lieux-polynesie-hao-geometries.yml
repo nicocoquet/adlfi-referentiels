@@ -21,8 +21,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Installer les moteurs géométriques épinglés
@@ -93,7 +93,7 @@ jobs:
           assert b['unites_comparees']==112
           assert len(c['unites'])==5
           PY
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: adlfi-hao-20200-geometries
           path: |

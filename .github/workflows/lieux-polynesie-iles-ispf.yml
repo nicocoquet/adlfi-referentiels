@@ -17,8 +17,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Tests locaux de refus des sources incorrectes
@@ -61,7 +61,7 @@ jobs:
           assert r['comptages']['nouveaux_ARK']==0
           print('Audit géographique descriptif reproductible ; non publié')
           PY
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: adlfi-polynesie-ispf-iles-audit
           path: ${{ runner.temp }}/ispf-iles-audit-a.json

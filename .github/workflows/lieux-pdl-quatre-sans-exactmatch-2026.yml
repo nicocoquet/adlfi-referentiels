@@ -13,12 +13,12 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 40
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           ref: ${{ github.head_ref }}
           path: referentiels
           persist-credentials: true
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           repository: frantiq/PACTOLS
           ref: 69bf9697e24cefd645a69465bbd271702786285a
@@ -28,7 +28,7 @@ jobs:
             pactols-latest-version/pactols_lieux_all/Pactols_Lieux_th17_20260722.rdf
           sparse-checkout-cone-mode: false
           persist-credentials: false
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Tester les quatre transitions COG et le respect des 1140 liens
@@ -64,7 +64,7 @@ jobs:
           assert all(x['decision_editoriale']=='NON_PRISE' and x['publication']=='AUCUNE' for x in d['dossiers'])
           print('PDL_QUATRE_SANS_EXACTMATCH_AUDIT_OK')
           PY
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: lieux-pdl-quatre-sans-exactmatch-2026
           path: ${{ runner.temp }}/PDL-QUATRE-SANS-EXACTMATCH-1.json

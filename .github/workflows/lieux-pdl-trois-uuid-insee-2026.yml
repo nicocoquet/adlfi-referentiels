@@ -13,11 +13,11 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           ref: ${{ github.head_ref }}
           persist-credentials: true
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Tester les triplets RDF obligatoires et les contradictions
@@ -52,7 +52,7 @@ jobs:
                      x['rdf_insee']['owl_sameAs'] for x in d['dossiers'])
           print('PDL_UUID_INSEE_OFFICIEL',d['bilan'])
           PY
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: lieux-pdl-uuid-insee-triples-2026
           path: |

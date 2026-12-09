@@ -22,11 +22,11 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 35
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           path: referentiels
           fetch-depth: 0
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           repository: frantiq/PACTOLS
           ref: 69bf9697e24cefd645a69465bbd271702786285a
@@ -36,7 +36,7 @@ jobs:
             pactols-latest-version/pactols_lieux_all/Pactols_Lieux_th17_20260722.rdf
           sparse-checkout-cone-mode: false
           persist-credentials: false
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Vérifier les 48 registres de décisions et les 176 liens publics
@@ -111,7 +111,7 @@ jobs:
             --index-public docs/data/lieux-outremer/recherche-2026.json \
             --public docs/data/lieux-polynesie/chronologie-cog-2026.json
       - name: Archiver la recette certifiée
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: adlfi-polynesie-48-exactmatch-publication-2026
           path: ${{ runner.temp }}/polynesie-publication-1.json

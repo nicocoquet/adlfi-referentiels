@@ -15,15 +15,15 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Interroger le catalogue officiel et vérifier les accès aux archives
         run: |
           python3 recette/territoires/inventorier_g13_geofla.py --output "$RUNNER_TEMP/g13-inventaire"
           git diff --exit-code -- docs
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         if: always()
         with:
           name: territoires-g13-inventaire
@@ -34,8 +34,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - run: python3 -m pip install --disable-pip-version-check 'shapely==2.1.2' 'py7zr==1.0.0' 'geopandas==1.1.2' 'pyproj==3.7.2'
@@ -43,7 +43,7 @@ jobs:
         run: |
           python3 recette/territoires/diagnostiquer_g13_geofla.py --output "$RUNNER_TEMP/g13-diagnostic"
           git diff --exit-code -- docs
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         if: always()
         with:
           name: territoires-g13-diagnostic
@@ -54,8 +54,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - run: python3 -m pip install --disable-pip-version-check 'shapely==2.1.2' 'py7zr==1.0.0' 'geopandas==1.1.2' 'pyproj==3.7.2' 'beautifulsoup4==4.13.4'
@@ -63,7 +63,7 @@ jobs:
         run: |
           python3 recette/territoires/comparer_g13_cog.py --output "$RUNNER_TEMP/g13-cog"
           git diff --exit-code -- docs
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         if: always()
         with:
           name: territoires-g13-cog

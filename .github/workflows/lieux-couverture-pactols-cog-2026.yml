@@ -19,8 +19,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Tests des registres et garde-fous
@@ -42,7 +42,7 @@ jobs:
           assert r['totaux']['sans_alignement_communal']==0
           assert r['ark_confirmes_non_valides']=={}
           PY
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: bilan-couverture-pactols-cog-outremer-2026
           path: ${{ runner.temp }}/couverture-a.json

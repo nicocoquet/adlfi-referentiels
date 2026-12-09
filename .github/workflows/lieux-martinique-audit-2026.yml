@@ -24,10 +24,10 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 40
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           path: referentiels
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           repository: frantiq/PACTOLS
           ref: 69bf9697e24cefd645a69465bbd271702786285a
@@ -37,7 +37,7 @@ jobs:
             pactols-latest-version/pactols_lieux_all/Pactols_Lieux_th17_20260722.rdf
           sparse-checkout-cone-mode: false
           persist-credentials: false
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Dépendances spatiales
@@ -167,7 +167,7 @@ jobs:
           },ensure_ascii=False))
           PY
       - name: Archiver les résultats de recette, sans fichier public
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: adlfi-martinique-cog-pactols-2026-lot01-recette
           path: ${{ runner.temp }}/recette1/

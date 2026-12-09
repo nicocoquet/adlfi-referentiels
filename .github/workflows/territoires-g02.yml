@@ -16,11 +16,11 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           # Rejeu de la recette historique, avant remplacement des fonds 2015 (G08).
           ref: '6b96c81e040f744732f697c96cb3408ea98d5ef6'
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Installer la version Shapely utilisée pour la qualification Lieux
@@ -38,7 +38,7 @@ jobs:
           grep -F 'ValueError: Recouvrement régional source : 11/21 :' "$RUNNER_TEMP/g02-defaut.log"
           test ! -e "$RUNNER_TEMP/g02"
           git diff --exit-code -- docs
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: territoires-g02-preuve-defaut
           path: ${{ runner.temp }}/g02-defaut.log

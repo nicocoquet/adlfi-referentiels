@@ -21,11 +21,11 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 40
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           ref: ${{ github.head_ref || github.ref_name }}
           persist-credentials: true
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Tests hors réseau et non-régression COG des quatre régions
@@ -102,7 +102,7 @@ jobs:
           python3 tests/controle_contours_normandie_2026.py \
             --source "$RUNNER_TEMP/communes-100m.geojson.gz" \
             --geo "$RUNNER_TEMP/normandie-recette-1/contours-2026-normandie.geojson"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: normandie-cog-et-contours-2026-recette
           path: ${{ runner.temp }}/normandie-recette-1/

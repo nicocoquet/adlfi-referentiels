@@ -21,8 +21,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Tests unitaires du contrat temporel
@@ -67,7 +67,7 @@ jobs:
           print("COG national 2026 : invariants, empreintes, déterminisme, sans ARK ni contours historiques : OK")
           PY
       - name: Archiver la recette seulement (hors GitHub Pages)
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: lieux-cog-national-temporel-recette-2026
           path: /tmp/lieux-cog-national/

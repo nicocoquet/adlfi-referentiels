@@ -18,13 +18,13 @@ jobs:
     timeout-minutes: 20
     steps:
       - name: Récupérer les sources de la branche
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
       - name: Préparer Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Préparer Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
           node-version: '22'
       - name: Tester la modélisation sans réseau
@@ -66,7 +66,7 @@ jobs:
           echo "Depuis site/docs : python3 -m http.server 8000" > "$RUNNER_TEMP/site/README.txt"
           echo "Ouvrir http://localhost:8000/lieux/ puis contrôler le lien /lieux/chronologie/" >> "$RUNNER_TEMP/site/README.txt"
       - name: Archiver le site de recette sans publier les candidats Pactols
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: adlfi-lieux-quatre-regions-chronologie-recette
           path: ${{ runner.temp }}/site/

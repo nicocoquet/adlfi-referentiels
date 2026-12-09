@@ -31,11 +31,11 @@ jobs:
     timeout-minutes: 40
     steps:
       - name: Code AdlFI
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           path: referentiels
       - name: Source Pactols Lieux RDF officielle épinglée (Git LFS)
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           repository: frantiq/PACTOLS
           ref: 69bf9697e24cefd645a69465bbd271702786285a
@@ -45,7 +45,7 @@ jobs:
             pactols-latest-version/pactols_lieux_all/Pactols_Lieux_th17_20260722.rdf
           sparse-checkout-cone-mode: false
           persist-credentials: false
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Bibliothèques de contrôle des contours
@@ -225,14 +225,14 @@ jobs:
           print("STATISTIQUES CHRONOLOGIE",json.dumps(stats,ensure_ascii=False,indent=2))
           PY
       - name: Archiver les états et mouvements historiques sans géométrie
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: adlfi-guyane-chronologie-cog-1943-2026-recette
           path: ${{ runner.temp }}/chrono1/
           retention-days: 30
           if-no-files-found: error
       - name: Archiver les rapports Guyane sans publier les géométries
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: adlfi-lieux-guyane-22-audit-cog-pactols-2026
           path: ${{ runner.temp }}/recette1/

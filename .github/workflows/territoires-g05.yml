@@ -16,11 +16,11 @@ jobs:
     steps:
       # Rejouer le prototype historique avec son propre jeu de tests.
       # La recette de publication contrôle séparément le site courant.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           ref: 'a4771f116a56c43c8aedf331660c89fc52b0db02'
           fetch-depth: 0
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - run: |
@@ -49,7 +49,7 @@ jobs:
           git diff --exit-code -- docs
       - name: Recette Chromium intégrée
         run: python3 recette/territoires/g05/test_prototype_navigateur.py --site "$RUNNER_TEMP/site-g05" --captures "$RUNNER_TEMP/captures-g05"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         if: always()
         with:
           name: territoires-g05-captures

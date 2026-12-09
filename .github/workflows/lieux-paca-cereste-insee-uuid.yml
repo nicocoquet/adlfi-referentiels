@@ -13,11 +13,11 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 12
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           ref: ${{ github.head_ref }}
           persist-credentials: true
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Tester la valeur probatoire du code INSEE
@@ -40,7 +40,7 @@ jobs:
               assert a['decision_documentaire']=='CORRESPONDANCE_UUID_CODE_NON_DEMONTREE'
           print("CERESTE_UUID_AUDIT_NON_PUBLIANT_OK",a['decision_documentaire'])
           PY
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: lieux-paca-cereste-uuid-officiel-2026
           path: ${{ runner.temp }}/CERESTE-UUID-INSEE-AUDIT-2026.json

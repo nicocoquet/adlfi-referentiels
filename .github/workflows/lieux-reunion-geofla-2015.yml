@@ -19,8 +19,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 35
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Installer libarchive et les bibliothèques SIG
@@ -165,7 +165,7 @@ jobs:
           },ensure_ascii=False,indent=2))
           PY
       - name: Archiver le rapport numérique sans contours
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: adlfi-reunion-geofla2015-vs-etalab2026-audit
           path: ${{ runner.temp }}/rapport-1.json

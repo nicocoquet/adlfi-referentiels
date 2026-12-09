@@ -25,8 +25,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: "Tests des catégories COG : circonscription, non commune"
@@ -116,7 +116,7 @@ jobs:
           print('WALLIS_986 : 3 CIR, 0 commune, 212 exactMatch communaux conservés — OK')
           PY
       - name: Archiver rapport hors du site public
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: adlfi-wallis-futuna-cog2026-preinstruction
           path: ${{ runner.temp }}/wallis-futuna-1.json

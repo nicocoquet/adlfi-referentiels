@@ -19,8 +19,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - run: python3 -m pip install 'pyshp==2.3.1'
@@ -69,7 +69,7 @@ jobs:
           assert r['publication']=={'contours':0,'ark':0,'autorites':0}
           assert r['independance_des_geometries']=='NON_ETABLIE'
           PY
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: adlfi-geopf-provenance-2022
           path: |

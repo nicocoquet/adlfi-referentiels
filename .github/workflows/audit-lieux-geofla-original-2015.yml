@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Découvrir le fichier d'archive exact sur le site de téléchargement IGN
         run: |
           mkdir -p "$RUNNER_TEMP/geofla-original"
@@ -171,7 +171,7 @@ jobs:
           cmp "$RUNNER_TEMP/geofla-original/recette/AdlFI_BFC_IGN_2015_ODS_2016.html" \
               "$RUNNER_TEMP/geofla-original/recette/reproduction.html"
           rm "$RUNNER_TEMP/geofla-original/recette/reproduction.html"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         if: always()
         with:
           name: adlfi-geofla-2015-source-primaire-inventaire

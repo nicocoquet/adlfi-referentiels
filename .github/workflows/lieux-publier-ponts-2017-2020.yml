@@ -18,8 +18,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 18
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Installer la recette SIG et Chromium
@@ -115,7 +115,7 @@ jobs:
           python3 tests/test_lieux_publication_navigateur.py
       - name: Archiver le rendu sans publier encore sur main
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: adlfi-lieux-2017-2020-recette-pages
           path: |

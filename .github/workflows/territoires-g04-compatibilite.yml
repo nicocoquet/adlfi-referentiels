@@ -12,11 +12,11 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           # Rejeu de la recette historique, avant remplacement des fonds 2015 (G08).
           ref: '6b96c81e040f744732f697c96cb3408ea98d5ef6'
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - run: python3 -m pip install --disable-pip-version-check 'shapely==2.1.2'
@@ -25,7 +25,7 @@ jobs:
           set -euo pipefail
           python3 recette/territoires/preparer_compatibilite_g04.py --input recette/territoires/produits-g04/g02b --output "$RUNNER_TEMP/g04-compatibilite"
           git diff --exit-code -- docs
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: territoires-g04-compatibilite
           path: ${{ runner.temp }}/g04-compatibilite/

@@ -17,8 +17,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Tester distinction communes/provinces/aires coutumières
@@ -89,7 +89,7 @@ jobs:
           assert d['bilan']['aires_coutumieres_deduites_des_communes']==0
           print('NOUVELLE_CALEDONIE_CONTRATS',d['Poya'],d['bilan'])
           PY
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: adlfi-nouvelle-caledonie-cog2026-33-communes-preinstruction
           path: ${{ runner.temp }}/nouvelle-caledonie-1.json

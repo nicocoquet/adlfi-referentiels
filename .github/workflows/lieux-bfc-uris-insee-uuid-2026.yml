@@ -17,10 +17,10 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           path: referentiels
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           repository: frantiq/PACTOLS
           ref: 69bf9697e24cefd645a69465bbd271702786285a
@@ -30,7 +30,7 @@ jobs:
             pactols-latest-version/pactols_lieux_all/Pactols_Lieux_th17_20260722.rdf
           sparse-checkout-cone-mode: false
           persist-credentials: false
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Tests de non-validation et de reconnaissance des UUID
@@ -76,7 +76,7 @@ jobs:
             "concerne_bfc":d["concepts_uuid_concernant_potentiellement_BFC"],
             "val_d_usiers":d["candidats_val_d_usiers_25060"]},ensure_ascii=False))
           PY
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: audit-insee-uuid-pactols-bfc-2026
           path: /home/runner/work/_temp/insee-uuid-bfc-1.json

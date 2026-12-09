@@ -18,8 +18,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12.16'
       - name: Installer Chromium et Playwright
@@ -30,7 +30,7 @@ jobs:
         run: |
           python3 recette/territoires/g16/benchmark.py --docs docs --output "$RUNNER_TEMP/g16-performances"
           git diff --exit-code -- docs
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         if: always()
         with:
           name: territoires-g16-4-performances-NON-PUBLIE

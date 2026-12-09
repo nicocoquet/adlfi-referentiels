@@ -15,10 +15,10 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           path: referentiels
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Installer Shapely
@@ -60,7 +60,7 @@ jobs:
           assert b["contours_historiques_inferes"]==0
           print("COM_83_RECETTE_OK",json.dumps(b,ensure_ascii=False,sort_keys=True))
           PY
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: audit-com-83-contours-2026-sans-polygones
           path: ${{ runner.temp }}/rapport-com-83-1.json

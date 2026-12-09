@@ -17,8 +17,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Tests indépendants du réseau
@@ -39,7 +39,7 @@ jobs:
             --archive "$RUNNER_TEMP/ispf-geojson.zip" \
             --sortie "$RUNNER_TEMP/geojson-preflight-b.json"
           cmp "$RUNNER_TEMP/geojson-preflight-a.json" "$RUNNER_TEMP/geojson-preflight-b.json"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: adlfi-polynesie-geojson-preflight
           path: ${{ runner.temp }}/geojson-preflight-a.json

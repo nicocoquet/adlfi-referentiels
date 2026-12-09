@@ -18,11 +18,11 @@ jobs:
     timeout-minutes: 20
     steps:
       - name: Récupérer le référentiel AdlFI
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           path: referentiels
       - name: Récupérer l'export officiel Pactols Lieux depuis Git LFS
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           repository: frantiq/PACTOLS
           ref: 69bf9697e24cefd645a69465bbd271702786285a
@@ -43,7 +43,7 @@ jobs:
             --lieux-json docs/data/lieux.json \
             --output-dir "$RUNNER_TEMP/pactols-lieux-audit"
       - name: Conserver les résultats de revue hors du site
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: audit-pactols-lieux-20260722
           path: ${{ runner.temp }}/pactols-lieux-audit/
