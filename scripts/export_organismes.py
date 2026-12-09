@@ -38,7 +38,7 @@ def column_number(cell: str) -> int:
     return index - 1
 
 
-def parse_workbook(path: Path) -> dict[str,list[dict]]:
+def parse_workbook(path: Path, *, headers=None) -> dict[str,list[dict]]:
     with zipfile.ZipFile(path) as z:
         wb = ET.fromstring(z.read('xl/workbook.xml'))
         rels = ET.fromstring(z.read('xl/_rels/workbook.xml.rels'))
@@ -71,6 +71,8 @@ def parse_workbook(path: Path) -> dict[str,list[dict]]:
                 if record: values.append(record)
             if not values: sheets[name] = []; continue
             header = values[0]
+            if headers is not None:
+                headers[name] = set(header.values())
             if len(set(header.values())) != len(header):
                 raise ValueError('En-têtes dupliqués dans ' + name)
             sheets[name] = [{str(header[c]):v for c,v in row.items() if c in header and v not in ('',None)} for row in values[1:]]
@@ -183,8 +185,44 @@ def authority_validation(row: dict, ident: str) -> dict:
     return {'status':raw, 'established':validated}
 
 
+GARANCE_URI = re.compile(r'https://rdf\.archives-nationales\.culture\.gouv\.fr/agent/[A-Za-z0-9_-]+')
+
+def collect_garance(sheets, headers):
+    """None = ancien contrat ; dict = nouveau contrat, même sans URI.
+    Les URI sont des identifiants canoniques, pas des rapprochements inférés.
+    La validation éditoriale demeure dans la recette privée du maître.
+    """
+    sources = (('Organismes', 'organisme_id'), ('Services', 'service_id'))
+    enabled = ['identifiant_garance' in headers.get(name, set()) for name, _ in sources]
+    if not any(enabled):
+        return None
+    if not all(enabled):
+        raise ValueError('Garance : colonne identifiant_garance requise dans les deux feuilles')
+    result = {}
+    seen = set()
+    for name, id_field in sources:
+        for row in sheets[name]:
+            uri = row.get('identifiant_garance')
+            if uri is None:
+                continue
+            ident = value(row, id_field)
+            if not ident:
+                raise ValueError('Garance : URI sans identifiant AdlFI')
+            if not isinstance(uri, str) or not GARANCE_URI.fullmatch(uri):
+                raise ValueError(f'URI Garance invalide : {ident} / {uri!r}')
+            if uri in seen:
+                raise ValueError(f'URI Garance dupliquée : {uri}')
+            if ident in result:
+                raise ValueError(f'Identifiant AdlFI dupliqué : {ident}')
+            result[ident] = uri
+            seen.add(uri)
+    return result
+
+
 def build(source: Path):
-    sh=parse_workbook(source)
+    headers = {}
+    sh=parse_workbook(source, headers=headers)
+    garance = collect_garance(sh, headers)
     names={}
     for sheet,kind in [('Organismes','ORG'),('Services','SER')]:
         for row in sh[sheet]:
@@ -306,6 +344,8 @@ def build(source: Path):
                 'quality':{'activity_unknown':active is None,'end_missing':active is False and not normdate(value(r,'date_fin')),
                            'city_unrecorded':not bool(city),'country_unrecorded':not bool(country),
                            'no_website':not bool(site)}}
+            if garance is not None:
+                rec['identifiers']['garance'] = garance.get(ident)
             if rec['classification']['territorial_competence'] not in (None, 'national', 'interregional', 'regional', 'departemental', 'intercommunal', 'communal', 'local'):
                 raise ValueError(f"Périmètre de compétence inconnu pour {ident}: {rec['classification']['territorial_competence']}")
             entities.append(rec)
@@ -333,7 +373,7 @@ def build(source: Path):
         if os.environ.get('SOURCE_DATE_EPOCH') else dt.date.today())
     # No unverified relation automatically converted into an established institutional fact.
     by_kind=Counter(x['kind'] for x in entities)
-    public={'schema_version':'0.3.0','dataset':'adlfi-referentiels/organismes',
+    public={'schema_version':('0.4.0' if garance is not None else '0.3.0'),'dataset':'adlfi-referentiels/organismes',
         'provenance':{'source_filename':source.name,'source_sha256':hashlib.sha256(source.read_bytes()).hexdigest(),
                       'exported_at_utc':dt.datetime.fromtimestamp(int(os.environ['SOURCE_DATE_EPOCH']),dt.timezone.utc).isoformat(timespec='seconds') if os.environ.get('SOURCE_DATE_EPOCH') else None,
                       'caution':'Villes déclarées non géocodées ; seules les relations validées sont présentées comme établies. Les statuts historiques non validés sont signalés comme provisoires. Le secteur des SER est déduit des rattachements validés, sauf attribution directe documentée dans le maître pour des services historiques, sans attribuer ce secteur à une date donnée. L’échelon institutionnel des SER est résolu par les rattachements validés applicables, indépendamment du périmètre de compétence.'},
