@@ -1,0 +1,135 @@
+{
+  "schema": "adlfi.ca.ca09.institutions.regional-complement.v1",
+  "status": "DOCUMENTATION_CANDIDATE_NON_PUBLIABLE",
+  "publication_authorized": false,
+  "sources": [
+    {
+      "id": "CA09-5-D23",
+      "author": "Stéphane Deschamps",
+      "title": "Le service régional de l’archéologie de la DRAC de Bretagne",
+      "journal": "Mémoires de la Société d'histoire et d'archéologie de Bretagne",
+      "year": 2011,
+      "pages": "417-433",
+      "locator": "p. 421, note 8",
+      "pdf_page": 5,
+      "uri": "https://m.shabretagne.com/scripts/files/5f462c8b037c23.57539073/2011_21.pdf",
+      "qualification": "PUBLICATION_RETROSPECTIVE_PDF_EDITEUR_NOTE_8_COLLATIONNEE_VISUELLEMENT"
+    },
+    {
+      "id": "CA09-5-D24",
+      "title": "Chronique bibliographique : les publications récentes (1985-1987) sur la préhistoire et l'archéologie historique de la Bretagne",
+      "journal": "Revue archéologique de l'Ouest",
+      "volume": 5,
+      "year": 1988,
+      "uri": "https://www.persee.fr/doc/rao_0767-709x_1988_num_5_1_927",
+      "qualification": "EXTRAIT_INDEXE_AFFILIATION_FACSIMILE_NON_COLLATIONNE"
+    },
+    {
+      "id": "CA09-5-D25",
+      "author": "Alain Ferdière",
+      "title": "Le Rapport Querrien : Pour une nouvelle politique du patrimoine",
+      "journal": "Les Nouvelles de l'archéologie",
+      "year": 1982,
+      "number": 10,
+      "pages": "52-55",
+      "locator": "p. 52, point 5",
+      "doi": "10.3406/nda.1982.2062",
+      "uri": "https://www.persee.fr/doc/nda_0242-7702_1982_num_10_1_2062",
+      "qualification": "COMPTE_RENDU_CONTEMPORAIN_TEXTE_INDEXE_P52_CONSULTE"
+    },
+    {
+      "id": "CA09-5-D26",
+      "author": "Max Querrien",
+      "title": "Pour une nouvelle politique du patrimoine",
+      "year": 1982,
+      "publisher": "La Documentation française",
+      "qualification": "OUVRAGE_CITE_NON_CONSULTE"
+    },
+    {
+      "id": "CA09-5-D27",
+      "authors": [
+        "A. Querrien",
+        "A. Schnapp"
+      ],
+      "title": "Second rapport sur la politique de la recherche archéologique en France (Extraits)",
+      "journal": "Les Nouvelles de l'archéologie",
+      "year": 1984,
+      "number": 16,
+      "pages": "7-48",
+      "doi": "10.3406/nda.1984.1306",
+      "uri": "https://www.persee.fr/doc/nda_0242-7702_1984_num_16_1_1306",
+      "qualification": "NOTICE_ET_PREMIERE_PAGE_CONSULTEES_EXTRAIT_INDEXE_SUR_FUSION_A_LOCALISER"
+    }
+  ],
+  "assertions": [
+    {
+      "id": "CA09-5-A27",
+      "type": "REUNION_EFFECTIVE_P_H_RAPPORTEE",
+      "region": "CA09-REG-07",
+      "source": "CA09-5-D23",
+      "locator": "p. 421, n. 8",
+      "year": 1983,
+      "month": null,
+      "day": null,
+      "qualification": "SOURCE_RETROSPECTIVE_EXPLICITE",
+      "note": "Réorganisation après le départ de René Sanquer; service unifié dirigé par Charles-Tanguy Le Roux assisté de Michel Clément. Pas de date exacte, acte constitutif ni alignement d'autorité déduit.",
+      "corroborations": [
+        "CA09-5-A17",
+        "CA09-5-A28"
+      ]
+    },
+    {
+      "id": "CA09-5-A28",
+      "type": "DENOMINATION_COMMUNE_ATTESTEE_DANS_AFFILIATION",
+      "region": "CA09-REG-07",
+      "source": "CA09-5-D24",
+      "bibliographic_year": 1988,
+      "reference_date": null,
+      "label": "Direction des Antiquités historiques et préhistoriques",
+      "qualification": "TEXTE_INDEXE_PARTIEL",
+      "note": "Corroboration de la dénomination commune; ne date pas la fusion."
+    },
+    {
+      "id": "CA09-5-A29",
+      "type": "PROPOSITION_FUSION_NATIONALE",
+      "scope": "NATIONAL",
+      "source": "CA09-5-D25",
+      "locator": "p. 52, point 5",
+      "year": 1982,
+      "qualification": "COMPTE_RENDU_CONTEMPORAIN",
+      "note": "Proposition du rapport Max Querrien, non acte constitutif. Ne pas inférer de causalité directe avec les réorganisations de 1983."
+    }
+  ],
+  "regional_additions": [
+    {
+      "region": "CA09-REG-07",
+      "fusion_reported_year": 1983,
+      "fusion_effective_exact": null,
+      "source_assertions": [
+        "CA09-5-A27",
+        "CA09-5-A28"
+      ],
+      "primary_confirmation": false
+    }
+  ],
+  "lacunes": [
+    {
+      "document": "Marc Gauthier, Organisation et réglementation de la recherche archéologique en France, 1989, p. 462-463",
+      "source": "CA09-5-D22",
+      "status": "NON_ACQUIS_UTILISATEUR_SANS_ACCES_ACTUEL",
+      "blocking": false
+    },
+    {
+      "document": "Max Querrien, Pour une nouvelle politique du patrimoine, 1982, chapitre archéologie",
+      "source": "CA09-5-D26",
+      "status": "ORIGINAL_NON_CONSULTE",
+      "blocking": false
+    }
+  ],
+  "limits": [
+    "Pas de date exacte déduite des millésimes bibliographiques.",
+    "Aucune assimilation de fusion à la dénomination SRA.",
+    "Aucune modification de la matrice initiale ni des autorités; complément documentaire à consolider.",
+    "Ne pas identifier les dix régions du chiffre rapporté par Trapp sur la seule base de mentions nominatives."
+  ]
+}

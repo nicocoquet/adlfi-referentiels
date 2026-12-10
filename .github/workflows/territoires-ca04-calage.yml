@@ -1,0 +1,46 @@
+name: CA04.3A — préparation du raster pilote et recette affine
+on:
+  pull_request:
+    paths:
+      - 'recette/territoires/ca/preparer_ca04_calage.py'
+      - 'recette/territoires/ca/ca04-gcp-sainte-foy-CANDIDAT.json'
+      - '.github/workflows/territoires-ca04-calage.yml'
+      - 'recette/territoires/ca/projeter_ca02_f05a.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preparation:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Installer les outils de rendu et de géomatique
+        run: python3 -m pip install 'PyMuPDF==1.26.5' 'numpy==2.2.6' 'shapely==2.1.2' 'pyproj==3.7.2'
+      - name: Acquérir le volume 50 de la collection officielle
+        run: |
+          set -euo pipefail
+          curl --fail --location --show-error --silent --retry 3 --retry-all-errors --connect-timeout 20 --max-time 240 'https://treaties.un.org/doc/Publication/UNTS/Volume%2050/v50.pdf' -o "$RUNNER_TEMP/v50.pdf"
+          printf '%s  %s\n' e12719f6020096bd25ffc55f5dd18dd3038b3ebecf0d0951e1c4e2c9dd3e2f0c "$RUNNER_TEMP/v50.pdf" | sha256sum --check
+      - name: Rejouer le calage sur les douze GCP candidats et contrôler le test synthétique
+        run: |
+          set -euo pipefail
+          for n in 1 2; do
+            python3 recette/territoires/ca/preparer_ca04_calage.py --pdf "$RUNNER_TEMP/v50.pdf" --output "$RUNNER_TEMP/ca04-3a-$n" --gcp recette/territoires/ca/ca04-gcp-sainte-foy-CANDIDAT.json
+          done
+          diff -rq "$RUNNER_TEMP/ca04-3a-1" "$RUNNER_TEMP/ca04-3a-2"
+          git diff --exit-code -- docs/
+          test -z "$(git status --porcelain -- docs/)"
+      - name: Archiver uniquement les métadonnées et le rapport
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: CA04-3A-metadonnees-calage-NON-VALIDE
+          path: |
+            ${{ runner.temp }}/ca04-3a-1/rapport_CA04_3A.json
+            ${{ runner.temp }}/ca04-3a-1/private_raster/raster.json
+          retention-days: 30
+          if-no-files-found: warn

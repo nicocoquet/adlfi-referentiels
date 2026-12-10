@@ -1,0 +1,1635 @@
+{
+  "base_commit": "e20e8b580119ae8794d51b06591b3927be91e9a6",
+  "date_collation": "2026-12-02",
+  "statut": "qualification_documentaire_ciblee_non_publication",
+  "assets": [
+    {
+      "filename": "1941 — JO du 15 octobre, p. 4438-4440.pdf",
+      "sha256": "409f4a46fa7f43be13dded291e539f85b75fb993a1c8c006539668adb2a74825",
+      "pages": 3,
+      "source_ids": [
+        "CA-S39"
+      ]
+    },
+    {
+      "filename": "1945 — JO du 14 septembre, p. 5750 — ordonnance 45-2092.pdf",
+      "sha256": "d60dbf8370612bcfe8d10db7050c64840361f783a9c0b0e535872b1ffc4c6080",
+      "pages": 1,
+      "source_ids": [
+        "CA-S45"
+      ]
+    },
+    {
+      "filename": "1957 — JO du 2 avril, p. 3463.pdf",
+      "sha256": "ab4396f932d74f0721ecf49c9880c9609f55ebdcc022eadce4c3a7494e092678",
+      "pages": 1,
+      "source_ids": [
+        "CA-S09"
+      ]
+    },
+    {
+      "filename": "1957 — JO du 5 mars, p. 2448.pdf",
+      "sha256": "0c28d2846f6039bb00c506f5f9d3e639a2e78f383ffb494014a3ed2410c588f6",
+      "pages": 1,
+      "source_ids": [
+        "CA-S08"
+      ]
+    },
+    {
+      "filename": "1960 — JO du 3 juin, décret 60-516 et annexes.pdf",
+      "sha256": "3c43b72cf6af826e1edcfc907c47313aca046ebf7119fdfca7f0cc273c20c9db",
+      "pages": 11,
+      "source_ids": [
+        "CA-S40"
+      ]
+    },
+    {
+      "filename": "1961 — JO du 13 décembre, p. 11437-11438.pdf",
+      "sha256": "490d8c90e50603fadea15039e9996bf4a69ded34345b080f26f1e05bfed19070",
+      "pages": 2,
+      "source_ids": [
+        "CA-S42",
+        "CA-S43"
+      ]
+    },
+    {
+      "filename": "1978 — JO du 9 novembre, p. 3797-3799.pdf",
+      "sha256": "1450ff2fce2dd1829529932315ccef3da73d7e095e54e13cfdb7becee5fef8ed",
+      "pages": 3,
+      "source_ids": [
+        "CA-S44"
+      ]
+    },
+    {
+      "filename": "1991 — JO du 20 août, p. 10958.pdf",
+      "sha256": "864fe32f107ac3a46510babc4690d50e1c7bd7dbca893a80d7724493ea0e9a6a",
+      "pages": 1,
+      "source_ids": [
+        "CA-S41"
+      ]
+    }
+  ],
+  "sources_nouvelles": [
+    {
+      "id": "CA-S39",
+      "gap": "GAP-05",
+      "title": "Loi du 27 septembre 1941 portant réglementation des fouilles archéologiques",
+      "numero": "4011 (41-4011 dans Légifrance)",
+      "date_acte": "1941-09-27",
+      "date_publication": "1941-10-15",
+      "numero_jo": "283",
+      "pagination": "4438–4440",
+      "rubrique": "Lois",
+      "lieu": "Vichy",
+      "date_effet_rapportee": null,
+      "nor": null,
+      "fichier_signale": "JODEF_19411015_283.pdf",
+      "uri": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571418/1945-09-14",
+      "statut": "fac_simile_acquis_collation_des_champs_cibles",
+      "date_effet": null,
+      "assets": [
+        "409f4a46fa7f43be13dded291e539f85b75fb993a1c8c006539668adb2a74825"
+      ]
+    },
+    {
+      "id": "CA-S40",
+      "gap": "GAP-06",
+      "title": "Décret n°60-516 du 2 juin 1960 portant harmonisation des circonscriptions administratives",
+      "numero": "60-516",
+      "date_acte": "1960-06-02",
+      "date_publication": "1960-06-03",
+      "numero_jo": "129",
+      "pagination": "5007–5017",
+      "rubrique": null,
+      "lieu": "Paris",
+      "date_effet_rapportee": null,
+      "nor": null,
+      "fichier_signale": "JORF_19600603_129.pdf",
+      "uri": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000521765",
+      "statut": "fac_simile_acquis_collation_des_champs_cibles",
+      "date_effet": "1960-06-03",
+      "assets": [
+        "3c43b72cf6af826e1edcfc907c47313aca046ebf7119fdfca7f0cc273c20c9db"
+      ]
+    },
+    {
+      "id": "CA-S41",
+      "gap": "GAP-08",
+      "title": "Décret n°91-786 du 14 août 1991 pris pour l’application de l’article 24 de la loi du 27 septembre 1941 portant réglementation des fouilles archéologiques",
+      "numero": "91-786",
+      "date_acte": "1991-08-14",
+      "date_publication": "1991-08-20",
+      "numero_jo": "193",
+      "pagination": "10958",
+      "rubrique": "Ministère de la Culture et de la Communication",
+      "lieu": "Paris",
+      "date_effet_rapportee": null,
+      "nor": "MCCB9100456D",
+      "fichier_signale": "JORF_19910820_193.pdf",
+      "uri": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000538711",
+      "statut": "fac_simile_acquis_collation_des_champs_cibles",
+      "date_effet": null,
+      "assets": [
+        "864fe32f107ac3a46510babc4690d50e1c7bd7dbca893a80d7724493ea0e9a6a"
+      ]
+    },
+    {
+      "id": "CA-S42",
+      "gap": "GAP-12",
+      "title": "Décret n°61-1354 du 12 décembre 1961 portant création d’académies à Nantes, Orléans et Reims",
+      "numero": "61-1354",
+      "date_acte": "1961-12-12",
+      "date_publication": "1961-12-13",
+      "numero_jo": "292",
+      "pagination": "11437",
+      "rubrique": "Ministère de l’Éducation nationale",
+      "lieu": null,
+      "date_effet_rapportee": "1962-01-01",
+      "nor": null,
+      "fichier_signale": "JORF_19611213_292.pdf",
+      "uri": null,
+      "statut": "fac_simile_acquis_collation_des_champs_cibles",
+      "date_effet": "1962-01-01",
+      "assets": [
+        "490d8c90e50603fadea15039e9996bf4a69ded34345b080f26f1e05bfed19070"
+      ]
+    },
+    {
+      "id": "CA-S43",
+      "gap": "GAP-12",
+      "title": "Décret n°61-1355 du 12 décembre 1961 modifiant les circonscriptions académiques métropolitaines",
+      "numero": "61-1355",
+      "date_acte": "1961-12-12",
+      "date_publication": "1961-12-13",
+      "numero_jo": "292",
+      "pagination": "11437–11438",
+      "rubrique": "Ministère de l’Éducation nationale",
+      "lieu": null,
+      "date_effet_rapportee": "1962-01-01",
+      "nor": null,
+      "fichier_signale": "JORF_19611213_292.pdf",
+      "uri": null,
+      "statut": "fac_simile_acquis_collation_des_champs_cibles",
+      "date_effet": "1962-01-01",
+      "assets": [
+        "490d8c90e50603fadea15039e9996bf4a69ded34345b080f26f1e05bfed19070"
+      ]
+    },
+    {
+      "id": "CA-S44",
+      "gap": "GAP-13",
+      "title": "Décret n°78-1063 du 7 novembre 1978 relatif au conseil supérieur de la recherche archéologique",
+      "numero": "78-1063",
+      "date_acte": "1978-11-07",
+      "date_publication": "1978-11-09",
+      "numero_jo": "262",
+      "pagination": "3797–3799",
+      "rubrique": "Ministère de la Culture et de la Communication",
+      "lieu": "Paris",
+      "date_effet_rapportee": null,
+      "nor": null,
+      "fichier_signale": "JORF_19781109_262.pdf",
+      "uri": "https://www.persee.fr/doc/galia_0016-4119_1978_num_36_2_1654",
+      "statut": "fac_simile_acquis_collation_des_champs_cibles",
+      "date_effet": null,
+      "assets": [
+        "1450ff2fce2dd1829529932315ccef3da73d7e095e54e13cfdb7becee5fef8ed"
+      ]
+    },
+    {
+      "id": "CA-S45",
+      "gap": "GAP-04",
+      "title": "Ordonnance n° 45-2092 du 13 septembre 1945 portant validation de l'acte dit loi du 27 septembre 1941 relatif à la réglementation des fouilles archéologiques et constatant la nullité de l'acte dit loi du 21 janvier 1942 tendant à assurer la coordination des recherches archéologiques sur le territoire métropolitain",
+      "numero": "45-2092",
+      "date_acte": "1945-09-13",
+      "date_publication": "1945-09-14",
+      "numero_jo": "216",
+      "pagination": "5750",
+      "lieu": "Paris",
+      "date_effet": null,
+      "statut": "fac_simile_acquis_collation_des_champs_cibles",
+      "assets": [
+        "d60dbf8370612bcfe8d10db7050c64840361f783a9c0b0e535872b1ffc4c6080"
+      ]
+    }
+  ],
+  "signatures": [
+    {
+      "source_id": "CA-S39",
+      "person_id": "CA-P-SIG-001",
+      "nom_normalise_propose": "Philippe Pétain",
+      "role": "signature",
+      "qualite_proposee": "Maréchal de France, chef de l’État français",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.4440"
+    },
+    {
+      "source_id": "CA-S39",
+      "person_id": "CA-P-SIG-003",
+      "nom_normalise_propose": "Pierre Pucheu",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre secrétaire d’État à l’Intérieur",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.4440"
+    },
+    {
+      "source_id": "CA-S39",
+      "person_id": "CA-P-SIG-021",
+      "nom_normalise_propose": "Joseph Barthélemy",
+      "role": "contresignature",
+      "qualite_proposee": "Garde des sceaux, ministre secrétaire d’État à la Justice",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.4440"
+    },
+    {
+      "source_id": "CA-S39",
+      "person_id": "CA-P-SIG-004",
+      "nom_normalise_propose": "Jérôme Carcopino",
+      "role": "contresignature",
+      "qualite_proposee": "Secrétaire d’État à l’Éducation nationale et à la Jeunesse",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.4440"
+    },
+    {
+      "source_id": "CA-S40",
+      "person_id": "CA-P-SIG-005",
+      "nom_normalise_propose": "Charles de Gaulle",
+      "role": "signature",
+      "qualite_proposee": "Président de la République",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.5007"
+    },
+    {
+      "source_id": "CA-S40",
+      "person_id": "CA-P-SIG-026",
+      "nom_normalise_propose": "Michel Debré",
+      "role": "contresignature",
+      "qualite_proposee": "Premier ministre",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.5007"
+    },
+    {
+      "source_id": "CA-S40",
+      "person_id": "CA-P-SIG-033",
+      "nom_normalise_propose": "Pierre Chatenet",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre de l’Intérieur",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.5007"
+    },
+    {
+      "source_id": "CA-S40",
+      "person_id": "CA-P-SIG-041",
+      "nom_normalise_propose": "Wilfrid Baumgartner",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre des Finances et des Affaires économiques",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.5007"
+    },
+    {
+      "source_id": "CA-S40",
+      "person_id": "CA-P-SIG-038",
+      "nom_normalise_propose": "Robert Buron",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre des Travaux publics et des Transports",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.5007"
+    },
+    {
+      "source_id": "CA-S40",
+      "person_id": "CA-P-SIG-019",
+      "nom_normalise_propose": "Jean-Marcel Jeanneney",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre de l’Industrie",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.5007",
+      "forme_imprimee": "JEAN-MARCEL JEANNENEY"
+    },
+    {
+      "source_id": "CA-S40",
+      "person_id": "CA-P-SIG-018",
+      "nom_normalise_propose": "Henri Rochereau",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre de l’Agriculture",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.5007"
+    },
+    {
+      "source_id": "CA-S40",
+      "person_id": "CA-P-SIG-029",
+      "nom_normalise_propose": "Paul Bacon",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre du Travail",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.5007"
+    },
+    {
+      "source_id": "CA-S40",
+      "person_id": "CA-P-SIG-016",
+      "nom_normalise_propose": "Bernard Chenot",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre de la Santé publique et de la Population",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.5007"
+    },
+    {
+      "source_id": "CA-S40",
+      "person_id": "CA-P-SIG-035",
+      "nom_normalise_propose": "Pierre Sudreau",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre de la Construction",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.5007"
+    },
+    {
+      "source_id": "CA-S40",
+      "person_id": "CA-P-SIG-037",
+      "nom_normalise_propose": "Raymond Triboulet",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre des Anciens combattants et Victimes de guerre",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.5007"
+    },
+    {
+      "source_id": "CA-S40",
+      "person_id": "CA-P-SIG-027",
+      "nom_normalise_propose": "Michel Maurice-Bokanowski",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre des Postes et Télécommunications",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.5007"
+    },
+    {
+      "source_id": "CA-S40",
+      "person_id": "CA-P-SIG-022",
+      "nom_normalise_propose": "Joseph Fontanet",
+      "role": "contresignature",
+      "qualite_proposee": "Secrétaire d’État au Commerce intérieur",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.5007"
+    },
+    {
+      "source_id": "CA-S41",
+      "person_id": "CA-P-SIG-042",
+      "nom_normalise_propose": "Édith Cresson",
+      "role": "signature",
+      "qualite_proposee": "Premier ministre",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.10958"
+    },
+    {
+      "source_id": "CA-S41",
+      "person_id": "CA-P-SIG-014",
+      "nom_normalise_propose": "Jack Lang",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre de la Culture et de la Communication, porte-parole du Gouvernement",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.10958"
+    },
+    {
+      "source_id": "CA-S41",
+      "person_id": "CA-P-SIG-032",
+      "nom_normalise_propose": "Pierre Bérégovoy",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre d’État, ministre de l’Économie, des Finances et du Budget",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.10958"
+    },
+    {
+      "source_id": "CA-S41",
+      "person_id": "CA-P-SIG-031",
+      "nom_normalise_propose": "Philippe Marchand",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre de l’Intérieur",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.10958"
+    },
+    {
+      "source_id": "CA-S41",
+      "person_id": "CA-P-SIG-025",
+      "nom_normalise_propose": "Michel Charasse",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre délégué au Budget",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.10958"
+    },
+    {
+      "source_id": "CA-S42",
+      "person_id": "CA-P-SIG-005",
+      "nom_normalise_propose": "Charles de Gaulle",
+      "role": "signature",
+      "qualite_proposee": "Président de la République",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.11437"
+    },
+    {
+      "source_id": "CA-S42",
+      "person_id": "CA-P-SIG-026",
+      "nom_normalise_propose": "Michel Debré",
+      "role": "contresignature",
+      "qualite_proposee": "Premier ministre",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.11437"
+    },
+    {
+      "source_id": "CA-S42",
+      "person_id": "CA-P-SIG-024",
+      "nom_normalise_propose": "Lucien Paye",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre de l’Éducation nationale",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.11437"
+    },
+    {
+      "source_id": "CA-S42",
+      "person_id": "CA-P-SIG-039",
+      "nom_normalise_propose": "Roger Frey",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre de l’Intérieur",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.11437"
+    },
+    {
+      "source_id": "CA-S42",
+      "person_id": "CA-P-SIG-041",
+      "nom_normalise_propose": "Wilfrid Baumgartner",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre des Finances et des Affaires économiques",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.11437"
+    },
+    {
+      "source_id": "CA-S42",
+      "person_id": "CA-P-SIG-035",
+      "nom_normalise_propose": "Pierre Sudreau",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre de la Construction",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.11437"
+    },
+    {
+      "source_id": "CA-S42",
+      "person_id": "CA-P-SIG-040",
+      "nom_normalise_propose": "Valéry Giscard d’Estaing",
+      "role": "contresignature",
+      "qualite_proposee": "Secrétaire d’État aux Finances",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.11437"
+    },
+    {
+      "source_id": "CA-S43",
+      "person_id": "CA-P-SIG-005",
+      "nom_normalise_propose": "Charles de Gaulle",
+      "role": "signature",
+      "qualite_proposee": "Président de la République",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.11437"
+    },
+    {
+      "source_id": "CA-S43",
+      "person_id": "CA-P-SIG-026",
+      "nom_normalise_propose": "Michel Debré",
+      "role": "contresignature",
+      "qualite_proposee": "Premier ministre",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.11437"
+    },
+    {
+      "source_id": "CA-S43",
+      "person_id": "CA-P-SIG-024",
+      "nom_normalise_propose": "Lucien Paye",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre de l’Éducation nationale",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.11437"
+    },
+    {
+      "source_id": "CA-S43",
+      "person_id": "CA-P-SIG-039",
+      "nom_normalise_propose": "Roger Frey",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre de l’Intérieur",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.11437"
+    },
+    {
+      "source_id": "CA-S43",
+      "person_id": "CA-P-SIG-041",
+      "nom_normalise_propose": "Wilfrid Baumgartner",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre des Finances et des Affaires économiques",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.11437"
+    },
+    {
+      "source_id": "CA-S43",
+      "person_id": "CA-P-SIG-035",
+      "nom_normalise_propose": "Pierre Sudreau",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre de la Construction",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.11437"
+    },
+    {
+      "source_id": "CA-S43",
+      "person_id": "CA-P-SIG-040",
+      "nom_normalise_propose": "Valéry Giscard d’Estaing",
+      "role": "contresignature",
+      "qualite_proposee": "Secrétaire d’État aux Finances",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.11437"
+    },
+    {
+      "source_id": "CA-S44",
+      "person_id": "CA-P-SIG-036",
+      "nom_normalise_propose": "Raymond Barre",
+      "role": "signature",
+      "qualite_proposee": "Premier ministre",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.3799"
+    },
+    {
+      "source_id": "CA-S44",
+      "person_id": "CA-P-SIG-020",
+      "nom_normalise_propose": "Jean-Philippe Lecat",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre de la Culture et de la Communication",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.3799"
+    },
+    {
+      "source_id": "CA-S44",
+      "person_id": "CA-P-SIG-017",
+      "nom_normalise_propose": "Christian Bonnet",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre de l’Intérieur",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.3799"
+    },
+    {
+      "source_id": "CA-S44",
+      "person_id": "CA-P-SIG-023",
+      "nom_normalise_propose": "Louis de Guiringaud",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre des Affaires étrangères",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.3799"
+    },
+    {
+      "source_id": "CA-S44",
+      "person_id": "CA-P-SIG-028",
+      "nom_normalise_propose": "Michel d’Ornano",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre de l’Environnement et du Cadre de vie",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.3799"
+    },
+    {
+      "source_id": "CA-S44",
+      "person_id": "CA-P-SIG-015",
+      "nom_normalise_propose": "Alice Saunier-Seïté",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre des Universités",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.3799"
+    },
+    {
+      "source_id": "CA-S44",
+      "person_id": "CA-P-SIG-034",
+      "nom_normalise_propose": "Pierre Méhaignerie",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre de l’Agriculture",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.3799"
+    },
+    {
+      "source_id": "CA-S44",
+      "person_id": "CA-P-SIG-030",
+      "nom_normalise_propose": "Paul Dijoud",
+      "role": "contresignature",
+      "qualite_proposee": "Secrétaire d’État auprès du ministère de l’Intérieur (Départements et territoires d’outre-mer)",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.3799"
+    },
+    {
+      "source_id": "CA-S45",
+      "person_id": "CA-P-SIG-005",
+      "nom_normalise_propose": "Charles de Gaulle",
+      "role": "signature",
+      "qualite_proposee": "Gouvernement provisoire de la République française",
+      "forme_imprimee": "C. DE GAULLE",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.5750"
+    },
+    {
+      "source_id": "CA-S45",
+      "person_id": "CA-P-SIG-006",
+      "nom_normalise_propose": "René Capitant",
+      "role": "contresignature",
+      "qualite_proposee": "Ministre de l’éducation nationale",
+      "forme_imprimee": "RENÉ CAPITANT",
+      "statut": "collation_sur_fac_simile",
+      "localisation": "p.5750"
+    }
+  ],
+  "acteurs_nouveaux": [
+    {
+      "id": "CA-P-SIG-015",
+      "nom_normalise_propose": "Alice Saunier-Seïté",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-016",
+      "nom_normalise_propose": "Bernard Chenot",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-017",
+      "nom_normalise_propose": "Christian Bonnet",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-018",
+      "nom_normalise_propose": "Henri Rochereau",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-019",
+      "nom_normalise_propose": "Jean-Marcel Jeanneney",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier",
+      "forme_precedente_erronee": "Jean-Michel Jeanneney"
+    },
+    {
+      "id": "CA-P-SIG-020",
+      "nom_normalise_propose": "Jean-Philippe Lecat",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-021",
+      "nom_normalise_propose": "Joseph Barthélemy",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-022",
+      "nom_normalise_propose": "Joseph Fontanet",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-023",
+      "nom_normalise_propose": "Louis de Guiringaud",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-024",
+      "nom_normalise_propose": "Lucien Paye",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-025",
+      "nom_normalise_propose": "Michel Charasse",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-026",
+      "nom_normalise_propose": "Michel Debré",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-027",
+      "nom_normalise_propose": "Michel Maurice-Bokanowski",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-028",
+      "nom_normalise_propose": "Michel d’Ornano",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-029",
+      "nom_normalise_propose": "Paul Bacon",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-030",
+      "nom_normalise_propose": "Paul Dijoud",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-031",
+      "nom_normalise_propose": "Philippe Marchand",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-032",
+      "nom_normalise_propose": "Pierre Bérégovoy",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-033",
+      "nom_normalise_propose": "Pierre Chatenet",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-034",
+      "nom_normalise_propose": "Pierre Méhaignerie",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-035",
+      "nom_normalise_propose": "Pierre Sudreau",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-036",
+      "nom_normalise_propose": "Raymond Barre",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-037",
+      "nom_normalise_propose": "Raymond Triboulet",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-038",
+      "nom_normalise_propose": "Robert Buron",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-039",
+      "nom_normalise_propose": "Roger Frey",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-040",
+      "nom_normalise_propose": "Valéry Giscard d’Estaing",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-041",
+      "nom_normalise_propose": "Wilfrid Baumgartner",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    },
+    {
+      "id": "CA-P-SIG-042",
+      "nom_normalise_propose": "Édith Cresson",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    }
+  ],
+  "complements_sources_existantes": [
+    {
+      "source_id": "CA-S08",
+      "preuve": "p.2448",
+      "observation": "Page entière : pagination confirmée, aucune signature reproduite dans notice, ne pas attribuer signatures des actes voisins. Conserver extrait précédent et nouveau PDF."
+    },
+    {
+      "source_id": "CA-S09",
+      "preuve": "p.3463",
+      "observation": "Page entière : pagination confirmée, aucune signature reproduite dans notice, absence Picard confirmée ; 34 affectations comme avant."
+    }
+  ],
+  "observations": [
+    {
+      "source_id": "CA-S45",
+      "preuve": "art.1–2 p.5750",
+      "observation": "Valide CA-S39 sous réserve de substitutions de désignations et remplacement art.24 ; constate nullité CA-S32, préserve effets antérieurs à mise en vigueur. Aucun intervalle d'effet supposé.",
+      "relations": [
+        [
+          "CA-S39",
+          "valide_et_modifie"
+        ],
+        [
+          "CA-S32",
+          "constate_nullite_avec_preservation_effets_anterieurs"
+        ]
+      ]
+    },
+    {
+      "source_id": "CA-S40",
+      "preuve": "rapport, art.1–2, annexes p.5007–5017",
+      "observation": "Président de la République, non Premier ministre, émetteur ; publication = date d'effet de l'harmonisation pour services énumérés. Pas d'application archéologique automatique. Annexe II complète dans le PDF, pas de mention des services archéologiques repérée dans texte indexé ; collation exhaustive annexe II à poursuivre."
+    },
+    {
+      "source_id": "CA-S43",
+      "preuve": "art.1, annexe sections I–II",
+      "observation": "19 académies, 87 rattachements de base et 3 transitoires pour Picardie. Aucune rétroprojection sur ressorts archéologiques de 1957."
+    },
+    {
+      "source_id": "CA-S44",
+      "preuve": "art.3,5,6,17 p.3798",
+      "observation": "CSRA consulté sur limites ; deux sections et trois directeurs de chaque spécialité parmi membres élus ; abrogation expresse 64-357 (23 avril 1964), pas une fusion nationale des directions. Préambule vise 64-358 relatif aux attributions des directeurs et 77-1515 relatif aux DRAC."
+    },
+    {
+      "source_id": "CA-S41",
+      "preuve": "art.1–3 p.10958",
+      "observation": "Transfert d'autorisations au préfet de région, régime indemnitaire transitoire d'un an depuis publication, abrogation expresse 45-2098 modifié. Ne crée ni ne nomme explicitement les SRA."
+    },
+    {
+      "source_id": "CA-S08",
+      "preuve": "p.2448",
+      "observation": "Page entière : pagination confirmée, aucune signature reproduite dans notice, ne pas attribuer signatures des actes voisins. Conserver extrait précédent et nouveau PDF."
+    },
+    {
+      "source_id": "CA-S09",
+      "preuve": "p.3463",
+      "observation": "Page entière : pagination confirmée, aucune signature reproduite dans notice, absence Picard confirmée ; 34 affectations comme avant."
+    }
+  ],
+  "regions_1960": [
+    {
+      "id": "CA-S40-R-1",
+      "source_id": "CA-S40",
+      "label": "Nord",
+      "departements": [
+        "Nord",
+        "Pas-de-Calais"
+      ],
+      "date_effet": "1960-06-03",
+      "preuve": "annexe I p.5007",
+      "geometry": null
+    },
+    {
+      "id": "CA-S40-R-2",
+      "source_id": "CA-S40",
+      "label": "Picardie",
+      "departements": [
+        "Aisne",
+        "Oise",
+        "Somme"
+      ],
+      "date_effet": "1960-06-03",
+      "preuve": "annexe I p.5007",
+      "geometry": null
+    },
+    {
+      "id": "CA-S40-R-3",
+      "source_id": "CA-S40",
+      "label": "Région parisienne",
+      "departements": [
+        "Seine",
+        "Seine-et-Marne",
+        "Seine-et-Oise"
+      ],
+      "date_effet": "1960-06-03",
+      "preuve": "annexe I p.5007",
+      "geometry": null
+    },
+    {
+      "id": "CA-S40-R-4",
+      "source_id": "CA-S40",
+      "label": "Centre",
+      "departements": [
+        "Cher",
+        "Eure-et-Loir",
+        "Indre",
+        "Indre-et-Loire",
+        "Loir-et-Cher",
+        "Loiret"
+      ],
+      "date_effet": "1960-06-03",
+      "preuve": "annexe I p.5007",
+      "geometry": null
+    },
+    {
+      "id": "CA-S40-R-5",
+      "source_id": "CA-S40",
+      "label": "Haute-Normandie",
+      "departements": [
+        "Eure",
+        "Seine-Maritime"
+      ],
+      "date_effet": "1960-06-03",
+      "preuve": "annexe I p.5007",
+      "geometry": null
+    },
+    {
+      "id": "CA-S40-R-6",
+      "source_id": "CA-S40",
+      "label": "Basse-Normandie",
+      "departements": [
+        "Calvados",
+        "Manche",
+        "Orne"
+      ],
+      "date_effet": "1960-06-03",
+      "preuve": "annexe I p.5007",
+      "geometry": null
+    },
+    {
+      "id": "CA-S40-R-7",
+      "source_id": "CA-S40",
+      "label": "Bretagne",
+      "departements": [
+        "Côtes-du-Nord",
+        "Finistère",
+        "Ille-et-Vilaine",
+        "Morbihan"
+      ],
+      "date_effet": "1960-06-03",
+      "preuve": "annexe I p.5007",
+      "geometry": null
+    },
+    {
+      "id": "CA-S40-R-8",
+      "source_id": "CA-S40",
+      "label": "Pays de la Loire",
+      "departements": [
+        "Loire-Atlantique",
+        "Maine-et-Loire",
+        "Mayenne",
+        "Sarthe",
+        "Vendée"
+      ],
+      "date_effet": "1960-06-03",
+      "preuve": "annexe I p.5007",
+      "geometry": null
+    },
+    {
+      "id": "CA-S40-R-9",
+      "source_id": "CA-S40",
+      "label": "Poitou-Charentes",
+      "departements": [
+        "Charente",
+        "Charente-Maritime",
+        "Deux-Sèvres",
+        "Vienne"
+      ],
+      "date_effet": "1960-06-03",
+      "preuve": "annexe I p.5007",
+      "geometry": null
+    },
+    {
+      "id": "CA-S40-R-10",
+      "source_id": "CA-S40",
+      "label": "Limousin",
+      "departements": [
+        "Corrèze",
+        "Creuse",
+        "Haute-Vienne"
+      ],
+      "date_effet": "1960-06-03",
+      "preuve": "annexe I p.5007",
+      "geometry": null
+    },
+    {
+      "id": "CA-S40-R-11",
+      "source_id": "CA-S40",
+      "label": "Aquitaine",
+      "departements": [
+        "Dordogne",
+        "Gironde",
+        "Landes",
+        "Lot-et-Garonne",
+        "Basses-Pyrénées"
+      ],
+      "date_effet": "1960-06-03",
+      "preuve": "annexe I p.5007",
+      "geometry": null
+    },
+    {
+      "id": "CA-S40-R-12",
+      "source_id": "CA-S40",
+      "label": "Midi-Pyrénées",
+      "departements": [
+        "Ariège",
+        "Aveyron",
+        "Haute-Garonne",
+        "Gers",
+        "Lot",
+        "Hautes-Pyrénées",
+        "Tarn",
+        "Tarn-et-Garonne"
+      ],
+      "date_effet": "1960-06-03",
+      "preuve": "annexe I p.5007",
+      "geometry": null
+    },
+    {
+      "id": "CA-S40-R-13",
+      "source_id": "CA-S40",
+      "label": "Champagne",
+      "departements": [
+        "Ardennes",
+        "Aube",
+        "Marne",
+        "Haute-Marne"
+      ],
+      "date_effet": "1960-06-03",
+      "preuve": "annexe I p.5007",
+      "geometry": null
+    },
+    {
+      "id": "CA-S40-R-14",
+      "source_id": "CA-S40",
+      "label": "Lorraine",
+      "departements": [
+        "Meurthe-et-Moselle",
+        "Meuse",
+        "Moselle",
+        "Vosges"
+      ],
+      "date_effet": "1960-06-03",
+      "preuve": "annexe I p.5007",
+      "geometry": null
+    },
+    {
+      "id": "CA-S40-R-15",
+      "source_id": "CA-S40",
+      "label": "Alsace",
+      "departements": [
+        "Bas-Rhin",
+        "Haut-Rhin"
+      ],
+      "date_effet": "1960-06-03",
+      "preuve": "annexe I p.5007",
+      "geometry": null
+    },
+    {
+      "id": "CA-S40-R-16",
+      "source_id": "CA-S40",
+      "label": "Franche-Comté",
+      "departements": [
+        "Doubs",
+        "Jura",
+        "Haute-Saône",
+        "Territoire de Belfort"
+      ],
+      "date_effet": "1960-06-03",
+      "preuve": "annexe I p.5007",
+      "geometry": null
+    },
+    {
+      "id": "CA-S40-R-17",
+      "source_id": "CA-S40",
+      "label": "Bourgogne",
+      "departements": [
+        "Côte-d'Or",
+        "Nièvre",
+        "Saône-et-Loire",
+        "Yonne"
+      ],
+      "date_effet": "1960-06-03",
+      "preuve": "annexe I p.5007",
+      "geometry": null
+    },
+    {
+      "id": "CA-S40-R-18",
+      "source_id": "CA-S40",
+      "label": "Auvergne",
+      "departements": [
+        "Allier",
+        "Cantal",
+        "Haute-Loire",
+        "Puy-de-Dôme"
+      ],
+      "date_effet": "1960-06-03",
+      "preuve": "annexe I p.5007",
+      "geometry": null
+    },
+    {
+      "id": "CA-S40-R-19",
+      "source_id": "CA-S40",
+      "label": "Rhône-Alpes",
+      "departements": [
+        "Ain",
+        "Ardèche",
+        "Drôme",
+        "Isère",
+        "Loire",
+        "Rhône",
+        "Savoie",
+        "Haute-Savoie"
+      ],
+      "date_effet": "1960-06-03",
+      "preuve": "annexe I p.5007",
+      "geometry": null
+    },
+    {
+      "id": "CA-S40-R-20",
+      "source_id": "CA-S40",
+      "label": "Languedoc",
+      "departements": [
+        "Aude",
+        "Gard",
+        "Hérault",
+        "Lozère",
+        "Pyrénées-Orientales"
+      ],
+      "date_effet": "1960-06-03",
+      "preuve": "annexe I p.5007",
+      "geometry": null
+    },
+    {
+      "id": "CA-S40-R-21",
+      "source_id": "CA-S40",
+      "label": "Provence-Côte d’Azur-Corse",
+      "departements": [
+        "Basses-Alpes",
+        "Hautes-Alpes",
+        "Alpes-Maritimes",
+        "Bouches-du-Rhône",
+        "Corse",
+        "Var",
+        "Vaucluse"
+      ],
+      "date_effet": "1960-06-03",
+      "preuve": "annexe I p.5007",
+      "geometry": null
+    }
+  ],
+  "academies_1962": [
+    {
+      "id": "CA-S43-AC-1",
+      "source_id": "CA-S43",
+      "label": "Aix-en-Provence",
+      "departements": [
+        "Basses-Alpes",
+        "Hautes-Alpes",
+        "Alpes-Maritimes",
+        "Bouches-du-Rhône",
+        "Corse",
+        "Var",
+        "Vaucluse"
+      ],
+      "date_effet": "1962-01-01",
+      "preuve": "annexe I p.11437",
+      "geometry": null
+    },
+    {
+      "id": "CA-S43-AC-2",
+      "source_id": "CA-S43",
+      "label": "Besançon",
+      "departements": [
+        "Doubs",
+        "Jura",
+        "Haute-Saône",
+        "Territoire de Belfort"
+      ],
+      "date_effet": "1962-01-01",
+      "preuve": "annexe I p.11437",
+      "geometry": null
+    },
+    {
+      "id": "CA-S43-AC-3",
+      "source_id": "CA-S43",
+      "label": "Bordeaux",
+      "departements": [
+        "Dordogne",
+        "Gironde",
+        "Landes",
+        "Lot-et-Garonne",
+        "Basses-Pyrénées"
+      ],
+      "date_effet": "1962-01-01",
+      "preuve": "annexe I p.11437",
+      "geometry": null
+    },
+    {
+      "id": "CA-S43-AC-4",
+      "source_id": "CA-S43",
+      "label": "Caen",
+      "departements": [
+        "Eure",
+        "Seine-Maritime",
+        "Calvados",
+        "Manche",
+        "Orne",
+        "Sarthe"
+      ],
+      "date_effet": "1962-01-01",
+      "preuve": "annexe I p.11437",
+      "geometry": null
+    },
+    {
+      "id": "CA-S43-AC-5",
+      "source_id": "CA-S43",
+      "label": "Clermont-Ferrand",
+      "departements": [
+        "Corrèze",
+        "Creuse",
+        "Allier",
+        "Cantal",
+        "Haute-Loire",
+        "Puy-de-Dôme"
+      ],
+      "date_effet": "1962-01-01",
+      "preuve": "annexe I p.11438",
+      "geometry": null
+    },
+    {
+      "id": "CA-S43-AC-6",
+      "source_id": "CA-S43",
+      "label": "Dijon",
+      "departements": [
+        "Côte-d'Or",
+        "Nièvre",
+        "Saône-et-Loire",
+        "Yonne"
+      ],
+      "date_effet": "1962-01-01",
+      "preuve": "annexe I p.11438",
+      "geometry": null
+    },
+    {
+      "id": "CA-S43-AC-7",
+      "source_id": "CA-S43",
+      "label": "Grenoble",
+      "departements": [
+        "Ardèche",
+        "Drôme",
+        "Isère",
+        "Savoie",
+        "Haute-Savoie"
+      ],
+      "date_effet": "1962-01-01",
+      "preuve": "annexe I p.11438",
+      "geometry": null
+    },
+    {
+      "id": "CA-S43-AC-8",
+      "source_id": "CA-S43",
+      "label": "Lyon",
+      "departements": [
+        "Ain",
+        "Loire",
+        "Rhône"
+      ],
+      "date_effet": "1962-01-01",
+      "preuve": "annexe I p.11438",
+      "geometry": null
+    },
+    {
+      "id": "CA-S43-AC-9",
+      "source_id": "CA-S43",
+      "label": "Lille",
+      "departements": [
+        "Nord",
+        "Pas-de-Calais"
+      ],
+      "date_effet": "1962-01-01",
+      "preuve": "annexe I p.11438",
+      "geometry": null
+    },
+    {
+      "id": "CA-S43-AC-10",
+      "source_id": "CA-S43",
+      "label": "Montpellier",
+      "departements": [
+        "Aude",
+        "Gard",
+        "Hérault",
+        "Lozère",
+        "Pyrénées-Orientales"
+      ],
+      "date_effet": "1962-01-01",
+      "preuve": "annexe I p.11438",
+      "geometry": null
+    },
+    {
+      "id": "CA-S43-AC-11",
+      "source_id": "CA-S43",
+      "label": "Nancy",
+      "departements": [
+        "Meurthe-et-Moselle",
+        "Meuse",
+        "Vosges"
+      ],
+      "date_effet": "1962-01-01",
+      "preuve": "annexe I p.11438",
+      "geometry": null
+    },
+    {
+      "id": "CA-S43-AC-12",
+      "source_id": "CA-S43",
+      "label": "Nantes",
+      "departements": [
+        "Loire-Atlantique",
+        "Maine-et-Loire",
+        "Vendée"
+      ],
+      "date_effet": "1962-01-01",
+      "preuve": "annexe I p.11438",
+      "geometry": null
+    },
+    {
+      "id": "CA-S43-AC-13",
+      "source_id": "CA-S43",
+      "label": "Orléans",
+      "departements": [
+        "Cher",
+        "Eure-et-Loir",
+        "Indre",
+        "Indre-et-Loire",
+        "Loir-et-Cher",
+        "Loiret"
+      ],
+      "date_effet": "1962-01-01",
+      "preuve": "annexe I p.11438",
+      "geometry": null
+    },
+    {
+      "id": "CA-S43-AC-14",
+      "source_id": "CA-S43",
+      "label": "Paris",
+      "departements": [
+        "Seine",
+        "Seine-et-Marne",
+        "Seine-et-Oise"
+      ],
+      "date_effet": "1962-01-01",
+      "preuve": "annexe I p.11438",
+      "geometry": null
+    },
+    {
+      "id": "CA-S43-AC-15",
+      "source_id": "CA-S43",
+      "label": "Poitiers",
+      "departements": [
+        "Charente",
+        "Charente-Maritime",
+        "Deux-Sèvres",
+        "Vienne",
+        "Haute-Vienne"
+      ],
+      "date_effet": "1962-01-01",
+      "preuve": "annexe I p.11438",
+      "geometry": null
+    },
+    {
+      "id": "CA-S43-AC-16",
+      "source_id": "CA-S43",
+      "label": "Reims",
+      "departements": [
+        "Ardennes",
+        "Aube",
+        "Marne",
+        "Haute-Marne"
+      ],
+      "date_effet": "1962-01-01",
+      "preuve": "annexe I p.11438",
+      "geometry": null
+    },
+    {
+      "id": "CA-S43-AC-17",
+      "source_id": "CA-S43",
+      "label": "Rennes",
+      "departements": [
+        "Côtes-du-Nord",
+        "Finistère",
+        "Ille-et-Vilaine",
+        "Morbihan",
+        "Mayenne"
+      ],
+      "date_effet": "1962-01-01",
+      "preuve": "annexe I p.11438",
+      "geometry": null
+    },
+    {
+      "id": "CA-S43-AC-18",
+      "source_id": "CA-S43",
+      "label": "Strasbourg",
+      "departements": [
+        "Bas-Rhin",
+        "Haut-Rhin",
+        "Moselle"
+      ],
+      "date_effet": "1962-01-01",
+      "preuve": "annexe I p.11438",
+      "geometry": null
+    },
+    {
+      "id": "CA-S43-AC-19",
+      "source_id": "CA-S43",
+      "label": "Toulouse",
+      "departements": [
+        "Ariège",
+        "Aveyron",
+        "Haute-Garonne",
+        "Gers",
+        "Lot",
+        "Hautes-Pyrénées",
+        "Tarn",
+        "Tarn-et-Garonne"
+      ],
+      "date_effet": "1962-01-01",
+      "preuve": "annexe I p.11438",
+      "geometry": null
+    }
+  ],
+  "rattachements_transitoires": [
+    {
+      "source_id": "CA-S43",
+      "academie": "Reims",
+      "departement": "Aisne",
+      "date_effet": "1962-01-01",
+      "fin": null,
+      "statut": "rattachement_transitoire_explicite",
+      "preuve": "annexe II (section II de l'annexe), p.11438"
+    },
+    {
+      "source_id": "CA-S43",
+      "academie": "Paris",
+      "departement": "Oise",
+      "date_effet": "1962-01-01",
+      "fin": null,
+      "statut": "rattachement_transitoire_explicite",
+      "preuve": "annexe II (section II de l'annexe), p.11438"
+    },
+    {
+      "source_id": "CA-S43",
+      "academie": "Lille",
+      "departement": "Somme",
+      "date_effet": "1962-01-01",
+      "fin": null,
+      "statut": "rattachement_transitoire_explicite",
+      "preuve": "annexe II (section II de l'annexe), p.11438"
+    }
+  ],
+  "comparaison_regions_1965": [
+    {
+      "region": "Nord",
+      "ressort_1965": "Nord"
+    },
+    {
+      "region": "Picardie",
+      "ressort_1965": "Picardie"
+    },
+    {
+      "region": "Région parisienne",
+      "ressort_1965": "Région parisienne"
+    },
+    {
+      "region": "Centre",
+      "ressort_1965": "Centre"
+    },
+    {
+      "region": "Haute-Normandie",
+      "ressort_1965": "Haute Normandie"
+    },
+    {
+      "region": "Basse-Normandie",
+      "ressort_1965": "Basse Normandie"
+    },
+    {
+      "region": "Bretagne",
+      "ressort_1965": "Bretagne"
+    },
+    {
+      "region": "Pays de la Loire",
+      "ressort_1965": "Pays de la Loire"
+    },
+    {
+      "region": "Poitou-Charentes",
+      "ressort_1965": "Poitou-Charentes"
+    },
+    {
+      "region": "Limousin",
+      "ressort_1965": "Limousin"
+    },
+    {
+      "region": "Aquitaine",
+      "ressort_1965": "Aquitaine"
+    },
+    {
+      "region": "Midi-Pyrénées",
+      "ressort_1965": "Midi-Pyrénées"
+    },
+    {
+      "region": "Champagne",
+      "ressort_1965": "Champagne-Ardennes"
+    },
+    {
+      "region": "Lorraine",
+      "ressort_1965": "Lorraine"
+    },
+    {
+      "region": "Alsace",
+      "ressort_1965": "Alsace"
+    },
+    {
+      "region": "Franche-Comté",
+      "ressort_1965": "Franche-Comté"
+    },
+    {
+      "region": "Bourgogne",
+      "ressort_1965": "Bourgogne"
+    },
+    {
+      "region": "Auvergne",
+      "ressort_1965": "Auvergne"
+    },
+    {
+      "region": "Rhône-Alpes",
+      "ressort_1965": "Rhône-Alpes"
+    },
+    {
+      "region": "Languedoc",
+      "ressort_1965": "Languedoc"
+    },
+    {
+      "region": "Provence-Côte d’Azur-Corse",
+      "ressort_1965": "Provence-Côte d’Azur-Corse"
+    }
+  ],
+  "controle": {
+    "regions": 21,
+    "departements_regions": 90,
+    "academies": 19,
+    "departements_annexe_I": 87,
+    "rattachements_transitoires": 3,
+    "departements_academies_total": 90,
+    "region_academie_memes_departements": true,
+    "concordances_regions_1960_arch_pre_1965": 21,
+    "signatures": 46,
+    "acteurs_candidats": 28
+  },
+  "limites": [
+    "Numéros d'édition repris du retour éditorial ; les pages fournies n'affichent pas tous ces numéros.",
+    "Alignements pérennes non qualifiés.",
+    "Pas de modification du maître v0.1 ni d'import des PDF. Les tables qualifiées constituent une couche d'intégration traçable.",
+    "Les décrets de nomination des recteurs sur p.11438 sont hors du périmètre actuel."
+  ]
+}

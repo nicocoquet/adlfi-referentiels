@@ -1,0 +1,280 @@
+[
+  {
+    "id": "CA-DIV-001",
+    "objet": "Hautes-Alpes",
+    "categorie": "territoire",
+    "assertions": [
+      {
+        "source_id": "CA-S22",
+        "localisation": "p. 10418, art. 1",
+        "valeur": "Département absent des douze unités préhistoriques"
+      },
+      {
+        "source_id": "CA-S24a",
+        "localisation": "p. 230 n.1 et p.232",
+        "valeur": "Ajout explicite dans la XIIe préhistorique"
+      }
+    ],
+    "statut": "restitution_documentee_rectificatif_non_acquis",
+    "decision": "Ne pas modifier la transcription JO.",
+    "origine": "CA04.1"
+  },
+  {
+    "id": "CA-DIV-002",
+    "objet": "Nièvre",
+    "categorie": "territoire",
+    "assertions": [
+      {
+        "source_id": "CA-S22",
+        "localisation": "p.10419, art. 2",
+        "valeur": "Citée aux XVIe et XIXe historiques"
+      },
+      {
+        "source_id": "CA-S24a",
+        "localisation": "p.233–234",
+        "valeur": "Texte et carte : XIXe"
+      }
+    ],
+    "statut": "restitution_documentee_rectificatif_non_acquis",
+    "decision": "Conserver les deux mentions réglementaires.",
+    "origine": "CA04.1"
+  },
+  {
+    "id": "CA-DIV-003",
+    "objet": "Meuse",
+    "categorie": "territoire",
+    "assertions": [
+      {
+        "source_id": "CA-S22",
+        "localisation": "p.10419, art. 2",
+        "valeur": "XVIIe historique"
+      },
+      {
+        "source_id": "CA-S24a",
+        "localisation": "p.233",
+        "valeur": "Omise dans le texte, présente sur la carte de la XVIIe"
+      }
+    ],
+    "statut": "omission_editoriale",
+    "decision": "Le JO et la carte concordent.",
+    "origine": "CA04.1"
+  },
+  {
+    "id": "CA-DIV-004",
+    "objet": "Corrèze",
+    "categorie": "territoire",
+    "assertions": [
+      {
+        "source_id": "CA-S22",
+        "localisation": "p.10418, art.1",
+        "valeur": "Parties indéterminées : VIe/VIIe préhistoriques"
+      },
+      {
+        "source_id": "CA-S24a",
+        "localisation": "p.230–232",
+        "valeur": "VIe : Tulle et Ussel ; VIIe : Brive"
+      }
+    ],
+    "statut": "precision_editoriale_geometrie_a_qualifier",
+    "decision": "Rattachement d'arrondissements historiques.",
+    "origine": "CA04.1"
+  },
+  {
+    "id": "CA-DIV-005",
+    "objet": "Landes",
+    "categorie": "territoire",
+    "assertions": [
+      {
+        "source_id": "CA-S22",
+        "localisation": "p.10418, art.1",
+        "valeur": "Parties indéterminées : VIIe/Xe préhistoriques"
+      },
+      {
+        "source_id": "CA-S24a",
+        "localisation": "p.230–232",
+        "valeur": "VIIe : Sore, Pissos, Sabres, Parentis-en-Born, Mimizan ; Xe : Dax, Saint-Sever, Gabarret, Roquefort, Labrit, Morcenx, Mont-de-Marsan, Villeneuve-de-Marsan, Grenade"
+      }
+    ],
+    "statut": "precision_editoriale_geometrie_a_qualifier",
+    "decision": "Les unités citées n'ont pas toutes le même niveau ; vérifier Saint-Sever supprimé en 1926.",
+    "origine": "CA04.1"
+  },
+  {
+    "id": "CA-DIV-006",
+    "objet": "Drôme",
+    "categorie": "territoire",
+    "assertions": [
+      {
+        "source_id": "CA-S22",
+        "localisation": "p.10418, art.1",
+        "valeur": "VIIIe : arrondissement de Valence ; XIIe : partie indéterminée"
+      },
+      {
+        "source_id": "CA-S24a",
+        "localisation": "p.231–232",
+        "valeur": "XIIe : Die et Nyons"
+      }
+    ],
+    "statut": "precision_editoriale_geometrie_a_qualifier",
+    "decision": "Ne pas inférer un complément géométrique sans fonds.",
+    "origine": "CA04.1"
+  },
+  {
+    "id": "CA-DIV-007",
+    "objet": "Marne",
+    "categorie": "territoire",
+    "assertions": [
+      {
+        "source_id": "CA-S08",
+        "localisation": "arrêté 8 février, deux séries",
+        "valeur": "Paris partie Nord"
+      },
+      {
+        "source_id": "CA-S01",
+        "localisation": "p.349–350",
+        "valeur": "Omise dans les listes nominatives de Bourdier/Piganiol ; présente dans la carte de Paris"
+      }
+    ],
+    "statut": "omission_editoriale",
+    "decision": "Ressort réglementaire confirmé ; compétence nominative à distinguer.",
+    "origine": "CA04.1"
+  },
+  {
+    "id": "CA-DIV-008",
+    "objet": "Numéro du JO de nomination 1957",
+    "categorie": "bibliographie",
+    "assertions": [
+      {
+        "source_id": "CA-S09",
+        "localisation": "n°78 selon fac-similé et éditeur",
+        "valeur": "78"
+      },
+      {
+        "source_id": "CA-S01",
+        "localisation": "p.349 n.1",
+        "valeur": "79"
+      }
+    ],
+    "statut": "correction_editoriale_documentee",
+    "decision": "Garder forme publiée dans Gallia.",
+    "origine": "CA04.1"
+  },
+  {
+    "id": "CA-DIV-009",
+    "objet": "Date de l'arrêté de délimitation 1942",
+    "categorie": "reference_acte",
+    "assertions": [
+      {
+        "source_id": "CA-S33",
+        "localisation": "p.656, signature",
+        "valeur": "12 février 1942"
+      },
+      {
+        "source_id": "CA-S34",
+        "localisation": "p.1214, visa et dispositif",
+        "valeur": "Visa 21 janvier, dispositif 12 février"
+      }
+    ],
+    "statut": "non_resolu",
+    "decision": "Ne pas postuler un autre acte sans preuve.",
+    "origine": "CA04.1"
+  },
+  {
+    "id": "CA-DIV-010",
+    "objet": "Henri Gauthier",
+    "categorie": "nom",
+    "assertions": [
+      {
+        "source_id": "CA-S31",
+        "localisation": "p.579–580",
+        "valeur": "Gautier (liste)"
+      },
+      {
+        "source_id": "CA-S31",
+        "localisation": "erratum",
+        "valeur": "Gauthier"
+      }
+    ],
+    "statut": "correction_editoriale_explicite",
+    "decision": "Conserver les deux graphies.",
+    "origine": "CA04.1"
+  },
+  {
+    "id": "CA-DIV-011",
+    "objet": "Tome VIII",
+    "categorie": "chronologie",
+    "assertions": [
+      {
+        "source_id": "CA-S28",
+        "localisation": "p.247–252",
+        "valeur": "Millésime bibliographique 1950"
+      },
+      {
+        "source_id": "CA-S28",
+        "localisation": "p.249–252",
+        "valeur": "Textes datés de 1951"
+      }
+    ],
+    "statut": "date_parution_a_etablir",
+    "decision": "Pas de borne de nomination au 31 décembre 1950.",
+    "origine": "CA04.1"
+  },
+  {
+    "id": "CA-DIV-012",
+    "objet": "Henri Rolland",
+    "categorie": "fonction",
+    "assertions": [
+      {
+        "source_id": "CA-S21",
+        "localisation": "art.2",
+        "valeur": "Délégation : chantiers Saint-Rémy-de-Provence et Saint-Blaise"
+      },
+      {
+        "source_id": "CA-S27",
+        "localisation": "p.333–334",
+        "valeur": "Délégation également pour les Basses-Alpes"
+      }
+    ],
+    "statut": "extension_attestee_acte_non_acquis",
+    "decision": "Ne pas inférer date ou modification de ressort réglementaire.",
+    "origine": "CA04.1"
+  },
+  {
+    "id": "CA-DIV-046-01",
+    "objet": "Référence à l'organisation ministérielle de 1959",
+    "assertions": [
+      {
+        "source_id": "CA-S60",
+        "localisation": "visa p.1080",
+        "valeur": "59-889 du 24 juillet 1959"
+      },
+      {
+        "source_id": "CA-S60",
+        "localisation": "art.5 p.1080",
+        "valeur": "59-839 du 24 juillet 1959"
+      }
+    ],
+    "statut": "discordance_interne_confirmee_visuellement",
+    "decision": "Conserver les deux lectures et ne pas substituer 59-889 dans la clause d'abrogation avant collation du décret cité et d'un éventuel rectificatif.",
+    "origine": "CA04.6"
+  },
+  {
+    "objet": "Titre du décret 62-254",
+    "assertions": [
+      {
+        "source_id": "CA-S57",
+        "localisation": "visa p.4843",
+        "valeur": "fixant le montant mensuel de l’indemnité allouée aux directeurs de circonscriptions de fouilles et antiquités"
+      },
+      {
+        "source_id": "CA-S61",
+        "localisation": "titre p.2459",
+        "valeur": "Décret n° 62-254 du 6 mars 1962 fixant le montant de l'indemnité allouée aux directeurs régionaux des antiquités"
+      }
+    ],
+    "statut": "titre_original_et_reference_dans_acte_ulterieur",
+    "decision": "Retenir titre original pour la notice, conserver variante citée sans corriger le visa.",
+    "id": "CA-DIV-047-01",
+    "origine": "CA04.7"
+  }
+]

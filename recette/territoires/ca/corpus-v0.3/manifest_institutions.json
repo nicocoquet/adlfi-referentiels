@@ -1,0 +1,19 @@
+{
+  "base": "39258fb8fd37750e5a15d101ee5dbc95c715d625",
+  "counts": {
+    "designations": 25,
+    "emetteurs": 52,
+    "qualites": 50,
+    "signatures": 122
+  },
+  "checks": {
+    "institutions_uniques": true,
+    "emetteurs_valides": true,
+    "signatures_liens_valides": true
+  },
+  "limites": [
+    "Désignations classées par nature et chaîne textuelle ; aucune fusion historique automatique entre catégories.",
+    "Les formes exactes demeurent dans les occurrences. Les 14 anciennes désignations et liens sont préservés.",
+    "Les qualités de signature sont un vocabulaire de travail, non des emplois ni des autorités institutionnelles."
+  ]
+}

@@ -1,0 +1,348 @@
+{
+  "schema": "adlfi.ca.ca09.institutions.regional-complement.v1",
+  "status": "DOCUMENTATION_CANDIDATE_NON_PUBLIABLE",
+  "publication_authorized": false,
+  "region_reference": {
+    "path": "recette/territoires/ca/ca09-regionalisation-1984-CANDIDAT.json",
+    "commit": "6c33b28e389a8eaf8377464758337958572efc38",
+    "blob": "9b42442f17cd604210b02f262d7216f5863edc1e"
+  },
+  "sources": [
+    {
+      "id": "CA09-5-D50",
+      "title": "Martinique et Guyane, Bilan scientifique 1991",
+      "year": 1992,
+      "reference_year": 1991,
+      "uri": "https://www.culture.gouv.fr/content/download/119924/file/BSR_guyane_1991.pdf",
+      "locator": "page de titre et tableau Administration, PDF p.3-4",
+      "qualification": "FACSIMILE_EDITEUR_COLLATIONNE"
+    },
+    {
+      "id": "CA09-5-D51",
+      "authors": [
+        "Sylvie Jérémie",
+        "Philippe Nowacki-Breczewski",
+        "Olivier Puaux",
+        "Stéphane Vacher",
+        "Héléna Hostein"
+      ],
+      "title": "Archéologie de sauvetage en Guyane française : le chantier de Petit-Saut, bilan en juin 1993",
+      "journal": "Journal de la Société des américanistes",
+      "volume": 79,
+      "year": 1993,
+      "pages": "210-224",
+      "locator": "p.210, I. Cadre administratif",
+      "uri": "https://www.persee.fr/doc/jsa_0037-9174_1993_num_79_1_2711",
+      "doi": "10.3406/jsa.1993.2711",
+      "qualification": "TEXTE_PAGE_CONSULTE_FACSIMILE_NON_COLLATIONNE"
+    },
+    {
+      "id": "CA09-5-D52",
+      "author": "Jean-Paul Jacob",
+      "title": "Avant-propos : « Il faut rendre possible ce qui est nécessaire » : développement de l’archéologie réunionnaise et de l’océan Indien",
+      "journal": "Tsingy",
+      "uri": "https://tsingy.univ-reunion.fr/1314",
+      "doi": "10.61736/tsingy.1314",
+      "locator": "note 5, texte sur implantation ultramarine et note 58",
+      "qualification": "TEXTE_EDITEUR_CONSULTE"
+    },
+    {
+      "id": "CA09-5-D53",
+      "title": "Guadeloupe, Bilan scientifique 1997",
+      "reference_year": 1997,
+      "uri": "https://www.culture.gouv.fr/mc/content/download/169102/file/bsr%201997.pdf?inLanguage=fre-FR&version=1",
+      "locator": "p.4, Bilan et orientation",
+      "qualification": "FACSIMILE_EDITEUR_COLLATIONNE"
+    },
+    {
+      "id": "CA09-5-D54",
+      "title": "Rapport général du Sénat sur le projet de loi de finances pour 1974, tome III, annexe 1",
+      "year": 1973,
+      "uri": "https://www.senat.fr/rap/1973-1974/i1973_1974_0039_03_01.pdf",
+      "locator": "p.70 (PDF p.67)",
+      "qualification": "FACSIMILE_COLLATIONNE",
+      "note": "Source déjà exploitée dans ca09-jalons-budgetaires-1972-1983-CANDIDAT.json; rapprochement, non preuve indépendante supplémentaire."
+    },
+    {
+      "id": "CA09-5-D55",
+      "title": "Archéologie",
+      "publisher": "DAC de La Réunion, ministère de la Culture",
+      "uri": "https://www.culture.gouv.fr/regions/dac-de-la-reunion/la-direction-des-affaires-culturelles-de-la-reunion/patrimoine-architecture-environnement/archeologie",
+      "date_update": "2026-04-13",
+      "qualification": "NOTICE_INSTITUTIONNELLE_CONSULTEE"
+    },
+    {
+      "id": "CA09-5-D56",
+      "title": "Haute-Normandie, Bilan scientifique 2012",
+      "reference_year": 2012,
+      "uri": "https://www.culture.gouv.fr/fr/content/download/98934/file/BSR%20HN%202012%20couleur%20WEB.pdf",
+      "locator": "p.8, passage sur la Chartreuse",
+      "qualification": "TEXTE_PDF_CONSULTE_CAPTURE_ECHOUEE"
+    },
+    {
+      "id": "CA09-5-D57",
+      "title": "Courrier scientifique du Parc naturel régional de la Forêt d’Orient",
+      "number": 14,
+      "year": 1990,
+      "uri": "https://www.pnr-foret-orient.fr/wp-content/uploads/2023/04/Courrier-scientifique-PNRFO-14-1990.pdf",
+      "locator": "p.19, Remerciements (PDF p.20)",
+      "qualification": "FACSIMILE_COLLATIONNE"
+    },
+    {
+      "id": "CA09-5-D58",
+      "authors": [
+        "Bernard Vandermeersch",
+        "Jean-Philip Brugal"
+      ],
+      "title": "Hommage à Eugène Bonifay",
+      "journal": "Paleo",
+      "volume": "30-1",
+      "uri": "https://journals.openedition.org/paleo/pdf/4286",
+      "locator": "p.15",
+      "qualification": "TEXTE_PDF_CONSULTE_CAPTURE_ECHOUEE"
+    },
+    {
+      "id": "CA09-5-D59",
+      "title": "Archéologie historique en Ile-de-France : actes des Journées d’Enghien-les-Bains, 18-19 mai 1990",
+      "uri": "https://catalogue.bnf.fr/affiner.do?afficheRegroup=false&critereRecherche=&index=&listeAffinages=FacLocal_Lcl3FRichScCMag%3BGFRMConstr_12061148_&motRecherche=R%C3%A9gion+parisienne&nbResultParPage=10&numNotice=&triResultParPage=0&trouveDansFiltre=NoticePUB&typeNotice=",
+      "locator": "résultat indexé BnF",
+      "qualification": "NOTICE_INDEXEE_REOUVERTURE_NON_CONCLUANTE"
+    },
+    {
+      "id": "CA09-5-D60",
+      "title": "Dates clés",
+      "publisher": "DAC Martinique, ministère de la Culture",
+      "uri": "https://www.culture.gouv.fr/regions/dac-martinique/disciplines-et-secteurs/archeologie/l-archeologie-en-france/dates-cles",
+      "qualification": "NOTICE_INSTITUTIONNELLE_CONSULTEE"
+    }
+  ],
+  "assertions": [
+    {
+      "id": "CA09-5-A52",
+      "region": "CA09-REG-25",
+      "region_label": "Guyane",
+      "source": "CA09-5-D51",
+      "type": "CREATION_DIRECTION_RAPPORTEE",
+      "year": 1972,
+      "note": "Direction confiée à des indemnitaires avant rattachement; acte constitutif à acquérir.",
+      "authority_id": null
+    },
+    {
+      "id": "CA09-5-A53",
+      "region": "CA09-REG-23",
+      "region_label": "Martinique",
+      "source": "CA09-5-D60",
+      "type": "CREATION_DIRECTION_RAPPORTEE",
+      "year": 1972,
+      "authority_id": null
+    },
+    {
+      "id": "CA09-5-A54",
+      "region": "CA09-REG-25",
+      "region_label": "Guyane",
+      "source": "CA09-5-D51",
+      "type": "RATTACHEMENT_INTERREGIONAL_RAPPORTE",
+      "start_year": 1986,
+      "end_year": 1991,
+      "related_region": "CA09-REG-23",
+      "exact_start": null,
+      "exact_end": null,
+      "qualification": "ARTICLE_CONTEMPORAIN",
+      "note": "Date initiale à arbitrer avec A55.",
+      "authority_id": null
+    },
+    {
+      "id": "CA09-5-A55",
+      "region": "CA09-REG-25",
+      "region_label": "Guyane",
+      "source": "CA09-5-D52",
+      "type": "GESTION_DEPUIS_MARTINIQUE_RAPPORTEE",
+      "start_year": 1987,
+      "related_region": "CA09-REG-23",
+      "qualification": "TEMOIGNAGE_RETROSPECTIF",
+      "note": "Ne pas présumer que le début de la gestion et le rattachement administratif sont le même événement.",
+      "authority_id": null
+    },
+    {
+      "id": "CA09-5-A56",
+      "region": "CA09-REG-25",
+      "region_label": "Guyane",
+      "source": "CA09-5-D50",
+      "type": "DIRECTION_UNIQUE_INTERREGIONALE_ATTESTEE",
+      "through_year": 1991,
+      "related_region": "CA09-REG-23",
+      "note": "BSR commun; deux circonscriptions expressément mentionnées. Pas d'union géométrique.",
+      "authority_id": null
+    },
+    {
+      "id": "CA09-5-A57",
+      "region": "CA09-REG-25",
+      "region_label": "Guyane",
+      "source": "CA09-5-D50",
+      "type": "CHANGEMENT_TITULAIRE_CRA_ATTESTE",
+      "date": "1992-01-01",
+      "previous_name": "François Rodriguez-Loubet",
+      "new_name": "Guy Mazière",
+      "note": "Date de remplacement explicitement imprimée; pas date juridique de création.",
+      "authority_id": null
+    },
+    {
+      "id": "CA09-5-A58",
+      "region": "CA09-REG-25",
+      "region_label": "Guyane",
+      "source": "CA09-5-D51",
+      "type": "INSTALLATION_SERVICE_PROPRE_RAPPORTEE",
+      "year": 1992,
+      "exact_date": null,
+      "note": "Dénomination littérale du texte : Service Régional des Antiquités. Rapprocher du BSR, sans normaliser silencieusement.",
+      "authority_id": null
+    },
+    {
+      "id": "CA09-5-A59",
+      "region": "CA09-REG-23",
+      "region_label": "Martinique",
+      "source": "CA09-5-D50",
+      "type": "DENOMINATION_SRA_ET_TITULAIRE_ATTESTES",
+      "reference_year": 1991,
+      "publication_year": 1992,
+      "person_name": "François Rodriguez-Loubet",
+      "note": "BSR commun. Date locale de création non déterminée.",
+      "authority_id": null
+    },
+    {
+      "id": "CA09-5-A60",
+      "region": "CA09-REG-22",
+      "region_label": "Guadeloupe",
+      "source": "CA09-5-D53",
+      "type": "CREATION_SRA_RAPPORTEE",
+      "year": 1992,
+      "exact_date": null,
+      "qualification": "BILAN_ADMINISTRATIF_RETROSPECTIF",
+      "note": "1997 moins cinq ans, mention de l’ancienne Direction des Antiquités et de ses locaux au Moule.",
+      "authority_id": null
+    },
+    {
+      "id": "CA09-5-A61",
+      "region": "CA09-REG-24",
+      "region_label": "Réunion",
+      "source": "CA09-5-D54",
+      "type": "CREATION_DIRECTION_RAPPORTEE",
+      "year": 1973,
+      "exact_date": null,
+      "note": "Rapport budgétaire contemporain; fonctionnement et acte de création non établis.",
+      "authority_id": null
+    },
+    {
+      "id": "CA09-5-A62",
+      "region": "CA09-REG-24",
+      "region_label": "Réunion",
+      "source": "CA09-5-D55",
+      "type": "CREATION_SRA_RAPPORTEE",
+      "year": 2010,
+      "exact_date": null,
+      "corroborating_sources": [
+        "CA09-5-D52"
+      ],
+      "note": "Ne pas présumer une continuité organique depuis 1973.",
+      "authority_id": null
+    },
+    {
+      "id": "CA09-5-A63",
+      "region": "CA09-REG-05",
+      "region_label": "Haute-Normandie",
+      "source": "CA09-5-D56",
+      "type": "COLOCALISATION_P_H_RAPPORTEE",
+      "year": 1984,
+      "precision": "SUMMER",
+      "note": "Travaux achevés en août 1983, installation été suivant; services distincts par étage.",
+      "authority_id": null
+    },
+    {
+      "id": "CA09-5-A64",
+      "region": "CA09-REG-05",
+      "region_label": "Haute-Normandie",
+      "source": "CA09-5-D56",
+      "type": "REUNION_EFFECTIVE_P_H_RAPPORTEE",
+      "year": 1992,
+      "exact_date": null,
+      "qualification": "RECIT_ADMINISTRATIF_RETROSPECTIF_TEXTE_PDF",
+      "note": "La répartition par étage prend fin avec la réunion en SRA.",
+      "authority_id": null
+    },
+    {
+      "id": "CA09-5-A65",
+      "region": "CA09-REG-13",
+      "region_label": "Champagne",
+      "source": "CA09-5-D57",
+      "type": "PRISE_FONCTION_P_RAPPORTEE",
+      "year": 1986,
+      "person_name": "Guy Mazière",
+      "note": "Remerciements évoquant aussi Robert Neiss H et Bernard Chertier P; ne pas déduire leur période exacte.",
+      "authority_id": null
+    },
+    {
+      "id": "CA09-5-A66",
+      "region": "CA09-REG-26",
+      "region_label": "Corse",
+      "source": "CA09-5-D58",
+      "type": "MANDAT_P_RAPPORTE",
+      "start_year": 1980,
+      "end_year": 1992,
+      "person_name": "Eugène Bonifay",
+      "note": "Hommage scientifique; aucune date de fusion déduite.",
+      "authority_id": null
+    },
+    {
+      "id": "CA09-5-A67",
+      "region": "CA09-REG-03",
+      "region_label": "Région parisienne",
+      "source": "CA09-5-D59",
+      "type": "DENOMINATION_H_ATTESTEE_NOTICE",
+      "event_start": "1990-05-18",
+      "event_end": "1990-05-19",
+      "note": "Journées organisées par la Direction des Antiquités historiques d’Ile-de-France selon notice indexée; original non consulté.",
+      "authority_id": null
+    }
+  ],
+  "lacunes": [
+    {
+      "document": "Arrêté du 25 mai 1972, JORF du 10 juin 1972, directions des circonscriptions archéologiques des DOM américains",
+      "status": "REFERENCE_REPEREE_A_VERIFIER",
+      "blocking": false
+    },
+    {
+      "document": "Acte de création de la direction des Antiquités de La Réunion en 1973 et modalités d’exercice",
+      "blocking": false
+    },
+    {
+      "document": "Acte ou correspondance administrative sur rattachement Guyane à Martinique en 1986/1987",
+      "blocking": false
+    },
+    {
+      "source": "CA09-5-D56",
+      "document": "BSR Haute-Normandie 2012, passage sur la Chartreuse, p.8",
+      "status": "CAPTURE_ECHOUEE",
+      "blocking": false
+    },
+    {
+      "source": "CA09-5-D58",
+      "document": "Hommage à Eugène Bonifay, Paleo 30-1, p.15",
+      "status": "CAPTURE_ECHOUEE",
+      "blocking": false
+    },
+    {
+      "document": "BSR Île-de-France, Champagne-Ardenne et Corse, 1991-1992, introductions et organigrammes",
+      "blocking": false
+    }
+  ],
+  "limits": [
+    "Pas de date d'effet juridique inférée des années rapportées.",
+    "Divergence 1986/1987 maintenue, possible différence de nature des événements.",
+    "Compétence partagée distincte de fusion des ressorts et de fusion des autorités.",
+    "Aucune date de fusion déduite pour Champagne-Ardenne, Corse ou Île-de-France.",
+    "Matrice régionale initiale, autorités, géométries et publication inchangées."
+  ],
+  "next": [
+    "Consolidation des observations CA09.5 dans une matrice à 26 régions, contrôle des identifiants, des sources, des dates et des types de preuve."
+  ]
+}

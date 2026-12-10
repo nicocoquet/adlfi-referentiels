@@ -1,0 +1,43 @@
+name: CA04.5D — acquisition de la carte de Clavières de 1967
+on:
+  pull_request:
+    paths:
+      - 'recette/territoires/ca/preparer_ca04_clavieres.py'
+      - 'recette/territoires/ca/ca04-clavieres-acquisition-CANDIDAT.json'
+      - '.github/workflows/territoires-ca04-clavieres.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  acquisition:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Installer le moteur de rendu
+        run: python3 -m pip install 'PyMuPDF==1.26.7'
+      - name: Acquérir le volume 939 des Nations unies
+        run: |
+          set -euo pipefail
+          curl --fail --location --show-error --silent --retry 3 --retry-all-errors --connect-timeout 20 --max-time 300 'https://treaties.un.org/doc/Publication/UNTS/Volume%20939/v939.pdf' -o "$RUNNER_TEMP/v939.pdf"
+          sha256sum "$RUNNER_TEMP/v939.pdf"
+      - name: Préparer deux fois le raster et contrôler la reproductibilité
+        run: |
+          set -euo pipefail
+          for n in 1 2; do
+            python3 recette/territoires/ca/preparer_ca04_clavieres.py --pdf "$RUNNER_TEMP/v939.pdf" --output "$RUNNER_TEMP/ca04-5d-$n"
+          done
+          diff -rq "$RUNNER_TEMP/ca04-5d-1" "$RUNNER_TEMP/ca04-5d-2"
+          git diff --exit-code -- docs/
+          test -z "$(git status --porcelain -- docs/)"
+      - name: Archiver les métadonnées uniquement
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: CA04-5D-clavieres-metadonnees-NON-VALIDE
+          path: ${{ runner.temp }}/ca04-5d-1/rapport_CA04_5D.json
+          retention-days: 30
+          if-no-files-found: warn

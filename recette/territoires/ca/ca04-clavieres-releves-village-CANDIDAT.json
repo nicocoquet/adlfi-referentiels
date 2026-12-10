@@ -1,0 +1,148 @@
+{
+  "schema": "adlfi.recette.ca04.clavieres.releves.v1",
+  "status": "RELEVES_GRAPHIQUES_PROVISOIRES_NON_VALIDES_NON_PUBLIABLE",
+  "historical_map": {
+    "source": "UNTS vol.939 p.385 PDF",
+    "raster_sha256": "50a41db4a2bcab3cecab6d3f07425dbfd36be98a493dee53e79ddffe5af9e6dd",
+    "dimensions": [
+      5100,
+      3300
+    ],
+    "crop_px_edges": [
+      2350,
+      680,
+      3600,
+      1370
+    ]
+  },
+  "ortho": {
+    "run": 47400502765,
+    "job": 145277338136,
+    "artifact": 15876783342,
+    "archive_inspected": true,
+    "bbox_lambert93": [
+      995230,
+      6433234,
+      996130,
+      6433994
+    ],
+    "dimensions": [
+      1800,
+      1520
+    ],
+    "pixel_m": 0.5,
+    "sha256": {
+      "1950-1965": "a270682e3754eb7b791bc9edd231f9f0daf860939c37fe09d666ad938f955a34",
+      "1965-1980": "064e681a4ea8406e5d63f1ba01e086bc061a38374dc18938e4b80bdd3734046e"
+    },
+    "local_dates_certified": false
+  },
+  "pixel_convention": "Coordonnées continues approximatives depuis le coin supérieur gauche ; estimations visuelles sur les grilles, pas des mesures subpixel. L93 : E=995230+0.5*x ; N=6433994-0.5*y.",
+  "observations": [
+    {
+      "id": "V01",
+      "label": "Franchissement de l'axe routier principal par le Rio Secco",
+      "map_px": [
+        2918,
+        1124
+      ],
+      "ortho_px": {
+        "1950-1965": [
+          683,
+          995
+        ],
+        "1965-1980": [
+          690,
+          995
+        ]
+      },
+      "inter_ortho_distance_m": 3.5,
+      "status": "CANDIDAT_A_VERIFIER",
+      "qualification": "Centre graphique approximatif de l'intersection des axes ; lignes superposées sur la carte, géométrie de l'ouvrage et éventuelle reconstruction à instruire. Ne pas prendre une marque frontalière comme point d'appui."
+    },
+    {
+      "id": "V02",
+      "label": "Bâtiment au sud-est du franchissement et de l'axe routier",
+      "map_px": [
+        3010,
+        1080
+      ],
+      "ortho_px": {
+        "1950-1965": [
+          830,
+          910
+        ],
+        "1965-1980": [
+          850,
+          904
+        ]
+      },
+      "inter_ortho_distance_m": 10.44030650891055,
+      "status": "CANDIDAT_A_VERIFIER",
+      "qualification": "Centre approximatif des silhouettes ; toit et emprise au sol distincts, modification du bâtiment possible."
+    },
+    {
+      "id": "V03",
+      "label": "Construction isolée au sud-ouest du village, côté nord-ouest de la route",
+      "map_px": [
+        2610,
+        1310
+      ],
+      "ortho_px": {
+        "1950-1965": [
+          160,
+          1333
+        ],
+        "1965-1980": [
+          174,
+          1325
+        ]
+      },
+      "inter_ortho_distance_m": 8.06225774829855,
+      "status": "CANDIDAT_A_VERIFIER",
+      "qualification": "Centre approximatif des silhouettes ; vérifier continuité du bâtiment et concordance de la représentation graphique."
+    }
+  ],
+  "graph_1965_1980": {
+    "source_file": "ca04-5h-dates/graphe_1965-1980.gml",
+    "sha256": "713c8e56067eeca4c3012110379c067414c02d9bdb9e9e2b24c9e15de0e85436",
+    "id": "graphe_bdortho.1260",
+    "source_epsg": 3857,
+    "attributes": {
+      "dep": "05",
+      "pva": "1971",
+      "date_vol": "1981-06-12Z",
+      "ordre_debu": "147",
+      "ordre_fin": "9999"
+    },
+    "geometry": {
+      "polygons": 2,
+      "interior_rings": 20,
+      "valid": true,
+      "projected_valid": true,
+      "method": "Lecture des Polygon et anneaux GML posList ; union et transformation EPSG:3857→2154 sans réparation. Intersection des rectangles L93."
+    },
+    "coverage": {
+      "general": {
+        "area_m2": 6193140,
+        "intersection_m2": 6193140,
+        "covers": true
+      },
+      "detail": {
+        "area_m2": 684000,
+        "intersection_m2": 684000,
+        "covers": true
+      }
+    },
+    "qualification": "Les deux fenêtres sont couvertes par ce graphe, mais la signification respective de pva et date_vol et leur rapport aux clichés restent à établir."
+  },
+  "qualified_gcps": 0,
+  "georeferencing": null,
+  "masks_generated": 0,
+  "limits": [
+    "Trois observations candidates concentrées dans la vallée ; insuffisant pour les 6+4 points du protocole.",
+    "La distance entre deux repères visuellement choisis n'est ni une mesure de mouvement réel ni une mesure de précision absolue.",
+    "Les orthophotos peuvent partager des sources de rectification ; dates locales non certifiées.",
+    "Aucun point issu de la frontière, aucun calage ni extrapolation."
+  ]
+}

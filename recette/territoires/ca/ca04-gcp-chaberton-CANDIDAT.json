@@ -1,0 +1,245 @@
+{
+  "schema": "adlfi.recette.ca04.gcp-monofeuille.v1",
+  "status": "GCP_CANDIDATS_NON_VALIDES",
+  "pdf_sha256": "e12719f6020096bd25ffc55f5dd18dd3038b3ebecf0d0951e1c4e2c9dd3e2f0c",
+  "source_epsg": 27563,
+  "source_crs_status": "CANDIDAT_COHERENT_LABELS_ET_LOCALISATION",
+  "dpi": 300,
+  "dimensions": [
+    2100,
+    3000
+  ],
+  "pixel_convention": "Coordonnées continues sur raster original ; centre pixel (i+0.5,j+0.5) ; rotation horaire pour lecture : x_orig=y_rot+0.5, y_orig=2999.5-x_rot.",
+  "method": {
+    "initialisation": "Hough sur longues lignes intérieures, lecture des labels marginaux E941–954 km/N309–299 km. Angle 3.2 degrés, rho E941=397 px, N309=262 px, pas E157.9/N160.55 px ; prédictions seulement.",
+    "measurement": "Ajustement séparé des deux lignes par maximisation de l'intensité noire sur segments t=-65…-9 et 9…65, pentes 0.038…0.074 par 0.002, décalages ±10 px par 0.25, interpolation bilinéaire OpenCV 4.13.0 ; intersection et conversion vers raster original. Vignettes vérifiées visuellement ; plusieurs horizontales peu contrastées.",
+    "independence": "6 fit, 6 check ; même quadrillage et procédé, non contrôle géodésique externe."
+  },
+  "sheets": [
+    {
+      "page_1based": 27,
+      "sheet": "FRIT47-M08",
+      "label": "Briançon 3–4",
+      "raster_sha256": "3d10db4114712e67389459ab237d5d5ced2d990d0065235479454fa68211601f",
+      "grid_label": "Quadrillage kilométrique projection Lambert III zone sud",
+      "points": [
+        {
+          "id": "GCP-943-308",
+          "role": "fit",
+          "x_px": 463.161,
+          "y_px": 2311.721,
+          "easting_m": 943000,
+          "northing_m": 308000,
+          "local_offset_px": [
+            -0.25,
+            1
+          ],
+          "mean_darkness": [
+            144,
+            122.5
+          ]
+        },
+        {
+          "id": "GCP-947-308",
+          "role": "fit",
+          "x_px": 498.143,
+          "y_px": 1681.573,
+          "easting_m": 947000,
+          "northing_m": 308000,
+          "local_offset_px": [
+            -0.75,
+            0.75
+          ],
+          "mean_darkness": [
+            155,
+            112.5
+          ]
+        },
+        {
+          "id": "GCP-952-308",
+          "role": "fit",
+          "x_px": 543.091,
+          "y_px": 891.334,
+          "easting_m": 952000,
+          "northing_m": 308000,
+          "local_offset_px": [
+            1.25,
+            1.5
+          ],
+          "mean_darkness": [
+            118.5,
+            80
+          ]
+        },
+        {
+          "id": "GCP-943-300",
+          "role": "fit",
+          "x_px": 1745.358,
+          "y_px": 2382.641,
+          "easting_m": 943000,
+          "northing_m": 300000,
+          "local_offset_px": [
+            0.5,
+            0.75
+          ],
+          "mean_darkness": [
+            138.3,
+            190.1
+          ]
+        },
+        {
+          "id": "GCP-947-300",
+          "role": "fit",
+          "x_px": 1782.908,
+          "y_px": 1751.403,
+          "easting_m": 947000,
+          "northing_m": 300000,
+          "local_offset_px": [
+            1.25,
+            3
+          ],
+          "mean_darkness": [
+            186,
+            203
+          ]
+        },
+        {
+          "id": "GCP-952-300",
+          "role": "fit",
+          "x_px": 1825.593,
+          "y_px": 959.303,
+          "easting_m": 952000,
+          "northing_m": 300000,
+          "local_offset_px": [
+            5,
+            1.5
+          ],
+          "mean_darkness": [
+            101.2,
+            168
+          ]
+        },
+        {
+          "id": "GCP-945-306",
+          "role": "check",
+          "x_px": 801.319,
+          "y_px": 2015.326,
+          "easting_m": 945000,
+          "northing_m": 306000,
+          "local_offset_px": [
+            -1.25,
+            1
+          ],
+          "mean_darkness": [
+            111.5,
+            77.6
+          ]
+        },
+        {
+          "id": "GCP-950-306",
+          "role": "check",
+          "x_px": 848.026,
+          "y_px": 1224.966,
+          "easting_m": 950000,
+          "northing_m": 306000,
+          "local_offset_px": [
+            1,
+            3.5
+          ],
+          "mean_darkness": [
+            179.1,
+            81.5
+          ]
+        },
+        {
+          "id": "GCP-946-304",
+          "role": "check",
+          "x_px": 1131.511,
+          "y_px": 1875.617,
+          "easting_m": 946000,
+          "northing_m": 304000,
+          "local_offset_px": [
+            -1.25,
+            1.75
+          ],
+          "mean_darkness": [
+            149.2,
+            132.3
+          ]
+        },
+        {
+          "id": "GCP-951-302",
+          "role": "check",
+          "x_px": 1499.953,
+          "y_px": 1100.182,
+          "easting_m": 951000,
+          "northing_m": 302000,
+          "local_offset_px": [
+            4,
+            5.25
+          ],
+          "mean_darkness": [
+            128.8,
+            105.8
+          ]
+        },
+        {
+          "id": "GCP-944-301",
+          "role": "check",
+          "x_px": 1594.615,
+          "y_px": 2216.068,
+          "easting_m": 944000,
+          "northing_m": 301000,
+          "local_offset_px": [
+            0.5,
+            1.5
+          ],
+          "mean_darkness": [
+            128.7,
+            164.2
+          ]
+        },
+        {
+          "id": "GCP-949-307",
+          "role": "check",
+          "x_px": 676.876,
+          "y_px": 1374.279,
+          "easting_m": 949000,
+          "northing_m": 307000,
+          "local_offset_px": [
+            0.25,
+            1.5
+          ],
+          "mean_darkness": [
+            116.4,
+            73.1
+          ]
+        }
+      ]
+    }
+  ],
+  "legal_reference": {
+    "treaty": "UNTS vol.49 annexe II p.58–59, PDF p.62–63",
+    "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%2049/v49.pdf#page=62",
+    "anchors": [
+      "cote 3042",
+      "Croce del Vallonetto",
+      "route du Chaberton et Clot des Morts",
+      "courbe 2300",
+      "point à environ 400 m à l'ouest de la cote 2160",
+      "Fontaine des Chamois près de 2228",
+      "Clavières maintenue en Italie",
+      "Rio Secco",
+      "Doire Ripaire",
+      "route du Val Gimont et pont sur le Gimont",
+      "Col du Mont Fort du Boeuf",
+      "Mont la Plane, borne 251"
+    ],
+    "limits": "La description prime sur la carte ; aucune identification de tous les repères sur raster effectuée."
+  },
+  "limits": [
+    "Aucune exactitude absolue ni limite juridique validée.",
+    "Résidus sur quadrillage seulement ; contrôle local des intersections faibles à reprendre.",
+    "Aucun tracé numérisé, aucun masque produit."
+  ]
+}

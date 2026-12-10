@@ -1,0 +1,1156 @@
+{
+  "schema": "adlfi.ca.ca09.regionalisation.v1",
+  "status": "DOCUMENTATION_CANDIDATE_NON_PUBLIABLE",
+  "historical_boundary_certified": false,
+  "source_corpus": {
+    "path": "recette/territoires/ca/corpus-v0.3/ressorts.json",
+    "blob": "da15072a3e5d08f12c78d984d10ca5efae4b409d"
+  },
+  "sources": [
+    {
+      "id": "CA-S38",
+      "type": "facsimile_jo",
+      "date_acte": "1984-11-20",
+      "date_publication": "1984-11-24",
+      "pages": "3625–3626",
+      "file_title": "Décret n° 84-1034 du 20 novembre 1984 — Limites des circonscriptions archéologiques.pdf",
+      "article_1": "Les limites territoriales des circonscriptions archéologiques sont celles qui sont fixées pour les régions par le décret n° 60-516 du 2 juin 1960 modifié.",
+      "article_2": "Abrogation du décret n° 65-49 du 11 janvier 1965",
+      "date_effet": null,
+      "qualification": "Fac-similé retrouvé, texte indexé lu sur les deux pages; date d'effet non inférée."
+    },
+    {
+      "id": "CA09-DOC-01",
+      "uri": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006364551/2000-08-04",
+      "type": "annexe_I_consolidee",
+      "date_version": "2000-08-04",
+      "last_modification_listed": "1976-08-02",
+      "qualification": "26 lignes transcrites; l'interface indique version au 04/08/2000, modifications listées jusqu'en 1976; version strictement datée 1984 inaccessible. Utiliser comme restitution candidate, non collation de l'annexe au 24/11/1984.",
+      "modificatifs": [
+        "70-18",
+        "73-232",
+        "73-233",
+        "73-234",
+        "73-918",
+        "73-932",
+        "75-1356",
+        "76-722"
+      ]
+    },
+    {
+      "id": "CA09-DOC-02",
+      "uri": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000505391/",
+      "number": "70-18",
+      "date": "1970-01-09",
+      "qualification": "Notice modification annexe I. Séparation Corse corroborée par rapport AN n°2120."
+    },
+    {
+      "id": "CA09-DOC-03",
+      "uri": "https://www.assemblee-nationale.fr/14/rapports/r2120.asp",
+      "type": "rapport_parlementaire",
+      "qualification": "Confirme stabilité générale du découpage de 1960 avec séparation de la Corse."
+    },
+    {
+      "id": "CA09-DOC-04",
+      "uri": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000505871",
+      "number": "72-862",
+      "date": "1972-09-22",
+      "qualification": "Extension du dispositif CAR aux DOM. Décrets 73-232, 73-233, 73-234, 73-918 à collationner."
+    },
+    {
+      "id": "CA-S41",
+      "uri": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000538711",
+      "date_acte": "1991-08-14",
+      "date_publication": "1991-08-20",
+      "qualification": "Version initiale lue. Art.1 compétence préfet de région; art.2 indemnité transitoire un an; art.3 abrogation 45-2098. Ne crée pas explicitement les SRA sous cette dénomination."
+    },
+    {
+      "id": "CA09-DOC-05",
+      "uri": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000707994",
+      "number": "90-404",
+      "date": "1990-05-16",
+      "qualification": "Statut conservateurs du patrimoine; son visa mentionne 64-358, ce lien n'est pas le décret de 1964 lui-même."
+    },
+    {
+      "id": "CA09-DOC-06",
+      "uri": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000524911",
+      "number": "90-405",
+      "date": "1990-05-16",
+      "qualification": "Statut conservateurs généraux."
+    },
+    {
+      "id": "CA09-DOC-07",
+      "uri": "https://www.persee.fr/doc/abpo_0003-391x_1965_num_72_1_2263",
+      "qualification": "Chronique contemporaine confirme décret 64-358 du 23 avril 1964, JO 25 avril 1964. Texte intégral original à acquérir."
+    },
+    {
+      "id": "CA09-DOC-08",
+      "uri": "https://www.persee.fr/doc/galia_0016-4119_1986_num_44_2_2874",
+      "titre": "Liste des Directeurs et carte des circonscriptions des Antiquités historiques et préhistoriques",
+      "volume": "44-2",
+      "year": 1986,
+      "pages": "484–487",
+      "qualification": "Notice et page 484 indexées, liste complète et carte non collationnées."
+    },
+    {
+      "id": "CA09-DOC-09",
+      "uri": "https://www.persee.fr/doc/galip_0016-4127_1986_num_29_2_2390",
+      "titre": "Liste des directeurs de circonscriptions archéologiques",
+      "volume": "29-2",
+      "year": 1986,
+      "qualification": "Extraits indexés; accès complet indisponible."
+    }
+  ],
+  "regions": [
+    {
+      "id": "CA09-REG-01",
+      "label_source": "Nord-Pas-de-Calais",
+      "composition_source": "Nord, Pas-de-Calais",
+      "departements": [
+        "Nord",
+        "Pas-de-Calais"
+      ],
+      "perimetre": "METROPOLE",
+      "status": "RESTITUTION_CANDIDATE_1984_ANNEXE_I_VERSION_2000",
+      "geometry": null
+    },
+    {
+      "id": "CA09-REG-02",
+      "label_source": "Picardie",
+      "composition_source": "Aisne, Oise, Somme",
+      "departements": [
+        "Aisne",
+        "Oise",
+        "Somme"
+      ],
+      "perimetre": "METROPOLE",
+      "status": "RESTITUTION_CANDIDATE_1984_ANNEXE_I_VERSION_2000",
+      "geometry": null
+    },
+    {
+      "id": "CA09-REG-03",
+      "label_source": "Région parisienne",
+      "composition_source": "Paris, Seine-et-Marne, Yvelines, Essonne, Hauts-de-Seine, Seine-Saint-Denis, Val-de-Marne, Val-d'Oise",
+      "departements": [
+        "Paris",
+        "Seine-et-Marne",
+        "Yvelines",
+        "Essonne",
+        "Hauts-de-Seine",
+        "Seine-Saint-Denis",
+        "Val-de-Marne",
+        "Val-d'Oise"
+      ],
+      "perimetre": "METROPOLE",
+      "status": "RESTITUTION_CANDIDATE_1984_ANNEXE_I_VERSION_2000",
+      "geometry": null
+    },
+    {
+      "id": "CA09-REG-04",
+      "label_source": "Centre",
+      "composition_source": "Cher, Eure-et-Loir, Indre, Indre-et-Loire, Loir-et-Cher, Loiret",
+      "departements": [
+        "Cher",
+        "Eure-et-Loir",
+        "Indre",
+        "Indre-et-Loire",
+        "Loir-et-Cher",
+        "Loiret"
+      ],
+      "perimetre": "METROPOLE",
+      "status": "RESTITUTION_CANDIDATE_1984_ANNEXE_I_VERSION_2000",
+      "geometry": null
+    },
+    {
+      "id": "CA09-REG-05",
+      "label_source": "Haute-Normandie",
+      "composition_source": "Eure, Seine-Maritime",
+      "departements": [
+        "Eure",
+        "Seine-Maritime"
+      ],
+      "perimetre": "METROPOLE",
+      "status": "RESTITUTION_CANDIDATE_1984_ANNEXE_I_VERSION_2000",
+      "geometry": null
+    },
+    {
+      "id": "CA09-REG-06",
+      "label_source": "Basse-Normandie",
+      "composition_source": "Calvados, Manche, Orne",
+      "departements": [
+        "Calvados",
+        "Manche",
+        "Orne"
+      ],
+      "perimetre": "METROPOLE",
+      "status": "RESTITUTION_CANDIDATE_1984_ANNEXE_I_VERSION_2000",
+      "geometry": null
+    },
+    {
+      "id": "CA09-REG-07",
+      "label_source": "Bretagne",
+      "composition_source": "Côtes d'Armor, Finistère, Ille-et-Vilaine, Morbihan",
+      "departements": [
+        "Côtes d'Armor",
+        "Finistère",
+        "Ille-et-Vilaine",
+        "Morbihan"
+      ],
+      "perimetre": "METROPOLE",
+      "status": "RESTITUTION_CANDIDATE_1984_ANNEXE_I_VERSION_2000",
+      "geometry": null
+    },
+    {
+      "id": "CA09-REG-08",
+      "label_source": "Pays de la Loire",
+      "composition_source": "Loire-Atlantique, Maine-et-Loire, Mayenne, Sarthe, Vendée",
+      "departements": [
+        "Loire-Atlantique",
+        "Maine-et-Loire",
+        "Mayenne",
+        "Sarthe",
+        "Vendée"
+      ],
+      "perimetre": "METROPOLE",
+      "status": "RESTITUTION_CANDIDATE_1984_ANNEXE_I_VERSION_2000",
+      "geometry": null
+    },
+    {
+      "id": "CA09-REG-09",
+      "label_source": "Poitou-Charentes",
+      "composition_source": "Charente, Charente-Maritime, Deux-Sèvres, Vienne",
+      "departements": [
+        "Charente",
+        "Charente-Maritime",
+        "Deux-Sèvres",
+        "Vienne"
+      ],
+      "perimetre": "METROPOLE",
+      "status": "RESTITUTION_CANDIDATE_1984_ANNEXE_I_VERSION_2000",
+      "geometry": null
+    },
+    {
+      "id": "CA09-REG-10",
+      "label_source": "Limousin",
+      "composition_source": "Corrèze, Creuse, Haute-Vienne",
+      "departements": [
+        "Corrèze",
+        "Creuse",
+        "Haute-Vienne"
+      ],
+      "perimetre": "METROPOLE",
+      "status": "RESTITUTION_CANDIDATE_1984_ANNEXE_I_VERSION_2000",
+      "geometry": null
+    },
+    {
+      "id": "CA09-REG-11",
+      "label_source": "Aquitaine",
+      "composition_source": "Dordogne, Gironde, Landes, Lot-et-Garonne, Pyrénées-Atlantiques",
+      "departements": [
+        "Dordogne",
+        "Gironde",
+        "Landes",
+        "Lot-et-Garonne",
+        "Pyrénées-Atlantiques"
+      ],
+      "perimetre": "METROPOLE",
+      "status": "RESTITUTION_CANDIDATE_1984_ANNEXE_I_VERSION_2000",
+      "geometry": null
+    },
+    {
+      "id": "CA09-REG-12",
+      "label_source": "Midi-Pyrénées",
+      "composition_source": "Ariège, Aveyron, Haute-Garonne, Gers, Lot, Hautes-Pyrénées, Tarn, Tarn-et-Garonne",
+      "departements": [
+        "Ariège",
+        "Aveyron",
+        "Haute-Garonne",
+        "Gers",
+        "Lot",
+        "Hautes-Pyrénées",
+        "Tarn",
+        "Tarn-et-Garonne"
+      ],
+      "perimetre": "METROPOLE",
+      "status": "RESTITUTION_CANDIDATE_1984_ANNEXE_I_VERSION_2000",
+      "geometry": null
+    },
+    {
+      "id": "CA09-REG-13",
+      "label_source": "Champagne",
+      "composition_source": "Ardennes, Aube, Marne, Haute-Marne",
+      "departements": [
+        "Ardennes",
+        "Aube",
+        "Marne",
+        "Haute-Marne"
+      ],
+      "perimetre": "METROPOLE",
+      "status": "RESTITUTION_CANDIDATE_1984_ANNEXE_I_VERSION_2000",
+      "geometry": null
+    },
+    {
+      "id": "CA09-REG-14",
+      "label_source": "Lorraine",
+      "composition_source": "Meurthe-et-Moselle, Meuse, Moselle, Vosges",
+      "departements": [
+        "Meurthe-et-Moselle",
+        "Meuse",
+        "Moselle",
+        "Vosges"
+      ],
+      "perimetre": "METROPOLE",
+      "status": "RESTITUTION_CANDIDATE_1984_ANNEXE_I_VERSION_2000",
+      "geometry": null
+    },
+    {
+      "id": "CA09-REG-15",
+      "label_source": "Alsace",
+      "composition_source": "Bas-Rhin, Haut-Rhin",
+      "departements": [
+        "Bas-Rhin",
+        "Haut-Rhin"
+      ],
+      "perimetre": "METROPOLE",
+      "status": "RESTITUTION_CANDIDATE_1984_ANNEXE_I_VERSION_2000",
+      "geometry": null
+    },
+    {
+      "id": "CA09-REG-16",
+      "label_source": "Franche-Comté",
+      "composition_source": "Doubs, Jura, Haute-Saône, territoire de Belfort",
+      "departements": [
+        "Doubs",
+        "Jura",
+        "Haute-Saône",
+        "Territoire de Belfort"
+      ],
+      "perimetre": "METROPOLE",
+      "status": "RESTITUTION_CANDIDATE_1984_ANNEXE_I_VERSION_2000",
+      "geometry": null
+    },
+    {
+      "id": "CA09-REG-17",
+      "label_source": "Bourgogne",
+      "composition_source": "Côte-d'Or, Nièvre, Saône-et-Loire, Yonne",
+      "departements": [
+        "Côte-d'Or",
+        "Nièvre",
+        "Saône-et-Loire",
+        "Yonne"
+      ],
+      "perimetre": "METROPOLE",
+      "status": "RESTITUTION_CANDIDATE_1984_ANNEXE_I_VERSION_2000",
+      "geometry": null
+    },
+    {
+      "id": "CA09-REG-18",
+      "label_source": "Auvergne",
+      "composition_source": "Allier, Cantal, Haute-Loire, Puy-de-Dôme",
+      "departements": [
+        "Allier",
+        "Cantal",
+        "Haute-Loire",
+        "Puy-de-Dôme"
+      ],
+      "perimetre": "METROPOLE",
+      "status": "RESTITUTION_CANDIDATE_1984_ANNEXE_I_VERSION_2000",
+      "geometry": null
+    },
+    {
+      "id": "CA09-REG-19",
+      "label_source": "Rhône-Alpes",
+      "composition_source": "Ain, Ardèche, Drôme, Isère, Loire, Rhône, Savoie, Haute-Savoie",
+      "departements": [
+        "Ain",
+        "Ardèche",
+        "Drôme",
+        "Isère",
+        "Loire",
+        "Rhône",
+        "Savoie",
+        "Haute-Savoie"
+      ],
+      "perimetre": "METROPOLE",
+      "status": "RESTITUTION_CANDIDATE_1984_ANNEXE_I_VERSION_2000",
+      "geometry": null
+    },
+    {
+      "id": "CA09-REG-20",
+      "label_source": "Languedoc-Roussillon",
+      "composition_source": "Aude, Gard, Hérault, Lozère, Pyrénées-Orientales",
+      "departements": [
+        "Aude",
+        "Gard",
+        "Hérault",
+        "Lozère",
+        "Pyrénées-Orientales"
+      ],
+      "perimetre": "METROPOLE",
+      "status": "RESTITUTION_CANDIDATE_1984_ANNEXE_I_VERSION_2000",
+      "geometry": null
+    },
+    {
+      "id": "CA09-REG-21",
+      "label_source": "Provence-Alpes-Côte d'Azur",
+      "composition_source": "Alpes-de-Haute-Provence, Hautes-Alpes, Alpes-Maritimes, Bouches-du-Rhône, Var, Vaucluse",
+      "departements": [
+        "Alpes-de-Haute-Provence",
+        "Hautes-Alpes",
+        "Alpes-Maritimes",
+        "Bouches-du-Rhône",
+        "Var",
+        "Vaucluse"
+      ],
+      "perimetre": "METROPOLE",
+      "status": "RESTITUTION_CANDIDATE_1984_ANNEXE_I_VERSION_2000",
+      "geometry": null
+    },
+    {
+      "id": "CA09-REG-22",
+      "label_source": "Guadeloupe",
+      "composition_source": "Guadeloupe",
+      "departements": [
+        "Guadeloupe"
+      ],
+      "perimetre": "DROM",
+      "status": "RESTITUTION_CANDIDATE_1984_ANNEXE_I_VERSION_2000",
+      "geometry": null
+    },
+    {
+      "id": "CA09-REG-23",
+      "label_source": "Martinique",
+      "composition_source": "Martinique",
+      "departements": [
+        "Martinique"
+      ],
+      "perimetre": "DROM",
+      "status": "RESTITUTION_CANDIDATE_1984_ANNEXE_I_VERSION_2000",
+      "geometry": null
+    },
+    {
+      "id": "CA09-REG-24",
+      "label_source": "Réunion",
+      "composition_source": "Réunion",
+      "departements": [
+        "Réunion"
+      ],
+      "perimetre": "DROM",
+      "status": "RESTITUTION_CANDIDATE_1984_ANNEXE_I_VERSION_2000",
+      "geometry": null
+    },
+    {
+      "id": "CA09-REG-25",
+      "label_source": "Guyane",
+      "composition_source": "Guyane",
+      "departements": [
+        "Guyane"
+      ],
+      "perimetre": "DROM",
+      "status": "RESTITUTION_CANDIDATE_1984_ANNEXE_I_VERSION_2000",
+      "geometry": null
+    },
+    {
+      "id": "CA09-REG-26",
+      "label_source": "Corse",
+      "composition_source": "Corse-du-Sud, Haute-Corse",
+      "departements": [
+        "Corse-du-Sud",
+        "Haute-Corse"
+      ],
+      "perimetre": "METROPOLE",
+      "status": "RESTITUTION_CANDIDATE_1984_ANNEXE_I_VERSION_2000",
+      "geometry": null
+    }
+  ],
+  "transitions1965_to_regional_model": [
+    {
+      "serie": "P",
+      "counts": {
+        "source_ressorts": 21,
+        "target_regions": 22,
+        "edges": 22,
+        "identiques": 20,
+        "divisions": 1,
+        "recompositions": 0
+      },
+      "edges": [
+        {
+          "from": "CA-S15-P-01",
+          "to": "CA09-REG-01",
+          "from_label": "Nord",
+          "to_label": "Nord-Pas-de-Calais",
+          "comparison_units": [
+            "Nord",
+            "Pas-de-Calais"
+          ],
+          "relation": "identique",
+          "institutional_successor": null
+        },
+        {
+          "from": "CA-S15-P-02",
+          "to": "CA09-REG-02",
+          "from_label": "Picardie",
+          "to_label": "Picardie",
+          "comparison_units": [
+            "Aisne",
+            "Oise",
+            "Somme"
+          ],
+          "relation": "identique",
+          "institutional_successor": null
+        },
+        {
+          "from": "CA-S15-P-03",
+          "to": "CA09-REG-03",
+          "from_label": "Région parisienne",
+          "to_label": "Région parisienne",
+          "comparison_units": [
+            "Paris",
+            "Seine-et-Marne",
+            "Yvelines",
+            "Essonne",
+            "Hauts-de-Seine",
+            "Seine-Saint-Denis",
+            "Val-de-Marne",
+            "Val-d'Oise"
+          ],
+          "relation": "identique",
+          "institutional_successor": null
+        },
+        {
+          "from": "CA-S15-P-04",
+          "to": "CA09-REG-13",
+          "from_label": "Champagne-Ardennes",
+          "to_label": "Champagne",
+          "comparison_units": [
+            "Ardennes",
+            "Aube",
+            "Marne",
+            "Haute-Marne"
+          ],
+          "relation": "identique",
+          "institutional_successor": null
+        },
+        {
+          "from": "CA-S15-P-05",
+          "to": "CA09-REG-04",
+          "from_label": "Centre",
+          "to_label": "Centre",
+          "comparison_units": [
+            "Cher",
+            "Eure-et-Loir",
+            "Indre",
+            "Indre-et-Loire",
+            "Loir-et-Cher",
+            "Loiret"
+          ],
+          "relation": "identique",
+          "institutional_successor": null
+        },
+        {
+          "from": "CA-S15-P-06",
+          "to": "CA09-REG-05",
+          "from_label": "Haute Normandie",
+          "to_label": "Haute-Normandie",
+          "comparison_units": [
+            "Eure",
+            "Seine-Maritime"
+          ],
+          "relation": "identique",
+          "institutional_successor": null
+        },
+        {
+          "from": "CA-S15-P-07",
+          "to": "CA09-REG-06",
+          "from_label": "Basse Normandie",
+          "to_label": "Basse-Normandie",
+          "comparison_units": [
+            "Calvados",
+            "Manche",
+            "Orne"
+          ],
+          "relation": "identique",
+          "institutional_successor": null
+        },
+        {
+          "from": "CA-S15-P-08",
+          "to": "CA09-REG-07",
+          "from_label": "Bretagne",
+          "to_label": "Bretagne",
+          "comparison_units": [
+            "Côtes d'Armor",
+            "Finistère",
+            "Ille-et-Vilaine",
+            "Morbihan"
+          ],
+          "relation": "identique",
+          "institutional_successor": null
+        },
+        {
+          "from": "CA-S15-P-09",
+          "to": "CA09-REG-08",
+          "from_label": "Pays de la Loire",
+          "to_label": "Pays de la Loire",
+          "comparison_units": [
+            "Loire-Atlantique",
+            "Maine-et-Loire",
+            "Mayenne",
+            "Sarthe",
+            "Vendée"
+          ],
+          "relation": "identique",
+          "institutional_successor": null
+        },
+        {
+          "from": "CA-S15-P-10",
+          "to": "CA09-REG-09",
+          "from_label": "Poitou-Charentes",
+          "to_label": "Poitou-Charentes",
+          "comparison_units": [
+            "Charente",
+            "Charente-Maritime",
+            "Deux-Sèvres",
+            "Vienne"
+          ],
+          "relation": "identique",
+          "institutional_successor": null
+        },
+        {
+          "from": "CA-S15-P-11",
+          "to": "CA09-REG-10",
+          "from_label": "Limousin",
+          "to_label": "Limousin",
+          "comparison_units": [
+            "Corrèze",
+            "Creuse",
+            "Haute-Vienne"
+          ],
+          "relation": "identique",
+          "institutional_successor": null
+        },
+        {
+          "from": "CA-S15-P-12",
+          "to": "CA09-REG-18",
+          "from_label": "Auvergne",
+          "to_label": "Auvergne",
+          "comparison_units": [
+            "Allier",
+            "Cantal",
+            "Haute-Loire",
+            "Puy-de-Dôme"
+          ],
+          "relation": "identique",
+          "institutional_successor": null
+        },
+        {
+          "from": "CA-S15-P-13",
+          "to": "CA09-REG-11",
+          "from_label": "Aquitaine",
+          "to_label": "Aquitaine",
+          "comparison_units": [
+            "Dordogne",
+            "Gironde",
+            "Landes",
+            "Lot-et-Garonne",
+            "Pyrénées-Atlantiques"
+          ],
+          "relation": "identique",
+          "institutional_successor": null
+        },
+        {
+          "from": "CA-S15-P-14",
+          "to": "CA09-REG-12",
+          "from_label": "Midi-Pyrénées",
+          "to_label": "Midi-Pyrénées",
+          "comparison_units": [
+            "Ariège",
+            "Aveyron",
+            "Haute-Garonne",
+            "Gers",
+            "Lot",
+            "Hautes-Pyrénées",
+            "Tarn",
+            "Tarn-et-Garonne"
+          ],
+          "relation": "identique",
+          "institutional_successor": null
+        },
+        {
+          "from": "CA-S15-P-15",
+          "to": "CA09-REG-14",
+          "from_label": "Lorraine",
+          "to_label": "Lorraine",
+          "comparison_units": [
+            "Meurthe-et-Moselle",
+            "Meuse",
+            "Moselle",
+            "Vosges"
+          ],
+          "relation": "identique",
+          "institutional_successor": null
+        },
+        {
+          "from": "CA-S15-P-16",
+          "to": "CA09-REG-15",
+          "from_label": "Alsace",
+          "to_label": "Alsace",
+          "comparison_units": [
+            "Bas-Rhin",
+            "Haut-Rhin"
+          ],
+          "relation": "identique",
+          "institutional_successor": null
+        },
+        {
+          "from": "CA-S15-P-17",
+          "to": "CA09-REG-16",
+          "from_label": "Franche-Comté",
+          "to_label": "Franche-Comté",
+          "comparison_units": [
+            "Doubs",
+            "Jura",
+            "Haute-Saône",
+            "Territoire de Belfort"
+          ],
+          "relation": "identique",
+          "institutional_successor": null
+        },
+        {
+          "from": "CA-S15-P-18",
+          "to": "CA09-REG-17",
+          "from_label": "Bourgogne",
+          "to_label": "Bourgogne",
+          "comparison_units": [
+            "Côte-d'Or",
+            "Nièvre",
+            "Saône-et-Loire",
+            "Yonne"
+          ],
+          "relation": "identique",
+          "institutional_successor": null
+        },
+        {
+          "from": "CA-S15-P-19",
+          "to": "CA09-REG-19",
+          "from_label": "Rhône-Alpes",
+          "to_label": "Rhône-Alpes",
+          "comparison_units": [
+            "Ain",
+            "Ardèche",
+            "Drôme",
+            "Isère",
+            "Loire",
+            "Rhône",
+            "Savoie",
+            "Haute-Savoie"
+          ],
+          "relation": "identique",
+          "institutional_successor": null
+        },
+        {
+          "from": "CA-S15-P-20",
+          "to": "CA09-REG-20",
+          "from_label": "Languedoc",
+          "to_label": "Languedoc-Roussillon",
+          "comparison_units": [
+            "Aude",
+            "Gard",
+            "Hérault",
+            "Lozère",
+            "Pyrénées-Orientales"
+          ],
+          "relation": "identique",
+          "institutional_successor": null
+        },
+        {
+          "from": "CA-S15-P-21",
+          "to": "CA09-REG-21",
+          "from_label": "Provence-Côte d’Azur-Corse",
+          "to_label": "Provence-Alpes-Côte d'Azur",
+          "comparison_units": [
+            "Alpes-de-Haute-Provence",
+            "Hautes-Alpes",
+            "Alpes-Maritimes",
+            "Bouches-du-Rhône",
+            "Var",
+            "Vaucluse"
+          ],
+          "relation": "inclusion_destination",
+          "institutional_successor": null
+        },
+        {
+          "from": "CA-S15-P-21",
+          "to": "CA09-REG-26",
+          "from_label": "Provence-Côte d’Azur-Corse",
+          "to_label": "Corse",
+          "comparison_units": [
+            "Corse-du-Sud",
+            "Haute-Corse"
+          ],
+          "relation": "inclusion_destination",
+          "institutional_successor": null
+        }
+      ]
+    },
+    {
+      "serie": "H",
+      "counts": {
+        "source_ressorts": 22,
+        "target_regions": 22,
+        "edges": 23,
+        "identiques": 20,
+        "divisions": 1,
+        "recompositions": 1
+      },
+      "edges": [
+        {
+          "from": "CA-S15-H-01",
+          "to": "CA09-REG-01",
+          "from_label": "Nord",
+          "to_label": "Nord-Pas-de-Calais",
+          "comparison_units": [
+            "Nord",
+            "Pas-de-Calais"
+          ],
+          "relation": "identique",
+          "institutional_successor": null
+        },
+        {
+          "from": "CA-S15-H-02",
+          "to": "CA09-REG-02",
+          "from_label": "Picardie",
+          "to_label": "Picardie",
+          "comparison_units": [
+            "Aisne",
+            "Oise",
+            "Somme"
+          ],
+          "relation": "identique",
+          "institutional_successor": null
+        },
+        {
+          "from": "CA-S15-H-03",
+          "to": "CA09-REG-03",
+          "from_label": "Région parisienne",
+          "to_label": "Région parisienne",
+          "comparison_units": [
+            "Paris",
+            "Seine-et-Marne",
+            "Yvelines",
+            "Essonne",
+            "Hauts-de-Seine",
+            "Seine-Saint-Denis",
+            "Val-de-Marne",
+            "Val-d'Oise"
+          ],
+          "relation": "identique",
+          "institutional_successor": null
+        },
+        {
+          "from": "CA-S15-H-04",
+          "to": "CA09-REG-13",
+          "from_label": "Champagne-Ardennes",
+          "to_label": "Champagne",
+          "comparison_units": [
+            "Ardennes",
+            "Aube",
+            "Marne",
+            "Haute-Marne"
+          ],
+          "relation": "identique",
+          "institutional_successor": null
+        },
+        {
+          "from": "CA-S15-H-05",
+          "to": "CA09-REG-04",
+          "from_label": "Centre",
+          "to_label": "Centre",
+          "comparison_units": [
+            "Cher",
+            "Eure-et-Loir",
+            "Indre",
+            "Indre-et-Loire",
+            "Loir-et-Cher",
+            "Loiret"
+          ],
+          "relation": "identique",
+          "institutional_successor": null
+        },
+        {
+          "from": "CA-S15-H-06",
+          "to": "CA09-REG-05",
+          "from_label": "Haute Normandie",
+          "to_label": "Haute-Normandie",
+          "comparison_units": [
+            "Eure",
+            "Seine-Maritime"
+          ],
+          "relation": "identique",
+          "institutional_successor": null
+        },
+        {
+          "from": "CA-S15-H-07",
+          "to": "CA09-REG-06",
+          "from_label": "Basse Normandie",
+          "to_label": "Basse-Normandie",
+          "comparison_units": [
+            "Calvados",
+            "Manche",
+            "Orne"
+          ],
+          "relation": "identique",
+          "institutional_successor": null
+        },
+        {
+          "from": "CA-S15-H-08",
+          "to": "CA09-REG-07",
+          "from_label": "Bretagne",
+          "to_label": "Bretagne",
+          "comparison_units": [
+            "Côtes d'Armor",
+            "Finistère",
+            "Ille-et-Vilaine",
+            "Morbihan"
+          ],
+          "relation": "identique",
+          "institutional_successor": null
+        },
+        {
+          "from": "CA-S15-H-09",
+          "to": "CA09-REG-08",
+          "from_label": "Pays de la Loire",
+          "to_label": "Pays de la Loire",
+          "comparison_units": [
+            "Loire-Atlantique",
+            "Maine-et-Loire",
+            "Mayenne",
+            "Sarthe",
+            "Vendée"
+          ],
+          "relation": "identique",
+          "institutional_successor": null
+        },
+        {
+          "from": "CA-S15-H-10",
+          "to": "CA09-REG-09",
+          "from_label": "Poitou-Charentes",
+          "to_label": "Poitou-Charentes",
+          "comparison_units": [
+            "Charente",
+            "Charente-Maritime",
+            "Deux-Sèvres",
+            "Vienne"
+          ],
+          "relation": "identique",
+          "institutional_successor": null
+        },
+        {
+          "from": "CA-S15-H-11",
+          "to": "CA09-REG-10",
+          "from_label": "Limousin",
+          "to_label": "Limousin",
+          "comparison_units": [
+            "Corrèze",
+            "Creuse",
+            "Haute-Vienne"
+          ],
+          "relation": "identique",
+          "institutional_successor": null
+        },
+        {
+          "from": "CA-S15-H-12",
+          "to": "CA09-REG-18",
+          "from_label": "Auvergne",
+          "to_label": "Auvergne",
+          "comparison_units": [
+            "Allier",
+            "Cantal",
+            "Haute-Loire",
+            "Puy-de-Dôme"
+          ],
+          "relation": "identique",
+          "institutional_successor": null
+        },
+        {
+          "from": "CA-S15-H-13",
+          "to": "CA09-REG-11",
+          "from_label": "Aquitaine",
+          "to_label": "Aquitaine",
+          "comparison_units": [
+            "Dordogne",
+            "Gironde",
+            "Landes",
+            "Lot-et-Garonne",
+            "Pyrénées-Atlantiques"
+          ],
+          "relation": "identique",
+          "institutional_successor": null
+        },
+        {
+          "from": "CA-S15-H-14",
+          "to": "CA09-REG-12",
+          "from_label": "Midi-Pyrénées",
+          "to_label": "Midi-Pyrénées",
+          "comparison_units": [
+            "Ariège",
+            "Aveyron",
+            "Haute-Garonne",
+            "Gers",
+            "Lot",
+            "Hautes-Pyrénées",
+            "Tarn",
+            "Tarn-et-Garonne"
+          ],
+          "relation": "identique",
+          "institutional_successor": null
+        },
+        {
+          "from": "CA-S15-H-15",
+          "to": "CA09-REG-14",
+          "from_label": "Lorraine",
+          "to_label": "Lorraine",
+          "comparison_units": [
+            "Meurthe-et-Moselle",
+            "Meuse",
+            "Moselle",
+            "Vosges"
+          ],
+          "relation": "identique",
+          "institutional_successor": null
+        },
+        {
+          "from": "CA-S15-H-16",
+          "to": "CA09-REG-15",
+          "from_label": "Alsace",
+          "to_label": "Alsace",
+          "comparison_units": [
+            "Bas-Rhin",
+            "Haut-Rhin"
+          ],
+          "relation": "identique",
+          "institutional_successor": null
+        },
+        {
+          "from": "CA-S15-H-17",
+          "to": "CA09-REG-16",
+          "from_label": "Franche-Comté",
+          "to_label": "Franche-Comté",
+          "comparison_units": [
+            "Doubs",
+            "Jura",
+            "Haute-Saône",
+            "Territoire de Belfort"
+          ],
+          "relation": "identique",
+          "institutional_successor": null
+        },
+        {
+          "from": "CA-S15-H-18",
+          "to": "CA09-REG-17",
+          "from_label": "Bourgogne",
+          "to_label": "Bourgogne",
+          "comparison_units": [
+            "Côte-d'Or",
+            "Nièvre",
+            "Saône-et-Loire",
+            "Yonne"
+          ],
+          "relation": "identique",
+          "institutional_successor": null
+        },
+        {
+          "from": "CA-S15-H-19",
+          "to": "CA09-REG-19",
+          "from_label": "Rhône-Alpes",
+          "to_label": "Rhône-Alpes",
+          "comparison_units": [
+            "Ain",
+            "Ardèche",
+            "Drôme",
+            "Isère",
+            "Loire",
+            "Rhône",
+            "Savoie",
+            "Haute-Savoie"
+          ],
+          "relation": "identique",
+          "institutional_successor": null
+        },
+        {
+          "from": "CA-S15-H-20",
+          "to": "CA09-REG-20",
+          "from_label": "Languedoc",
+          "to_label": "Languedoc-Roussillon",
+          "comparison_units": [
+            "Aude",
+            "Gard",
+            "Hérault",
+            "Lozère",
+            "Pyrénées-Orientales"
+          ],
+          "relation": "identique",
+          "institutional_successor": null
+        },
+        {
+          "from": "CA-S15-H-21",
+          "to": "CA09-REG-21",
+          "from_label": "Provence-Côte d’Azur-Corse (moins Alpes-Maritimes, Bouches-du-Rhône, Corse, Var)",
+          "to_label": "Provence-Alpes-Côte d'Azur",
+          "comparison_units": [
+            "Alpes-de-Haute-Provence",
+            "Hautes-Alpes",
+            "Vaucluse"
+          ],
+          "relation": "inclusion_origine",
+          "institutional_successor": null
+        },
+        {
+          "from": "CA-S15-H-22",
+          "to": "CA09-REG-21",
+          "from_label": "Provence-Côte d’Azur-Corse (moins Basses-Alpes, Hautes-Alpes, Vaucluse)",
+          "to_label": "Provence-Alpes-Côte d'Azur",
+          "comparison_units": [
+            "Alpes-Maritimes",
+            "Bouches-du-Rhône",
+            "Var"
+          ],
+          "relation": "recouvrement_partiel",
+          "institutional_successor": null
+        },
+        {
+          "from": "CA-S15-H-22",
+          "to": "CA09-REG-26",
+          "from_label": "Provence-Côte d’Azur-Corse (moins Basses-Alpes, Hautes-Alpes, Vaucluse)",
+          "to_label": "Corse",
+          "comparison_units": [
+            "Corse-du-Sud",
+            "Haute-Corse"
+          ],
+          "relation": "inclusion_destination",
+          "institutional_successor": null
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "regions_total": 26,
+    "regions_metropolitaines": 22,
+    "regions_outre_mer": 4,
+    "departements_1984_candidate": 100,
+    "metropolitan_comparison_units": 96,
+    "observations_institutionnelles_creees": 0
+  },
+  "limits": [
+    "Le modèle régional de 1984 est candidat, distinct des services et des directions effectivement en activité.",
+    "La comparaison 1965/1984 utilise les 96 codes départementaux métropolitains de référence, en regroupant les anciens départements parisiens et la Corse. Ne démontre pas des géométries historiques identiques.",
+    "Les quatre régions d'outre-mer appartiennent à l'annexe régionale; ne pas en déduire une double direction P/H dans chacune.",
+    "Aucune date d'effet archéologique, création de SER, suppression de service ni succession institutionnelle déduite.",
+    "Les autres modifications 1965–1984 et les pratiques locales restent à vérifier à partir des listes Gallia."
+  ],
+  "next": [
+    "Collation de l'annexe I modifiée au 24 novembre 1984, notamment décrets 1973–1976.",
+    "Dépouiller les listes Gallia 1966–1986 pour vérifier les états intermédiaires, directions communes et outre-mer.",
+    "Préparer le produit géométrique régional après validation documentaire."
+  ]
+}

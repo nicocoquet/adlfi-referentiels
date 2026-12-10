@@ -1,0 +1,2353 @@
+{
+  "schema": "adlfi.ca.ca09.institutions.integration-audit.v1",
+  "status": "DOCUMENTATION_CANDIDATE_NON_PUBLIABLE",
+  "publication_authorized": false,
+  "input_commit": "b07874129a01562357b37942eb9d2f361422d70e",
+  "inputs": [
+    {
+      "path": "recette/territoires/ca/ca09-5D-matrice-nationale-CANDIDAT.json",
+      "blob": "441ba3d5c052e5fd1275cced7b9e1b70f7a2edfa"
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5E-rapprochement-organismes-CANDIDAT.json",
+      "blob": "9eeec51592bdcc4f9428d4d647434f6399be36a7"
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5G-modele-institutionnel-CANDIDAT.json",
+      "blob": "6dfe47ebb1b37468c514b6148e8f95bb2ca73e9b"
+    },
+    {
+      "path": "recette/territoires/ca/corpus-v0.3/retours-editoriaux/CA05-7-institutions-candidats.json",
+      "blob": "876b02d85e92f1d48950bb045e97fd5a0573e25c"
+    },
+    {
+      "path": "recette/territoires/ca/ca08-audit-institutionnel-CANDIDAT.json",
+      "blob": "aabc1f9e3d08aadb27cb823255f4bc2afe33b926"
+    }
+  ],
+  "review_basis": "Audit des registres existants uniquement. La nature, le soutien et le statut sont des qualifications éditoriales candidates, non nouvelle collation ni validation de l'assertion historique. Le soutien s'apprécie pour l'énoncé source, pas pour l'enrichissement envisagé.",
+  "rows": [
+    {
+      "assertion_id": "CA09-5-A01",
+      "type": "REUNION_EFFECTIVE_P_H",
+      "category": "ORGANIC_REORGANIZATION",
+      "region": "CA09-REG-21",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D01"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D01",
+          "nature": "CONTEMPORARY_ADMINISTRATIVE_RECORD",
+          "access_qualifications": [
+            "FACSIMILE_COLLATIONNE"
+          ]
+        }
+      ],
+      "primary": "Organismes",
+      "secondary": [],
+      "action": "INSTRUIRE_IDENTITE_HISTORIQUE",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_ARBITRATE",
+      "reason": "Réunion rapportée, mais identité de l'état unifié, prédécesseurs et transition de 1991 non établis. Pas de succession ni nouvelle date SRA.",
+      "existing_sra_context": "SER-0001",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A02",
+      "type": "ABROGATION_CADRE_1945",
+      "category": "NATIONAL_FRAMEWORK",
+      "region": null,
+      "scope": "NATIONAL",
+      "source_ids": [
+        "CA09-5-D02"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D02",
+          "nature": "NORMATIVE_ACT",
+          "access_qualifications": [
+            "VERSION_INITIALE_LEGIFRANCE_CONSULTEE"
+          ]
+        }
+      ],
+      "primary": "Documentation",
+      "secondary": [
+        "Organismes"
+      ],
+      "action": "CONSERVER_CADRE_NATIONAL",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "RECORDED",
+      "reason": "Contexte réglementaire et statutaire ; documenter les transformations générales sans attribuer d'effet organique, de date locale ni de mandat individuel.",
+      "existing_sra_context": null,
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A03",
+      "type": "REGIME_INDEMNITAIRE_TRANSITOIRE",
+      "category": "NATIONAL_FRAMEWORK",
+      "region": null,
+      "scope": "NATIONAL",
+      "source_ids": [
+        "CA09-5-D02"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D02",
+          "nature": "NORMATIVE_ACT",
+          "access_qualifications": [
+            "VERSION_INITIALE_LEGIFRANCE_CONSULTEE"
+          ]
+        }
+      ],
+      "primary": "Documentation",
+      "secondary": [
+        "Organismes"
+      ],
+      "action": "CONSERVER_CADRE_NATIONAL",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "RECORDED",
+      "reason": "Contexte réglementaire et statutaire ; documenter les transformations générales sans attribuer d'effet organique, de date locale ni de mandat individuel.",
+      "existing_sra_context": null,
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A04",
+      "type": "DENOMINATION_ET_ORGANISATION_SRA",
+      "category": "NATIONAL_FRAMEWORK",
+      "region": null,
+      "scope": "NATIONAL",
+      "source_ids": [
+        "CA09-5-D03",
+        "CA09-5-D04"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D03",
+          "nature": "NORMATIVE_ACT",
+          "access_qualifications": [
+            "TRANSCRIPTION_CONSULTEE_ORIGINAL_ET_ANNEXE_A_ACQUERIR"
+          ]
+        },
+        {
+          "source_id": "CA09-5-D04",
+          "nature": "CONTEMPORARY_ADMINISTRATIVE_RECORD",
+          "access_qualifications": [
+            "TEXTE_INDEXE_CONSULTE_FACSIMILE_NON_COLLATIONNE"
+          ]
+        }
+      ],
+      "primary": "Documentation",
+      "secondary": [
+        "Organismes"
+      ],
+      "action": "CONSERVER_CADRE_NATIONAL",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "RECORDED",
+      "reason": "Contexte réglementaire et statutaire ; documenter les transformations générales sans attribuer d'effet organique, de date locale ni de mandat individuel.",
+      "existing_sra_context": null,
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A05",
+      "type": "INSTITUTION_INSTANCE_COLLECTIVE",
+      "category": "NATIONAL_FRAMEWORK",
+      "region": null,
+      "scope": "NATIONAL",
+      "source_ids": [
+        "CA09-5-D09"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D09",
+          "nature": "NORMATIVE_ACT",
+          "access_qualifications": [
+            "FACSIMILE_JORF_COLLATIONNE"
+          ]
+        }
+      ],
+      "primary": "Organismes",
+      "secondary": [],
+      "action": "PREPARER_DOSSIER_AUTORITE",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_ARBITRATE",
+      "reason": "L'arrêté institue explicitement une instance collective. Vérifier absence dans le maître courant, catégorie, date d'effet et périmètre d'autorité avant toute allocation d'identifiant.",
+      "existing_sra_context": null,
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A06",
+      "type": "PLACEMENT_AUPRES",
+      "category": "NATIONAL_FRAMEWORK",
+      "region": null,
+      "scope": "NATIONAL",
+      "source_ids": [
+        "CA09-5-D09"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D09",
+          "nature": "NORMATIVE_ACT",
+          "access_qualifications": [
+            "FACSIMILE_JORF_COLLATIONNE"
+          ]
+        }
+      ],
+      "primary": "Organismes",
+      "secondary": [],
+      "action": "DOCUMENTER_DOSSIER_AUTORITE",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_ARBITRATE",
+      "reason": "Compléments du dossier Conférence : placement auprès d'une fonction et compétences conditionnelles. Pas de tutelle ni de mandat de nomination déduits.",
+      "existing_sra_context": null,
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A07",
+      "type": "COMPETENCES_INSTANCE",
+      "category": "NATIONAL_FRAMEWORK",
+      "region": null,
+      "scope": "NATIONAL",
+      "source_ids": [
+        "CA09-5-D09"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D09",
+          "nature": "NORMATIVE_ACT",
+          "access_qualifications": [
+            "FACSIMILE_JORF_COLLATIONNE"
+          ]
+        }
+      ],
+      "primary": "Organismes",
+      "secondary": [],
+      "action": "DOCUMENTER_DOSSIER_AUTORITE",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_ARBITRATE",
+      "reason": "Compléments du dossier Conférence : placement auprès d'une fonction et compétences conditionnelles. Pas de tutelle ni de mandat de nomination déduits.",
+      "existing_sra_context": null,
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A08",
+      "type": "CADRE_HIERARCHIQUE_DRAC",
+      "category": "NATIONAL_FRAMEWORK",
+      "region": null,
+      "scope": "NATIONAL",
+      "source_ids": [
+        "CA09-5-D10"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D10",
+          "nature": "NORMATIVE_ACT",
+          "access_qualifications": [
+            "FACSIMILE_JORF_TEXTE_ET_ANNEXE_COLLATIONNES"
+          ]
+        }
+      ],
+      "primary": "Documentation",
+      "secondary": [
+        "Organismes"
+      ],
+      "action": "CONSERVER_CADRE_NATIONAL",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "RECORDED",
+      "reason": "Contexte réglementaire et statutaire ; documenter les transformations générales sans attribuer d'effet organique, de date locale ni de mandat individuel.",
+      "existing_sra_context": null,
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A09",
+      "type": "PLURALITE_ORGANISATIONNELLE_ADMISE",
+      "category": "NATIONAL_FRAMEWORK",
+      "region": null,
+      "scope": "NATIONAL",
+      "source_ids": [
+        "CA09-5-D10"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D10",
+          "nature": "NORMATIVE_ACT",
+          "access_qualifications": [
+            "FACSIMILE_JORF_TEXTE_ET_ANNEXE_COLLATIONNES"
+          ]
+        }
+      ],
+      "primary": "Documentation",
+      "secondary": [
+        "Organismes"
+      ],
+      "action": "CONSERVER_CADRE_NATIONAL",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "RECORDED",
+      "reason": "Contexte réglementaire et statutaire ; documenter les transformations générales sans attribuer d'effet organique, de date locale ni de mandat individuel.",
+      "existing_sra_context": null,
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A10",
+      "type": "SUBSTITUTION_CIRCULAIRE",
+      "category": "NATIONAL_FRAMEWORK",
+      "region": null,
+      "scope": "NATIONAL",
+      "source_ids": [
+        "CA09-5-D10"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D10",
+          "nature": "NORMATIVE_ACT",
+          "access_qualifications": [
+            "FACSIMILE_JORF_TEXTE_ET_ANNEXE_COLLATIONNES"
+          ]
+        }
+      ],
+      "primary": "Documentation",
+      "secondary": [
+        "Organismes"
+      ],
+      "action": "CONSERVER_CADRE_NATIONAL",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "RECORDED",
+      "reason": "Contexte réglementaire et statutaire ; documenter les transformations générales sans attribuer d'effet organique, de date locale ni de mandat individuel.",
+      "existing_sra_context": null,
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A11",
+      "type": "REFORME_STATUTAIRE",
+      "category": "NATIONAL_FRAMEWORK",
+      "region": null,
+      "scope": "NATIONAL",
+      "source_ids": [
+        "CA09-5-D06"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D06",
+          "nature": "NORMATIVE_ACT",
+          "access_qualifications": [
+            "NOTICE_ET_EXTRAITS_REPERES_ANALYSE_COMPLETE_A_FAIRE",
+            "VERSION_INITIALE_LEGIFRANCE_CONSULTEE_ARTICLES_CIBLES_TABLEAUX_NON_COLLATIONNES"
+          ]
+        }
+      ],
+      "primary": "Documentation",
+      "secondary": [
+        "Organismes"
+      ],
+      "action": "CONSERVER_CADRE_NATIONAL",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "RECORDED",
+      "reason": "Contexte réglementaire et statutaire ; documenter les transformations générales sans attribuer d'effet organique, de date locale ni de mandat individuel.",
+      "existing_sra_context": null,
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A12",
+      "type": "INTEGRATION_STATUTAIRE",
+      "category": "NATIONAL_FRAMEWORK",
+      "region": null,
+      "scope": "NATIONAL",
+      "source_ids": [
+        "CA09-5-D06"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D06",
+          "nature": "NORMATIVE_ACT",
+          "access_qualifications": [
+            "NOTICE_ET_EXTRAITS_REPERES_ANALYSE_COMPLETE_A_FAIRE",
+            "VERSION_INITIALE_LEGIFRANCE_CONSULTEE_ARTICLES_CIBLES_TABLEAUX_NON_COLLATIONNES"
+          ]
+        }
+      ],
+      "primary": "Documentation",
+      "secondary": [
+        "Organismes"
+      ],
+      "action": "CONSERVER_CADRE_NATIONAL",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "RECORDED",
+      "reason": "Contexte réglementaire et statutaire ; documenter les transformations générales sans attribuer d'effet organique, de date locale ni de mandat individuel.",
+      "existing_sra_context": null,
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A13",
+      "type": "INTEGRATION_INDIVIDUELLE_FACULTATIVE",
+      "category": "NATIONAL_FRAMEWORK",
+      "region": null,
+      "scope": "NATIONAL",
+      "source_ids": [
+        "CA09-5-D06"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D06",
+          "nature": "NORMATIVE_ACT",
+          "access_qualifications": [
+            "NOTICE_ET_EXTRAITS_REPERES_ANALYSE_COMPLETE_A_FAIRE",
+            "VERSION_INITIALE_LEGIFRANCE_CONSULTEE_ARTICLES_CIBLES_TABLEAUX_NON_COLLATIONNES"
+          ]
+        }
+      ],
+      "primary": "Documentation",
+      "secondary": [
+        "Organismes"
+      ],
+      "action": "CONSERVER_CADRE_NATIONAL",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "RECORDED",
+      "reason": "Contexte réglementaire et statutaire ; documenter les transformations générales sans attribuer d'effet organique, de date locale ni de mandat individuel.",
+      "existing_sra_context": null,
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A14",
+      "type": "REUNION_EFFECTIVE_P_H_RAPPORTEE",
+      "category": "ORGANIC_REORGANIZATION",
+      "region": "CA09-REG-14",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D12"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D12",
+          "nature": "RETROSPECTIVE_STUDY",
+          "access_qualifications": [
+            "ETUDE_RETROSPECTIVE_PASSAGES_COLLATIONNES_VISUELLEMENT"
+          ]
+        }
+      ],
+      "primary": "Organismes",
+      "secondary": [],
+      "action": "INSTRUIRE_IDENTITE_HISTORIQUE",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_ARBITRATE",
+      "reason": "Réunion rapportée, mais identité de l'état unifié, prédécesseurs et transition de 1991 non établis. Pas de succession ni nouvelle date SRA.",
+      "existing_sra_context": "SER-0021",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A15",
+      "type": "EFFECTIF_AGREGE_REORGANISATIONS_RAPPORTE",
+      "category": "HISTORICAL_CONTEXT",
+      "region": null,
+      "scope": "UNRESOLVED",
+      "source_ids": [
+        "CA09-5-D12"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D12",
+          "nature": "RETROSPECTIVE_STUDY",
+          "access_qualifications": [
+            "ETUDE_RETROSPECTIVE_PASSAGES_COLLATIONNES_VISUELLEMENT"
+          ]
+        }
+      ],
+      "primary": "Documentation",
+      "secondary": [],
+      "action": "VERIFIER_CHIFFRE_AGREGE",
+      "support": "UNVERIFIED_LEAD",
+      "review_status": "TO_COLLATE",
+      "reason": "Chiffre de dix régions rapporté par Trapp ; original Gauthier non acquis. Pas de ventilation ni extrapolation.",
+      "existing_sra_context": null,
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A16",
+      "type": "CORPS_CONSERVATEURS_GENERAUX",
+      "category": "NATIONAL_FRAMEWORK",
+      "region": null,
+      "scope": "NATIONAL",
+      "source_ids": [
+        "CA09-5-D15"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D15",
+          "nature": "NORMATIVE_ACT",
+          "access_qualifications": [
+            "VERSION_INITIALE_ARTICLES_CIBLES_CONSULTES"
+          ]
+        }
+      ],
+      "primary": "Documentation",
+      "secondary": [
+        "Organismes"
+      ],
+      "action": "CONSERVER_CADRE_NATIONAL",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "RECORDED",
+      "reason": "Contexte réglementaire et statutaire ; documenter les transformations générales sans attribuer d'effet organique, de date locale ni de mandat individuel.",
+      "existing_sra_context": null,
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A17",
+      "type": "MEME_NOM_MENTIONNE_ADJOINT_A_COLLATIONNER",
+      "category": "NOMINAL_OBSERVATION",
+      "region": "CA09-REG-07",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D16"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D16",
+          "nature": "CONTEMPORARY_PUBLICATION",
+          "access_qualifications": [
+            "TEXTE_INDEXE_PARTIEL_FACSIMILE_NON_COLLATIONNE"
+          ]
+        }
+      ],
+      "primary": "Personnes",
+      "secondary": [
+        "Organismes"
+      ],
+      "action": "COLLATIONNER_MENTIONS_NOMINALES",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_COLLATE",
+      "reason": "Extraits ou affiliations : collation du passage, date de référence et identité personnelle à vérifier. Aucune durée de mandat dérivée.",
+      "existing_sra_context": "SER-0006",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A18",
+      "type": "NOMS_DISTINCTS",
+      "category": "NOMINAL_OBSERVATION",
+      "region": "CA09-REG-15",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D16"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D16",
+          "nature": "CONTEMPORARY_PUBLICATION",
+          "access_qualifications": [
+            "TEXTE_INDEXE_PARTIEL_FACSIMILE_NON_COLLATIONNE"
+          ]
+        }
+      ],
+      "primary": "Personnes",
+      "secondary": [
+        "Organismes"
+      ],
+      "action": "COLLATIONNER_MENTIONS_NOMINALES",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_COLLATE",
+      "reason": "Extraits ou affiliations : collation du passage, date de référence et identité personnelle à vérifier. Aucune durée de mandat dérivée.",
+      "existing_sra_context": "SER-0019",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A19",
+      "type": "MEME_NOM_MENTIONNE",
+      "category": "NOMINAL_OBSERVATION",
+      "region": "CA09-REG-15",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D17"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D17",
+          "nature": "CONTEMPORARY_PUBLICATION",
+          "access_qualifications": [
+            "TEXTE_INDEXE_PARTIEL_FACSIMILE_NON_COLLATIONNE"
+          ]
+        }
+      ],
+      "primary": "Personnes",
+      "secondary": [
+        "Organismes"
+      ],
+      "action": "COLLATIONNER_MENTIONS_NOMINALES",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_COLLATE",
+      "reason": "Extraits ou affiliations : collation du passage, date de référence et identité personnelle à vérifier. Aucune durée de mandat dérivée.",
+      "existing_sra_context": "SER-0019",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A20",
+      "type": "MEME_NOM_MENTIONNE",
+      "category": "NOMINAL_OBSERVATION",
+      "region": "CA09-REG-16",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D17"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D17",
+          "nature": "CONTEMPORARY_PUBLICATION",
+          "access_qualifications": [
+            "TEXTE_INDEXE_PARTIEL_FACSIMILE_NON_COLLATIONNE"
+          ]
+        }
+      ],
+      "primary": "Personnes",
+      "secondary": [
+        "Organismes"
+      ],
+      "action": "COLLATIONNER_MENTIONS_NOMINALES",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_COLLATE",
+      "reason": "Extraits ou affiliations : collation du passage, date de référence et identité personnelle à vérifier. Aucune durée de mandat dérivée.",
+      "existing_sra_context": "SER-0027",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A21",
+      "type": "MEME_NOM_MENTIONNE_ADJOINT_A_COLLATIONNER",
+      "category": "NOMINAL_OBSERVATION",
+      "region": "CA09-REG-20",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D17"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D17",
+          "nature": "CONTEMPORARY_PUBLICATION",
+          "access_qualifications": [
+            "TEXTE_INDEXE_PARTIEL_FACSIMILE_NON_COLLATIONNE"
+          ]
+        }
+      ],
+      "primary": "Personnes",
+      "secondary": [
+        "Organismes"
+      ],
+      "action": "COLLATIONNER_MENTIONS_NOMINALES",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_COLLATE",
+      "reason": "Extraits ou affiliations : collation du passage, date de référence et identité personnelle à vérifier. Aucune durée de mandat dérivée.",
+      "existing_sra_context": "SER-0014",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A22",
+      "type": "MEME_NOM_MENTIONNE",
+      "category": "NOMINAL_OBSERVATION",
+      "region": "CA09-REG-14",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D17"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D17",
+          "nature": "CONTEMPORARY_PUBLICATION",
+          "access_qualifications": [
+            "TEXTE_INDEXE_PARTIEL_FACSIMILE_NON_COLLATIONNE"
+          ]
+        }
+      ],
+      "primary": "Personnes",
+      "secondary": [
+        "Organismes"
+      ],
+      "action": "COLLATIONNER_MENTIONS_NOMINALES",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_COLLATE",
+      "reason": "Extraits ou affiliations : collation du passage, date de référence et identité personnelle à vérifier. Aucune durée de mandat dérivée.",
+      "existing_sra_context": "SER-0021",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A23",
+      "type": "MEME_NOM_MENTIONNE",
+      "category": "NOMINAL_OBSERVATION",
+      "region": "CA09-REG-01",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D17"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D17",
+          "nature": "CONTEMPORARY_PUBLICATION",
+          "access_qualifications": [
+            "TEXTE_INDEXE_PARTIEL_FACSIMILE_NON_COLLATIONNE"
+          ]
+        }
+      ],
+      "primary": "Personnes",
+      "secondary": [
+        "Organismes"
+      ],
+      "action": "COLLATIONNER_MENTIONS_NOMINALES",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_COLLATE",
+      "reason": "Extraits ou affiliations : collation du passage, date de référence et identité personnelle à vérifier. Aucune durée de mandat dérivée.",
+      "existing_sra_context": "SER-0025",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A24",
+      "type": "MEME_NOM_MENTIONNE",
+      "category": "NOMINAL_OBSERVATION",
+      "region": "CA09-REG-06",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D17"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D17",
+          "nature": "CONTEMPORARY_PUBLICATION",
+          "access_qualifications": [
+            "TEXTE_INDEXE_PARTIEL_FACSIMILE_NON_COLLATIONNE"
+          ]
+        }
+      ],
+      "primary": "Personnes",
+      "secondary": [
+        "Organismes"
+      ],
+      "action": "COLLATIONNER_MENTIONS_NOMINALES",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_COLLATE",
+      "reason": "Extraits ou affiliations : collation du passage, date de référence et identité personnelle à vérifier. Aucune durée de mandat dérivée.",
+      "existing_sra_context": "SER-0022",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A25",
+      "type": "INTERIM_P_EXPLICITE",
+      "category": "POST_OR_MANDATE",
+      "region": "CA09-REG-01",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D18"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D18",
+          "nature": "CONTEMPORARY_PUBLICATION",
+          "access_qualifications": [
+            "TEXTE_INDEXE_PARTIEL"
+          ]
+        }
+      ],
+      "primary": "Personnes",
+      "secondary": [
+        "Organismes"
+      ],
+      "action": "COLLATIONNER_MENTIONS_NOMINALES",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_COLLATE",
+      "reason": "Extraits ou affiliations : collation du passage, date de référence et identité personnelle à vérifier. Aucune durée de mandat dérivée.",
+      "existing_sra_context": "SER-0025",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A26",
+      "type": "INTERIM_P_EXPLICITE",
+      "category": "POST_OR_MANDATE",
+      "region": "CA09-REG-01",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D19"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D19",
+          "nature": "CONTEMPORARY_PUBLICATION",
+          "access_qualifications": [
+            "TEXTE_INDEXE_PARTIEL"
+          ]
+        }
+      ],
+      "primary": "Personnes",
+      "secondary": [
+        "Organismes"
+      ],
+      "action": "COLLATIONNER_MENTIONS_NOMINALES",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_COLLATE",
+      "reason": "Extraits ou affiliations : collation du passage, date de référence et identité personnelle à vérifier. Aucune durée de mandat dérivée.",
+      "existing_sra_context": "SER-0025",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A27",
+      "type": "REUNION_EFFECTIVE_P_H_RAPPORTEE",
+      "category": "ORGANIC_REORGANIZATION",
+      "region": "CA09-REG-07",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D23"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D23",
+          "nature": "RETROSPECTIVE_STUDY",
+          "access_qualifications": [
+            "PUBLICATION_RETROSPECTIVE_PDF_EDITEUR_NOTE_8_COLLATIONNEE_VISUELLEMENT"
+          ]
+        }
+      ],
+      "primary": "Organismes",
+      "secondary": [],
+      "action": "INSTRUIRE_IDENTITE_HISTORIQUE",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_ARBITRATE",
+      "reason": "Réunion rapportée, mais identité de l'état unifié, prédécesseurs et transition de 1991 non établis. Pas de succession ni nouvelle date SRA.",
+      "existing_sra_context": "SER-0006",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A28",
+      "type": "DENOMINATION_COMMUNE_ATTESTEE_DANS_AFFILIATION",
+      "category": "DENOMINATION",
+      "region": "CA09-REG-07",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D24"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D24",
+          "nature": "CONTEMPORARY_PUBLICATION",
+          "access_qualifications": [
+            "EXTRAIT_INDEXE_AFFILIATION_FACSIMILE_NON_COLLATIONNE"
+          ]
+        }
+      ],
+      "primary": "Organismes",
+      "secondary": [],
+      "action": "INSTRUIRE_DENOMINATION",
+      "support": "INDIRECT_INDICATION",
+      "review_status": "TO_ARBITRATE",
+      "reason": "Mention, notice, activité ou récit rétrospectif ; identité du service et période d'usage à qualifier avant ajout d'un nom historique.",
+      "existing_sra_context": "SER-0006",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A29",
+      "type": "PROPOSITION_FUSION_NATIONALE",
+      "category": "PROPOSAL",
+      "region": null,
+      "scope": "NATIONAL",
+      "source_ids": [
+        "CA09-5-D25"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D25",
+          "nature": "CONTEMPORARY_PUBLICATION",
+          "access_qualifications": [
+            "COMPTE_RENDU_CONTEMPORAIN_TEXTE_INDEXE_P52_CONSULTE"
+          ]
+        }
+      ],
+      "primary": "Documentation",
+      "secondary": [],
+      "action": "CONSERVER_PROPOSITION",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "RECORDED",
+      "reason": "Proposition Querrien, non preuve de réalisation.",
+      "existing_sra_context": null,
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A30",
+      "type": "FUSION_POSTES_RAPPORTEE",
+      "category": "POST_OR_MANDATE",
+      "region": "CA09-REG-15",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D28"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D28",
+          "nature": "RETROSPECTIVE_TESTIMONY",
+          "access_qualifications": [
+            "TEMOIGNAGE_RETROSPECTIF_DIRECT_HTML_CONSULTE"
+          ]
+        }
+      ],
+      "primary": "Personnes",
+      "secondary": [
+        "Organismes",
+        "Territoires"
+      ],
+      "action": "INSTRUIRE_FONCTION_OU_MANDAT",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_ARBITRATE",
+      "reason": "Poste, direction commune, prise/fin de fonction ou mandat rapporté ; pas d'alignement ni de fusion organique automatique.",
+      "existing_sra_context": "SER-0019",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A31",
+      "type": "DIRECTION_COMMUNE_RAPPORTEE",
+      "category": "POST_OR_MANDATE",
+      "region": "CA09-REG-06",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D29"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D29",
+          "nature": "RETROSPECTIVE_TESTIMONY",
+          "access_qualifications": [
+            "TEXTE_EDITEUR_REPRODUIT_CONSULTE_SUR_RESEARCHGATE_ORIGINAL_WEB_BLOQUE"
+          ]
+        }
+      ],
+      "primary": "Personnes",
+      "secondary": [
+        "Organismes",
+        "Territoires"
+      ],
+      "action": "INSTRUIRE_FONCTION_OU_MANDAT",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_ARBITRATE",
+      "reason": "Poste, direction commune, prise/fin de fonction ou mandat rapporté ; pas d'alignement ni de fusion organique automatique.",
+      "existing_sra_context": "SER-0022",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A32",
+      "type": "PRISE_FONCTION_H_RAPPORTEE",
+      "category": "POST_OR_MANDATE",
+      "region": "CA09-REG-16",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D30"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D30",
+          "nature": "RETROSPECTIVE_TESTIMONY",
+          "access_qualifications": [
+            "PDF_MINISTERE_PAGE_37_COLLATIONNEE_VISUELLEMENT"
+          ]
+        }
+      ],
+      "primary": "Personnes",
+      "secondary": [
+        "Organismes",
+        "Territoires"
+      ],
+      "action": "INSTRUIRE_FONCTION_OU_MANDAT",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_ARBITRATE",
+      "reason": "Poste, direction commune, prise/fin de fonction ou mandat rapporté ; pas d'alignement ni de fusion organique automatique.",
+      "existing_sra_context": "SER-0027",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A33",
+      "type": "DENOMINATION_COMMUNE_RETROSPECTIVE",
+      "category": "DENOMINATION",
+      "region": "CA09-REG-16",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D31"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D31",
+          "nature": "RETROSPECTIVE_TESTIMONY",
+          "access_qualifications": [
+            "EXTRAIT_INDEXE_P438_FACSIMILE_NON_COLLATIONNE"
+          ]
+        }
+      ],
+      "primary": "Organismes",
+      "secondary": [],
+      "action": "INSTRUIRE_DENOMINATION",
+      "support": "INDIRECT_INDICATION",
+      "review_status": "TO_ARBITRATE",
+      "reason": "Mention, notice, activité ou récit rétrospectif ; identité du service et période d'usage à qualifier avant ajout d'un nom historique.",
+      "existing_sra_context": "SER-0027",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A34",
+      "type": "DIRECTION_COMMUNE_ATTESTEE",
+      "category": "POST_OR_MANDATE",
+      "region": "CA09-REG-20",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D32"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D32",
+          "nature": "CONTEMPORARY_PUBLICATION",
+          "access_qualifications": [
+            "TRANSCRIPTION_EDITEUR_CONSULTEE"
+          ]
+        }
+      ],
+      "primary": "Personnes",
+      "secondary": [
+        "Organismes",
+        "Territoires"
+      ],
+      "action": "INSTRUIRE_FONCTION_OU_MANDAT",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_ARBITRATE",
+      "reason": "Poste, direction commune, prise/fin de fonction ou mandat rapporté ; pas d'alignement ni de fusion organique automatique.",
+      "existing_sra_context": "SER-0014",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A35",
+      "type": "REGROUPEMENT_MATERIEL_PROGRESSIF",
+      "category": "MATERIAL_ORGANIZATION",
+      "region": "CA09-REG-02",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D34"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D34",
+          "nature": "CONTEMPORARY_PUBLICATION",
+          "access_qualifications": [
+            "TEMOIGNAGE_CONTEMPORAIN_TEXTE_INDEXE_P31_CONSULTE_FACSIMILE_NON_COLLATIONNE"
+          ]
+        }
+      ],
+      "primary": "Organismes",
+      "secondary": [],
+      "action": "DOCUMENTER_ETAT_MATERIEL",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_ARBITRATE",
+      "reason": "Colocalisation ou regroupement progressif ; ne pas créer de relation de fusion.",
+      "existing_sra_context": "SER-0024",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A36",
+      "type": "REUNION_EFFECTIVE_P_H_ATTESTEE",
+      "category": "ORGANIC_REORGANIZATION",
+      "region": "CA09-REG-02",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D34"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D34",
+          "nature": "CONTEMPORARY_PUBLICATION",
+          "access_qualifications": [
+            "TEMOIGNAGE_CONTEMPORAIN_TEXTE_INDEXE_P31_CONSULTE_FACSIMILE_NON_COLLATIONNE"
+          ]
+        }
+      ],
+      "primary": "Organismes",
+      "secondary": [],
+      "action": "INSTRUIRE_IDENTITE_HISTORIQUE",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_ARBITRATE",
+      "reason": "Réunion rapportée, mais identité de l'état unifié, prédécesseurs et transition de 1991 non établis. Pas de succession ni nouvelle date SRA.",
+      "existing_sra_context": "SER-0024",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A37",
+      "type": "PRISE_FONCTION_DIRECTION_UNIQUE",
+      "category": "POST_OR_MANDATE",
+      "region": "CA09-REG-02",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D34"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D34",
+          "nature": "CONTEMPORARY_PUBLICATION",
+          "access_qualifications": [
+            "TEMOIGNAGE_CONTEMPORAIN_TEXTE_INDEXE_P31_CONSULTE_FACSIMILE_NON_COLLATIONNE"
+          ]
+        }
+      ],
+      "primary": "Personnes",
+      "secondary": [
+        "Organismes",
+        "Territoires"
+      ],
+      "action": "PREPARER_VERIFICATION_MANDAT_DATE",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_ARBITRATE",
+      "reason": "Date journalière rapportée pour une prise de fonction ou un remplacement ; identifier personne et fonction, vérifier service et ressort. Ne pas traiter comme date de création.",
+      "existing_sra_context": "SER-0024",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A38",
+      "type": "REUNION_EFFECTIVE_P_H_ATTESTEE",
+      "category": "ORGANIC_REORGANIZATION",
+      "region": "CA09-REG-17",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D35"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D35",
+          "nature": "CONTEMPORARY_ADMINISTRATIVE_RECORD",
+          "access_qualifications": [
+            "TEXTE_ADMINISTRATIF_CONTEMPORAIN_TRANSCRIPTION_TIERS_FACSIMILE_NON_ACQUIS"
+          ]
+        }
+      ],
+      "primary": "Organismes",
+      "secondary": [],
+      "action": "INSTRUIRE_IDENTITE_HISTORIQUE",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_ARBITRATE",
+      "reason": "Réunion rapportée, mais identité de l'état unifié, prédécesseurs et transition de 1991 non établis. Pas de succession ni nouvelle date SRA.",
+      "existing_sra_context": "SER-0026",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A39",
+      "type": "SERVICE_UNIFIE_ATTESTE_AU_PLUS_TARD",
+      "category": "ORGANIC_REORGANIZATION",
+      "region": "CA09-REG-11",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D37"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D37",
+          "nature": "CONTEMPORARY_ADMINISTRATIVE_RECORD",
+          "access_qualifications": [
+            "TEXTE_PDF_OFFICIEL_CONSULTE_IMAGE_NON_ACCESSIBLE"
+          ]
+        }
+      ],
+      "primary": "Organismes",
+      "secondary": [],
+      "action": "INSTRUIRE_IDENTITE_HISTORIQUE",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_ARBITRATE",
+      "reason": "Terminus ante quem du service unifié, pas date de fusion ni correction de 1991.",
+      "existing_sra_context": "SER-0016",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A40",
+      "type": "FIN_FONCTION_P_RAPPORTEE",
+      "category": "POST_OR_MANDATE",
+      "region": "CA09-REG-08",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D38"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D38",
+          "nature": "OTHER",
+          "access_qualifications": [
+            "NOTICE_INSTITUTIONNELLE_RETROSPECTIVE_HTML_CONSULTEE"
+          ]
+        }
+      ],
+      "primary": "Personnes",
+      "secondary": [
+        "Organismes",
+        "Territoires"
+      ],
+      "action": "INSTRUIRE_FONCTION_OU_MANDAT",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_ARBITRATE",
+      "reason": "Poste, direction commune, prise/fin de fonction ou mandat rapporté ; pas d'alignement ni de fusion organique automatique.",
+      "existing_sra_context": "SER-0005",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A41",
+      "type": "NOMS_DISTINCTS",
+      "category": "NOMINAL_OBSERVATION",
+      "region": "CA09-REG-11",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D17"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D17",
+          "nature": "CONTEMPORARY_PUBLICATION",
+          "access_qualifications": [
+            "TEXTE_INDEXE_PARTIEL_FACSIMILE_NON_COLLATIONNE"
+          ]
+        }
+      ],
+      "primary": "Personnes",
+      "secondary": [
+        "Organismes"
+      ],
+      "action": "COLLATIONNER_MENTIONS_NOMINALES",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_COLLATE",
+      "reason": "Extraits ou affiliations : collation du passage, date de référence et identité personnelle à vérifier. Aucune durée de mandat dérivée.",
+      "existing_sra_context": "SER-0016",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A42",
+      "type": "NOMS_DISTINCTS",
+      "category": "NOMINAL_OBSERVATION",
+      "region": "CA09-REG-17",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D17"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D17",
+          "nature": "CONTEMPORARY_PUBLICATION",
+          "access_qualifications": [
+            "TEXTE_INDEXE_PARTIEL_FACSIMILE_NON_COLLATIONNE"
+          ]
+        }
+      ],
+      "primary": "Personnes",
+      "secondary": [
+        "Organismes"
+      ],
+      "action": "COLLATIONNER_MENTIONS_NOMINALES",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_COLLATE",
+      "reason": "Extraits ou affiliations : collation du passage, date de référence et identité personnelle à vérifier. Aucune durée de mandat dérivée.",
+      "existing_sra_context": "SER-0026",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A43",
+      "type": "NOMS_DISTINCTS",
+      "category": "NOMINAL_OBSERVATION",
+      "region": "CA09-REG-04",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D17"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D17",
+          "nature": "CONTEMPORARY_PUBLICATION",
+          "access_qualifications": [
+            "TEXTE_INDEXE_PARTIEL_FACSIMILE_NON_COLLATIONNE"
+          ]
+        }
+      ],
+      "primary": "Personnes",
+      "secondary": [
+        "Organismes"
+      ],
+      "action": "COLLATIONNER_MENTIONS_NOMINALES",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_COLLATE",
+      "reason": "Extraits ou affiliations : collation du passage, date de référence et identité personnelle à vérifier. Aucune durée de mandat dérivée.",
+      "existing_sra_context": "SER-0011",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A44",
+      "type": "NOMS_DISTINCTS",
+      "category": "NOMINAL_OBSERVATION",
+      "region": "CA09-REG-08",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D17"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D17",
+          "nature": "CONTEMPORARY_PUBLICATION",
+          "access_qualifications": [
+            "TEXTE_INDEXE_PARTIEL_FACSIMILE_NON_COLLATIONNE"
+          ]
+        }
+      ],
+      "primary": "Personnes",
+      "secondary": [
+        "Organismes"
+      ],
+      "action": "COLLATIONNER_MENTIONS_NOMINALES",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_COLLATE",
+      "reason": "Extraits ou affiliations : collation du passage, date de référence et identité personnelle à vérifier. Aucune durée de mandat dérivée.",
+      "existing_sra_context": "SER-0005",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A45",
+      "type": "ACTIVITE_SERVICE_REGIONAL_RAPPORTEE",
+      "category": "ACTIVITY_OBSERVATION",
+      "region": "CA09-REG-09",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D41"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D41",
+          "nature": "CONTEMPORARY_ADMINISTRATIVE_RECORD",
+          "access_qualifications": [
+            "FACSIMILE_PAGE_11_COLLATIONNE"
+          ]
+        }
+      ],
+      "primary": "Organismes",
+      "secondary": [],
+      "action": "INSTRUIRE_DENOMINATION",
+      "support": "INDIRECT_INDICATION",
+      "review_status": "TO_ARBITRATE",
+      "reason": "Mention, notice, activité ou récit rétrospectif ; identité du service et période d'usage à qualifier avant ajout d'un nom historique.",
+      "existing_sra_context": "SER-0018",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A46",
+      "type": "DENOMINATION_COMMUNE_ATTESTEE",
+      "category": "DENOMINATION",
+      "region": "CA09-REG-09",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D42"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D42",
+          "nature": "CONTEMPORARY_PUBLICATION",
+          "access_qualifications": [
+            "FACSIMILE_PAGES_2_ET_7_COLLATIONNE"
+          ]
+        }
+      ],
+      "primary": "Organismes",
+      "secondary": [],
+      "action": "INSTRUIRE_DENOMINATION",
+      "support": "INDIRECT_INDICATION",
+      "review_status": "TO_ARBITRATE",
+      "reason": "Mention, notice, activité ou récit rétrospectif ; identité du service et période d'usage à qualifier avant ajout d'un nom historique.",
+      "existing_sra_context": "SER-0018",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A47",
+      "type": "DENOMINATION_SPECIALISEE_ET_FONCTION_ATTESTEES",
+      "category": "DENOMINATION",
+      "region": "CA09-REG-09",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D42"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D42",
+          "nature": "CONTEMPORARY_PUBLICATION",
+          "access_qualifications": [
+            "FACSIMILE_PAGES_2_ET_7_COLLATIONNE"
+          ]
+        }
+      ],
+      "primary": "Organismes",
+      "secondary": [
+        "Personnes"
+      ],
+      "action": "INSTRUIRE_DENOMINATION",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_ARBITRATE",
+      "reason": "Libellé et fonction dans le même document que la forme commune ; préserver les deux mentions, sans équivalence. Titulaire à identifier.",
+      "existing_sra_context": "SER-0018",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A48",
+      "type": "DENOMINATION_COMMUNE_CATALOGUE",
+      "category": "DENOMINATION",
+      "region": "CA09-REG-18",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D43"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D43",
+          "nature": "BIBLIOGRAPHIC_METADATA",
+          "access_qualifications": [
+            "NOTICE_CATALOGUE_DRAC_SEULE"
+          ]
+        }
+      ],
+      "primary": "Organismes",
+      "secondary": [],
+      "action": "INSTRUIRE_DENOMINATION",
+      "support": "INDIRECT_INDICATION",
+      "review_status": "TO_ARBITRATE",
+      "reason": "Mention, notice, activité ou récit rétrospectif ; identité du service et période d'usage à qualifier avant ajout d'un nom historique.",
+      "existing_sra_context": "SER-0028",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A49",
+      "type": "PISTE_FUSION_NON_VALIDEE",
+      "category": "RESEARCH_LEAD",
+      "region": "CA09-REG-19",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D44"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D44",
+          "nature": "OTHER",
+          "access_qualifications": [
+            "PISTE_SECONDAIRE_NON_VALIDEE"
+          ]
+        }
+      ],
+      "primary": "Documentation",
+      "secondary": [],
+      "action": "VERIFIER_PISTE",
+      "support": "UNVERIFIED_LEAD",
+      "review_status": "TO_COLLATE",
+      "reason": "Piste Rhône-Alpes 1989, source citée inaccessible.",
+      "existing_sra_context": "SER-0029",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A50",
+      "type": "REFORME_NATIONALE_RAPPELEE_DANS_BSR_REGIONAL",
+      "category": "NATIONAL_FRAMEWORK",
+      "region": "CA09-REG-12",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D46"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D46",
+          "nature": "CONTEMPORARY_ADMINISTRATIVE_RECORD",
+          "access_qualifications": [
+            "TEXTE_PDF_CONSULTE_CAPTURE_ECHOUEE"
+          ]
+        }
+      ],
+      "primary": "Documentation",
+      "secondary": [],
+      "action": "CONSERVER_CONTEXTE",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "RECORDED",
+      "reason": "Rappel national dans le BSR, non événement local.",
+      "existing_sra_context": "SER-0015",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A51",
+      "type": "FONCTION_P_ATTESTEE_EN_PUBLICATION",
+      "category": "POST_OR_MANDATE",
+      "region": "CA09-REG-10",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D47"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D47",
+          "nature": "CONTEMPORARY_PUBLICATION",
+          "access_qualifications": [
+            "TEXTE_PAGE_55_CONSULTE_IMAGE_NON_COLLATIONNEE"
+          ]
+        }
+      ],
+      "primary": "Personnes",
+      "secondary": [
+        "Organismes"
+      ],
+      "action": "COLLATIONNER_MENTIONS_NOMINALES",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_COLLATE",
+      "reason": "Extraits ou affiliations : collation du passage, date de référence et identité personnelle à vérifier. Aucune durée de mandat dérivée.",
+      "existing_sra_context": "SER-0017",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A52",
+      "type": "CREATION_DIRECTION_RAPPORTEE",
+      "category": "SERVICE_ESTABLISHMENT",
+      "region": "CA09-REG-25",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D51"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D51",
+          "nature": "CONTEMPORARY_PUBLICATION",
+          "access_qualifications": [
+            "TEXTE_PAGE_CONSULTE_FACSIMILE_NON_COLLATIONNE"
+          ]
+        }
+      ],
+      "primary": "Organismes",
+      "secondary": [
+        "Territoires"
+      ],
+      "action": "INSTRUIRE_DIRECTION_ANTERIEURE",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_ARBITRATE",
+      "reason": "Création rapportée d'une direction antérieure, pas acte constitutif ni continuité démontrée. Compétence à instruire distinctement.",
+      "existing_sra_context": "SER-0074",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A53",
+      "type": "CREATION_DIRECTION_RAPPORTEE",
+      "category": "SERVICE_ESTABLISHMENT",
+      "region": "CA09-REG-23",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D60"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D60",
+          "nature": "OTHER",
+          "access_qualifications": [
+            "NOTICE_INSTITUTIONNELLE_CONSULTEE"
+          ]
+        }
+      ],
+      "primary": "Organismes",
+      "secondary": [
+        "Territoires"
+      ],
+      "action": "INSTRUIRE_DIRECTION_ANTERIEURE",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_ARBITRATE",
+      "reason": "Création rapportée d'une direction antérieure, pas acte constitutif ni continuité démontrée. Compétence à instruire distinctement.",
+      "existing_sra_context": "SER-0087",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A54",
+      "type": "RATTACHEMENT_INTERREGIONAL_RAPPORTE",
+      "category": "SHARED_COMPETENCE",
+      "region": "CA09-REG-25",
+      "scope": "INTERREGIONAL",
+      "source_ids": [
+        "CA09-5-D51"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D51",
+          "nature": "CONTEMPORARY_PUBLICATION",
+          "access_qualifications": [
+            "TEXTE_PAGE_CONSULTE_FACSIMILE_NON_COLLATIONNE"
+          ]
+        }
+      ],
+      "primary": "Territoires",
+      "secondary": [
+        "Organismes"
+      ],
+      "action": "ARBITRER_COMPETENCE_PARTAGEE",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_ARBITRATE",
+      "reason": "Rattachement 1986 et gestion depuis 1987 rapportés, nature et bornes distinctes possibles ; conserver sans union géométrique ni lien hiérarchique.",
+      "existing_sra_context": "SER-0074",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A55",
+      "type": "GESTION_DEPUIS_MARTINIQUE_RAPPORTEE",
+      "category": "SHARED_COMPETENCE",
+      "region": "CA09-REG-25",
+      "scope": "INTERREGIONAL",
+      "source_ids": [
+        "CA09-5-D52"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D52",
+          "nature": "RETROSPECTIVE_TESTIMONY",
+          "access_qualifications": [
+            "TEXTE_EDITEUR_CONSULTE"
+          ]
+        }
+      ],
+      "primary": "Territoires",
+      "secondary": [
+        "Organismes"
+      ],
+      "action": "ARBITRER_COMPETENCE_PARTAGEE",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_ARBITRATE",
+      "reason": "Rattachement 1986 et gestion depuis 1987 rapportés, nature et bornes distinctes possibles ; conserver sans union géométrique ni lien hiérarchique.",
+      "existing_sra_context": "SER-0074",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A56",
+      "type": "DIRECTION_UNIQUE_INTERREGIONALE_ATTESTEE",
+      "category": "SHARED_COMPETENCE",
+      "region": "CA09-REG-25",
+      "scope": "INTERREGIONAL",
+      "source_ids": [
+        "CA09-5-D50"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D50",
+          "nature": "CONTEMPORARY_ADMINISTRATIVE_RECORD",
+          "access_qualifications": [
+            "FACSIMILE_EDITEUR_COLLATIONNE"
+          ]
+        }
+      ],
+      "primary": "Territoires",
+      "secondary": [
+        "Personnes",
+        "Organismes"
+      ],
+      "action": "PREPARER_DOSSIER_COMPETENCE_PARTAGEE",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_ARBITRATE",
+      "reason": "Deux circonscriptions et direction commune attestées dans le BSR. Identifier mandat et autorités, ne pas créer de ressort fusionné ni dater le début.",
+      "existing_sra_context": "SER-0074",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A57",
+      "type": "CHANGEMENT_TITULAIRE_CRA_ATTESTE",
+      "category": "POST_OR_MANDATE",
+      "region": "CA09-REG-25",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D50"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D50",
+          "nature": "CONTEMPORARY_ADMINISTRATIVE_RECORD",
+          "access_qualifications": [
+            "FACSIMILE_EDITEUR_COLLATIONNE"
+          ]
+        }
+      ],
+      "primary": "Personnes",
+      "secondary": [
+        "Organismes",
+        "Territoires"
+      ],
+      "action": "PREPARER_VERIFICATION_MANDAT_DATE",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_ARBITRATE",
+      "reason": "Date journalière rapportée pour une prise de fonction ou un remplacement ; identifier personne et fonction, vérifier service et ressort. Ne pas traiter comme date de création.",
+      "existing_sra_context": "SER-0074",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A58",
+      "type": "INSTALLATION_SERVICE_PROPRE_RAPPORTEE",
+      "category": "SERVICE_ESTABLISHMENT",
+      "region": "CA09-REG-25",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D51"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D51",
+          "nature": "CONTEMPORARY_PUBLICATION",
+          "access_qualifications": [
+            "TEXTE_PAGE_CONSULTE_FACSIMILE_NON_COLLATIONNE"
+          ]
+        }
+      ],
+      "primary": "Organismes",
+      "secondary": [],
+      "action": "CORROBORER_VALEUR_EXISTANTE",
+      "support": "CORROBORATION",
+      "review_status": "TO_ARBITRATE",
+      "reason": "Année d'installation ou de création rapportée concordante avec le début SRA dans la projection 1.67. Proposer une preuve complémentaire, non une correction de date ni une continuité historique.",
+      "existing_sra_context": "SER-0074",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A59",
+      "type": "DENOMINATION_SRA_ET_TITULAIRE_ATTESTES",
+      "category": "DENOMINATION",
+      "region": "CA09-REG-23",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D50"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D50",
+          "nature": "CONTEMPORARY_ADMINISTRATIVE_RECORD",
+          "access_qualifications": [
+            "FACSIMILE_EDITEUR_COLLATIONNE"
+          ]
+        }
+      ],
+      "primary": "Organismes",
+      "secondary": [
+        "Personnes",
+        "Territoires"
+      ],
+      "action": "DOCUMENTER_EXISTENCE_ET_TITRE",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_ARBITRATE",
+      "reason": "BSR de référence 1991 publié en 1992 ; titre et titulaire observés, non date juridique de création. Personne à identifier et ressort à qualifier.",
+      "existing_sra_context": "SER-0087",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A60",
+      "type": "CREATION_SRA_RAPPORTEE",
+      "category": "SERVICE_ESTABLISHMENT",
+      "region": "CA09-REG-22",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D53"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D53",
+          "nature": "RETROSPECTIVE_TESTIMONY",
+          "access_qualifications": [
+            "FACSIMILE_EDITEUR_COLLATIONNE"
+          ]
+        }
+      ],
+      "primary": "Organismes",
+      "secondary": [],
+      "action": "CORROBORER_VALEUR_EXISTANTE",
+      "support": "CORROBORATION",
+      "review_status": "TO_ARBITRATE",
+      "reason": "Année d'installation ou de création rapportée concordante avec le début SRA dans la projection 1.67. Proposer une preuve complémentaire, non une correction de date ni une continuité historique.",
+      "existing_sra_context": "SER-0033",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A61",
+      "type": "CREATION_DIRECTION_RAPPORTEE",
+      "category": "SERVICE_ESTABLISHMENT",
+      "region": "CA09-REG-24",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D54"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D54",
+          "nature": "CONTEMPORARY_ADMINISTRATIVE_RECORD",
+          "access_qualifications": [
+            "FACSIMILE_COLLATIONNE"
+          ]
+        }
+      ],
+      "primary": "Organismes",
+      "secondary": [
+        "Territoires"
+      ],
+      "action": "INSTRUIRE_DIRECTION_ANTERIEURE",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_ARBITRATE",
+      "reason": "Création rapportée d'une direction antérieure, pas acte constitutif ni continuité démontrée. Compétence à instruire distinctement.",
+      "existing_sra_context": "SER-0094",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A62",
+      "type": "CREATION_SRA_RAPPORTEE",
+      "category": "SERVICE_ESTABLISHMENT",
+      "region": "CA09-REG-24",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D55"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D55",
+          "nature": "OTHER",
+          "access_qualifications": [
+            "NOTICE_INSTITUTIONNELLE_CONSULTEE"
+          ]
+        }
+      ],
+      "primary": "Organismes",
+      "secondary": [],
+      "action": "CORROBORER_VALEUR_EXISTANTE",
+      "support": "CORROBORATION",
+      "review_status": "TO_ARBITRATE",
+      "reason": "Année d'installation ou de création rapportée concordante avec le début SRA dans la projection 1.67. Proposer une preuve complémentaire, non une correction de date ni une continuité historique.",
+      "existing_sra_context": "SER-0094",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A63",
+      "type": "COLOCALISATION_P_H_RAPPORTEE",
+      "category": "MATERIAL_ORGANIZATION",
+      "region": "CA09-REG-05",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D56"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D56",
+          "nature": "OTHER",
+          "access_qualifications": [
+            "TEXTE_PDF_CONSULTE_CAPTURE_ECHOUEE"
+          ]
+        }
+      ],
+      "primary": "Organismes",
+      "secondary": [],
+      "action": "DOCUMENTER_ETAT_MATERIEL",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_ARBITRATE",
+      "reason": "Colocalisation ou regroupement progressif ; ne pas créer de relation de fusion.",
+      "existing_sra_context": "SER-0023",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A64",
+      "type": "REUNION_EFFECTIVE_P_H_RAPPORTEE",
+      "category": "ORGANIC_REORGANIZATION",
+      "region": "CA09-REG-05",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D56"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D56",
+          "nature": "OTHER",
+          "access_qualifications": [
+            "TEXTE_PDF_CONSULTE_CAPTURE_ECHOUEE"
+          ]
+        }
+      ],
+      "primary": "Organismes",
+      "secondary": [],
+      "action": "INSTRUIRE_IDENTITE_HISTORIQUE",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_ARBITRATE",
+      "reason": "Réunion rapportée, mais identité de l'état unifié, prédécesseurs et transition de 1991 non établis. Pas de succession ni nouvelle date SRA.",
+      "existing_sra_context": "SER-0023",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A65",
+      "type": "PRISE_FONCTION_P_RAPPORTEE",
+      "category": "POST_OR_MANDATE",
+      "region": "CA09-REG-13",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D57"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D57",
+          "nature": "CONTEMPORARY_PUBLICATION",
+          "access_qualifications": [
+            "FACSIMILE_COLLATIONNE"
+          ]
+        }
+      ],
+      "primary": "Personnes",
+      "secondary": [
+        "Organismes",
+        "Territoires"
+      ],
+      "action": "INSTRUIRE_FONCTION_OU_MANDAT",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_ARBITRATE",
+      "reason": "Poste, direction commune, prise/fin de fonction ou mandat rapporté ; pas d'alignement ni de fusion organique automatique.",
+      "existing_sra_context": "SER-0020",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A66",
+      "type": "MANDAT_P_RAPPORTE",
+      "category": "POST_OR_MANDATE",
+      "region": "CA09-REG-26",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D58"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D58",
+          "nature": "RETROSPECTIVE_TESTIMONY",
+          "access_qualifications": [
+            "TEXTE_PDF_CONSULTE_CAPTURE_ECHOUEE"
+          ]
+        }
+      ],
+      "primary": "Personnes",
+      "secondary": [
+        "Organismes",
+        "Territoires"
+      ],
+      "action": "INSTRUIRE_FONCTION_OU_MANDAT",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_ARBITRATE",
+      "reason": "Poste, direction commune, prise/fin de fonction ou mandat rapporté ; pas d'alignement ni de fusion organique automatique.",
+      "existing_sra_context": "SER-0002",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "CA09-5-A67",
+      "type": "DENOMINATION_H_ATTESTEE_NOTICE",
+      "category": "DENOMINATION",
+      "region": "CA09-REG-03",
+      "scope": "REGIONAL",
+      "source_ids": [
+        "CA09-5-D59"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D59",
+          "nature": "BIBLIOGRAPHIC_METADATA",
+          "access_qualifications": [
+            "NOTICE_INDEXEE_REOUVERTURE_NON_CONCLUANTE"
+          ]
+        }
+      ],
+      "primary": "Organismes",
+      "secondary": [],
+      "action": "INSTRUIRE_DENOMINATION",
+      "support": "INDIRECT_INDICATION",
+      "review_status": "TO_ARBITRATE",
+      "reason": "Mention, notice, activité ou récit rétrospectif ; identité du service et période d'usage à qualifier avant ajout d'un nom historique.",
+      "existing_sra_context": "SER-0007",
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "DEL23-01",
+      "type": "RECIT_RETROSPECTIF_ET_CORRESPONDANCE_CITEE",
+      "category": "HISTORICAL_CONTEXT",
+      "region": null,
+      "scope": "UNRESOLVED",
+      "source_ids": [
+        "CA09-5-D08"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D08",
+          "nature": "OTHER",
+          "access_qualifications": [
+            "PDF_TRANSMIS_PAR_EDITEUR; PASSAGES_CIBLES_CONSULTES; FIGURE_CARTE_ET_PAGE_140_COLLATIONNEES_VISUELLEMENT"
+          ]
+        }
+      ],
+      "primary": "Documentation",
+      "secondary": [
+        "Territoires",
+        "Organismes"
+      ],
+      "action": "INSTRUIRE_CONTEXTUALISATION",
+      "support": "INDIRECT_INDICATION",
+      "review_status": "TO_ARBITRATE",
+      "reason": "Correspondance citée et récit rétrospectif ; ne date pas la réorganisation effective.",
+      "existing_sra_context": null,
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "DEL23-02",
+      "type": "REFERENCE_REGLEMENTAIRE_A_ACQUERIR",
+      "category": "RESEARCH_LEAD",
+      "region": null,
+      "scope": "UNRESOLVED",
+      "source_ids": [
+        "CA09-5-D08"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D08",
+          "nature": "OTHER",
+          "access_qualifications": [
+            "PDF_TRANSMIS_PAR_EDITEUR; PASSAGES_CIBLES_CONSULTES; FIGURE_CARTE_ET_PAGE_140_COLLATIONNEES_VISUELLEMENT"
+          ]
+        }
+      ],
+      "primary": "Documentation",
+      "secondary": [
+        "Organismes"
+      ],
+      "action": "RAPPROCHER_REFERENCE_ACQUISE",
+      "support": "CORROBORATION",
+      "review_status": "RECORDED",
+      "reason": "Référence réglementaire ultérieurement acquise dans D09. Ne pas compter une preuve indépendante ni réécrire l'état initial.",
+      "existing_sra_context": null,
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "DEL23-03",
+      "type": "RECIT_RETROSPECTIF",
+      "category": "HISTORICAL_CONTEXT",
+      "region": null,
+      "scope": "UNRESOLVED",
+      "source_ids": [
+        "CA09-5-D08"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D08",
+          "nature": "OTHER",
+          "access_qualifications": [
+            "PDF_TRANSMIS_PAR_EDITEUR; PASSAGES_CIBLES_CONSULTES; FIGURE_CARTE_ET_PAGE_140_COLLATIONNEES_VISUELLEMENT"
+          ]
+        }
+      ],
+      "primary": "Personnes",
+      "secondary": [
+        "Territoires"
+      ],
+      "action": "INSTRUIRE_FONCTION_OU_MANDAT",
+      "support": "INDIRECT_INDICATION",
+      "review_status": "TO_ARBITRATE",
+      "reason": "Nomination rapportée, ambiguïté avec Henri Rolland, acte original à confronter.",
+      "existing_sra_context": null,
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "DEL23-04",
+      "type": "PROJET_NON_REALISATION_ATTESTEE",
+      "category": "PROPOSAL",
+      "region": null,
+      "scope": "UNRESOLVED",
+      "source_ids": [
+        "CA09-5-D08"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D08",
+          "nature": "OTHER",
+          "access_qualifications": [
+            "PDF_TRANSMIS_PAR_EDITEUR; PASSAGES_CIBLES_CONSULTES; FIGURE_CARTE_ET_PAGE_140_COLLATIONNEES_VISUELLEMENT"
+          ]
+        }
+      ],
+      "primary": "Documentation",
+      "secondary": [],
+      "action": "CONSERVER_PROPOSITION",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "RECORDED",
+      "reason": "Projet distinct de sa réalisation ; pas d'état effectif créé.",
+      "existing_sra_context": null,
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "DEL23-05",
+      "type": "CORRESPONDANCE_CONTEMPORAINE_EDITION",
+      "category": "HISTORICAL_CONTEXT",
+      "region": null,
+      "scope": "UNRESOLVED",
+      "source_ids": [
+        "CA09-5-D08"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D08",
+          "nature": "OTHER",
+          "access_qualifications": [
+            "PDF_TRANSMIS_PAR_EDITEUR; PASSAGES_CIBLES_CONSULTES; FIGURE_CARTE_ET_PAGE_140_COLLATIONNEES_VISUELLEMENT"
+          ]
+        }
+      ],
+      "primary": "Territoires",
+      "secondary": [
+        "Personnes"
+      ],
+      "action": "INSTRUIRE_COMPOSITION_HISTORIQUE",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "TO_ARBITRATE",
+      "reason": "Correspondance éditée sur le ressort de Besançon ; pas de date d'effet déduite.",
+      "existing_sra_context": null,
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "DEL23-06",
+      "type": "CARTE_REPRODUITE_COLLATIONNEE",
+      "category": "HISTORICAL_CONTEXT",
+      "region": null,
+      "scope": "UNRESOLVED",
+      "source_ids": [
+        "CA09-5-D08"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D08",
+          "nature": "OTHER",
+          "access_qualifications": [
+            "PDF_TRANSMIS_PAR_EDITEUR; PASSAGES_CIBLES_CONSULTES; FIGURE_CARTE_ET_PAGE_140_COLLATIONNEES_VISUELLEMENT"
+          ]
+        }
+      ],
+      "primary": "Territoires",
+      "secondary": [],
+      "action": "RAPPROCHER_COLLATION_EXISTANTE",
+      "support": "CORROBORATION",
+      "review_status": "TO_ARBITRATE",
+      "reason": "Carte reproduite, rapprochement CA03 déjà réalisé dans un registre distinct ; pas de nouvelle géométrie.",
+      "existing_sra_context": null,
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "DEL23-07",
+      "type": "PROPOSITION",
+      "category": "PROPOSAL",
+      "region": null,
+      "scope": "UNRESOLVED",
+      "source_ids": [
+        "CA09-5-D08"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D08",
+          "nature": "OTHER",
+          "access_qualifications": [
+            "PDF_TRANSMIS_PAR_EDITEUR; PASSAGES_CIBLES_CONSULTES; FIGURE_CARTE_ET_PAGE_140_COLLATIONNEES_VISUELLEMENT"
+          ]
+        }
+      ],
+      "primary": "Documentation",
+      "secondary": [],
+      "action": "CONSERVER_PROPOSITION",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "RECORDED",
+      "reason": "Projet distinct de sa réalisation ; pas d'état effectif créé.",
+      "existing_sra_context": null,
+      "export_authorized": false,
+      "master_change_authorized": false
+    },
+    {
+      "assertion_id": "DEL23-08",
+      "type": "DIAGNOSTIC_ET_PROJET_DISTINCTS",
+      "category": "HISTORICAL_CONTEXT",
+      "region": null,
+      "scope": "UNRESOLVED",
+      "source_ids": [
+        "CA09-5-D08"
+      ],
+      "source_assessments": [
+        {
+          "source_id": "CA09-5-D08",
+          "nature": "OTHER",
+          "access_qualifications": [
+            "PDF_TRANSMIS_PAR_EDITEUR; PASSAGES_CIBLES_CONSULTES; FIGURE_CARTE_ET_PAGE_140_COLLATIONNEES_VISUELLEMENT"
+          ]
+        }
+      ],
+      "primary": "Documentation",
+      "secondary": [],
+      "action": "CONSERVER_DIAGNOSTIC_ET_PROJET",
+      "support": "EXPLICIT_ASSERTION",
+      "review_status": "RECORDED",
+      "reason": "Distinguer 34 indemnités, 35 circonscriptions et 17+18 postes proposés.",
+      "existing_sra_context": null,
+      "export_authorized": false,
+      "master_change_authorized": false
+    }
+  ],
+  "counts": {
+    "assertions": 75,
+    "primary": {
+      "Organismes": 26,
+      "Documentation": 19,
+      "Personnes": 25,
+      "Territoires": 5
+    },
+    "actions": {
+      "INSTRUIRE_IDENTITE_HISTORIQUE": 7,
+      "CONSERVER_CADRE_NATIONAL": 10,
+      "PREPARER_DOSSIER_AUTORITE": 1,
+      "DOCUMENTER_DOSSIER_AUTORITE": 2,
+      "VERIFIER_CHIFFRE_AGREGE": 1,
+      "COLLATIONNER_MENTIONS_NOMINALES": 15,
+      "INSTRUIRE_DENOMINATION": 7,
+      "CONSERVER_PROPOSITION": 3,
+      "INSTRUIRE_FONCTION_OU_MANDAT": 8,
+      "DOCUMENTER_ETAT_MATERIEL": 2,
+      "PREPARER_VERIFICATION_MANDAT_DATE": 2,
+      "VERIFIER_PISTE": 1,
+      "CONSERVER_CONTEXTE": 1,
+      "INSTRUIRE_DIRECTION_ANTERIEURE": 3,
+      "ARBITRER_COMPETENCE_PARTAGEE": 2,
+      "PREPARER_DOSSIER_COMPETENCE_PARTAGEE": 1,
+      "CORROBORER_VALEUR_EXISTANTE": 3,
+      "DOCUMENTER_EXISTENCE_ET_TITRE": 1,
+      "INSTRUIRE_CONTEXTUALISATION": 1,
+      "RAPPROCHER_REFERENCE_ACQUISE": 1,
+      "INSTRUIRE_COMPOSITION_HISTORIQUE": 1,
+      "RAPPROCHER_COLLATION_EXISTANTE": 1,
+      "CONSERVER_DIAGNOSTIC_ET_PROJET": 1
+    },
+    "review_status": {
+      "TO_ARBITRATE": 42,
+      "RECORDED": 16,
+      "TO_COLLATE": 17
+    },
+    "support": {
+      "EXPLICIT_ASSERTION": 60,
+      "UNVERIFIED_LEAD": 2,
+      "INDIRECT_INDICATION": 8,
+      "CORROBORATION": 5
+    },
+    "authorized_exports": 0
+  },
+  "priority_dossiers": [
+    {
+      "id": "CA09-5H-P01",
+      "destination": "Organismes",
+      "assertion_ids": [
+        "CA09-5-A05",
+        "CA09-5-A06",
+        "CA09-5-A07"
+      ],
+      "label": "Conférence des directeurs des Antiquités",
+      "priority": "1",
+      "gate": "Recherche dans le maître courant et qualification de l'instance collective. Arrêté D09 acquis, date d'effet et fin non établies.",
+      "authorized": false
+    },
+    {
+      "id": "CA09-5H-P02",
+      "destination": "Organismes",
+      "assertion_ids": [
+        "CA09-5-A58",
+        "CA09-5-A60",
+        "CA09-5-A62"
+      ],
+      "label": "Corroboration des dates de début SRA Guyane, Guadeloupe, Réunion",
+      "priority": "1",
+      "gate": "Contrôler le maître et son mécanisme de preuve ; ajouter une provenance si pertinent, sans modifier la date.",
+      "authorized": false
+    },
+    {
+      "id": "CA09-5H-P03",
+      "destination": "Personnes",
+      "assertion_ids": [
+        "CA09-5-A37",
+        "CA09-5-A57"
+      ],
+      "label": "Prises de fonction rapportées au jour",
+      "priority": "2",
+      "gate": "Alignement personnel, qualification des fonctions et ressorts historiques ; collation complémentaire Picardie.",
+      "authorized": false
+    },
+    {
+      "id": "CA09-5H-P04",
+      "destination": "Territoires",
+      "assertion_ids": [
+        "CA09-5-A54",
+        "CA09-5-A55",
+        "CA09-5-A56",
+        "CA09-5-A59"
+      ],
+      "label": "Direction commune Martinique–Guyane",
+      "priority": "2",
+      "gate": "Conserver deux ressorts et la divergence de dates ; ne pas produire de géométrie ou relation hiérarchique.",
+      "authorized": false
+    }
+  ],
+  "limits": [
+    "Destination principale proposée, non exclusive ; les destinations secondaires ne sont pas des décisions d'intégration.",
+    "Nature de la source qualifiée au niveau de la référence mobilisée ; les composantes d'une source mixte restent à préciser.",
+    "Les preuves explicites ne suffisent pas à établir une identité institutionnelle.",
+    "Recherche des anciennes directions dans l'export 1.67 uniquement ; maître courant et affiliations privées non inspectés.",
+    "Aucune nouvelle source collationnée, aucun changement de maître, aucune publication."
+  ]
+}

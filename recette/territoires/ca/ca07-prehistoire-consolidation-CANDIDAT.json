@@ -1,0 +1,644 @@
+{
+  "schema": "adlfi.recette.ca07.prehistoire.consolidation.v1",
+  "status": "DOCUMENTATION_CANDIDATE_NON_PUBLIABLE",
+  "historical_boundary_certified": false,
+  "source_register": {
+    "commit": "376b781726b245ec02ff2f7e8814e622311d0712",
+    "path": "recette/territoires/ca/ca07-compositions-1942-CANDIDAT.json",
+    "blob": "de7d5e429757cd04980eea2b4b2185888805036e"
+  },
+  "counts": {
+    "EXPLICITE": 46,
+    "CORROBORE_SOURCE_RETROSPECTIVE": 5,
+    "HYPOTHESE_DIRECTIONNELLE": 20,
+    "CORROBORE_SOURCE_CONTEMPORAINE_INDEXEE": 1,
+    "COMPLEMENT_CONDITIONNEL": 17
+  },
+  "affectations": [
+    {
+      "observation_id": "CA-S33-P-01",
+      "departement": "Nord",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-01"
+    },
+    {
+      "observation_id": "CA-S33-P-01",
+      "departement": "Pas-de-Calais",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-01"
+    },
+    {
+      "observation_id": "CA-S33-P-01",
+      "departement": "Somme",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-01"
+    },
+    {
+      "observation_id": "CA-S33-P-01",
+      "departement": "Oise",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-01"
+    },
+    {
+      "observation_id": "CA-S33-P-01",
+      "departement": "Seine-et-Oise",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-01"
+    },
+    {
+      "observation_id": "CA-S33-P-01",
+      "departement": "Seine",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-01"
+    },
+    {
+      "observation_id": "CA-S33-P-01",
+      "departement": "Loiret",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-01"
+    },
+    {
+      "observation_id": "CA-S33-P-01",
+      "departement": "Cher",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-01"
+    },
+    {
+      "observation_id": "CA-S33-P-01",
+      "departement": "Loir-et-Cher",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-01"
+    },
+    {
+      "observation_id": "CA-S33-P-01",
+      "departement": "Indre-et-Loire",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-01"
+    },
+    {
+      "observation_id": "CA-S33-P-01",
+      "departement": "Maine-et-Loire",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-01"
+    },
+    {
+      "observation_id": "CA-S33-P-01",
+      "departement": "Seine-Inférieure",
+      "status": "CORROBORE_SOURCE_RETROSPECTIVE",
+      "basis": "DOC-1953-NORMANDIE"
+    },
+    {
+      "observation_id": "CA-S33-P-01",
+      "departement": "Eure",
+      "status": "CORROBORE_SOURCE_RETROSPECTIVE",
+      "basis": "DOC-1953-NORMANDIE"
+    },
+    {
+      "observation_id": "CA-S33-P-01",
+      "departement": "Calvados",
+      "status": "CORROBORE_SOURCE_RETROSPECTIVE",
+      "basis": "DOC-1953-NORMANDIE"
+    },
+    {
+      "observation_id": "CA-S33-P-01",
+      "departement": "Manche",
+      "status": "CORROBORE_SOURCE_RETROSPECTIVE",
+      "basis": "DOC-1953-NORMANDIE"
+    },
+    {
+      "observation_id": "CA-S33-P-01",
+      "departement": "Orne",
+      "status": "CORROBORE_SOURCE_RETROSPECTIVE",
+      "basis": "DOC-1953-NORMANDIE"
+    },
+    {
+      "observation_id": "CA-S33-P-01",
+      "departement": "Eure-et-Loir",
+      "status": "HYPOTHESE_DIRECTIONNELLE",
+      "basis": "Comparaison CA-S19; continuité non démontrée"
+    },
+    {
+      "observation_id": "CA-S33-P-01",
+      "departement": "Sarthe",
+      "status": "HYPOTHESE_DIRECTIONNELLE",
+      "basis": "Comparaison CA-S19; continuité non démontrée"
+    },
+    {
+      "observation_id": "CA-S33-P-01",
+      "departement": "Mayenne",
+      "status": "HYPOTHESE_DIRECTIONNELLE",
+      "basis": "Comparaison CA-S19; continuité non démontrée"
+    },
+    {
+      "observation_id": "CA-S33-P-01",
+      "departement": "Ille-et-Vilaine",
+      "status": "HYPOTHESE_DIRECTIONNELLE",
+      "basis": "Comparaison CA-S19; continuité non démontrée"
+    },
+    {
+      "observation_id": "CA-S33-P-01",
+      "departement": "Côtes-du-Nord",
+      "status": "HYPOTHESE_DIRECTIONNELLE",
+      "basis": "Comparaison CA-S19; continuité non démontrée"
+    },
+    {
+      "observation_id": "CA-S33-P-01",
+      "departement": "Finistère",
+      "status": "HYPOTHESE_DIRECTIONNELLE",
+      "basis": "Comparaison CA-S19; continuité non démontrée"
+    },
+    {
+      "observation_id": "CA-S33-P-01",
+      "departement": "Morbihan",
+      "status": "HYPOTHESE_DIRECTIONNELLE",
+      "basis": "Comparaison CA-S19; continuité non démontrée"
+    },
+    {
+      "observation_id": "CA-S33-P-02",
+      "departement": "Indre",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-02"
+    },
+    {
+      "observation_id": "CA-S33-P-02",
+      "departement": "Haute-Vienne",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-02"
+    },
+    {
+      "observation_id": "CA-S33-P-02",
+      "departement": "Creuse",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-02"
+    },
+    {
+      "observation_id": "CA-S33-P-02",
+      "departement": "Allier",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-02"
+    },
+    {
+      "observation_id": "CA-S33-P-02",
+      "departement": "Puy-de-Dôme",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-02"
+    },
+    {
+      "observation_id": "CA-S33-P-02",
+      "departement": "Haute-Loire",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-02"
+    },
+    {
+      "observation_id": "CA-S33-P-02",
+      "departement": "Cantal",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-02"
+    },
+    {
+      "observation_id": "CA-S33-P-02",
+      "departement": "Corrèze",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-02"
+    },
+    {
+      "observation_id": "CA-S33-P-02",
+      "departement": "Dordogne",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-02"
+    },
+    {
+      "observation_id": "CA-S33-P-02",
+      "departement": "Lot-et-Garonne",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-02"
+    },
+    {
+      "observation_id": "CA-S33-P-02",
+      "departement": "Lot",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-02"
+    },
+    {
+      "observation_id": "CA-S33-P-02",
+      "departement": "Tarn-et-Garonne",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-02"
+    },
+    {
+      "observation_id": "CA-S33-P-03",
+      "departement": "Vendée",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-03"
+    },
+    {
+      "observation_id": "CA-S33-P-03",
+      "departement": "Deux-Sèvres",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-03"
+    },
+    {
+      "observation_id": "CA-S33-P-03",
+      "departement": "Vienne",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-03"
+    },
+    {
+      "observation_id": "CA-S33-P-03",
+      "departement": "Charente",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-03"
+    },
+    {
+      "observation_id": "CA-S33-P-03",
+      "departement": "Charente-Maritime",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-03"
+    },
+    {
+      "observation_id": "CA-S33-P-03",
+      "departement": "Gironde",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-03"
+    },
+    {
+      "observation_id": "CA-S33-P-03",
+      "departement": "Landes",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-03"
+    },
+    {
+      "observation_id": "CA-S33-P-03",
+      "departement": "Basses-Pyrénées",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-03"
+    },
+    {
+      "observation_id": "CA-S33-P-04",
+      "departement": "Hautes-Pyrénées",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-04"
+    },
+    {
+      "observation_id": "CA-S33-P-04",
+      "departement": "Gers",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-04"
+    },
+    {
+      "observation_id": "CA-S33-P-04",
+      "departement": "Haute-Garonne",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-04"
+    },
+    {
+      "observation_id": "CA-S33-P-04",
+      "departement": "Tarn",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-04"
+    },
+    {
+      "observation_id": "CA-S33-P-04",
+      "departement": "Aveyron",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-04"
+    },
+    {
+      "observation_id": "CA-S33-P-04",
+      "departement": "Lozère",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-04"
+    },
+    {
+      "observation_id": "CA-S33-P-04",
+      "departement": "Gard",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-04"
+    },
+    {
+      "observation_id": "CA-S33-P-04",
+      "departement": "Hérault",
+      "status": "HYPOTHESE_DIRECTIONNELLE",
+      "basis": "Comparaison CA-S19; continuité non démontrée"
+    },
+    {
+      "observation_id": "CA-S33-P-04",
+      "departement": "Aude",
+      "status": "HYPOTHESE_DIRECTIONNELLE",
+      "basis": "Comparaison CA-S19; continuité non démontrée"
+    },
+    {
+      "observation_id": "CA-S33-P-04",
+      "departement": "Ariège",
+      "status": "HYPOTHESE_DIRECTIONNELLE",
+      "basis": "Comparaison CA-S19; continuité non démontrée"
+    },
+    {
+      "observation_id": "CA-S33-P-04",
+      "departement": "Pyrénées-Orientales",
+      "status": "HYPOTHESE_DIRECTIONNELLE",
+      "basis": "Comparaison CA-S19; continuité non démontrée"
+    },
+    {
+      "observation_id": "CA-S33-P-05",
+      "departement": "Doubs",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-05"
+    },
+    {
+      "observation_id": "CA-S33-P-05",
+      "departement": "Jura",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-05"
+    },
+    {
+      "observation_id": "CA-S33-P-05",
+      "departement": "Saône-et-Loire",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-05"
+    },
+    {
+      "observation_id": "CA-S33-P-05",
+      "departement": "Loire",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-05"
+    },
+    {
+      "observation_id": "CA-S33-P-05",
+      "departement": "Ardèche",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-05"
+    },
+    {
+      "observation_id": "CA-S33-P-05",
+      "departement": "Vaucluse",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-05"
+    },
+    {
+      "observation_id": "CA-S33-P-05",
+      "departement": "Bouches-du-Rhône",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-05"
+    },
+    {
+      "observation_id": "CA-S33-P-05",
+      "departement": "Corse",
+      "status": "EXPLICITE",
+      "basis": "CA-S33-P-05"
+    },
+    {
+      "observation_id": "CA-S33-P-05",
+      "departement": "Rhône",
+      "status": "HYPOTHESE_DIRECTIONNELLE",
+      "basis": "Comparaison CA-S19; continuité non démontrée"
+    },
+    {
+      "observation_id": "CA-S33-P-05",
+      "departement": "Ain",
+      "status": "HYPOTHESE_DIRECTIONNELLE",
+      "basis": "Comparaison CA-S19; continuité non démontrée"
+    },
+    {
+      "observation_id": "CA-S33-P-05",
+      "departement": "Haute-Savoie",
+      "status": "HYPOTHESE_DIRECTIONNELLE",
+      "basis": "Comparaison CA-S19; continuité non démontrée"
+    },
+    {
+      "observation_id": "CA-S33-P-05",
+      "departement": "Savoie",
+      "status": "HYPOTHESE_DIRECTIONNELLE",
+      "basis": "Comparaison CA-S19; continuité non démontrée"
+    },
+    {
+      "observation_id": "CA-S33-P-05",
+      "departement": "Isère",
+      "status": "HYPOTHESE_DIRECTIONNELLE",
+      "basis": "Comparaison CA-S19; continuité non démontrée"
+    },
+    {
+      "observation_id": "CA-S33-P-05",
+      "departement": "Drôme",
+      "status": "HYPOTHESE_DIRECTIONNELLE",
+      "basis": "Comparaison CA-S19; continuité non démontrée"
+    },
+    {
+      "observation_id": "CA-S33-P-05",
+      "departement": "Var",
+      "status": "CORROBORE_SOURCE_CONTEMPORAINE_INDEXEE",
+      "basis": "CA07-DOC-01",
+      "status_initial": "HYPOTHESE_DIRECTIONNELLE",
+      "basis_initial": "Comparaison CA-S19; continuité non démontrée",
+      "date_attestation": "1943-12-23"
+    },
+    {
+      "observation_id": "CA-S33-P-05",
+      "departement": "Alpes-Maritimes",
+      "status": "HYPOTHESE_DIRECTIONNELLE",
+      "basis": "Comparaison CA-S19; continuité non démontrée"
+    },
+    {
+      "observation_id": "CA-S33-P-05",
+      "departement": "Hautes-Alpes",
+      "status": "HYPOTHESE_DIRECTIONNELLE",
+      "basis": "Comparaison CA-S19; continuité non démontrée"
+    },
+    {
+      "observation_id": "CA-S33-P-05",
+      "departement": "Basses-Alpes",
+      "status": "HYPOTHESE_DIRECTIONNELLE",
+      "basis": "Comparaison CA-S19; continuité non démontrée"
+    },
+    {
+      "observation_id": "CA-S33-P-06",
+      "departement": "Aisne",
+      "status": "COMPLEMENT_CONDITIONNEL",
+      "basis": "Reste après hypothèses directionnelles"
+    },
+    {
+      "observation_id": "CA-S33-P-06",
+      "departement": "Ardennes",
+      "status": "COMPLEMENT_CONDITIONNEL",
+      "basis": "Reste après hypothèses directionnelles"
+    },
+    {
+      "observation_id": "CA-S33-P-06",
+      "departement": "Aube",
+      "status": "COMPLEMENT_CONDITIONNEL",
+      "basis": "Reste après hypothèses directionnelles"
+    },
+    {
+      "observation_id": "CA-S33-P-06",
+      "departement": "Bas-Rhin",
+      "status": "COMPLEMENT_CONDITIONNEL",
+      "basis": "Reste après hypothèses directionnelles"
+    },
+    {
+      "observation_id": "CA-S33-P-06",
+      "departement": "Côte-d'Or",
+      "status": "COMPLEMENT_CONDITIONNEL",
+      "basis": "Reste après hypothèses directionnelles"
+    },
+    {
+      "observation_id": "CA-S33-P-06",
+      "departement": "Haut-Rhin",
+      "status": "COMPLEMENT_CONDITIONNEL",
+      "basis": "Reste après hypothèses directionnelles"
+    },
+    {
+      "observation_id": "CA-S33-P-06",
+      "departement": "Haute-Marne",
+      "status": "COMPLEMENT_CONDITIONNEL",
+      "basis": "Reste après hypothèses directionnelles"
+    },
+    {
+      "observation_id": "CA-S33-P-06",
+      "departement": "Haute-Saône",
+      "status": "COMPLEMENT_CONDITIONNEL",
+      "basis": "Reste après hypothèses directionnelles"
+    },
+    {
+      "observation_id": "CA-S33-P-06",
+      "departement": "Marne",
+      "status": "COMPLEMENT_CONDITIONNEL",
+      "basis": "Reste après hypothèses directionnelles"
+    },
+    {
+      "observation_id": "CA-S33-P-06",
+      "departement": "Meurthe-et-Moselle",
+      "status": "COMPLEMENT_CONDITIONNEL",
+      "basis": "Reste après hypothèses directionnelles"
+    },
+    {
+      "observation_id": "CA-S33-P-06",
+      "departement": "Meuse",
+      "status": "COMPLEMENT_CONDITIONNEL",
+      "basis": "Reste après hypothèses directionnelles"
+    },
+    {
+      "observation_id": "CA-S33-P-06",
+      "departement": "Moselle",
+      "status": "COMPLEMENT_CONDITIONNEL",
+      "basis": "Reste après hypothèses directionnelles"
+    },
+    {
+      "observation_id": "CA-S33-P-06",
+      "departement": "Nièvre",
+      "status": "COMPLEMENT_CONDITIONNEL",
+      "basis": "Reste après hypothèses directionnelles"
+    },
+    {
+      "observation_id": "CA-S33-P-06",
+      "departement": "Seine-et-Marne",
+      "status": "COMPLEMENT_CONDITIONNEL",
+      "basis": "Reste après hypothèses directionnelles"
+    },
+    {
+      "observation_id": "CA-S33-P-06",
+      "departement": "Territoire de Belfort",
+      "status": "COMPLEMENT_CONDITIONNEL",
+      "basis": "Reste après hypothèses directionnelles"
+    },
+    {
+      "observation_id": "CA-S33-P-06",
+      "departement": "Vosges",
+      "status": "COMPLEMENT_CONDITIONNEL",
+      "basis": "Reste après hypothèses directionnelles"
+    },
+    {
+      "observation_id": "CA-S33-P-06",
+      "departement": "Yonne",
+      "status": "COMPLEMENT_CONDITIONNEL",
+      "basis": "Reste après hypothèses directionnelles"
+    }
+  ],
+  "fractions": [
+    {
+      "observation_id": "CA-S33-P-01",
+      "departement": "Loire-Inférieure",
+      "clause": "nord de la Loire",
+      "geometry": null
+    },
+    {
+      "observation_id": "CA-S33-P-03",
+      "departement": "Loire-Inférieure",
+      "clause": "sud de la Loire",
+      "geometry": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "CA07-DOC-01",
+      "titre": "Séance du 23 décembre 1943",
+      "periodique": "Bulletin de la Société préhistorique de France",
+      "tome": 40,
+      "numero": "10-12",
+      "date": "1943-12-23",
+      "uri": "https://www.persee.fr/doc/bspf_0249-7638_1943_num_40_10_5010",
+      "access": "Texte indexé, fac-similé inaccessible, pagination exacte non vérifiée",
+      "assertion": "Bourdier, directeur des Antiquités préhistoriques du Sud-Est, a le Var dans sa circonscription.",
+      "scope": "Attestation contemporaine du Var au sein du ressort V; date d'effet de l'affectation non déduite."
+    },
+    {
+      "id": "CA07-DOC-02",
+      "titre": "De Claude Jourdan à Pierre Mandier : 150 ans d'étude du Quaternaire rhodanien",
+      "date_publication": 2005,
+      "uri": "https://www.persee.fr/doc/mhnly_1762-8024_2005_act_3_1_1423?pageId=T1_66",
+      "access": "Texte indexé",
+      "assertion": "Direction de la circonscription de Lyon par Franck Bourdier dès 1942.",
+      "scope": "Indice biographique; ne démontre ni l'affectation de l'intégralité du Rhône ni celle des autres départements alpins."
+    },
+    {
+      "id": "CA07-DOC-03",
+      "titre": "Hommage à Raymond Vaufrey (1890-1967)",
+      "date_publication": 1967,
+      "uri": "https://www.persee.fr/doc/racf_0035-0753_1967_num_6_2_1356",
+      "access": "Texte indexé",
+      "scope": "Confirmation rétrospective de la direction à partir de 1942, dénomination Paris-Sud à ne pas reporter sur 1942."
+    },
+    {
+      "id": "CA07-DOC-04",
+      "titre": "Séance du 24 juin 1943",
+      "periodique": "Bulletin de la Société préhistorique de France",
+      "tome": 40,
+      "uri": "https://www.persee.fr/doc/bspf_0249-7638_1943_num_40_4_4958?pageId=T1_94",
+      "access": "Texte indexé",
+      "scope": "Annonce de mise à disposition des directeurs de dossiers relatifs aux départements de leurs circonscriptions; piste archivistique sans cote confirmée."
+    },
+    {
+      "id": "CA07-DOC-05",
+      "titre": "La loi sur les fouilles et la réglementation du service archéologique en France",
+      "auteur": "Albert Grenier",
+      "periodique": "Revue des Études Anciennes",
+      "tome": 44,
+      "date_publication": 1942,
+      "pages": "99–108",
+      "uri": "https://www.persee.fr/doc/rea_0035-2004_1942_num_44_1_3218",
+      "access": "Référence et extrait indexé",
+      "scope": "À collationner intégralement; aucune composition nouvelle établie."
+    },
+    {
+      "id": "CA07-DOC-06",
+      "titre": "Circonscriptions archéologiques. Nomination des Directeurs des Antiquités",
+      "periodique": "Bulletin de la Société préhistorique de France",
+      "tome": 39,
+      "date_publication": 1942,
+      "pages": "87–89 (références croisées)",
+      "uri": "https://www.persee.fr/doc/bspf_0249-7638_1942_num_39_10_4872",
+      "access": "Table annuelle indexée; référence Soulier p.125 (nomination p.88–89); pages originales non acquises",
+      "scope": "Priorité de collation; aucun contenu territorial nouveau attribué."
+    }
+  ],
+  "limits": [
+    "Pas de promotion des indices biographiques au rang de preuves départementales.",
+    "Le fac-similé du BSPF décembre 1943 n'a pas été collationné.",
+    "20 hypothèses directionnelles et 17 compléments conditionnels restent inchangés.",
+    "Les 5 corroborations normandes précédentes restent rétrospectives.",
+    "Aucune géométrie ni modification de la transcription réglementaire."
+  ],
+  "next": [
+    "Collation BSPF 1942 p.87–89 et séance 23 décembre 1943; recherche des dossiers départementaux annoncés en juin 1943.",
+    "Tester séparément un scénario géographique complet et une représentation partielle des seules affectations documentées."
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "schema": "adlfi.recette.ca04.controles-topographiques.v1",
+  "status": "DIAGNOSTIC_NON_VALIDE_NON_PUBLIABLE",
+  "sheet": "FRIT47-M01",
+  "raster_sha256": "3d5d9b77a167bdfe849a5c08b3f2da7e148803129184729cde60013e4cca3a46",
+  "rotation_for_reading": "90 degrés horaire ; x_rot=3000-y_original, y_rot=x_original, coordonnées continues",
+  "reference_sources": "Comparateurs Mapcarta (données OSM, GeoNames, Wikidata selon notices), non géodésie officielle ; points représentatifs et non bornes. Aucun point utilisé pour ajuster le calage.",
+  "observations": [
+    {
+      "id": "BELV",
+      "label": "Mont Belvédère",
+      "historical_symbol": "triangle de sommet près de la cote 2642",
+      "xy_rot": [
+        1109,
+        978
+      ],
+      "reference_lonlat": [
+        6.90169,
+        45.68094
+      ],
+      "source": "https://mapcarta.com/25734176",
+      "source_id": "OSM node 2493996017 / GeoNames 6694249",
+      "comparison": "candidate_peak_symbol_to_gazetteer"
+    },
+    {
+      "id": "VERNEY",
+      "label": "Lac du Verney",
+      "historical_symbol": "centre estimé visuellement du lac",
+      "xy_rot": [
+        869,
+        848
+      ],
+      "reference_lonlat": [
+        6.88213,
+        45.68825
+      ],
+      "source": "https://mapcarta.com/fr/W136500016",
+      "source_id": "OSM way 136500016",
+      "comparison": "indicative_representative_point_only"
+    },
+    {
+      "id": "VALAISAN",
+      "label": "Mont Valaisan",
+      "historical_symbol": "raccord apparent des deux tracés ; pas sommet précisément individualisé",
+      "xy_rot": [
+        1125,
+        1278
+      ],
+      "reference_lonlat": [
+        6.9022,
+        45.66384
+      ],
+      "source": "https://mapcarta.com/fr/18310652",
+      "source_id": "OSM node 11646993718 / GeoNames 2982487",
+      "comparison": "indicative_junction_to_summit_not_homologous"
+    }
+  ],
+  "excluded": [
+    {
+      "label": "Lancebranlette",
+      "reason": "GeoNames 3175174 coords 45.68333, 6.86667 arrondies à la minute et autre localisation du sommet ; ne pas choisir la référence la plus proche après comparaison."
+    },
+    {
+      "label": "Hospice",
+      "reason": "Bâtiment reconstruit, symbole ancien et centre du bâtiment moderne non homologués."
+    }
+  ],
+  "local_line": {
+    "id": "BELV-TEST",
+    "interpretation": "axe apparent du trait noir continu épais au nord du sommet ; relevé manuel indicatif, pas vectorisation complète",
+    "xy_rot": [
+      [
+        1084,
+        972
+      ],
+      [
+        1090,
+        966
+      ],
+      [
+        1099,
+        960
+      ],
+      [
+        1108,
+        958
+      ],
+      [
+        1115,
+        959
+      ],
+      [
+        1121,
+        963
+      ],
+      [
+        1125,
+        970
+      ],
+      [
+        1128,
+        980
+      ]
+    ],
+    "summit_observation": "BELV",
+    "legal_offset_m": 120,
+    "legal_source": "https://treaties.un.org/doc/Publication/UNTS/Volume%2049/v49.pdf#page=61",
+    "legal_printed_pages": "56–57"
+  },
+  "legal_anchors": [
+    "arête rocheuse de Lancebranlette",
+    "cote 2180",
+    "Colonna Joux (2188)",
+    "Costa del Belvedere",
+    "contournement du sommet du Mt Belvedere à 120 m",
+    "cotes 2570, 2703",
+    "Bella Valetta",
+    "cote 2746",
+    "ancienne frontière au Mt Valaisan"
+  ],
+  "limits": [
+    "Sélection et relevé visuels approximatifs, après consultation de la localisation attendue ; contrôle externe non aveugle, pas de RMSE globale.",
+    "Références modernes non géodésiques ; précisions et concordance sémantique inconnues, lac variable, raccord non identique au sommet.",
+    "Les points et le segment sont des diagnostics de lecture, ni une nouvelle frontière vectorisée, ni un masque de cession.",
+    "Les 120 m du texte priment sur la lecture du trait."
+  ],
+  "local_fallback_diagnostic": {
+    "proj": "9.5.1",
+    "method": "NTF Lambert II -> WGS84 avec transformation disponible ; écart géodésique indicatif",
+    "belv_m": 22.401815514386204,
+    "verney_m": 15.879493542862711,
+    "valaisan_m": 49.95456807021409,
+    "bold_line_distance_in_NTF_m": 111.42545888962358,
+    "rgf93_best_grid_available": false
+  }
+}

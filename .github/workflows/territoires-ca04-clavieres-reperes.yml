@@ -1,0 +1,46 @@
+name: CA04.5E — acquisition des références topographiques de Clavières
+on:
+  pull_request:
+    paths:
+      - 'recette/territoires/ca/acquerir_ca04_clavieres_reperes.py'
+      - 'recette/territoires/ca/inventorier_ca04_clavieres_orographie.py'
+      - 'recette/territoires/ca/test_acquerir_ca04_clavieres_reperes.py'
+      - '.github/workflows/territoires-ca04-clavieres-reperes.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  acquisition:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Installer pyproj
+        run: python3 -m pip install 'pyproj==3.7.2'
+      - name: Tester la subdivision et le dédoublonnage hors réseau
+        run: python3 recette/territoires/ca/test_acquerir_ca04_clavieres_reperes.py
+      - name: Interroger les services WFS officiels dans la fenêtre locale
+        run: |
+          set -euo pipefail
+          python3 recette/territoires/ca/acquerir_ca04_clavieres_reperes.py --output "$RUNNER_TEMP/ca04-5e"
+          git diff --exit-code -- docs/
+          test -z "$(git status --porcelain -- docs/)"
+      - name: Inventorier et contrôler les points orographiques
+        run: |
+          set -euo pipefail
+          python3 recette/territoires/ca/inventorier_ca04_clavieres_orographie.py --input "$RUNNER_TEMP/ca04-5e" --output "$RUNNER_TEMP/ca04-5f"
+          git diff --exit-code -- docs/
+          test -z "$(git status --porcelain -- docs/)"
+      - name: Archiver le diagnostic et l’inventaire orographique candidat
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: CA04-5EF-references-clavieres-NON-VALIDE
+          path: |
+            ${{ runner.temp }}/ca04-5e/rapport_CA04_5E.json
+            ${{ runner.temp }}/ca04-5f/inventaire_CA04_5F.json
+          retention-days: 30
+          if-no-files-found: warn

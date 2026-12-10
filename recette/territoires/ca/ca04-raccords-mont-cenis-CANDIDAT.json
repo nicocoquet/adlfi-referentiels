@@ -1,0 +1,273 @@
+{
+  "schema": "adlfi.recette.ca04.raccords-mont-cenis.v1",
+  "status": "RELEVES_INDICATIFS_NON_VALIDES",
+  "pdf_sha256": "e12719f6020096bd25ffc55f5dd18dd3038b3ebecf0d0951e1c4e2c9dd3e2f0c",
+  "gcp_commit": "1320fd1a335fd591ebcaecd934a1bba0e4702f9d",
+  "source_epsg": 27563,
+  "pixel_convention": "Raster 300 dpi tourné 90 degrés horaire pour lecture : x_orig=y_rot, y_orig=3000-x_rot ; coordonnées continues approximatives.",
+  "footprints": [
+    {
+      "page": 13,
+      "xy_rot": [
+        [
+          280,
+          254
+        ],
+        [
+          2540,
+          260
+        ],
+        [
+          2540,
+          1895
+        ],
+        [
+          274,
+          1888
+        ]
+      ]
+    },
+    {
+      "page": 15,
+      "xy_rot": [
+        [
+          326,
+          265
+        ],
+        [
+          2577,
+          253
+        ],
+        [
+          2590,
+          1886
+        ],
+        [
+          326,
+          1885
+        ]
+      ]
+    },
+    {
+      "page": 17,
+      "xy_rot": [
+        [
+          292,
+          259
+        ],
+        [
+          2547,
+          225
+        ],
+        [
+          2582,
+          1858
+        ],
+        [
+          320,
+          1884
+        ]
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "east-new",
+      "interpretation": "nouvelle frontière présumée",
+      "axis": "easting",
+      "pages": [
+        13,
+        15
+      ],
+      "xy_rot": [
+        [
+          [
+            2470,
+            1247
+          ],
+          [
+            2494,
+            1247
+          ],
+          [
+            2517,
+            1258
+          ],
+          [
+            2542,
+            1274
+          ]
+        ],
+        [
+          [
+            326,
+            1254
+          ],
+          [
+            340,
+            1263
+          ],
+          [
+            355,
+            1274
+          ],
+          [
+            369,
+            1289
+          ],
+          [
+            390,
+            1304
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "east-old",
+      "interpretation": "ancienne frontière présumée",
+      "axis": "easting",
+      "pages": [
+        13,
+        15
+      ],
+      "xy_rot": [
+        [
+          [
+            2474,
+            836
+          ],
+          [
+            2497,
+            833
+          ],
+          [
+            2519,
+            835
+          ],
+          [
+            2540,
+            838
+          ]
+        ],
+        [
+          [
+            326,
+            834
+          ],
+          [
+            340,
+            839
+          ],
+          [
+            355,
+            844
+          ],
+          [
+            370,
+            851
+          ],
+          [
+            395,
+            861
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "south-new",
+      "interpretation": "nouvelle frontière présumée, correspondance incertaine",
+      "axis": "northing",
+      "pages": [
+        13,
+        17
+      ],
+      "xy_rot": [
+        [
+          [
+            1740,
+            1800
+          ],
+          [
+            1746,
+            1820
+          ],
+          [
+            1751,
+            1843
+          ],
+          [
+            1747,
+            1862
+          ],
+          [
+            1734,
+            1878
+          ],
+          [
+            1731,
+            1898
+          ]
+        ],
+        [
+          [
+            1768,
+            234
+          ],
+          [
+            1769,
+            250
+          ],
+          [
+            1753,
+            252
+          ],
+          [
+            1733,
+            254
+          ],
+          [
+            1710,
+            265
+          ],
+          [
+            1693,
+            273
+          ]
+        ]
+      ]
+    }
+  ],
+  "method": "Angles de surface cartographiée relevés approximativement sur les images tournées ; courts segments relevés visuellement sur extraits de bord. Ajustements affines CA04.4A inchangés. Pour chaque paire de segments, intersection des plages de coordonnées le long de l'axe choisi ; trois transects aux fractions 0.2, 0.5, 0.8 de cette plage ; distance entre intersections uniques, en Lambert III.",
+  "local_results": {
+    "footprint_overlap_km2": {
+      "13-15": 1.782893624719845,
+      "13-17": 2.2170296027071363,
+      "15-17": 0.013745254799283789
+    },
+    "transects_m": {
+      "east-new": [
+        3.5574833156424575,
+        1.8276850132388063,
+        4.152831943880301
+      ],
+      "east-old": [
+        2.059418437362183,
+        8.969237073615659,
+        18.90092730888864
+      ],
+      "south-new": [
+        159.99024265131447,
+        93.10378569387831,
+        89.60829767223913
+      ]
+    }
+  },
+  "limits": [
+    "Interprétations candidates, non homologation de points ni validation géographique externe.",
+    "Surfaces estimées à partir de quadrilatères, non emprises exactes des images.",
+    "Le recouvrement étroit permet des comparaisons locales, pas une mosaïque validée.",
+    "Raccord sud ancien non mesuré : lecture ambiguë du trait au voisinage du col de Cléry.",
+    "Les écarts sud peuvent provenir d'une mauvaise lecture du trait ; aucune attribution causale au calage.",
+    "Aucune translation, déformation, correction, fusion des lignes, polygone ou masque produit."
+  ]
+}

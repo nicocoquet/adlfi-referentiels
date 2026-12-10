@@ -1,0 +1,37 @@
+name: CA09.4B.4 — inventaire COM IGN 2025
+on:
+  pull_request:
+    paths:
+      - 'recette/territoires/ca/inventorier_ca09_com2025.py'
+      - '.github/workflows/territoires-ca09-com2025.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inventaire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Installer les dépendances
+        run: python -m pip install py7zr==1.0.0 pyproj==3.7.2 shapely==2.1.2
+      - name: Acquérir et comparer deux inventaires indépendants
+        shell: bash
+        run: |
+          set -euo pipefail
+          export PROJ_NETWORK=OFF
+          python -m py_compile recette/territoires/ca/inventorier_ca09_com2025.py
+          for n in 1 2; do
+            python recette/territoires/ca/inventorier_ca09_com2025.py --output "$RUNNER_TEMP/ca09-com2025-$n"
+          done
+          diff -rq "$RUNNER_TEMP/ca09-com2025-1" "$RUNNER_TEMP/ca09-com2025-2"
+          git diff --exit-code -- docs/
+          test -z "$(git status --porcelain -- docs/)"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: CA09-4B4-COM2025-NON-PUBLIABLE
+          path: ${{ runner.temp }}/ca09-com2025-1/

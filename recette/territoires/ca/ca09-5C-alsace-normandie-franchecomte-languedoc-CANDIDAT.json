@@ -1,0 +1,140 @@
+{
+  "schema": "adlfi.ca.ca09.institutions.regional-complement.v1",
+  "status": "DOCUMENTATION_CANDIDATE_NON_PUBLIABLE",
+  "publication_authorized": false,
+  "sources": [
+    {
+      "id": "CA09-5-D28",
+      "title": "Pétry François",
+      "publisher": "Société pour la conservation des monuments historiques d’Alsace",
+      "uri": "https://scmha.alsace/acteurs_patrimoine/francois-petry/",
+      "date_publication": null,
+      "qualification": "TEMOIGNAGE_RETROSPECTIF_DIRECT_HTML_CONSULTE",
+      "locator": "paragraphe commençant En 1982"
+    },
+    {
+      "id": "CA09-5-D29",
+      "author": "Dominique Cliquet",
+      "title": "Guy Verron (1940-2021)",
+      "journal": "Revue archéologique de l’Ouest",
+      "number": 38,
+      "year": 2022,
+      "locator": "§ 4",
+      "doi": "10.4000/rao.8845",
+      "uri": "https://journals.openedition.org/rao/8845",
+      "consulted_copy": "https://www.researchgate.net/publication/366344742_Guy_Verron_1940-2021",
+      "qualification": "TEXTE_EDITEUR_REPRODUIT_CONSULTE_SUR_RESEARCHGATE_ORIGINAL_WEB_BLOQUE"
+    },
+    {
+      "id": "CA09-5-D30",
+      "title": "L’archéologie préventive. Entretien avec Jean-Paul Jacob",
+      "journal": "Culture et recherche",
+      "number": "122-123",
+      "year": 2010,
+      "locator": "p.37, chapeau et entretien",
+      "uri": "https://www.culture.gouv.fr/mc/content/download/100993/file/Culture-et-recherche122-123_printemps-ete2010_web.pdf",
+      "qualification": "PDF_MINISTERE_PAGE_37_COLLATIONNEE_VISUELLEMENT"
+    },
+    {
+      "id": "CA09-5-D31",
+      "author": "Jean-Paul Jacob",
+      "title": "Un patrimoine fragile à protéger : les mines",
+      "journal": "Pallas",
+      "number": 50,
+      "year": 1999,
+      "pages": "437-445",
+      "locator": "p.438",
+      "doi": "10.3406/palla.1999.1568",
+      "uri": "https://www.persee.fr/doc/palla_0031-0387_1999_num_50_1_1568",
+      "qualification": "EXTRAIT_INDEXE_P438_FACSIMILE_NON_COLLATIONNE"
+    },
+    {
+      "id": "CA09-5-D32",
+      "title": "Séance du 20 mars 1990",
+      "journal": "Mémoires de la Société archéologique du Midi de la France",
+      "volume": "L",
+      "year": 1990,
+      "locator": "p.183",
+      "uri": "https://societearcheologiquedumidi.fr/_samf/memoires/T_50/bull50_01.htm",
+      "qualification": "TRANSCRIPTION_EDITEUR_CONSULTEE"
+    },
+    {
+      "id": "CA09-5-D33",
+      "author": "Christian Llinas",
+      "title": "André Nickels (1947-1990)",
+      "journal": "Revue archéologique de Narbonnaise",
+      "volume": 22,
+      "year": 1989,
+      "pages": "7-8",
+      "uri": "https://www.persee.fr/doc/ran_0557-7705_1989_num_22_1_1919",
+      "qualification": "PAGE_7_CONSULTEE_PAGE_8_NON_ACCESSIBLE"
+    }
+  ],
+  "assertions": [
+    {
+      "id": "CA09-5-A30",
+      "region": "CA09-REG-15",
+      "type": "FUSION_POSTES_RAPPORTEE",
+      "year": 1985,
+      "source": "CA09-5-D28",
+      "qualification": "TEMOIGNAGE_DIRECT_RETROSPECTIF",
+      "note": "François Pétry décrit la fusion de son poste H avec le poste P au départ d’André Thévenin; portée organique non démontrée, acte constitutif non acquis.",
+      "corroborations": [
+        "CA09-5-A18",
+        "CA09-5-A19"
+      ],
+      "fusion_effective_exact": null
+    },
+    {
+      "id": "CA09-5-A31",
+      "region": "CA09-REG-06",
+      "type": "DIRECTION_COMMUNE_RAPPORTEE",
+      "start_year": 1985,
+      "end_year": 1989,
+      "source": "CA09-5-D29",
+      "note": "Guy Verron dirige auparavant les Antiquités préhistoriques de Haute et Basse-Normandie 1971-1985. Chronologie fonctionnelle, pas fusion juridique déduite.",
+      "fusion_effective_exact": null
+    },
+    {
+      "id": "CA09-5-A32",
+      "region": "CA09-REG-16",
+      "type": "PRISE_FONCTION_H_RAPPORTEE",
+      "year": 1981,
+      "source": "CA09-5-D30",
+      "person_name": "Jean-Paul Jacob",
+      "fusion_effective_exact": null
+    },
+    {
+      "id": "CA09-5-A33",
+      "region": "CA09-REG-16",
+      "type": "DENOMINATION_COMMUNE_RETROSPECTIVE",
+      "year": 1986,
+      "source": "CA09-5-D31",
+      "qualification": "EXTRAIT_INDEXE",
+      "note": "Direction des Antiquités de Franche-Comté au singulier dans un récit publié en 1999. Ne date pas une fusion."
+    },
+    {
+      "id": "CA09-5-A34",
+      "region": "CA09-REG-20",
+      "type": "DIRECTION_COMMUNE_ATTESTEE",
+      "observation_date": "1990-03-20",
+      "source": "CA09-5-D32",
+      "person_name": "André Nickels",
+      "note": "Titre attribué dans l’annonce de son décès; ne date ni nomination ni fusion."
+    }
+  ],
+  "lacunes": [
+    {
+      "source": "CA09-5-D33",
+      "document": "Christian Llinas, André Nickels (1947-1990), RAN 22, 1989, p.7-8 (en particulier p.8)",
+      "status": "PAGE_8_NON_ACCESSIBLE",
+      "blocking": false
+    }
+  ],
+  "limits": [
+    "Pas de date de fusion de services ajoutée pour Alsace, Basse-Normandie, Franche-Comté ou Languedoc-Roussillon.",
+    "Aucune date exacte ni autorité institutionnelle déduite.",
+    "Les références déjà consignées dans les registres précédents restent ouvertes.",
+    "Les dates rétrospectives de poste ou de mandat doivent rester distinctes des actes de réorganisation."
+  ]
+}
