@@ -2,6 +2,7 @@
 """Recette Chromium G06 : ouverture de chaque version depuis Organismes et retour."""
 import argparse, json, sys
 from pathlib import Path
+from urllib.parse import parse_qs, urlencode, urlsplit
 from playwright.sync_api import sync_playwright
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"g05"))
 from test_prototype_navigateur import serve
@@ -24,7 +25,20 @@ def main():
                 page.goto(base+"/organismes/?recette=g06-"+ident+"#"+ident,wait_until="domcontentloaded",timeout=60000)
                 page.locator("#details[open] .organismes-ressort-link").filter(has_text=str(entry["year"])).wait_for(timeout=30000)
                 assert page.locator("#details[open] .organismes-ressort-link").count()==len(entries)
-                page.locator("#details[open] .organismes-ressort-link").filter(has_text=str(entry["year"])).click()
+                link = page.locator("#details[open] .organismes-ressort-link").filter(has_text=str(entry["year"]))
+                target = urlsplit(link.evaluate("a=>a.href"))
+                params = parse_qs(target.query)
+                legacy = {"annee":str(entry["year"]), "niveau":"region", "zoom":entry["zoom"], "ressort":ident}
+                if target.path == "/territoires/":
+                    # 56B2 : les nouveaux liens sont testés par le parcours
+                    # REG1991.56 ; ici on conserve les 14 URL historiques.
+                    modern = {k:[v] for k,v in legacy.items() if k != "niveau"}
+                    modern["famille"] = ["commissions"]
+                    assert params == modern, (ident, target)
+                    page.goto(base+"/lieux/?"+urlencode(legacy),wait_until="domcontentloaded",timeout=60000)
+                else:
+                    assert target.path == "/lieux/" and params == {k:[v] for k,v in legacy.items()}, (ident,target)
+                    link.click()
                 page.wait_for_function("""v=>{const p=document.querySelector('#territoires-panel');return p?.dataset.state==='ready'&&p.dataset.selected===v}""",arg=entry["version"],timeout=30000)
                 assert page.locator("#year").input_value()==str(entry["year"])
                 assert page.locator("#territoires-toggle").is_checked()
