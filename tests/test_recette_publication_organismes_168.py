@@ -48,8 +48,39 @@ class Publication168(unittest.TestCase):
     def test_public_resources_and_manifest(self):
         proof=json.loads(REPORT.read_bytes())
         resources=prepare(ROOT)
+        # Conserver la qualification exacte du témoin Garance 1.68,
+        # puis vérifier séparément le delta de navigation REG1991.56B2.
+        js_path='docs/assets/organismes.js'
+        html_path='docs/organismes/index.html'
+        for path,expected in proof['resources_git_blobs'].items():
+            self.assertEqual(blob(resources[path].encode('utf-8')),expected,path)
+        pair=tuple(blob((ROOT/path).read_bytes()) for path in (js_path,html_path))
+        initial=tuple(proof['resources_git_blobs'][path] for path in (js_path,html_path))
+        migrated=('bc6ba6170ee220bd8729caf950d090059a4de779','30ccdea53e0684065608ca75059b05a4ed78f407')
+        self.assertIn(pair,(initial,migrated),'Paire de ressources Organismes non qualifiée')
+        if pair==migrated:
+            changes={
+                js_path:[
+                    ("new URLSearchParams({annee:String(e.year),niveau:'region',zoom:e.zoom,ressort:r.id})",
+                     "new URLSearchParams({famille:'commissions',annee:String(e.year),zoom:e.zoom,ressort:r.id})"),
+                    ('class="organismes-ressort-link" href="../lieux/?',
+                     'class="organismes-ressort-link" href="../territoires/?'),
+                    ('Le millésime des contours est indiqué dans Lieux.',
+                     'Le millésime des contours est indiqué dans Territoires.'),
+                ],
+                html_path:[
+                    ('organismes.js?v=20261209-168-garance',
+                     'organismes.js?v=20261209-168-garance-reg1991-56b2'),
+                ],
+            }
+            for path,replacements in changes.items():
+                for before,after in replacements:
+                    self.assertEqual(resources[path].count(before),1,(path,before))
+                    resources[path]=resources[path].replace(before,after,1)
         for path,expected in proof['resources_git_blobs'].items():
             raw=(ROOT/path).read_bytes()
+            if pair==migrated and path in (js_path,html_path):
+                expected=migrated[(js_path,html_path).index(path)]
             self.assertEqual(blob(raw),expected,path)
             self.assertEqual(raw,resources[path].encode('utf-8'),path)
         schema=json.loads((ROOT/'docs/schemas/organismes.schema.json').read_bytes())
