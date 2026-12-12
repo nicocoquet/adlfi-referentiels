@@ -95,7 +95,7 @@ def main():
     home="docs/index.html"
     beta_changed={p for p in changed if p.startswith(beta)}
     if beta_changed:
-        require(subprocess.check_output(["git","hash-object",beta_manifest],cwd=ROOT,text=True).strip()=="d0b2701eb71b1da01cc3809846d61f47ffe11322","Manifeste REG1991.55 non qualifié")
+        require(subprocess.check_output(["git","hash-object",beta_manifest],cwd=ROOT,text=True).strip() in {"d0b2701eb71b1da01cc3809846d61f47ffe11322","1d88229c67621429f23ab9958c93e97177adfb94"},"Manifeste REG1991.55/56B1 non qualifié")
         bm=json.loads((ROOT/beta_manifest).read_bytes())
         require(bm["schema"]=="adlfi.territoires.beta.diffusion.v0.1" and bm["status"]=="beta_scientifique" and bm["scientific_validation"] is False and bm["migration_cira_ctra"]=="non_activee","Qualification REG1991.55")
         expected={beta_manifest,*(beta+p for p in bm["files"])}

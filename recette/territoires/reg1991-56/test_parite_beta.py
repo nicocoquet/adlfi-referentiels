@@ -110,6 +110,69 @@ def main():
         ready(1994)
         assert page.locator("#list button[aria-pressed=true]").count() == 0
         assert "Ressort demandé non disponible" in page.locator("#map-status").inner_text()
+        # 56B1 : les vues de consultation ne modifient ni l'année,
+        # ni la composition réglementaire ni la sélection courante.
+        views = {
+            "metropole": (41.2,-5.7,51.4,10.1),
+            "antilles": (1,-64,18.5,-51),
+            "saint-martin": (18.04,-63.17,18.15,-62.96),
+            "saint-barthelemy": (17.86,-62.92,17.98,-62.77),
+            "indien": (-22,43,-10,57),
+            "atlantique": (46.5,-57.0,47.3,-55.5),
+        }
+        def check_view(p, key, year=2026):
+            assert p.locator("#commission-view").input_value() == key
+            assert p.locator("#year").input_value() == str(year)
+            p.wait_for_function(
+                """k => document.querySelector('#map').dataset.view === k""",
+                arg=key, timeout=10000)
+            a,b,c,d = views[key]
+            p.wait_for_function(
+                """([a,b,c,d]) => {const e=document.querySelector('#map').dataset;
+                    const x=Number(e.centerLat),y=Number(e.centerLon);
+                    return x>=a&&x<=c&&y>=b&&y<=d}""",
+                arg=[a,b,c,d], timeout=10000)
+            params = parse_qs(urlsplit(p.url).query)
+            assert params["zoom"] == [key] and params["annee"] == [str(year)], params
+            assert params["ressort"] == ["ORG-0769"], params
+            assert p.locator("#list button[aria-pressed=true]").get_attribute("data-key") == "ctra-outre-mer-v1"
+            assert "6 tracés activés" in p.locator("#map-status").inner_text()
+            assert p.locator("#detail").get_by_text("Cadrer le ressort", exact=True).count() == 0
+        target = base + "/territoires/?famille=commissions&annee=2026&ressort=ORG-0769&zoom="
+        page.goto(target + "antilles", wait_until="domcontentloaded")
+        ready(2026)
+        check_view(page, "antilles")
+        original_detail = page.locator("#detail").inner_text()
+        for key in views:
+            page.locator("#commission-view").select_option(key)
+            check_view(page, key)
+            assert page.locator("#detail").inner_text() == original_detail
+            if key in ("antilles","indien","atlantique"):
+                page.screenshot(path=str(args.captures / ("cadrage-" + key + ".png")), full_page=True)
+        page.locator("#reset").click()
+        check_view(page, "atlantique")
+        page.goto(target + "inconnu", wait_until="domcontentloaded")
+        ready(2026)
+        check_view(page, "metropole")
+        page.set_viewport_size({"width":390,"height":844})
+        page.locator("#commission-view").select_option("indien")
+        check_view(page, "indien")
+        page.screenshot(path=str(args.captures / "cadrage-indien-mobile.png"), full_page=True)
+        # Repli SVG : mêmes paramètres, même sélection et cadrages locaux.
+        fallback = browser.new_page(viewport={"width":1400,"height":900})
+        fallback_errors = []
+        fallback.on("pageerror", lambda e: fallback_errors.append(str(e)))
+        fallback.route("**/leaflet@1.9.4/dist/leaflet.js", lambda route: route.abort())
+        fallback.goto(target + "antilles", wait_until="domcontentloaded")
+        fallback.wait_for_function("document.body.dataset.state === 'ready'", timeout=60000)
+        assert "SVG de secours" in fallback.locator("#map-engine").inner_text()
+        check_view(fallback, "antilles")
+        for key in ("saint-martin","saint-barthelemy","indien","atlantique"):
+            fallback.locator("#commission-view").select_option(key)
+            check_view(fallback, key)
+        assert not fallback_errors, fallback_errors
+        fallback.close()
+        print("REG1991.56B1 : six cadrages, lien profond, vue invalide, recentrage, mobile et repli SVG.")
         assert not errors, errors
         print("REG1991.56A : 14 destinations candidates et retours, 12 jalons, 4 bascules de référence, autorité inactive.")
         browser.close()
