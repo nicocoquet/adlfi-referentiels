@@ -34,7 +34,13 @@ def main():
     require(h in (assets/"territoires-diffusion.js").read_text(),"Manifeste non épinglé")
     html=(site/"lieux/index.html").read_text()
     require("territoires-diffusion.js?v="+h in html,"Lecteur non versionné")
-    require(html.index("topojson-client-3.1.0.min.js")<html.index("territoires-diffusion.js")<html.index("territoires.js?v=20261130-g16")<html.index("lieux-multiechelon.js?v=20261130-g16"),"Ordre scripts")
+    if 'id="territoires-link"' in html:
+        require(html.index("topojson-client-3.1.0.min.js")<html.index("territoires-diffusion.js")<html.index("lieux-multiechelon.js?v=20261130-g16-reg1991-56b3"),"Ordre scripts Lieux migré")
+        require('src="../assets/territoires.js' not in html and 'id="territoires-toggle"' not in html,"Surcouche résiduelle")
+        tr=(site/"territoires/index.html").read_text()
+        require(tr.index("topojson-client-3.1.0.min.js")<tr.index("territoires-diffusion.js")<tr.index("territoires.js")<tr.index("selection.js")<tr.index("prototype.js"),"Ordre scripts Territoires autonome")
+    else:
+        require(html.index("topojson-client-3.1.0.min.js")<html.index("territoires-diffusion.js")<html.index("territoires.js?v=20261130-g16")<html.index("lieux-multiechelon.js?v=20261130-g16"),"Ordre scripts historique")
     # Les 40 sources restent dans docs ; seulement cette copie ne peut les servir.
     for rel in json.loads(manifest)["mapping"]:(site/"data"/rel).unlink()
     print("G16.3 site isolé",h,"40 GeoJSON retirés de la copie")
