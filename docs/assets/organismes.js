@@ -502,9 +502,9 @@
     const entries=territoireLinks[r.id];
     if(!r.presentation.visible||!r.validation.established||!entries)return '';
     return '<section class="detail-block"><h3>Ressorts de la recherche archéologique</h3><ul class="subtle-list">'+entries.map(e=>{
-      const q=new URLSearchParams({annee:String(e.year),niveau:'region',zoom:e.zoom,ressort:r.id});
-      return '<li><a class="organismes-ressort-link" href="../lieux/?'+esc(q.toString())+'">Consulter le ressort au 1er janvier '+esc(e.year)+'</a> <small>(contours de référence '+esc(e.reference)+')</small></li>';
-    }).join('')+'</ul><p class="detail-desc">Compétence réglementaire, distincte des mandats et des opérations archéologiques. Le millésime des contours est indiqué dans Lieux. Les dates institutionnelles sont des jalons documentaires, non des dates d’installation ou de cessation effective des mandats.</p></section>';
+      const q=new URLSearchParams({famille:'commissions',annee:String(e.year),zoom:e.zoom,ressort:r.id});
+      return '<li><a class="organismes-ressort-link" href="../territoires/?'+esc(q.toString())+'">Consulter le ressort au 1er janvier '+esc(e.year)+'</a> <small>(contours de référence '+esc(e.reference)+')</small></li>';
+    }).join('')+'</ul><p class="detail-desc">Compétence réglementaire, distincte des mandats et des opérations archéologiques. Le millésime des contours est indiqué dans Territoires. Les dates institutionnelles sont des jalons documentaires, non des dates d’installation ou de cessation effective des mandats.</p></section>';
   }
   function details(id,shouldUpdateHash=true){
     id=resolveIdentityAlias(id);

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""REG1991.56A: parité du nouveau module avant retrait de la surcouche Lieux.
-Les liens Organismes existants restent en place. On transforme leur destination
-uniquement dans la recette, sans prétendre qu'une redirection existe déjà.
+"""REG1991.56 : parité et liens publics du module autonome.
+Depuis 56B2, les liens Organismes sont suivis réellement, sans transformation.
+Les anciennes URL restent contrôlées indépendamment par la recette G06.
 """
 import argparse
 import json
@@ -68,15 +68,25 @@ def main():
             assert len(links) == len(versions), (ident, links)
             seen = set()
             for href in links:
-                params = parse_qs(urlsplit(href).query)
+                parsed = urlsplit(href)
+                params = parse_qs(parsed.query)
+                assert parsed.path == "/territoires/" and parsed.netloc == urlsplit(base).netloc, href
                 assert params["ressort"] == [ident], (ident, href, params)
                 year = int(params["annee"][0])
+                zoom = "antilles" if ident in ("ORG-0763","ORG-0769") else "metropole"
+                assert params == {"famille":["commissions"],"annee":[str(year)],"zoom":[zoom],"ressort":[ident]}, params
                 v, = [v for v in active(year) if territories[v["territory_key"]]["authority_id"] == ident]
                 assert v["key"] not in seen
                 seen.add(v["key"])
-                target = base + "/territoires/?" + urlencode({"famille":"commissions","annee":year,"ressort":ident})
-                page.goto(target, wait_until="domcontentloaded", timeout=60000)
+                forward = page.locator("#details[open] .organismes-ressort-link").filter(has_text=str(year))
+                assert forward.count() == 1
+                assert forward.evaluate("a=>a.href") == href
+                forward.click()
                 ready(year)
+                assert urlsplit(page.url).path == "/territoires/"
+                assert parse_qs(urlsplit(page.url).query) == params
+                assert page.locator("#commission-view").input_value() == zoom
+                assert page.locator("#map").get_attribute("data-view") == zoom
                 assert page.locator("#list button[aria-pressed=true]").get_attribute("data-key") == v["key"]
                 detail = page.locator("#detail")
                 for member in v["members"]:
@@ -174,7 +184,7 @@ def main():
         fallback.close()
         print("REG1991.56B1 : six cadrages, lien profond, vue invalide, recentrage, mobile et repli SVG.")
         assert not errors, errors
-        print("REG1991.56A : 14 destinations candidates et retours, 12 jalons, 4 bascules de référence, autorité inactive.")
+        print("REG1991.56B2 : 14 liens publics réellement suivis et retours, 12 jalons, 4 bascules de référence, autorité inactive.")
         browser.close()
 
 if __name__ == "__main__":
