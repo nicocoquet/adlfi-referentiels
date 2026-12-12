@@ -7,6 +7,7 @@ import gzip
 import http.server
 import json
 import platform
+import sys
 import tempfile
 import threading
 import time
@@ -14,6 +15,8 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 from playwright.sync_api import sync_playwright
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"g05"))
+from test_prototype_navigateur import historical_site
 
 PREFIX = "/adlfi-referentiels/"
 DIST = PREFIX + "data/territoires-diffusion/"
@@ -341,7 +344,11 @@ def main():
         (a.output/"rapport-g16-4.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n")
     report["status"]="MESURES_G16_4_PARTIELLES_NON_PUBLIEES"
     checkpoint()
-    with serve(a.docs) as base, sync_playwright() as pw:
+    # Le benchmark G16.4 mesure historiquement les couches superposées.
+    # Garder le protocole et étiqueter explicitement le témoin employé.
+    migrated='id="territoires-link"' in (a.docs/"lieux/index.html").read_text(encoding="utf-8")
+    report["interface"]="temoin_historique_pre_56B3" if migrated else "site_soumis"
+    with historical_site(a.docs) as site, serve(site) as base, sync_playwright() as pw:
         browser = pw.chromium.launch(headless=True,args=["--no-sandbox"])
         report["chromium"] = browser.version
         report["probe"] = probe_benchmark(browser,base,m)
