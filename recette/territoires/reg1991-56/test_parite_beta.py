@@ -78,7 +78,12 @@ def main():
                 page.locator("#documents a").first.wait_for(timeout=10000)
                 if ident in {"ORG-0759","ORG-0763","ORG-0766","ORG-0769"}:
                     page.screenshot(path=str(args.captures / f"{ident}-{year}.png"), full_page=True)
-                detail.locator(f'a[href="../organismes/#{ident}"]').click()
+                # link() normalise les destinations en URL absolues.
+                # Vérifier la destination exacte, puis suivre le lien réel.
+                return_url = base + "/organismes/#" + ident
+                back = detail.locator(f'a[href="{return_url}"]')
+                assert back.count() == 1, (ident, detail.locator("a").evaluate_all("els=>els.map(e=>e.href)"))
+                back.click()
                 page.wait_for_function("document.querySelector('#details')?.open", timeout=30000)
                 assert page.url.endswith("#"+ident)
                 assert ident in page.locator("#detail-content").inner_text()
