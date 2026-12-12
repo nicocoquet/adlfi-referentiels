@@ -554,6 +554,8 @@ async function start(){
 }
 function updateUrl(){
  const u=new URL(location.href);
+ // Un ressort invalide ou ambigu non redirigé ne doit pas être réactivé lors d’une normalisation de l’URL.
+ u.searchParams.delete('ressort');
  u.searchParams.set('zoom',$('zoom').value);
  u.searchParams.set('niveau',level());
  u.searchParams.set('annee',String(year()));
