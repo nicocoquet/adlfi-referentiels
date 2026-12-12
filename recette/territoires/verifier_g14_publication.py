@@ -109,7 +109,7 @@ def main():
         if migration:
             for path,blob in {
                 "docs/lieux/index.html":"a05c048d5802e77efc1f90e4ad2ed597d60fbb2a",
-                "docs/assets/lieux-multiechelon.js":"170777b1fe888ef2564b884a6fe698376c2ea5a2",
+                "docs/assets/lieux-multiechelon.js":"e8fefbea839b09298b4243723a05e7e82fbc31f4",
                 "docs/assets/territoires.js":"3a53daad6a2a5712cc4aae7042bd93042683b730",
                 "docs/assets/organismes.js":"bc6ba6170ee220bd8729caf950d090059a4de779",
                 "docs/organismes/index.html":"30ccdea53e0684065608ca75059b05a4ed78f407",
