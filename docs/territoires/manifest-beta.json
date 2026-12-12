@@ -1,0 +1,99 @@
+{
+  "files": {
+    "accueil.css": {
+      "bytes": 156,
+      "sha256": "6a9ec3a90c594370489dbcd088a7bf14c68ac9bf58b879b9b165ee023e72be0d"
+    },
+    "cartouche.svg": {
+      "bytes": 262333,
+      "sha256": "9a55e5e342d2a629fab535556105a6d635a2167fb2e64562a09a48a46935cce7"
+    },
+    "comparaison-commissions.html": {
+      "bytes": 7903091,
+      "sha256": "6928a725e0e6632bfdd16164b8a3d6c5f0212673b17db99e8ed783873843f198"
+    },
+    "comparaison-historique.html": {
+      "bytes": 29319831,
+      "sha256": "8cb4bedbbeda97e6dfe57711d94e63b9d6e8ad170aaaf391f20ab11d6fa36ec6"
+    },
+    "documentation.html": {
+      "bytes": 7463,
+      "sha256": "9fc96d9726a9287fa8ebcf811a47bdd6c07e01bb8350e1be63aa099265417889"
+    },
+    "geometries/1957-H-100.geojson.gz": {
+      "bytes": 788207,
+      "sha256": "a7b10e4f74baa78615e8303f7aa4647f276e12271216bb17b9d6a26c735ecf5b"
+    },
+    "geometries/1957-H-15.geojson.gz": {
+      "bytes": 3396035,
+      "sha256": "0990d69eb05ae305f3d113196e7af63bd9fbae8acc9390d822b568a79d489eb6"
+    },
+    "geometries/1957-P-15.geojson.gz": {
+      "bytes": 3343520,
+      "sha256": "352ef694c6e988055cf0d475904b8f28babeda9ccd10a66233c3dd31e3c64b2c"
+    },
+    "geometries/1965-H-15.geojson.gz": {
+      "bytes": 3276914,
+      "sha256": "6980f5c5aef41be8d408a1ae4f78a891e14be1481e41f213f87e19372218923c"
+    },
+    "geometries/1965-P-15.geojson.gz": {
+      "bytes": 3224424,
+      "sha256": "0e2e71cde5d687ac59028bcd687a4a96074d1c5af096a8d9889e28c46a74d0fe"
+    },
+    "geometries/1968-H-ARTICLE2-15.geojson.gz": {
+      "bytes": 3290054,
+      "sha256": "07e08fd00d03826d2c5dc4f7b75d2ce288547e309097ebb8b251151afeaa4af1"
+    },
+    "geometries/1979-H-15.geojson.gz": {
+      "bytes": 3525156,
+      "sha256": "85bb2d434a6423f1b785f17ddee231645d06cf2b174a2072a5f73f002440eb07"
+    },
+    "geometries/1979-P-15.geojson.gz": {
+      "bytes": 3459635,
+      "sha256": "91de470fc4e8561a445c1d49179a52aaf327f9b8fa0fb68986f4138701758b59"
+    },
+    "geometries/1981-H-100.geojson.gz": {
+      "bytes": 823077,
+      "sha256": "6b8b6dcfbbbcfb13ee288af67a267b724fac6e843b2ed6700b99ac1f99826126"
+    },
+    "geometries/1981-H-15.geojson.gz": {
+      "bytes": 3524920,
+      "sha256": "85019c0f6af1bfb3b8ded27ce00dec1613632c0ee1c74be6c2113ca7ef53dc58"
+    },
+    "geometries/1981-P-15.geojson.gz": {
+      "bytes": 3459410,
+      "sha256": "9cc0d0a032cc5a1f20155c210363c65cfee28d67d126e4d8c348da66144e4f5e"
+    },
+    "index.html": {
+      "bytes": 6043,
+      "sha256": "936e28837d04a6f00ee83243795316b0975a6b69690c1419965cee56d4920528"
+    },
+    "navigation.css": {
+      "bytes": 1322,
+      "sha256": "06ff2ec6e87786497fd6baa50ddbee6243c7fd115389247caf17b98b0bed8733"
+    },
+    "prototype.css": {
+      "bytes": 5743,
+      "sha256": "b1582d0aad3407b46220625805c61343aac862f204c15ce1a6c63ad688a68e70"
+    },
+    "prototype.js": {
+      "bytes": 95221,
+      "sha256": "ab98eb941990cc8359fcecf81c0e360d1d114becaca867bead7d3f3585f35d96"
+    },
+    "registre_historique.json": {
+      "bytes": 358631,
+      "sha256": "d8e55743646265cce9ada3ab94a673dfd60728079d8fad2a270c0853be3ee7bc"
+    },
+    "selection.js": {
+      "bytes": 5029,
+      "sha256": "2022b2fec876ca483626f04a7479476d2d43ddeead6843fe69afbb791c38772c"
+    }
+  },
+  "historical_states": 9,
+  "migration_cira_ctra": "non_activee",
+  "occurrences": 183,
+  "products": 11,
+  "schema": "adlfi.territoires.beta.diffusion.v0.1",
+  "scientific_validation": false,
+  "status": "beta_scientifique"
+}
