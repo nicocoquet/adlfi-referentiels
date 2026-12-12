@@ -23,6 +23,18 @@ def main():
     with serveur() as url,sync_playwright() as p:
         browser=p.chromium.launch(headless=True,args=["--no-sandbox"])
         page=browser.new_page(viewport={"width":1280,"height":900})
+        def rendered_canvas():
+            # Le statut et la fiche peuvent être actualisés avant la frame
+            # Leaflet. Attendre le dessin effectif, sans relâcher l'unicité.
+            page.wait_for_function("""()=>{
+              const cs=document.querySelectorAll('.leaflet-overlay-pane canvas');
+              if(cs.length!==1)return false;
+              const c=cs[0];if(!c.width||!c.height)return false;
+              const pixels=c.getContext('2d').getImageData(0,0,c.width,c.height).data;
+              for(let i=3;i<pixels.length;i+=4)if(pixels[i])return true;
+              return false;
+            }""",timeout=30000)
+            assert page.locator(".leaflet-overlay-pane canvas").count()==1
         page.goto(url+"/lieux/?region=corse&code=2A001&annee=2026&niveau=commune",
                   wait_until="domcontentloaded",timeout=45000)
         page.wait_for_function(
@@ -35,7 +47,7 @@ def main():
         assert "Afa" in fich and "Correspondance Pactols–COG" in fich
         assert "2026 seulement" in fich
         assert page.locator('#detail a[href="https://ark.frantiq.fr/ark:/26678/pcrtgs2LLPYow2"]').count()==1
-        assert page.locator(".leaflet-overlay-pane canvas").count()==1
+        rendered_canvas()
 
         page.locator('#search-tool').evaluate("(el) => { el.open = true; }")
         page.locator('#search').fill("26678/pcrtgs2LLPYow2")
@@ -45,9 +57,10 @@ def main():
         page.locator("#year").evaluate("(el) => { el.value='1975'; el.dispatchEvent(new Event('input',{bubbles:true})); }")
         page.locator("#year").dispatch_event("change")
         page.wait_for_function("() => document.querySelector('#year-label')?.textContent.includes('1975')")
+        page.wait_for_function("() => document.querySelector('#map-status')?.textContent.includes('Repère cartographique affiché : contours communaux 2026 (et NON 1975)')",timeout=60000)
         assert "2026 seulement" in page.locator("#detail").text_content()
         assert "Aucun état COM attesté" in page.locator("#detail").text_content()
-        assert page.locator(".leaflet-overlay-pane canvas").count()==1
+        rendered_canvas()
         print("CORSE_360_NAVIGATEUR_OK — ARK affiché et recherché, sans attribution rétroactive")
         browser.close()
 if __name__=="__main__":main()
