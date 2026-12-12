@@ -5,7 +5,7 @@ ROOT=Path(__file__).resolve().parents[1]
 class TestTerritoiresBeta55(unittest.TestCase):
     def test_manifest(self):
         root=ROOT/'docs/territoires';m=json.loads((root/'manifest-beta.json').read_text());self.assertEqual(m['schema'],'adlfi.territoires.beta.diffusion.v0.1');self.assertFalse(m['scientific_validation'])
-        self.assertEqual(m['migration_cira_ctra'],'non_activee');self.assertEqual(set(m['files'])|{'manifest-beta.json'},{p.relative_to(root).as_posix() for p in root.rglob('*') if p.is_file()})
+        self.assertEqual(m['migration_cira_ctra'],'activee');self.assertEqual(set(m['files'])|{'manifest-beta.json'},{p.relative_to(root).as_posix() for p in root.rglob('*') if p.is_file()})
         for name,meta in m['files'].items():
             b=(root/name).read_bytes();self.assertEqual(len(b),meta['bytes'],name);self.assertEqual(hashlib.sha256(b).hexdigest(),meta['sha256'],name)
     def test_data_and_navigation(self):

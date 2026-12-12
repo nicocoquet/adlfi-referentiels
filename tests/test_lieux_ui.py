@@ -278,15 +278,20 @@ class LieuxUITests(unittest.TestCase):
         self.assertNotIn("Afficher OpenSeaMap", js)
 
     def test_commande_ressorts_dans_la_barre_cartographique(self):
-        self.assertEqual(self.html.count('id="territoires-toggle"'),1)
+        self.assertEqual(self.html.count('id="territoires-link"'),1)
         controls=self.html.index('<section class="controls"')
-        toggle=self.html.index('id="territoires-toggle"')
+        link=self.html.index('id="territoires-link"')
         map_node=self.html.index('<div id="map"')
-        self.assertLess(controls,toggle)
-        self.assertLess(toggle,map_node)
-        self.assertGreater(self.html.index('id="territoires-panel"'),map_node)
-        self.assertIn("Afficher les ressorts CIRA / CTRA",self.html)
-        self.assertIn('aria-controls="territoires-panel"',self.html)
+        self.assertLess(controls,link)
+        self.assertLess(link,map_node)
+        self.assertIn('href="../territoires/?famille=commissions"',self.html)
+        self.assertIn("Consulter les ressorts CIRA / CTRA",self.html)
+        for token in ('id="territoires-toggle"','id="territoires-panel"','class="territoires-layer"'):
+            self.assertNotIn(token,self.html)
+        js=(ROOT/"docs/assets/lieux-multiechelon.js").read_text(encoding="utf-8")
+        self.assertNotIn("AdlfiTerritoires.attach",js)
+        self.assertIn("syncCommissionLink",js)
+        self.assertIn("location.replace(target.href)",self.html)
 
     def test_chronologie_dans_menu_annee_et_recherche_renommee(self):
         html = (ROOT / "docs/lieux/index.html").read_text(encoding="utf-8")
@@ -356,8 +361,7 @@ class LieuxUITests(unittest.TestCase):
                 "../assets/lieux-communes-vue.js?v=20261120-v1",
                 "../assets/topojson-client-3.1.0.min.js",
                 "../assets/territoires-diffusion.js?v=65bc5781d81d24952410ff51dc540f08103f3637249428b8d6749c62c3f850d1",
-                "../assets/territoires.js?v=20261130-g16",
-                "../assets/lieux-multiechelon.js?v=20261130-g16",
+                "../assets/lieux-multiechelon.js?v=20261130-g16-reg1991-56b3",
             ],
         )
         for path in (
@@ -383,7 +387,6 @@ class LieuxUITests(unittest.TestCase):
             self.assertTrue((ROOT / path).is_file(), path)
         for stylesheet in (
             "../assets/site.css", "../assets/lieux.css",
-            "../assets/territoires.css?v=20261129-commande",
             "../assets/lieux-multiechelon.css",
             "https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css",
         ):

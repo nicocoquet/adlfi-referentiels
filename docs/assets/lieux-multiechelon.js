@@ -515,7 +515,6 @@ async function start(){
   // lorsque la disposition CSS est stabilisée après l'initialisation.
   requestAnimationFrame(()=>state.map?.invalidateSize({animate:false}));
   state.map.attributionControl.addAttribution('Surcouches : IGN GEOFLA / Insee COG / référentiel AdlFI');
-  window.AdlfiTerritoires.attach(state.map,L,{root:ROOT+'territoires/',year,reference:()=>$('reference').checked});
   frame();
  }else{state.noMap=true;$('map-status').textContent='Leaflet indisponible : la recherche et les fiches restent accessibles.'}
  $('zoom').addEventListener('change',()=>{zoneChoisieLibelle=null;refreshToolLabels();$('zoom-tool').open=false;frame();updateUrl()});
@@ -528,6 +527,19 @@ async function start(){
  $('year').addEventListener('change',commitTimeline);
  $('reference').addEventListener('change',render);
  $('reset').addEventListener('click',frame);
+ // Lieux conserve sa chronologie administrative ; le lien transporte
+ // seulement les paramètres communs à Territoires.
+ const syncCommissionLink=()=>{
+   const q=new URLSearchParams({famille:'commissions',annee:String(year())});
+   const z=$('zoom').value;
+   if(['metropole','antilles','saint-martin','saint-barthelemy','indien','atlantique'].includes(z))q.set('zoom',z);
+   $('territoires-link').href='../territoires/?'+q.toString();
+ };
+ $('year').addEventListener('input',syncCommissionLink);
+ $('year').addEventListener('change',syncCommissionLink);
+ $('zoom').addEventListener('change',syncCommissionLink);
+ $('territoires-link').addEventListener('click',syncCommissionLink);
+ syncCommissionLink();
  $('search').addEventListener('input',search);
  $('search-tool').addEventListener('toggle',()=>{if($('search-tool').open)$('search').focus()});
  $('search').addEventListener('keydown',e=>{
@@ -542,6 +554,8 @@ async function start(){
 }
 function updateUrl(){
  const u=new URL(location.href);
+ // Un ressort invalide ou ambigu non redirigé ne doit pas être réactivé lors d’une normalisation de l’URL.
+ u.searchParams.delete('ressort');
  u.searchParams.set('zoom',$('zoom').value);
  u.searchParams.set('niveau',level());
  u.searchParams.set('annee',String(year()));

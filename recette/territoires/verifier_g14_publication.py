@@ -103,9 +103,20 @@ def main():
     home="docs/index.html"
     beta_changed={p for p in changed if p.startswith(beta)}
     if beta_changed:
-        require(subprocess.check_output(["git","hash-object",beta_manifest],cwd=ROOT,text=True).strip() in {"d0b2701eb71b1da01cc3809846d61f47ffe11322","1d88229c67621429f23ab9958c93e97177adfb94"},"Manifeste REG1991.55/56B1 non qualifié")
+        beta_blob=subprocess.check_output(["git","hash-object",beta_manifest],cwd=ROOT,text=True).strip()
+        require(beta_blob in {"d0b2701eb71b1da01cc3809846d61f47ffe11322","1d88229c67621429f23ab9958c93e97177adfb94","d7908a19d281e5bb1f6e9b194c8640bb2de877f0"},"Manifeste REG1991.55/56B non qualifié")
+        migration=beta_blob=="d7908a19d281e5bb1f6e9b194c8640bb2de877f0"
+        if migration:
+            for path,blob in {
+                "docs/lieux/index.html":"a05c048d5802e77efc1f90e4ad2ed597d60fbb2a",
+                "docs/assets/lieux-multiechelon.js":"e8fefbea839b09298b4243723a05e7e82fbc31f4",
+                "docs/assets/territoires.js":"3a53daad6a2a5712cc4aae7042bd93042683b730",
+                "docs/assets/organismes.js":"bc6ba6170ee220bd8729caf950d090059a4de779",
+                "docs/organismes/index.html":"30ccdea53e0684065608ca75059b05a4ed78f407",
+            }.items():
+                require(subprocess.check_output(["git","hash-object",path],cwd=ROOT,text=True).strip()==blob,"Interface REG1991.56B3 non qualifiée : "+path)
         bm=json.loads((ROOT/beta_manifest).read_bytes())
-        require(bm["schema"]=="adlfi.territoires.beta.diffusion.v0.1" and bm["status"]=="beta_scientifique" and bm["scientific_validation"] is False and bm["migration_cira_ctra"]=="non_activee","Qualification REG1991.55")
+        require(bm["schema"]=="adlfi.territoires.beta.diffusion.v0.1" and bm["status"]=="beta_scientifique" and bm["scientific_validation"] is False and bm["migration_cira_ctra"]==("activee" if migration else "non_activee"),"Qualification REG1991.55")
         expected={beta_manifest,*(beta+p for p in bm["files"])}
         require(len(expected)==23 and beta_changed==expected,"Périmètre REG1991.55 incomplet ou surnuméraire")
         require({p.relative_to(ROOT).as_posix() for p in (ROOT/beta).rglob("*") if p.is_file()}==expected,"Ressources REG1991.55 surnuméraires ou absentes")

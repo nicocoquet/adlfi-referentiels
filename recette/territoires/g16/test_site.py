@@ -20,6 +20,12 @@ def main():
     ts={t["key"]:t for t in reg["territories"]};products={p["key"]:"territoires/"+p["file"] for p in reg["products"]}
     bs={(b["version_key"],b["reference_date"]):b for b in reg["bindings"]}
     checked=[];faults=[]
+    migrated='id="territoires-link"' in (a.site/"lieux/index.html").read_text(encoding="utf-8")
+    # Le témoin historique est assemblé au démarrage du serveur : sa liste
+    # de liens doit déjà inclure la page de sonde de la copie isolée.
+    probe=a.site/"lieux/g16-probe.html"
+    with probe.open("x",encoding="utf-8") as f:
+        f.write('<!doctype html><meta charset="utf-8"><script src="../assets/topojson-client-3.1.0.min.js"></script><script src="../assets/territoires-diffusion.js"></script>')
     with tempfile.TemporaryDirectory(prefix="g16-pages-") as tmp:
         # Simuler un site de projet et non un site à la racine du domaine.
         root=Path(tmp);(root/"adlfi-referentiels").symlink_to(a.site.resolve(),target_is_directory=True)
@@ -99,8 +105,6 @@ def main():
                 ctx.close()
             # Tester le lecteur réel sur une page minimale du même site : aucune
             # navigation cartographique ne peut précharger la ressource testée.
-            probe=a.site/"lieux/g16-probe.html"
-            probe.write_text('<!doctype html><meta charset="utf-8"><script src="../assets/topojson-client-3.1.0.min.js"></script><script src="../assets/territoires-diffusion.js"></script>')
             rel="lieux-historique/regions-2026.geojson";m=manifest["mapping"][rel]
             for fault,pattern,expected in (("manifest","**/territoires-diffusion/manifest.json*","Empreinte"),("topology","**/territoires-diffusion/"+m["topology"],"Taille"),("metadata","**/territoires-diffusion/"+m["metadata"],"Taille"),("network","**/territoires-diffusion/"+m["topology"],"indisponible")):
                 ctx,page=setup(1400,900)
@@ -116,7 +120,7 @@ def main():
                 assert n==18,(fault,n)
                 faults.append({"fault":fault,"rejected":True,"retry_features":n});ctx.close()
             probe.unlink();browser.close()
-    report={"status":"RECETTE_G16_3_OK_NON_PUBLIE","checks":checked,"faults":faults,"prefix":"/adlfi-referentiels/","source_geojson_requested":False,"limits":"Chromium local, viewport mobile simulé, tuiles OSM bloquées ; captures à relire."}
+    report={"status":"RECETTE_G16_3_OK_NON_PUBLIE","checks":checked,"faults":faults,"prefix":"/adlfi-referentiels/","source_geojson_requested":False,"interface":"temoin_historique_pre_56B3" if migrated else "site_soumis","limits":"Chromium local, viewport mobile simulé, tuiles OSM bloquées ; captures à relire."}
     (a.output/"rapport-g16-3.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n")
     print("G16.3 navigateur",json.dumps(report,ensure_ascii=False),flush=True)
 if __name__=="__main__":main()

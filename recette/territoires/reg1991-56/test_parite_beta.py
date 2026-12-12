@@ -13,7 +13,7 @@ from playwright.sync_api import sync_playwright
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / "g05"))
-from test_prototype_navigateur import serve
+from test_prototype_navigateur import serve_current as serve
 
 def main():
     parser = argparse.ArgumentParser()

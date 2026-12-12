@@ -1,16 +1,70 @@
 #!/usr/bin/env python3
 """Recette Chromium du prototype intégré, avec cartes réelles et état administratif conservé."""
 import argparse, contextlib, functools, http.server, threading
+import hashlib, subprocess, tempfile
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 @contextlib.contextmanager
-def serve(root):
+def serve_current(root):
     handler=functools.partial(http.server.SimpleHTTPRequestHandler,directory=str(root))
     with http.server.ThreadingHTTPServer(("127.0.0.1",0),handler) as server:
         thread=threading.Thread(target=server.serve_forever,daemon=True);thread.start()
         try: yield f"http://127.0.0.1:{server.server_port}"
         finally: server.shutdown();thread.join(timeout=5)
+
+# Témoin de l'interface antérieure à REG1991.56B3. Seuls les deux
+# fichiers d'interface sont extraits du commit parent ; les ressources
+# cartographiques et le catalogue sont ceux du site soumis à la recette.
+LEGACY_REF="a07a7e3ab3a9f0ddddd6b5b29b7af34396b9719a"
+LEGACY_FILES={
+    "lieux/index.html":"70cf2c5a9a89e1384df754613b07ae5da1830b77",
+    "assets/lieux-multiechelon.js":"0450c49913a56f9773c7b5c4255d7b9f94512d44",
+}
+@contextlib.contextmanager
+def historical_site(root):
+    root=Path(root).resolve()
+    html=root/"lieux/index.html"
+    if not html.is_file() or 'id="territoires-link"' not in html.read_text(encoding="utf-8"):
+        yield root
+        return
+    repo=Path(__file__).resolve().parents[3]
+    with tempfile.TemporaryDirectory(prefix="reg1991-56-temoin-") as tmp:
+        target=Path(tmp)
+        for child in root.iterdir():
+            if child.name not in ("lieux","assets"):
+                (target/child.name).symlink_to(child,target_is_directory=child.is_dir())
+            else:
+                d=target/child.name
+                d.mkdir()
+                for item in child.iterdir():
+                    rel=child.name+"/"+item.name
+                    if rel not in LEGACY_FILES:
+                        (d/item.name).symlink_to(item,target_is_directory=item.is_dir())
+        for rel,expected in LEGACY_FILES.items():
+            raw=subprocess.check_output(["git","show",LEGACY_REF+":docs/"+rel],cwd=repo)
+            actual=hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()
+            if actual!=expected:
+                raise RuntimeError("Témoin historique divergent : "+rel)
+            (target/rel).write_bytes(raw)
+        print("Recette historique : interface Lieux témoin "+LEGACY_REF+" ; données du site candidat.",flush=True)
+        yield target
+
+@contextlib.contextmanager
+def serve(root):
+    """Serveur des recettes historiques ; ne qualifie pas l'interface actuelle."""
+    root=Path(root)
+    # Les tests de préfixe Pages G16 montent le site sous ce répertoire.
+    if not (root/"lieux/index.html").is_file() and (root/"adlfi-referentiels/lieux/index.html").is_file():
+        with historical_site(root/"adlfi-referentiels") as site:
+            with tempfile.TemporaryDirectory(prefix="reg1991-56-pages-") as tmp:
+                prefix=Path(tmp)
+                (prefix/"adlfi-referentiels").symlink_to(site,target_is_directory=True)
+                with serve_current(prefix) as base:
+                    yield base
+    else:
+        with historical_site(root) as site,serve_current(site) as base:
+            yield base
 
 def main():
     parser=argparse.ArgumentParser()
