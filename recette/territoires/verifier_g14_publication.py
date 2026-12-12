@@ -82,6 +82,14 @@ def main():
             "docs/schemas/organismes.schema.json":"b18b465a39ef2618acf4211cf75551f8cecba599",
         }
         require(set(organismes_ui)<=changed,"Livraison Garance incomplète")
+        # 56B2 : paire de blobs qualifiée pour la seule bascule des liens.
+        # La version Garance initiale demeure autorisée ; aucune combinaison
+        # partielle des deux versions de l'interface n'est admise.
+        js_blob=subprocess.check_output(["git","hash-object","docs/assets/organismes.js"],cwd=ROOT,text=True).strip()
+        html_blob=subprocess.check_output(["git","hash-object","docs/organismes/index.html"],cwd=ROOT,text=True).strip()
+        if (js_blob,html_blob)==("bc6ba6170ee220bd8729caf950d090059a4de779","30ccdea53e0684065608ca75059b05a4ed78f407"):
+            organismes_ui["docs/assets/organismes.js"]=js_blob
+            organismes_ui["docs/organismes/index.html"]=html_blob
     if changed.intersection(organismes_ui):
         require(set(organismes_ui)<=changed,"Livraison interface Organismes incomplète")
         for path,blob in organismes_ui.items():
