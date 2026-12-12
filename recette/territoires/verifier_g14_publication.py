@@ -88,6 +88,24 @@ def main():
             actual=subprocess.check_output(["git","hash-object",path],cwd=ROOT,text=True).strip()
             require(actual==blob,"Interface Organismes non qualifiée : "+path)
         allowed.update(organismes_ui)
+    # REG1991.55 : bêta scientifique, visa éditorial local ; autorisation
+    # de la livraison exacte, sans ouvrir de préfixe générique.
+    beta="docs/territoires/"
+    beta_manifest=beta+"manifest-beta.json"
+    home="docs/index.html"
+    beta_changed={p for p in changed if p.startswith(beta)}
+    if beta_changed:
+        require(subprocess.check_output(["git","hash-object",beta_manifest],cwd=ROOT,text=True).strip()=="d0b2701eb71b1da01cc3809846d61f47ffe11322","Manifeste REG1991.55 non qualifié")
+        bm=json.loads((ROOT/beta_manifest).read_bytes())
+        require(bm["schema"]=="adlfi.territoires.beta.diffusion.v0.1" and bm["status"]=="beta_scientifique" and bm["scientific_validation"] is False and bm["migration_cira_ctra"]=="non_activee","Qualification REG1991.55")
+        expected={beta_manifest,*(beta+p for p in bm["files"])}
+        require(len(expected)==23 and beta_changed==expected,"Périmètre REG1991.55 incomplet ou surnuméraire")
+        require({p.relative_to(ROOT).as_posix() for p in (ROOT/beta).rglob("*") if p.is_file()}==expected,"Ressources REG1991.55 surnuméraires ou absentes")
+        for p,m in bm["files"].items():
+            raw=(ROOT/(beta+p)).read_bytes()
+            require(sha(raw)==m["sha256"] and len(raw)==m["bytes"],"Ressource REG1991.55 "+p)
+        require(home in changed and subprocess.check_output(["git","hash-object",home],cwd=ROOT,text=True).strip()=="b3f3128936f041651ce207705582f352915e68c0","Accueil REG1991.55 non qualifié")
+        allowed.update(expected|{home})
     require(changed<=allowed,"Autres fichiers publics modifiés : "+str(sorted(changed-allowed)))
     for path in UI:require(("20261130-g16" if path.endswith("index.html") and reader in changed else "20261130-g14") in (ROOT/path).read_text(),"Cache "+path)
     print("G14 publication OK : 124 géométries, 118 entrées administratives, 72 associations, 14 produits ; parité exacte et fonds antérieurs inchangés.")

@@ -1,0 +1,2 @@
+/* Six entrées, sans modifier les styles des autres pages. */
+@media(min-width:1281px){.home-five.home-six{grid-template-columns:repeat(3,minmax(0,1fr))}}

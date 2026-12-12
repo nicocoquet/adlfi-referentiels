@@ -1,0 +1,19 @@
+{
+  "statut": "PREPARATION_NON_DEPLOYEE",
+  "branche_distante": "feat/territoires-reg1991-55-beta",
+  "branche_creee": true,
+  "commits_sur_branche": 0,
+  "parent": "REG1991-54_v0-1_PROTOTYPE_INTEGRE.zip",
+  "base_reelle_sans_enrichissements": true,
+  "assertions_http_node_reussies": 89,
+  "produits_geojson_gzip": 11,
+  "etats": 9,
+  "occurrences": 183,
+  "ressources_manifest": 22,
+  "octets_ressources_hors_manifest_et_enrichissements": 70003874,
+  "registre_et_couches_identiques_aux_parents": true,
+  "test_insertion_accueil": "synthetique",
+  "recette_commissions_reelles": "a_executer_sur_depot_local",
+  "recette_visuelle_et_ci": "a_executer",
+  "migration_lieux": false
+}
