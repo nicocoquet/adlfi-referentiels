@@ -53,15 +53,23 @@ def main():
                 assert "Aucune CIRA/CTRA" in page.locator("#map-status").inner_text()
         count = 0
         for ident in sorted(registry["catalogue_links"]):
-            page.goto(base + "/organismes/#" + ident, wait_until="domcontentloaded", timeout=60000)
-            page.wait_for_function("document.querySelector('#details')?.open", timeout=30000)
+            # Le catalogue traite le fragment à l'initialisation, pas sur
+            # hashchange. Une URL de recette distincte force une navigation
+            # documentaire, comme dans la recette historique G06.
+            page.goto(base + "/organismes/?recette=reg1991-56-" + ident + "#" + ident,
+                      wait_until="domcontentloaded", timeout=60000)
+            page.wait_for_function(
+                """id => document.querySelector('#details')?.open &&
+                    document.querySelector('#detail-content')?.textContent.includes(id) &&
+                    document.querySelector('#details[open] .organismes-ressort-link')""",
+                arg=ident, timeout=30000)
             links = page.locator("#details[open] .organismes-ressort-link").evaluate_all("els=>els.map(e=>e.href)")
             versions = [v for v in registry["versions"] if territories[v["territory_key"]]["authority_id"] == ident]
             assert len(links) == len(versions), (ident, links)
             seen = set()
             for href in links:
                 params = parse_qs(urlsplit(href).query)
-                assert params["ressort"] == [ident]
+                assert params["ressort"] == [ident], (ident, href, params)
                 year = int(params["annee"][0])
                 v, = [v for v in active(year) if territories[v["territory_key"]]["authority_id"] == ident]
                 assert v["key"] not in seen
