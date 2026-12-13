@@ -1,0 +1,22 @@
+{
+  "base": "95a35d826c26a28ea099d768964c75abeb86a8a6",
+  "counts": {
+    "ressorts": 197,
+    "fonctions": 345,
+    "rattachements_transitoires": 3,
+    "comparaison_regions_1965": 21,
+    "attributions_directeurs": 15
+  },
+  "checks": {
+    "ressorts_uniques": true,
+    "ressorts_sources": true,
+    "fonctions_uniques": true,
+    "fonctions_sources": true,
+    "transitoires_valides": true
+  },
+  "limites": [
+    "157 observations archéologiques, 21 régionales, 19 académiques. Les compositions restent des transcriptions textuelles, non des géométries ni des rattachements administratifs normalisés.",
+    "307 lignes de base et 36 compléments, plus 2 nominations centrales ; ne pas assimiler les états reconstruits à des attestations directes ni déduire de mandat continu. Aucun dédoublonnage par nom/ressort seul.",
+    "Les ressorts des nominations de 1965 restent des regroupements de direction, pas des unités territoriales identiques aux 21/22 unités réglementaires."
+  ]
+}

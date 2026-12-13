@@ -1,0 +1,251 @@
+{
+  "schema": "adlfi.ca.ca09.direction-observations.v1",
+  "status": "DOCUMENTATION_CANDIDATE_NON_PUBLIABLE",
+  "publication_authorized": false,
+  "sources": [
+    {
+      "id": "CA09-5-D16",
+      "title": "Liste des Directeurs de circonscriptions des Antiquités préhistoriques et historiques",
+      "journal": "Gallia Préhistoire",
+      "year": 1985,
+      "volume": "28-2",
+      "pages": "423-425",
+      "uri": "https://www.persee.fr/doc/galip_0016-4127_1985_num_28_2_2238",
+      "consulted_pages": [
+        423
+      ],
+      "qualification": "TEXTE_INDEXE_PARTIEL_FACSIMILE_NON_COLLATIONNE"
+    },
+    {
+      "id": "CA09-5-D17",
+      "title": "Liste des directeurs de circonscriptions archéologiques",
+      "journal": "Gallia Préhistoire",
+      "year": 1986,
+      "volume": "29-2",
+      "pages": "497-499",
+      "uri": "https://www.persee.fr/doc/galip_0016-4127_1986_num_29_2_2390",
+      "consulted_pages": [
+        497,
+        498
+      ],
+      "qualification": "TEXTE_INDEXE_PARTIEL_FACSIMILE_NON_COLLATIONNE"
+    },
+    {
+      "id": "CA09-5-D18",
+      "journal": "Gallia",
+      "year": 1978,
+      "volume": "36-2",
+      "pages": "475-477",
+      "title": "Liste des directeurs de circonscriptions archéologiques",
+      "uri": "https://www.persee.fr/doc/galia_0016-4119_1978_num_36_2_1656",
+      "consulted_pages": [
+        475
+      ],
+      "qualification": "TEXTE_INDEXE_PARTIEL"
+    },
+    {
+      "id": "CA09-5-D19",
+      "journal": "Gallia",
+      "year": 1980,
+      "volume": "38-2",
+      "pages": "539-541",
+      "title": "Liste des Directeurs de circonscriptions archéologique",
+      "uri": "https://www.persee.fr/doc/galia_0016-4119_1980_num_38_2_1815",
+      "consulted_pages": [
+        539
+      ],
+      "qualification": "TEXTE_INDEXE_PARTIEL"
+    },
+    {
+      "id": "CA09-5-D20",
+      "journal": "Gallia Préhistoire",
+      "year": 1984,
+      "volume": "27-2",
+      "pages": "414-417",
+      "uri": "https://www.persee.fr/doc/galip_0016-4127_1984_num_27_2_2219",
+      "qualification": "NOTICE_SOMMAIRE_SEULE"
+    },
+    {
+      "id": "CA09-5-D21",
+      "journal": "Gallia",
+      "year": 1986,
+      "volume": "44-2",
+      "pages": "484-487",
+      "uri": "https://www.persee.fr/doc/galia_0016-4119_1986_num_44_2_2874",
+      "qualification": "NOTICE_ET_LEGENDE_CARTE_SEULE"
+    },
+    {
+      "id": "CA09-5-D22",
+      "title": "Archéologie de la France. 30 ans de découvertes",
+      "year": 1989,
+      "chapter": "Marc Gauthier, Organisation et réglementation de la recherche archéologique en France",
+      "pages": "462-463",
+      "uri": "https://bibliotheque.mucem.org/index.php?id=22652&lvl=notice_display",
+      "qualification": "SOMMAIRE_CATALOGUE_MUCEM_CHAPITRE_NON_CONSULTE"
+    }
+  ],
+  "observations": [
+    {
+      "id": "CA09-5-A17",
+      "region": "CA09-REG-07",
+      "source": "CA09-5-D16",
+      "page": 423,
+      "bibliographic_year": 1985,
+      "reference_date": null,
+      "name_P": "Charles-Tanguy Le Roux",
+      "name_H": "Charles-Tanguy Le Roux",
+      "qualification": "MEME_NOM_MENTIONNE_ADJOINT_A_COLLATIONNER",
+      "adjoint_name_candidate": "Michel Clément",
+      "person_authority_ids": null,
+      "institutional_authority_id": null,
+      "fusion_effective_date": null
+    },
+    {
+      "id": "CA09-5-A18",
+      "region": "CA09-REG-15",
+      "source": "CA09-5-D16",
+      "page": 423,
+      "bibliographic_year": 1985,
+      "reference_date": null,
+      "name_P": "André Thévenin",
+      "name_H": "François Pétry",
+      "qualification": "NOMS_DISTINCTS",
+      "adjoint_name_candidate": null,
+      "person_authority_ids": null,
+      "institutional_authority_id": null,
+      "fusion_effective_date": null
+    },
+    {
+      "id": "CA09-5-A19",
+      "region": "CA09-REG-15",
+      "source": "CA09-5-D17",
+      "page": 497,
+      "bibliographic_year": 1986,
+      "reference_date": null,
+      "name_P": "François Pétry",
+      "name_H": "François Pétry",
+      "qualification": "MEME_NOM_MENTIONNE",
+      "adjoint_name_candidate": null,
+      "person_authority_ids": null,
+      "institutional_authority_id": null,
+      "fusion_effective_date": null
+    },
+    {
+      "id": "CA09-5-A20",
+      "region": "CA09-REG-16",
+      "source": "CA09-5-D17",
+      "page": 498,
+      "bibliographic_year": 1986,
+      "reference_date": null,
+      "name_P": "Jean-Paul Jacob",
+      "name_H": "Jean-Paul Jacob",
+      "qualification": "MEME_NOM_MENTIONNE",
+      "adjoint_name_candidate": null,
+      "person_authority_ids": null,
+      "institutional_authority_id": null,
+      "fusion_effective_date": null
+    },
+    {
+      "id": "CA09-5-A21",
+      "region": "CA09-REG-20",
+      "source": "CA09-5-D17",
+      "page": 498,
+      "bibliographic_year": 1986,
+      "reference_date": null,
+      "name_P": "André Nickels",
+      "name_H": "André Nickels",
+      "qualification": "MEME_NOM_MENTIONNE_ADJOINT_A_COLLATIONNER",
+      "adjoint_name_candidate": "Xavier Gutherz",
+      "person_authority_ids": null,
+      "institutional_authority_id": null,
+      "fusion_effective_date": null
+    },
+    {
+      "id": "CA09-5-A22",
+      "region": "CA09-REG-14",
+      "source": "CA09-5-D17",
+      "page": 498,
+      "bibliographic_year": 1986,
+      "reference_date": null,
+      "name_P": "Jean-Luc Massy",
+      "name_H": "Jean-Luc Massy",
+      "qualification": "MEME_NOM_MENTIONNE",
+      "adjoint_name_candidate": null,
+      "person_authority_ids": null,
+      "institutional_authority_id": null,
+      "fusion_effective_date": null
+    },
+    {
+      "id": "CA09-5-A23",
+      "region": "CA09-REG-01",
+      "source": "CA09-5-D17",
+      "page": 498,
+      "bibliographic_year": 1986,
+      "reference_date": null,
+      "name_P": "Pierre Léman",
+      "name_H": "Pierre Léman",
+      "qualification": "MEME_NOM_MENTIONNE",
+      "adjoint_name_candidate": null,
+      "person_authority_ids": null,
+      "institutional_authority_id": null,
+      "fusion_effective_date": null
+    },
+    {
+      "id": "CA09-5-A24",
+      "region": "CA09-REG-06",
+      "source": "CA09-5-D17",
+      "page": 498,
+      "bibliographic_year": 1986,
+      "reference_date": null,
+      "name_P": "Guy Verron",
+      "name_H": "Guy Verron",
+      "qualification": "MEME_NOM_MENTIONNE",
+      "adjoint_name_candidate": null,
+      "person_authority_ids": null,
+      "institutional_authority_id": null,
+      "fusion_effective_date": null
+    },
+    {
+      "id": "CA09-5-A25",
+      "region": "CA09-REG-01",
+      "source": "CA09-5-D18",
+      "page": 475,
+      "bibliographic_year": 1978,
+      "reference_date": null,
+      "name_P": "Pierre Léman",
+      "name_H": "Pierre Léman",
+      "qualification": "INTERIM_P_EXPLICITE",
+      "adjoint_name_candidate": null,
+      "person_authority_ids": null,
+      "institutional_authority_id": null,
+      "fusion_effective_date": null
+    },
+    {
+      "id": "CA09-5-A26",
+      "region": "CA09-REG-01",
+      "source": "CA09-5-D19",
+      "page": 539,
+      "bibliographic_year": 1980,
+      "reference_date": null,
+      "name_P": "Pierre Léman",
+      "name_H": "Pierre Léman",
+      "qualification": "INTERIM_P_EXPLICITE",
+      "adjoint_name_candidate": null,
+      "person_authority_ids": null,
+      "institutional_authority_id": null,
+      "fusion_effective_date": null
+    }
+  ],
+  "limits": [
+    "Millésime bibliographique, pas date de référence exacte de l'annuaire ni date de nomination.",
+    "Les noms relevés sont des chaînes de travail non alignées aux autorités Personnes.",
+    "Identité de directeur ne démontre ni unicité organique ni fusion.",
+    "Absence de mention d'intérim dans les extraits n'établit pas son absence juridique.",
+    "Dépouillement partiel, pas inventaire exhaustif national.",
+    "Les pages 424-425 de 1985 et 499 de 1986 n'ont pas pu être ouvertes."
+  ],
+  "next": [
+    "Acquérir les fac-similés des listes 1984-1986 et du chapitre Gauthier p.462-463.",
+    "Comparer les états annuels et rechercher les actes individuels et organigrammes régionaux."
+  ]
+}

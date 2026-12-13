@@ -1,0 +1,47 @@
+name: CA06.8B — registre mutualisé des corrections
+on:
+  pull_request:
+    paths:
+      - 'recette/territoires/ca/construire_ca06_registre_corrections.py'
+      - 'recette/territoires/ca/auditer_ca06_mutations.py'
+      - '.github/workflows/territoires-ca06-registre-corrections.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  registre:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Installer les dépendances des moteurs réemployés
+        run: python3 -m pip install 'py7zr==1.0.0' 'pyshp==2.3.1' 'shapely==2.1.2' 'pyproj==3.7.2'
+      - name: Réacquérir le COG officiel épinglé
+        run: |
+          set -euo pipefail
+          git show c378b16e8ab4c608d2f5ea63ba6ad24cd4654f07:scripts/recuperer_cog_2026.py > "$RUNNER_TEMP/recuperer_cog_2026.py"
+          python3 "$RUNNER_TEMP/recuperer_cog_2026.py" --sortie "$RUNNER_TEMP/cog"
+      - name: Recalculer le diagnostic et vérifier sa reproductibilité
+        run: |
+          set -euo pipefail
+          for run in a b; do
+            python3 recette/territoires/ca/auditer_ca06_mutations.py --mouvements "$RUNNER_TEMP/cog/v_mvt_commune_2026.csv" --output "$RUNNER_TEMP/ca06-audit-$run"
+          done
+          diff -r "$RUNNER_TEMP/ca06-audit-a" "$RUNNER_TEMP/ca06-audit-b"
+          for run in a b; do
+            python3 recette/territoires/ca/construire_ca06_registre_corrections.py --audit "$RUNNER_TEMP/ca06-audit-$run/rapport_CA06_7.json" --output "$RUNNER_TEMP/ca06-registre-$run.json"
+          done
+          cmp "$RUNNER_TEMP/ca06-registre-a.json" "$RUNNER_TEMP/ca06-registre-b.json"
+          git diff --exit-code -- docs/
+          test -z "$(git status --porcelain -- docs/)"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CA06-8B-registre-corrections-NON-PUBLIABLE
+          path: ${{ runner.temp }}/ca06-registre-a.json
+          if-no-files-found: error
+          retention-days: 30

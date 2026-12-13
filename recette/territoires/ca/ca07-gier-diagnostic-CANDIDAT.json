@@ -1,0 +1,128 @@
+{
+  "schema": "adlfi.recette.ca07.gier.diagnostic_documentaire.v1",
+  "status": "DIAGNOSTIC_NON_PUBLIABLE",
+  "historical_boundary_certified": false,
+  "masks_generated": 0,
+  "source_runs": {
+    "acquisition": {
+      "run": 47434958142,
+      "artifact": 15895248339
+    },
+    "rhone": {
+      "run": 47435588507,
+      "artifact": 15895384002
+    }
+  },
+  "source_hashes": {
+    "cours_d_eau_r.gml": "2e037ce6058d3d8cc056c150189f6aa76c68770dcbc76f08f9e8371c94cc1c1e",
+    "troncon_hydrographique_r.gml": "00bb06db81fca87ba17927bcffb7428b53ed6ebb00aadc0d5698812f030821cd",
+    "CA07-2B-Ain-Isere-Rhone-CANDIDAT.geojson": "87fcec8db416bad8683ece95fdc627a2efef14e41132bdfd709df642d5a5851a"
+  },
+  "software": {
+    "shapely": "2.1.2",
+    "networkx": "3.6.1",
+    "pyproj": "3.7.2"
+  },
+  "gier": {
+    "id": "COURDEAU0000002000804340",
+    "segments": 44,
+    "principal": 40,
+    "secondary": 4,
+    "principal_components": [
+      {
+        "edges": 36,
+        "nodes": 37
+      },
+      {
+        "edges": 4,
+        "nodes": 5
+      }
+    ],
+    "gap": {
+      "distance_m": 5.4577726805906,
+      "endpoints_lonlat": [
+        [
+          4.6820555,
+          45.54997105
+        ],
+        [
+          4.68203739,
+          45.54992358
+        ]
+      ]
+    },
+    "full_graph": {
+      "edges": 13,
+      "nodes": 10,
+      "components": 1,
+      "simple_edge_paths": 16,
+      "source_lonlat": [
+        4.57370068,
+        45.38885059
+      ],
+      "mouth_lonlat": [
+        4.77684206,
+        45.58660107
+      ],
+      "mouth_boundary_distance_deg": 7.422946847744353e-10,
+      "mouth_boundary_distance_m": 0.00005829754364545012
+    }
+  },
+  "raw_split": {
+    "pieces": 26,
+    "minor_pieces": 25,
+    "minor_pieces_area_m2": 13354.824626319614,
+    "largest_area_m2": 2861261588.0212007,
+    "original_area_m2": 2861274942.80589,
+    "sum_projected_area_m2": 2861274942.845827,
+    "union_equals_original": false,
+    "boundary_intersection_count": 46,
+    "qualification": "Échec du découpage brut. Aucun fragment assimilé à un ressort. L'écart de somme projetée ne constitue pas un transfert territorial."
+  },
+  "visual_review": [
+    {
+      "window": "ouest",
+      "periods": [
+        "1950-1965",
+        "1965-1980"
+      ],
+      "result": "Limite Loire–Rhône et axe du Gier proches mais divergences locales; fenêtre initiale trop septentrionale pour la section amont."
+    },
+    {
+      "window": "centre",
+      "periods": [
+        "1950-1965",
+        "1965-1980"
+      ],
+      "result": "Concordance visuelle générale avec corridor, transformations routières visibles."
+    },
+    {
+      "window": "est",
+      "periods": [
+        "1950-1965",
+        "1965-1980"
+      ],
+      "result": "Concordance visuelle générale jusqu'à Givors; raccord à la limite du Rhône non exactement coïncident."
+    }
+  ],
+  "next": {
+    "window_candidate_lonlat": [
+      4.63,
+      45.53,
+      4.7,
+      45.58
+    ],
+    "purpose": "Compléter l'acquisition amont; localiser fin de la section longeant la limite Loire–Rhône, vérifier branches et dates locales des clichés.",
+    "constraints": [
+      "Ne pas raccorder automatiquement les deux composantes principales.",
+      "Choisir la branche sur preuve cartographique, documenter toute fermeture topologique et sa sensibilité.",
+      "Ne pas agréger les fragments parasites sans règle explicite.",
+      "Vérifier couverture, disjonction et union exacte; conserver les incertitudes de l'ancien contour départemental."
+    ]
+  },
+  "limits": [
+    "Sources géographiques de 2020 et service BD TOPO contemporain; ne prouvent pas le tracé en 1942.",
+    "Orthophotos postérieures, dates exactes locales non établies.",
+    "Aucune carte 1939 acquise, aucun masque ni correction appliqués."
+  ]
+}

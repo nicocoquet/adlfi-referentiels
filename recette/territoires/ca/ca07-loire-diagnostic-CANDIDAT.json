@@ -1,0 +1,105 @@
+{
+  "schema": "adlfi.recette.ca07.loire.diagnostic_documentaire.v1",
+  "status": "DIAGNOSTIC_NON_PUBLIABLE",
+  "historical_boundary_certified": false,
+  "masks_generated": 0,
+  "source_runs": {
+    "acquisition_and_emprise": 47483270281,
+    "acquisition_artifact": 15917840103,
+    "emprise_artifact": 15917137854
+  },
+  "hashes": {
+    "acquisition_zip": "70cf2b5fcbaaea7be763e70031db736cc6a8218a0245944d95e216ada4686095",
+    "emprise_zip": "7bb9c3b93920031ad9300fcfe01335d27b548a9cddd75b12bff89caa9316a6ac",
+    "emprise_geojson": "b3ad12022e3fd0cee78d01c49832eb1b1e36a2484b24cf9590f68b4ab9327713",
+    "rapport_local": "16bab074c43757fee81fb8911bf1d784642ccb01bd5982661f23077069ff3ef7",
+    "script_local": "834628737c2af7683fc1176b01c96de843ae000cd80ba6594994a948bbdc6d54"
+  },
+  "emprise": {
+    "area_m2": 6934338881.228076,
+    "components": 6,
+    "reference": "IGN 2020 corrigé des deux rattachements, non emprise de 1942 certifiée"
+  },
+  "objects": [
+    {
+      "id": "COURDEAU0000002491708325",
+      "name": "la Loire",
+      "lines": 215,
+      "components": 158
+    },
+    {
+      "id": "COURDEAU0000002000808543",
+      "name": "la Loire",
+      "lines": 33,
+      "components": 1
+    },
+    {
+      "id": "COURDEAU0000002000811403",
+      "name": "Fleuve la Loire",
+      "lines": 393,
+      "components": 176
+    }
+  ],
+  "segments": {
+    "count": 774,
+    "principal": 219,
+    "secondary": 534,
+    "unknown": 21,
+    "fictif": 453,
+    "non_fictif": 321,
+    "reseau_principal_coulant": 758
+  },
+  "axe": {
+    "object": "COURDEAU0000002000808543",
+    "line_index": 0,
+    "vertices": 1564,
+    "inside_length_m": 99100.3265656725,
+    "inside_sections": 19,
+    "boundary_contacts": 37,
+    "mouth_lonlat": [
+      -2.1682977,
+      47.28298719
+    ],
+    "mouth_inside": true,
+    "mouth_distance_m": 1206.9448931350134,
+    "nearest_boundary_lonlat": [
+      -2.1799040257859685,
+      47.27552573484938
+    ],
+    "qualification": "Le point le plus proche n'est pas un raccord proposé."
+  },
+  "raw_split": {
+    "pieces": 24,
+    "reference_components": 6,
+    "largest_piece_m2": 6926882020.738389,
+    "interpretation": "Découpage brut non exploitable. Les fragments incluent des composantes insulaires déjà présentes avant découpage."
+  },
+  "visual_review": {
+    "embouchure": "L'axe s'interrompt dans l'estuaire; le contour départemental ferme plus à l'ouest. Absences raster surtout côté mer.",
+    "ancenis": "L'axe de représentation et la limite départementale suivent localement des bras différents; présence visible d'îles. Aucune filiation historique déduite."
+  },
+  "reproducibility": {
+    "runs": 2,
+    "identical_files": 12,
+    "gml_responses_verified": 22,
+    "raster_hashes_verified": 16,
+    "software": {
+      "shapely": "2.1.2",
+      "networkx": "3.6.1"
+    }
+  },
+  "local_archive": "CA07-4C-Loire-diagnostic.zip",
+  "next": [
+    "Instruire un raccord estuarien suivant un repère géographique documenté, comparer des variantes sans assimiler le point le plus proche à une limite.",
+    "Identifier les secteurs amont dont le contour départemental suit un bras distinct; ne pas assimiler les fragments à des transferts.",
+    "Qualifier les composantes insulaires maritimes et les îles fluviales.",
+    "Examiner les variantes de bras à Nantes; dater les clichés et rechercher des cartes proches de 1942."
+  ],
+  "limits": [
+    "Aucun masque de ressort construit.",
+    "Axe contemporain et limites départementales candidates non certifiés historiquement.",
+    "Graphes calculés sur extrémités exactes de lignes GML, sans nodage automatique.",
+    "Les effectifs de lignes concernent la totalité des objets retournés, pas uniquement la Loire-Inférieure.",
+    "Le diagnostic et son script sont fournis dans une archive locale; l'automatisation GitHub reste à réaliser."
+  ]
+}

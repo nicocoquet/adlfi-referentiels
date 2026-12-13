@@ -1,0 +1,168 @@
+{
+  "schema": "adlfi.recette.ca04.frontiere-preuves.v1",
+  "status": "INSTRUCTION_DOCUMENTAIRE_NON_VALIDE_NON_PUBLIABLE",
+  "section": "FRIT47-S01",
+  "sheet": "FRIT47-M01",
+  "geometry_produced": false,
+  "documentary_states": [
+    {
+      "id": "FRIT47-S01-PRE",
+      "label": "Frontière de référence antérieure au traité",
+      "reference_date": "1938-01-01",
+      "status": "RACCORD_ANCIEN_NON_RESOLU",
+      "geometry": null,
+      "source_refs": [
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05"
+      ]
+    },
+    {
+      "id": "FRIT47-S01-TREATY",
+      "label": "Tracé prescrit par le traité de paix",
+      "signature": "1947-02-10",
+      "entry_into_force": "1947-09-15",
+      "status": "RELEVE_PARTIEL_CANDIDAT",
+      "trace_file": "ca04-traces-sainte-foy-CANDIDAT.json",
+      "geometry": null,
+      "source_refs": [
+        "D06"
+      ]
+    },
+    {
+      "id": "FRIT47-S01-DEMARCATION",
+      "label": "Tracé ajusté lors des travaux de délimitation",
+      "date_decision": null,
+      "date_effect": null,
+      "attestation_date": "1954-01-09",
+      "status": "AJUSTEMENT_ATTESTE_PAR_ACTE_POSTERIEUR_TRACE_NON_ACQUIS",
+      "geometry": null,
+      "source_refs": [
+        "D07",
+        "D08",
+        "D09"
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "id": "D01",
+      "type": "cartographie",
+      "title": "Piano del colle del Piccolo S. Bernardo",
+      "author": "F. Azimonti",
+      "date_label": "[1860]",
+      "scale_denominator": 10000,
+      "institution": "Service historique de la Défense",
+      "cote": "J 10 C 1470 (1)",
+      "collection_cote": "J 10 C 1470 (1-3)",
+      "catalogue_notice": "621",
+      "catalogue_printed_page": 172,
+      "url": "https://www.servicehistorique.sga.defense.gouv.fr/ark/1454971",
+      "catalogue_url": "https://www.servicehistorique.sga.defense.gouv.fr/sites/default/files/2019-10/3%20-%20Fronti%C3%A8res1.pdf#page=58",
+      "inspection": "NOTICE_TEXTUELLE_CATALOGUE_SEULE",
+      "qualification": "Plan potentiellement antérieur au bornage définitif ; comparer aux PV de 1862. Également deux plans Mont-Cenis."
+    },
+    {
+      "id": "D02",
+      "type": "acte",
+      "title": "Convention de délimitation entre la France et la Sardaigne",
+      "signature": "1861-03-07",
+      "bibliography": "Recueil des traités de la France, VIII, 1880, p.185 et suiv.",
+      "inspection": "REFERENCE_SECONDAIRE_SEULE"
+    },
+    {
+      "id": "D03",
+      "type": "acte",
+      "title": "Procès-verbal n°2 d'abornement de la frontière entre la France et l'Italie",
+      "signature": "1862-09-26",
+      "bibliography": "Recueil des traités de la France, XV supplément, 1888, p.465 et suiv.",
+      "inspection": "REFERENCE_SECONDAIRE_SEULE",
+      "source": "https://iris.unito.it/retrieve/c41cfe9d-8481-4c0a-b3f6-fe4150848f59/VELLANO_Controversia%20territoriale%20Monte%20Bianco.pdf"
+    },
+    {
+      "id": "D04",
+      "type": "cartographie",
+      "title": "Sainte Foy-Tarentaise, carte au 1:50 000",
+      "date_label": "1934",
+      "institution": "Cartothèque de l'université de Bourgogne",
+      "url": "https://blog.ube.fr/licence-geographie/wp-content/uploads/sites/23/2017/04/Inventaire_cartoth%C3%A8que_2017.pdf#page=18",
+      "inspection": "REFERENCE_INDEXEE_NON_COLLAT",
+      "qualification": "Exemplaire à vérifier ; couverture et lisibilité du passage au col inconnues."
+    },
+    {
+      "id": "D05",
+      "type": "rapport_officiel",
+      "title": "Dossier Frontières CNIG",
+      "date": "2020-08-27",
+      "pages": "20/34–21/34",
+      "url": "https://cnig.gouv.fr/IMG/documents_wordpress/frontiere/2020_Dossier-Frontieres-CNIG.pdf",
+      "inspection": "TEXTE_INDEXE_LU_CAPTURE_INACCESSIBLE",
+      "qualification": "Convention 1861 et PV 1862 ; exception ancienne de l'hospice ; coordonnées de bornes bilatérales depuis 2006 ; validation des lignes 2015–2016 sauf secteur Mont-Blanc. Ne fournit pas le tracé ancien."
+    },
+    {
+      "id": "D06",
+      "type": "traite",
+      "title": "Traité de paix avec l'Italie",
+      "signature": "1947-02-10",
+      "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%2049/v49.pdf",
+      "inspection": "FAC_SIMILE_COLLAT_PRECEDEMMENT"
+    },
+    {
+      "id": "D07",
+      "type": "acte_reproduit",
+      "title": "Acquisition par l'État français d'un bâtiment édifié par l'État italien au col du Petit Saint-Bernard",
+      "date": "1954-01-09",
+      "bibliography": "Senato della Repubblica, II legislatura, documento 652, allegato, p.3–5",
+      "url": "https://www.parlamento.it/service/PDF/PDFServer/DF/345103.pdf#page=3",
+      "inspection": "TEXTE_INDEXE_LU_CAPTURE_INACCESSIBLE",
+      "assertions": [
+        "L'exposé atteste la décision postérieure au traité d'une commission mixte de reporter la frontière de la colonne de Joux à la ligne de partage des eaux.",
+        "Réunion Bardonèche 28 juin 1951 et remise en usage 7 août 1951 concernent l'immeuble, ne sont pas dates d'effet de l'ajustement frontalier.",
+        "Terrain 1767 m², parcelle Séez section B n°753, ancienne portion parcelle 17 (ancien 7), folio XXV La Thuile ; bâtiment B755. Plans annexés mentionnés, non acquis."
+      ],
+      "qualification": "Date et acte de la commission non identifiés ; ne pas assimiler vente foncière et transfert de souveraineté."
+    },
+    {
+      "id": "D08",
+      "type": "inventaire_archive",
+      "title": "Frontière franco-italienne – Rectification de la frontière franco-italienne",
+      "institution": "Archives diplomatiques",
+      "cote": "425QO/21",
+      "classification": "3-5-1",
+      "dates": "1945, 1947, 1948, 1949, 1954",
+      "url": "https://archivesdiplomatiques.diplomatie.gouv.fr/media/34c58fd7-97e3-44f0-ad1f-ee7d20e3366e.pdf#page=5",
+      "inspection": "FAC_SIMILE_INVENTAIRE_COLLAT",
+      "qualification": "Contient notamment accord signé 08/07/1948 ; dossiers de délimitation à dépouiller. Aucune présomption que cet accord soit fondement de l'ajustement du col."
+    },
+    {
+      "id": "D09",
+      "type": "inventaire_archive",
+      "title": "Frontière franco-italienne",
+      "institution": "Archives diplomatiques",
+      "cote": "425QO/20",
+      "classification": "3-5",
+      "dates": "1945–1956",
+      "url": "https://archivesdiplomatiques.diplomatie.gouv.fr/media/34c58fd7-97e3-44f0-ad1f-ee7d20e3366e.pdf#page=5",
+      "inspection": "FAC_SIMILE_INVENTAIRE_COLLAT"
+    },
+    {
+      "id": "D10",
+      "type": "accord_non_ratifié",
+      "title": "Accord franco-italien portant rectification du tracé de la frontière",
+      "signature": "1948-07-08",
+      "date_effect": null,
+      "ratification_status": "NON_RATIFIE_SELON_SOURCE_SECONDAIRE_A_CONFIRMER",
+      "url": "https://www.guichetdusavoir.org/question/voir/141250",
+      "inspection": "NOTICE_BIBLIOGRAPHIQUE_ET_ANALYSE_SECONDAIRE",
+      "qualification": "Ne pas intégrer comme mutation effective ; réponse ministérielle du 23/08/1948 p.2682 indique alors soumission à ratification. Texte intégral non acquis. Distinguer travaux locaux de délimitation."
+    }
+  ],
+  "decisions": [
+    "Ne pas fermer l'interruption de l'ancien tracé par interpolation non documentée.",
+    "Conserver le traité prescrit et le tracé effectivement délimité comme objets distincts ; aucun intervalle juridique inventé.",
+    "Pour retour depuis IGN 2020 vers 1942–1946, reconstruire l'ancienne limite et comparer explicitement au fond contemporain ; ne pas retrancher automatiquement le polygone du traité.",
+    "Dossier Petit-Saint-Bernard en attente documentaire ; poursuivre les autres secteurs et états sans bloquer la progression."
+  ]
+}

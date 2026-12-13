@@ -1,0 +1,18 @@
+{
+  "status": "ACQUISITION_INCOMPLETE_NON_PUBLIABLE",
+  "run": 47495421650,
+  "commit": "37a988346590dc21060830849b3c01e42c22ec62",
+  "catalogue_sha256": "4e3c2a2f462c51c2d995f3b05a4204aa3173544fcaf4c08f2410f959ee9f269c",
+  "archives": {
+    "977": "ef1dd214754b419c71f01f13e6c1eb84",
+    "978": "b2a198e93305a1e7e5e4c259130b095f"
+  },
+  "errors": {
+    "files.opendatarchives.fr": "HTTP 404",
+    "mirror1.opendatarchives.fr": "timeout",
+    "mirror2.opendatarchives.fr": "TLS hostname mismatch"
+  },
+  "binary_acquired": false,
+  "fallback": "ADMIN EXPRESS v4 natif, édition la plus ancienne accessible ; millésime et empreinte à vérifier",
+  "historical_boundary_certified": false
+}

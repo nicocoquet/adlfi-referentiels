@@ -1,0 +1,75 @@
+{
+  "schema": "adlfi.ca.ca09.institutions.organismes-lot1-receipt.v1",
+  "status": "CANDIDAT_NON_VALIDE_NON_PUBLIE",
+  "publication_authorized": false,
+  "input_commit": "e5c55b550f58fd197251bd9a13b09c4a8613218e",
+  "proposal": {
+    "path": "recette/territoires/ca/ca09-5H2-lot-organismes-CANDIDAT.json",
+    "blob": "dfa0901606cfe9c9918373c0c3624644d5634dd5"
+  },
+  "base": {
+    "filename": "AdlFI_referentiel_1-67B1_services_specialises_VALIDE_RECETTE.xlsx",
+    "sha256": "cc8165f9cfafa0d4e9c6a53179cd471e0cf5c1dd05874648f892f2fea19df7b2",
+    "operational_current_confirmed": false,
+    "organismes": 751,
+    "services": 207
+  },
+  "candidate": {
+    "filename": "AdlFI_1-67B1_CA09-5H2_CANDIDAT_NON_VALIDE.xlsx",
+    "sha256": "6a6bed97c278a19f531e4b87d0b4c67ad257be99957ef1b11e2c750101175451",
+    "size_bytes": 772243,
+    "organismes": 752,
+    "services": 207,
+    "provisional_id": "ORG-0773",
+    "candidate_id_absent_from_base_and_retired_ids": true,
+    "allocated_definitively": false
+  },
+  "checks": {
+    "method": "Lecture et comparaison indépendante OOXML ZIP avant/après des valeurs non vides et des expressions de formules, des références de tables et du nombre de structures ciblées; aucun fichier XLSX privé déposé.",
+    "sheets": 18,
+    "unchanged_data_sheets": 15,
+    "formula_expressions_preserved": 803,
+    "formula_changes": 0,
+    "removed_nonempty_cells": 0,
+    "existing_value_changes": [
+      {
+        "sheet": "Services",
+        "cells": [
+          "Q141",
+          "T141"
+        ],
+        "authority": "SER-0033"
+      }
+    ],
+    "new_nonempty_cells": {
+      "Organismes": 10,
+      "Journal éditorial": 20
+    },
+    "table_count": 8,
+    "table_range_changes": [
+      {
+        "name": "TabORG",
+        "before": "A1:Z752",
+        "after": "A1:Z753"
+      }
+    ],
+    "zip_integrity": "OK",
+    "package_parts_same": true,
+    "hyperlink_counts_preserved": true,
+    "style_indices_preserved_in_three_edited_sheets": true,
+    "relation_changes": 0,
+    "dates_existing_modified": 0
+  },
+  "limitations": [
+    "Le classeur candidat reste privé et est transmis séparément à l'éditeur.",
+    "Les valeurs et formules de l'Accueil préexistant sont conservées; les anciens indicateurs ne sont pas recalculés ni actualisés ici.",
+    "La parité avec l'exporteur Organismes et la recette générale ne sont pas encore exécutées sur ce nouveau classeur.",
+    "Le maître opérationnel courant doit être confirmé avant attribution définitive de ORG-0773 ou application du lot.",
+    "Le contrôle des structures OOXML ne constitue pas un contrôle exhaustif du rendu Excel."
+  ],
+  "next": [
+    "Visa éditorial du lot et confirmation de la base.",
+    "Exporter une projection candidate avec le script officiel et comparer à l'export de la base exacte 1.67B1, pas à l'export publié 1.67.",
+    "Vérifier la conservation de SER-0209 et l'absence de nouvelle relation; contrôle du catalogue et recette générale avant toute publication."
+  ]
+}

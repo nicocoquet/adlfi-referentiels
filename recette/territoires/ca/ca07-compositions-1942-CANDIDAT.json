@@ -1,0 +1,2039 @@
+{
+  "schema": "adlfi.recette.ca07.compositions_1942.v1",
+  "status": "HYPOTHESES_DOCUMENTAIRES_NON_PUBLIABLES",
+  "historical_boundary_certified": false,
+  "corpus_commit": "9a5768a4e997ce3db495c4c23072a273c37d3945",
+  "corpus_blob": "da15072a3e5d08f12c78d984d10ca5efae4b409d",
+  "universe": [
+    "Ain",
+    "Aisne",
+    "Allier",
+    "Alpes-Maritimes",
+    "Ardennes",
+    "Ardèche",
+    "Ariège",
+    "Aube",
+    "Aude",
+    "Aveyron",
+    "Bas-Rhin",
+    "Basses-Alpes",
+    "Basses-Pyrénées",
+    "Bouches-du-Rhône",
+    "Calvados",
+    "Cantal",
+    "Charente",
+    "Charente-Maritime",
+    "Cher",
+    "Corrèze",
+    "Corse",
+    "Creuse",
+    "Côte-d'Or",
+    "Côtes-du-Nord",
+    "Deux-Sèvres",
+    "Dordogne",
+    "Doubs",
+    "Drôme",
+    "Eure",
+    "Eure-et-Loir",
+    "Finistère",
+    "Gard",
+    "Gers",
+    "Gironde",
+    "Haut-Rhin",
+    "Haute-Garonne",
+    "Haute-Loire",
+    "Haute-Marne",
+    "Haute-Savoie",
+    "Haute-Saône",
+    "Haute-Vienne",
+    "Hautes-Alpes",
+    "Hautes-Pyrénées",
+    "Hérault",
+    "Ille-et-Vilaine",
+    "Indre",
+    "Indre-et-Loire",
+    "Isère",
+    "Jura",
+    "Landes",
+    "Loir-et-Cher",
+    "Loire",
+    "Loire-Inférieure",
+    "Loiret",
+    "Lot",
+    "Lot-et-Garonne",
+    "Lozère",
+    "Maine-et-Loire",
+    "Manche",
+    "Marne",
+    "Mayenne",
+    "Meurthe-et-Moselle",
+    "Meuse",
+    "Morbihan",
+    "Moselle",
+    "Nièvre",
+    "Nord",
+    "Oise",
+    "Orne",
+    "Pas-de-Calais",
+    "Puy-de-Dôme",
+    "Pyrénées-Orientales",
+    "Rhône",
+    "Sarthe",
+    "Savoie",
+    "Saône-et-Loire",
+    "Seine",
+    "Seine-Inférieure",
+    "Seine-et-Marne",
+    "Seine-et-Oise",
+    "Somme",
+    "Tarn",
+    "Tarn-et-Garonne",
+    "Territoire de Belfort",
+    "Var",
+    "Vaucluse",
+    "Vendée",
+    "Vienne",
+    "Vosges",
+    "Yonne"
+  ],
+  "sources": [
+    {
+      "id": "DOC-1953-NORMANDIE",
+      "uri": "https://www.persee.fr/doc/etnor_0014-2158_1953_num_8_23_3076",
+      "titre": "Inventaire des monuments historiques : objets d’art, sites et monuments naturels de la Normandie. II. Le département de la Manche",
+      "year": 1953,
+      "access": "texte indexé; fac-similé non collationné",
+      "assertion": "Normandie incluse dans la première région préhistorique du découpage à six régions."
+    },
+    {
+      "id": "DOC-1943-LANTIER",
+      "uri": "https://www.persee.fr/doc/galia_0016-4119_1943_num_1_2_1977",
+      "titre": "Recherches archéologiques en Gaule en 1940, 1941, 1942",
+      "year": 1943,
+      "pages": "229–263",
+      "access": "texte indexé p.229; accès direct indisponible",
+      "assertion": "Mention des arrêtés du 27 mars 1942; pas de composition départementale établie dans l'extrait."
+    },
+    {
+      "id": "DOC-1942-BSPF",
+      "uri": "https://www.persee.fr/doc/bspf_0249-7638_1942_num_39_10_4872",
+      "titre": "Tables, BSPF 39, 1942",
+      "access": "texte indexé",
+      "assertion": "Renvoi p.87 à Circonscriptions archéologiques. Nomination des Directeurs des Antiquités; page non acquise."
+    }
+  ],
+  "states": {
+    "1942-02-12/P": {
+      "date_acte": "1942-02-12",
+      "date_publication": "1942-02-14",
+      "date_effet": null,
+      "series": "P",
+      "explicit_whole_count": 46,
+      "clauses": [
+        {
+          "id": "CA-S33-P-01",
+          "clause": "Loire-Inférieure au nord de la Loire"
+        },
+        {
+          "id": "CA-S33-P-01",
+          "clause": "territoires à l’ouest des départements précédents"
+        },
+        {
+          "id": "CA-S33-P-03",
+          "clause": "Loire-Inférieure au sud de la Loire"
+        },
+        {
+          "id": "CA-S33-P-04",
+          "clause": "Gard et départements situés au sud de ceux-ci"
+        },
+        {
+          "id": "CA-S33-P-05",
+          "clause": "Corse et départements situés au sud et à l’est de ceux-ci"
+        },
+        {
+          "id": "CA-S33-P-06",
+          "clause": "Reste du territoire"
+        }
+      ],
+      "groups": {
+        "CA-S33-P-01": {
+          "id": "CA-S33-P-01",
+          "label": "Paris et de l’Ouest",
+          "composition_source": "Nord, Pas-de-Calais, Somme, Oise, Seine-et-Oise, Seine, Loiret, Cher, Loir-et-Cher, Indre-et-Loire, Maine-et-Loire ; Loire-Inférieure au nord de la Loire ; territoires à l’ouest des départements précédents",
+          "affectations": [
+            {
+              "departement": "Nord",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-01"
+            },
+            {
+              "departement": "Pas-de-Calais",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-01"
+            },
+            {
+              "departement": "Somme",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-01"
+            },
+            {
+              "departement": "Oise",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-01"
+            },
+            {
+              "departement": "Seine-et-Oise",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-01"
+            },
+            {
+              "departement": "Seine",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-01"
+            },
+            {
+              "departement": "Loiret",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-01"
+            },
+            {
+              "departement": "Cher",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-01"
+            },
+            {
+              "departement": "Loir-et-Cher",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-01"
+            },
+            {
+              "departement": "Indre-et-Loire",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-01"
+            },
+            {
+              "departement": "Maine-et-Loire",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-01"
+            },
+            {
+              "departement": "Seine-Inférieure",
+              "status": "CORROBORE_SOURCE_RETROSPECTIVE",
+              "basis": "DOC-1953-NORMANDIE"
+            },
+            {
+              "departement": "Eure",
+              "status": "CORROBORE_SOURCE_RETROSPECTIVE",
+              "basis": "DOC-1953-NORMANDIE"
+            },
+            {
+              "departement": "Calvados",
+              "status": "CORROBORE_SOURCE_RETROSPECTIVE",
+              "basis": "DOC-1953-NORMANDIE"
+            },
+            {
+              "departement": "Manche",
+              "status": "CORROBORE_SOURCE_RETROSPECTIVE",
+              "basis": "DOC-1953-NORMANDIE"
+            },
+            {
+              "departement": "Orne",
+              "status": "CORROBORE_SOURCE_RETROSPECTIVE",
+              "basis": "DOC-1953-NORMANDIE"
+            },
+            {
+              "departement": "Eure-et-Loir",
+              "status": "HYPOTHESE_DIRECTIONNELLE",
+              "basis": "Comparaison CA-S19; continuité non démontrée"
+            },
+            {
+              "departement": "Sarthe",
+              "status": "HYPOTHESE_DIRECTIONNELLE",
+              "basis": "Comparaison CA-S19; continuité non démontrée"
+            },
+            {
+              "departement": "Mayenne",
+              "status": "HYPOTHESE_DIRECTIONNELLE",
+              "basis": "Comparaison CA-S19; continuité non démontrée"
+            },
+            {
+              "departement": "Ille-et-Vilaine",
+              "status": "HYPOTHESE_DIRECTIONNELLE",
+              "basis": "Comparaison CA-S19; continuité non démontrée"
+            },
+            {
+              "departement": "Côtes-du-Nord",
+              "status": "HYPOTHESE_DIRECTIONNELLE",
+              "basis": "Comparaison CA-S19; continuité non démontrée"
+            },
+            {
+              "departement": "Finistère",
+              "status": "HYPOTHESE_DIRECTIONNELLE",
+              "basis": "Comparaison CA-S19; continuité non démontrée"
+            },
+            {
+              "departement": "Morbihan",
+              "status": "HYPOTHESE_DIRECTIONNELLE",
+              "basis": "Comparaison CA-S19; continuité non démontrée"
+            }
+          ],
+          "fractions": [
+            {
+              "departement": "Loire-Inférieure",
+              "clause": "nord de la Loire",
+              "geometry": null
+            }
+          ]
+        },
+        "CA-S33-P-02": {
+          "id": "CA-S33-P-02",
+          "label": "Centre",
+          "composition_source": "Indre, Haute-Vienne, Creuse, Allier, Puy-de-Dôme, Haute-Loire, Cantal, Corrèze, Dordogne, Lot-et-Garonne, Lot, Tarn-et-Garonne",
+          "affectations": [
+            {
+              "departement": "Indre",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-02"
+            },
+            {
+              "departement": "Haute-Vienne",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-02"
+            },
+            {
+              "departement": "Creuse",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-02"
+            },
+            {
+              "departement": "Allier",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-02"
+            },
+            {
+              "departement": "Puy-de-Dôme",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-02"
+            },
+            {
+              "departement": "Haute-Loire",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-02"
+            },
+            {
+              "departement": "Cantal",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-02"
+            },
+            {
+              "departement": "Corrèze",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-02"
+            },
+            {
+              "departement": "Dordogne",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-02"
+            },
+            {
+              "departement": "Lot-et-Garonne",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-02"
+            },
+            {
+              "departement": "Lot",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-02"
+            },
+            {
+              "departement": "Tarn-et-Garonne",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-02"
+            }
+          ],
+          "fractions": []
+        },
+        "CA-S33-P-03": {
+          "id": "CA-S33-P-03",
+          "label": "Sud-Ouest",
+          "composition_source": "Loire-Inférieure au sud de la Loire ; Vendée, Deux-Sèvres, Vienne, Charente, Charente-Maritime, Gironde, Landes, Basses-Pyrénées",
+          "affectations": [
+            {
+              "departement": "Vendée",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-03"
+            },
+            {
+              "departement": "Deux-Sèvres",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-03"
+            },
+            {
+              "departement": "Vienne",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-03"
+            },
+            {
+              "departement": "Charente",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-03"
+            },
+            {
+              "departement": "Charente-Maritime",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-03"
+            },
+            {
+              "departement": "Gironde",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-03"
+            },
+            {
+              "departement": "Landes",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-03"
+            },
+            {
+              "departement": "Basses-Pyrénées",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-03"
+            }
+          ],
+          "fractions": [
+            {
+              "departement": "Loire-Inférieure",
+              "clause": "sud de la Loire",
+              "geometry": null
+            }
+          ]
+        },
+        "CA-S33-P-04": {
+          "id": "CA-S33-P-04",
+          "label": "Midi",
+          "composition_source": "Hautes-Pyrénées, Gers, Haute-Garonne, Tarn, Aveyron, Lozère, Gard et départements situés au sud de ceux-ci",
+          "affectations": [
+            {
+              "departement": "Hautes-Pyrénées",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-04"
+            },
+            {
+              "departement": "Gers",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-04"
+            },
+            {
+              "departement": "Haute-Garonne",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-04"
+            },
+            {
+              "departement": "Tarn",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-04"
+            },
+            {
+              "departement": "Aveyron",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-04"
+            },
+            {
+              "departement": "Lozère",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-04"
+            },
+            {
+              "departement": "Gard",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-04"
+            },
+            {
+              "departement": "Hérault",
+              "status": "HYPOTHESE_DIRECTIONNELLE",
+              "basis": "Comparaison CA-S19; continuité non démontrée"
+            },
+            {
+              "departement": "Aude",
+              "status": "HYPOTHESE_DIRECTIONNELLE",
+              "basis": "Comparaison CA-S19; continuité non démontrée"
+            },
+            {
+              "departement": "Ariège",
+              "status": "HYPOTHESE_DIRECTIONNELLE",
+              "basis": "Comparaison CA-S19; continuité non démontrée"
+            },
+            {
+              "departement": "Pyrénées-Orientales",
+              "status": "HYPOTHESE_DIRECTIONNELLE",
+              "basis": "Comparaison CA-S19; continuité non démontrée"
+            }
+          ],
+          "fractions": []
+        },
+        "CA-S33-P-05": {
+          "id": "CA-S33-P-05",
+          "label": "Sud-Est",
+          "composition_source": "Doubs, Jura, Saône-et-Loire, Loire, Ardèche, Vaucluse, Bouches-du-Rhône, Corse et départements situés au sud et à l’est de ceux-ci",
+          "affectations": [
+            {
+              "departement": "Doubs",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-05"
+            },
+            {
+              "departement": "Jura",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-05"
+            },
+            {
+              "departement": "Saône-et-Loire",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-05"
+            },
+            {
+              "departement": "Loire",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-05"
+            },
+            {
+              "departement": "Ardèche",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-05"
+            },
+            {
+              "departement": "Vaucluse",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-05"
+            },
+            {
+              "departement": "Bouches-du-Rhône",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-05"
+            },
+            {
+              "departement": "Corse",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-P-05"
+            },
+            {
+              "departement": "Rhône",
+              "status": "HYPOTHESE_DIRECTIONNELLE",
+              "basis": "Comparaison CA-S19; continuité non démontrée"
+            },
+            {
+              "departement": "Ain",
+              "status": "HYPOTHESE_DIRECTIONNELLE",
+              "basis": "Comparaison CA-S19; continuité non démontrée"
+            },
+            {
+              "departement": "Haute-Savoie",
+              "status": "HYPOTHESE_DIRECTIONNELLE",
+              "basis": "Comparaison CA-S19; continuité non démontrée"
+            },
+            {
+              "departement": "Savoie",
+              "status": "HYPOTHESE_DIRECTIONNELLE",
+              "basis": "Comparaison CA-S19; continuité non démontrée"
+            },
+            {
+              "departement": "Isère",
+              "status": "HYPOTHESE_DIRECTIONNELLE",
+              "basis": "Comparaison CA-S19; continuité non démontrée"
+            },
+            {
+              "departement": "Drôme",
+              "status": "HYPOTHESE_DIRECTIONNELLE",
+              "basis": "Comparaison CA-S19; continuité non démontrée"
+            },
+            {
+              "departement": "Var",
+              "status": "HYPOTHESE_DIRECTIONNELLE",
+              "basis": "Comparaison CA-S19; continuité non démontrée"
+            },
+            {
+              "departement": "Alpes-Maritimes",
+              "status": "HYPOTHESE_DIRECTIONNELLE",
+              "basis": "Comparaison CA-S19; continuité non démontrée"
+            },
+            {
+              "departement": "Hautes-Alpes",
+              "status": "HYPOTHESE_DIRECTIONNELLE",
+              "basis": "Comparaison CA-S19; continuité non démontrée"
+            },
+            {
+              "departement": "Basses-Alpes",
+              "status": "HYPOTHESE_DIRECTIONNELLE",
+              "basis": "Comparaison CA-S19; continuité non démontrée"
+            }
+          ],
+          "fractions": []
+        },
+        "CA-S33-P-06": {
+          "id": "CA-S33-P-06",
+          "label": "Est",
+          "composition_source": "Reste du territoire",
+          "affectations": [
+            {
+              "departement": "Aisne",
+              "status": "COMPLEMENT_CONDITIONNEL",
+              "basis": "Reste après hypothèses directionnelles"
+            },
+            {
+              "departement": "Ardennes",
+              "status": "COMPLEMENT_CONDITIONNEL",
+              "basis": "Reste après hypothèses directionnelles"
+            },
+            {
+              "departement": "Aube",
+              "status": "COMPLEMENT_CONDITIONNEL",
+              "basis": "Reste après hypothèses directionnelles"
+            },
+            {
+              "departement": "Bas-Rhin",
+              "status": "COMPLEMENT_CONDITIONNEL",
+              "basis": "Reste après hypothèses directionnelles"
+            },
+            {
+              "departement": "Côte-d'Or",
+              "status": "COMPLEMENT_CONDITIONNEL",
+              "basis": "Reste après hypothèses directionnelles"
+            },
+            {
+              "departement": "Haut-Rhin",
+              "status": "COMPLEMENT_CONDITIONNEL",
+              "basis": "Reste après hypothèses directionnelles"
+            },
+            {
+              "departement": "Haute-Marne",
+              "status": "COMPLEMENT_CONDITIONNEL",
+              "basis": "Reste après hypothèses directionnelles"
+            },
+            {
+              "departement": "Haute-Saône",
+              "status": "COMPLEMENT_CONDITIONNEL",
+              "basis": "Reste après hypothèses directionnelles"
+            },
+            {
+              "departement": "Marne",
+              "status": "COMPLEMENT_CONDITIONNEL",
+              "basis": "Reste après hypothèses directionnelles"
+            },
+            {
+              "departement": "Meurthe-et-Moselle",
+              "status": "COMPLEMENT_CONDITIONNEL",
+              "basis": "Reste après hypothèses directionnelles"
+            },
+            {
+              "departement": "Meuse",
+              "status": "COMPLEMENT_CONDITIONNEL",
+              "basis": "Reste après hypothèses directionnelles"
+            },
+            {
+              "departement": "Moselle",
+              "status": "COMPLEMENT_CONDITIONNEL",
+              "basis": "Reste après hypothèses directionnelles"
+            },
+            {
+              "departement": "Nièvre",
+              "status": "COMPLEMENT_CONDITIONNEL",
+              "basis": "Reste après hypothèses directionnelles"
+            },
+            {
+              "departement": "Seine-et-Marne",
+              "status": "COMPLEMENT_CONDITIONNEL",
+              "basis": "Reste après hypothèses directionnelles"
+            },
+            {
+              "departement": "Territoire de Belfort",
+              "status": "COMPLEMENT_CONDITIONNEL",
+              "basis": "Reste après hypothèses directionnelles"
+            },
+            {
+              "departement": "Vosges",
+              "status": "COMPLEMENT_CONDITIONNEL",
+              "basis": "Reste après hypothèses directionnelles"
+            },
+            {
+              "departement": "Yonne",
+              "status": "COMPLEMENT_CONDITIONNEL",
+              "basis": "Reste après hypothèses directionnelles"
+            }
+          ],
+          "fractions": []
+        }
+      },
+      "counts": {
+        "CA-S33-P-01": {
+          "whole": 23,
+          "fractions": 1
+        },
+        "CA-S33-P-02": {
+          "whole": 12,
+          "fractions": 0
+        },
+        "CA-S33-P-03": {
+          "whole": 8,
+          "fractions": 1
+        },
+        "CA-S33-P-04": {
+          "whole": 11,
+          "fractions": 0
+        },
+        "CA-S33-P-05": {
+          "whole": 18,
+          "fractions": 0
+        },
+        "CA-S33-P-06": {
+          "whole": 17,
+          "fractions": 0
+        }
+      },
+      "status_counts": {
+        "EXPLICITE": 46,
+        "CORROBORE_SOURCE_RETROSPECTIVE": 5,
+        "HYPOTHESE_DIRECTIONNELLE": 21,
+        "COMPLEMENT_CONDITIONNEL": 17
+      }
+    },
+    "1942-02-12/H": {
+      "date_acte": "1942-02-12",
+      "date_publication": "1942-02-14",
+      "date_effet": null,
+      "series": "H",
+      "explicit_whole_count": 80,
+      "clauses": [
+        {
+          "id": "CA-S33-H-12",
+          "clause": "Rhône (sud du Gier)"
+        },
+        {
+          "id": "CA-S33-H-13",
+          "clause": "Rhône (nord du Gier)"
+        },
+        {
+          "id": "CA-S33-H-15",
+          "clause": "Reste du territoire"
+        }
+      ],
+      "groups": {
+        "CA-S33-H-01": {
+          "id": "CA-S33-H-01",
+          "label": "1",
+          "composition_source": "Nord, Pas-de-Calais, Somme, Oise, Aisne, Ardennes",
+          "affectations": [
+            {
+              "departement": "Nord",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-01"
+            },
+            {
+              "departement": "Pas-de-Calais",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-01"
+            },
+            {
+              "departement": "Somme",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-01"
+            },
+            {
+              "departement": "Oise",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-01"
+            },
+            {
+              "departement": "Aisne",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-01"
+            },
+            {
+              "departement": "Ardennes",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-01"
+            }
+          ],
+          "fractions": []
+        },
+        "CA-S33-H-02": {
+          "id": "CA-S33-H-02",
+          "label": "2",
+          "composition_source": "Aube, Yonne, Seine-et-Marne, Seine, Seine-et-Oise, Eure, Seine-Inférieure",
+          "affectations": [
+            {
+              "departement": "Aube",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-02"
+            },
+            {
+              "departement": "Yonne",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-02"
+            },
+            {
+              "departement": "Seine-et-Marne",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-02"
+            },
+            {
+              "departement": "Seine",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-02"
+            },
+            {
+              "departement": "Seine-et-Oise",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-02"
+            },
+            {
+              "departement": "Eure",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-02"
+            },
+            {
+              "departement": "Seine-Inférieure",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-02"
+            }
+          ],
+          "fractions": []
+        },
+        "CA-S33-H-03": {
+          "id": "CA-S33-H-03",
+          "label": "3",
+          "composition_source": "Orne, Calvados, Manche, Ille-et-Vilaine, Côtes-du-Nord, Finistère, Morbihan, Loire-Inférieure",
+          "affectations": [
+            {
+              "departement": "Orne",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-03"
+            },
+            {
+              "departement": "Calvados",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-03"
+            },
+            {
+              "departement": "Manche",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-03"
+            },
+            {
+              "departement": "Ille-et-Vilaine",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-03"
+            },
+            {
+              "departement": "Côtes-du-Nord",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-03"
+            },
+            {
+              "departement": "Finistère",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-03"
+            },
+            {
+              "departement": "Morbihan",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-03"
+            },
+            {
+              "departement": "Loire-Inférieure",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-03"
+            }
+          ],
+          "fractions": []
+        },
+        "CA-S33-H-04": {
+          "id": "CA-S33-H-04",
+          "label": "4",
+          "composition_source": "Mayenne, Maine-et-Loire, Sarthe, Indre-et-Loire, Loir-et-Cher, Eure-et-Loir",
+          "affectations": [
+            {
+              "departement": "Mayenne",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-04"
+            },
+            {
+              "departement": "Maine-et-Loire",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-04"
+            },
+            {
+              "departement": "Sarthe",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-04"
+            },
+            {
+              "departement": "Indre-et-Loire",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-04"
+            },
+            {
+              "departement": "Loir-et-Cher",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-04"
+            },
+            {
+              "departement": "Eure-et-Loir",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-04"
+            }
+          ],
+          "fractions": []
+        },
+        "CA-S33-H-05": {
+          "id": "CA-S33-H-05",
+          "label": "5",
+          "composition_source": "Cher, Indre, Vienne, Haute-Vienne, Charente, Charente-Maritime, Deux-Sèvres, Vendée",
+          "affectations": [
+            {
+              "departement": "Cher",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-05"
+            },
+            {
+              "departement": "Indre",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-05"
+            },
+            {
+              "departement": "Vienne",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-05"
+            },
+            {
+              "departement": "Haute-Vienne",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-05"
+            },
+            {
+              "departement": "Charente",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-05"
+            },
+            {
+              "departement": "Charente-Maritime",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-05"
+            },
+            {
+              "departement": "Deux-Sèvres",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-05"
+            },
+            {
+              "departement": "Vendée",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-05"
+            }
+          ],
+          "fractions": []
+        },
+        "CA-S33-H-06": {
+          "id": "CA-S33-H-06",
+          "label": "6",
+          "composition_source": "Allier, Puy-de-Dôme, Creuse, Corrèze, Cantal, Haute-Loire, Lozère, Aveyron",
+          "affectations": [
+            {
+              "departement": "Allier",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-06"
+            },
+            {
+              "departement": "Puy-de-Dôme",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-06"
+            },
+            {
+              "departement": "Creuse",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-06"
+            },
+            {
+              "departement": "Corrèze",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-06"
+            },
+            {
+              "departement": "Cantal",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-06"
+            },
+            {
+              "departement": "Haute-Loire",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-06"
+            },
+            {
+              "departement": "Lozère",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-06"
+            },
+            {
+              "departement": "Aveyron",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-06"
+            }
+          ],
+          "fractions": []
+        },
+        "CA-S33-H-07": {
+          "id": "CA-S33-H-07",
+          "label": "7",
+          "composition_source": "Lot, Dordogne, Lot-et-Garonne, Gironde, Landes, Basses-Pyrénées",
+          "affectations": [
+            {
+              "departement": "Lot",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-07"
+            },
+            {
+              "departement": "Dordogne",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-07"
+            },
+            {
+              "departement": "Lot-et-Garonne",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-07"
+            },
+            {
+              "departement": "Gironde",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-07"
+            },
+            {
+              "departement": "Landes",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-07"
+            },
+            {
+              "departement": "Basses-Pyrénées",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-07"
+            }
+          ],
+          "fractions": []
+        },
+        "CA-S33-H-08": {
+          "id": "CA-S33-H-08",
+          "label": "8",
+          "composition_source": "Tarn, Tarn-et-Garonne, Haute-Garonne, Ariège, Gers, Hautes-Pyrénées",
+          "affectations": [
+            {
+              "departement": "Tarn",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-08"
+            },
+            {
+              "departement": "Tarn-et-Garonne",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-08"
+            },
+            {
+              "departement": "Haute-Garonne",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-08"
+            },
+            {
+              "departement": "Ariège",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-08"
+            },
+            {
+              "departement": "Gers",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-08"
+            },
+            {
+              "departement": "Hautes-Pyrénées",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-08"
+            }
+          ],
+          "fractions": []
+        },
+        "CA-S33-H-09": {
+          "id": "CA-S33-H-09",
+          "label": "9",
+          "composition_source": "Ardèche, Gard, Hérault, Aude, Pyrénées-Orientales",
+          "affectations": [
+            {
+              "departement": "Ardèche",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-09"
+            },
+            {
+              "departement": "Gard",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-09"
+            },
+            {
+              "departement": "Hérault",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-09"
+            },
+            {
+              "departement": "Aude",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-09"
+            },
+            {
+              "departement": "Pyrénées-Orientales",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-09"
+            }
+          ],
+          "fractions": []
+        },
+        "CA-S33-H-10": {
+          "id": "CA-S33-H-10",
+          "label": "10",
+          "composition_source": "Bouches-du-Rhône, Var, Basses-Alpes, Alpes-Maritimes, Corse",
+          "affectations": [
+            {
+              "departement": "Bouches-du-Rhône",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-10"
+            },
+            {
+              "departement": "Var",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-10"
+            },
+            {
+              "departement": "Basses-Alpes",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-10"
+            },
+            {
+              "departement": "Alpes-Maritimes",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-10"
+            },
+            {
+              "departement": "Corse",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-10"
+            }
+          ],
+          "fractions": []
+        },
+        "CA-S33-H-11": {
+          "id": "CA-S33-H-11",
+          "label": "11",
+          "composition_source": "Vaucluse, Drôme",
+          "affectations": [
+            {
+              "departement": "Vaucluse",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-11"
+            },
+            {
+              "departement": "Drôme",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-11"
+            }
+          ],
+          "fractions": []
+        },
+        "CA-S33-H-12": {
+          "id": "CA-S33-H-12",
+          "label": "12",
+          "composition_source": "Haute-Savoie, Savoie, Hautes-Alpes, Isère, Rhône (sud du Gier)",
+          "affectations": [
+            {
+              "departement": "Haute-Savoie",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-12"
+            },
+            {
+              "departement": "Savoie",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-12"
+            },
+            {
+              "departement": "Hautes-Alpes",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-12"
+            },
+            {
+              "departement": "Isère",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-12"
+            }
+          ],
+          "fractions": [
+            {
+              "departement": "Rhône",
+              "clause": "sud du Gier",
+              "geometry": null
+            }
+          ]
+        },
+        "CA-S33-H-13": {
+          "id": "CA-S33-H-13",
+          "label": "13",
+          "composition_source": "Ain, Saône-et-Loire, Loire, Rhône (nord du Gier)",
+          "affectations": [
+            {
+              "departement": "Ain",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-13"
+            },
+            {
+              "departement": "Saône-et-Loire",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-13"
+            },
+            {
+              "departement": "Loire",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-13"
+            }
+          ],
+          "fractions": [
+            {
+              "departement": "Rhône",
+              "clause": "nord du Gier",
+              "geometry": null
+            }
+          ]
+        },
+        "CA-S33-H-14": {
+          "id": "CA-S33-H-14",
+          "label": "14",
+          "composition_source": "Haute-Marne, Haute-Saône, Doubs, Jura, Côte-d'Or, Nièvre",
+          "affectations": [
+            {
+              "departement": "Haute-Marne",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-14"
+            },
+            {
+              "departement": "Haute-Saône",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-14"
+            },
+            {
+              "departement": "Doubs",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-14"
+            },
+            {
+              "departement": "Jura",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-14"
+            },
+            {
+              "departement": "Côte-d'Or",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-14"
+            },
+            {
+              "departement": "Nièvre",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-14"
+            }
+          ],
+          "fractions": []
+        },
+        "CA-S33-H-15": {
+          "id": "CA-S33-H-15",
+          "label": "15",
+          "composition_source": "Reste du territoire",
+          "affectations": [
+            {
+              "departement": "Bas-Rhin",
+              "status": "COMPLEMENT_TEXTUEL",
+              "basis": "Reste après affectations explicites et fraction Rhône"
+            },
+            {
+              "departement": "Haut-Rhin",
+              "status": "COMPLEMENT_TEXTUEL",
+              "basis": "Reste après affectations explicites et fraction Rhône"
+            },
+            {
+              "departement": "Loiret",
+              "status": "COMPLEMENT_TEXTUEL",
+              "basis": "Reste après affectations explicites et fraction Rhône"
+            },
+            {
+              "departement": "Marne",
+              "status": "COMPLEMENT_TEXTUEL",
+              "basis": "Reste après affectations explicites et fraction Rhône"
+            },
+            {
+              "departement": "Meurthe-et-Moselle",
+              "status": "COMPLEMENT_TEXTUEL",
+              "basis": "Reste après affectations explicites et fraction Rhône"
+            },
+            {
+              "departement": "Meuse",
+              "status": "COMPLEMENT_TEXTUEL",
+              "basis": "Reste après affectations explicites et fraction Rhône"
+            },
+            {
+              "departement": "Moselle",
+              "status": "COMPLEMENT_TEXTUEL",
+              "basis": "Reste après affectations explicites et fraction Rhône"
+            },
+            {
+              "departement": "Territoire de Belfort",
+              "status": "COMPLEMENT_TEXTUEL",
+              "basis": "Reste après affectations explicites et fraction Rhône"
+            },
+            {
+              "departement": "Vosges",
+              "status": "COMPLEMENT_TEXTUEL",
+              "basis": "Reste après affectations explicites et fraction Rhône"
+            }
+          ],
+          "fractions": []
+        }
+      },
+      "counts": {
+        "CA-S33-H-01": {
+          "whole": 6,
+          "fractions": 0
+        },
+        "CA-S33-H-02": {
+          "whole": 7,
+          "fractions": 0
+        },
+        "CA-S33-H-03": {
+          "whole": 8,
+          "fractions": 0
+        },
+        "CA-S33-H-04": {
+          "whole": 6,
+          "fractions": 0
+        },
+        "CA-S33-H-05": {
+          "whole": 8,
+          "fractions": 0
+        },
+        "CA-S33-H-06": {
+          "whole": 8,
+          "fractions": 0
+        },
+        "CA-S33-H-07": {
+          "whole": 6,
+          "fractions": 0
+        },
+        "CA-S33-H-08": {
+          "whole": 6,
+          "fractions": 0
+        },
+        "CA-S33-H-09": {
+          "whole": 5,
+          "fractions": 0
+        },
+        "CA-S33-H-10": {
+          "whole": 5,
+          "fractions": 0
+        },
+        "CA-S33-H-11": {
+          "whole": 2,
+          "fractions": 0
+        },
+        "CA-S33-H-12": {
+          "whole": 4,
+          "fractions": 1
+        },
+        "CA-S33-H-13": {
+          "whole": 3,
+          "fractions": 1
+        },
+        "CA-S33-H-14": {
+          "whole": 6,
+          "fractions": 0
+        },
+        "CA-S33-H-15": {
+          "whole": 9,
+          "fractions": 0
+        }
+      },
+      "status_counts": {
+        "EXPLICITE": 80,
+        "COMPLEMENT_TEXTUEL": 9
+      }
+    },
+    "1942-03-27/H": {
+      "date_acte": "1942-03-27",
+      "date_publication": "1942-03-28",
+      "date_effet": null,
+      "series": "H",
+      "explicit_whole_count": 82,
+      "clauses": [
+        {
+          "id": "CA-S33-H-12",
+          "clause": "Rhône (sud du Gier)"
+        },
+        {
+          "id": "CA-S33-H-13",
+          "clause": "Rhône (nord du Gier)"
+        },
+        {
+          "id": "CA-S33-H-15",
+          "clause": "Reste du territoire"
+        }
+      ],
+      "groups": {
+        "CA-S34-H-01": {
+          "id": "CA-S34-H-01",
+          "label": "1",
+          "composition_source": "Nord, Pas-de-Calais, Somme, Oise, Marne, Aisne et Ardennes",
+          "affectations": [
+            {
+              "departement": "Nord",
+              "status": "EXPLICITE",
+              "basis": "CA-S34-H-01"
+            },
+            {
+              "departement": "Pas-de-Calais",
+              "status": "EXPLICITE",
+              "basis": "CA-S34-H-01"
+            },
+            {
+              "departement": "Somme",
+              "status": "EXPLICITE",
+              "basis": "CA-S34-H-01"
+            },
+            {
+              "departement": "Oise",
+              "status": "EXPLICITE",
+              "basis": "CA-S34-H-01"
+            },
+            {
+              "departement": "Marne",
+              "status": "EXPLICITE",
+              "basis": "CA-S34-H-01"
+            },
+            {
+              "departement": "Aisne",
+              "status": "EXPLICITE",
+              "basis": "CA-S34-H-01"
+            },
+            {
+              "departement": "Ardennes",
+              "status": "EXPLICITE",
+              "basis": "CA-S34-H-01"
+            }
+          ],
+          "fractions": []
+        },
+        "CA-S33-H-02": {
+          "id": "CA-S33-H-02",
+          "label": "2",
+          "composition_source": "Aube, Yonne, Seine-et-Marne, Seine, Seine-et-Oise, Eure, Seine-Inférieure",
+          "affectations": [
+            {
+              "departement": "Aube",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-02"
+            },
+            {
+              "departement": "Yonne",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-02"
+            },
+            {
+              "departement": "Seine-et-Marne",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-02"
+            },
+            {
+              "departement": "Seine",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-02"
+            },
+            {
+              "departement": "Seine-et-Oise",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-02"
+            },
+            {
+              "departement": "Eure",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-02"
+            },
+            {
+              "departement": "Seine-Inférieure",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-02"
+            }
+          ],
+          "fractions": []
+        },
+        "CA-S33-H-03": {
+          "id": "CA-S33-H-03",
+          "label": "3",
+          "composition_source": "Orne, Calvados, Manche, Ille-et-Vilaine, Côtes-du-Nord, Finistère, Morbihan, Loire-Inférieure",
+          "affectations": [
+            {
+              "departement": "Orne",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-03"
+            },
+            {
+              "departement": "Calvados",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-03"
+            },
+            {
+              "departement": "Manche",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-03"
+            },
+            {
+              "departement": "Ille-et-Vilaine",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-03"
+            },
+            {
+              "departement": "Côtes-du-Nord",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-03"
+            },
+            {
+              "departement": "Finistère",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-03"
+            },
+            {
+              "departement": "Morbihan",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-03"
+            },
+            {
+              "departement": "Loire-Inférieure",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-03"
+            }
+          ],
+          "fractions": []
+        },
+        "CA-S34-H-02": {
+          "id": "CA-S34-H-02",
+          "label": "4",
+          "composition_source": "Mayenne, Maine-et-Loire, Sarthe, Indre-et-Loire, Loir-et-Cher, Eure-et-Loir, Loiret",
+          "affectations": [
+            {
+              "departement": "Mayenne",
+              "status": "EXPLICITE",
+              "basis": "CA-S34-H-02"
+            },
+            {
+              "departement": "Maine-et-Loire",
+              "status": "EXPLICITE",
+              "basis": "CA-S34-H-02"
+            },
+            {
+              "departement": "Sarthe",
+              "status": "EXPLICITE",
+              "basis": "CA-S34-H-02"
+            },
+            {
+              "departement": "Indre-et-Loire",
+              "status": "EXPLICITE",
+              "basis": "CA-S34-H-02"
+            },
+            {
+              "departement": "Loir-et-Cher",
+              "status": "EXPLICITE",
+              "basis": "CA-S34-H-02"
+            },
+            {
+              "departement": "Eure-et-Loir",
+              "status": "EXPLICITE",
+              "basis": "CA-S34-H-02"
+            },
+            {
+              "departement": "Loiret",
+              "status": "EXPLICITE",
+              "basis": "CA-S34-H-02"
+            }
+          ],
+          "fractions": []
+        },
+        "CA-S33-H-05": {
+          "id": "CA-S33-H-05",
+          "label": "5",
+          "composition_source": "Cher, Indre, Vienne, Haute-Vienne, Charente, Charente-Maritime, Deux-Sèvres, Vendée",
+          "affectations": [
+            {
+              "departement": "Cher",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-05"
+            },
+            {
+              "departement": "Indre",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-05"
+            },
+            {
+              "departement": "Vienne",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-05"
+            },
+            {
+              "departement": "Haute-Vienne",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-05"
+            },
+            {
+              "departement": "Charente",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-05"
+            },
+            {
+              "departement": "Charente-Maritime",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-05"
+            },
+            {
+              "departement": "Deux-Sèvres",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-05"
+            },
+            {
+              "departement": "Vendée",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-05"
+            }
+          ],
+          "fractions": []
+        },
+        "CA-S33-H-06": {
+          "id": "CA-S33-H-06",
+          "label": "6",
+          "composition_source": "Allier, Puy-de-Dôme, Creuse, Corrèze, Cantal, Haute-Loire, Lozère, Aveyron",
+          "affectations": [
+            {
+              "departement": "Allier",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-06"
+            },
+            {
+              "departement": "Puy-de-Dôme",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-06"
+            },
+            {
+              "departement": "Creuse",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-06"
+            },
+            {
+              "departement": "Corrèze",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-06"
+            },
+            {
+              "departement": "Cantal",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-06"
+            },
+            {
+              "departement": "Haute-Loire",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-06"
+            },
+            {
+              "departement": "Lozère",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-06"
+            },
+            {
+              "departement": "Aveyron",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-06"
+            }
+          ],
+          "fractions": []
+        },
+        "CA-S33-H-07": {
+          "id": "CA-S33-H-07",
+          "label": "7",
+          "composition_source": "Lot, Dordogne, Lot-et-Garonne, Gironde, Landes, Basses-Pyrénées",
+          "affectations": [
+            {
+              "departement": "Lot",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-07"
+            },
+            {
+              "departement": "Dordogne",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-07"
+            },
+            {
+              "departement": "Lot-et-Garonne",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-07"
+            },
+            {
+              "departement": "Gironde",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-07"
+            },
+            {
+              "departement": "Landes",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-07"
+            },
+            {
+              "departement": "Basses-Pyrénées",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-07"
+            }
+          ],
+          "fractions": []
+        },
+        "CA-S33-H-08": {
+          "id": "CA-S33-H-08",
+          "label": "8",
+          "composition_source": "Tarn, Tarn-et-Garonne, Haute-Garonne, Ariège, Gers, Hautes-Pyrénées",
+          "affectations": [
+            {
+              "departement": "Tarn",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-08"
+            },
+            {
+              "departement": "Tarn-et-Garonne",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-08"
+            },
+            {
+              "departement": "Haute-Garonne",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-08"
+            },
+            {
+              "departement": "Ariège",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-08"
+            },
+            {
+              "departement": "Gers",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-08"
+            },
+            {
+              "departement": "Hautes-Pyrénées",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-08"
+            }
+          ],
+          "fractions": []
+        },
+        "CA-S33-H-09": {
+          "id": "CA-S33-H-09",
+          "label": "9",
+          "composition_source": "Ardèche, Gard, Hérault, Aude, Pyrénées-Orientales",
+          "affectations": [
+            {
+              "departement": "Ardèche",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-09"
+            },
+            {
+              "departement": "Gard",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-09"
+            },
+            {
+              "departement": "Hérault",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-09"
+            },
+            {
+              "departement": "Aude",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-09"
+            },
+            {
+              "departement": "Pyrénées-Orientales",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-09"
+            }
+          ],
+          "fractions": []
+        },
+        "CA-S33-H-10": {
+          "id": "CA-S33-H-10",
+          "label": "10",
+          "composition_source": "Bouches-du-Rhône, Var, Basses-Alpes, Alpes-Maritimes, Corse",
+          "affectations": [
+            {
+              "departement": "Bouches-du-Rhône",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-10"
+            },
+            {
+              "departement": "Var",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-10"
+            },
+            {
+              "departement": "Basses-Alpes",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-10"
+            },
+            {
+              "departement": "Alpes-Maritimes",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-10"
+            },
+            {
+              "departement": "Corse",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-10"
+            }
+          ],
+          "fractions": []
+        },
+        "CA-S33-H-11": {
+          "id": "CA-S33-H-11",
+          "label": "11",
+          "composition_source": "Vaucluse, Drôme",
+          "affectations": [
+            {
+              "departement": "Vaucluse",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-11"
+            },
+            {
+              "departement": "Drôme",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-11"
+            }
+          ],
+          "fractions": []
+        },
+        "CA-S33-H-12": {
+          "id": "CA-S33-H-12",
+          "label": "12",
+          "composition_source": "Haute-Savoie, Savoie, Hautes-Alpes, Isère, Rhône (sud du Gier)",
+          "affectations": [
+            {
+              "departement": "Haute-Savoie",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-12"
+            },
+            {
+              "departement": "Savoie",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-12"
+            },
+            {
+              "departement": "Hautes-Alpes",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-12"
+            },
+            {
+              "departement": "Isère",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-12"
+            }
+          ],
+          "fractions": [
+            {
+              "departement": "Rhône",
+              "clause": "sud du Gier",
+              "geometry": null
+            }
+          ]
+        },
+        "CA-S33-H-13": {
+          "id": "CA-S33-H-13",
+          "label": "13",
+          "composition_source": "Ain, Saône-et-Loire, Loire, Rhône (nord du Gier)",
+          "affectations": [
+            {
+              "departement": "Ain",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-13"
+            },
+            {
+              "departement": "Saône-et-Loire",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-13"
+            },
+            {
+              "departement": "Loire",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-13"
+            }
+          ],
+          "fractions": [
+            {
+              "departement": "Rhône",
+              "clause": "nord du Gier",
+              "geometry": null
+            }
+          ]
+        },
+        "CA-S33-H-14": {
+          "id": "CA-S33-H-14",
+          "label": "14",
+          "composition_source": "Haute-Marne, Haute-Saône, Doubs, Jura, Côte-d'Or, Nièvre",
+          "affectations": [
+            {
+              "departement": "Haute-Marne",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-14"
+            },
+            {
+              "departement": "Haute-Saône",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-14"
+            },
+            {
+              "departement": "Doubs",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-14"
+            },
+            {
+              "departement": "Jura",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-14"
+            },
+            {
+              "departement": "Côte-d'Or",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-14"
+            },
+            {
+              "departement": "Nièvre",
+              "status": "EXPLICITE",
+              "basis": "CA-S33-H-14"
+            }
+          ],
+          "fractions": []
+        },
+        "CA-S33-H-15": {
+          "id": "CA-S33-H-15",
+          "label": "15",
+          "composition_source": "Reste du territoire",
+          "affectations": [
+            {
+              "departement": "Bas-Rhin",
+              "status": "COMPLEMENT_TEXTUEL",
+              "basis": "Reste après affectations explicites et fraction Rhône"
+            },
+            {
+              "departement": "Haut-Rhin",
+              "status": "COMPLEMENT_TEXTUEL",
+              "basis": "Reste après affectations explicites et fraction Rhône"
+            },
+            {
+              "departement": "Meurthe-et-Moselle",
+              "status": "COMPLEMENT_TEXTUEL",
+              "basis": "Reste après affectations explicites et fraction Rhône"
+            },
+            {
+              "departement": "Meuse",
+              "status": "COMPLEMENT_TEXTUEL",
+              "basis": "Reste après affectations explicites et fraction Rhône"
+            },
+            {
+              "departement": "Moselle",
+              "status": "COMPLEMENT_TEXTUEL",
+              "basis": "Reste après affectations explicites et fraction Rhône"
+            },
+            {
+              "departement": "Territoire de Belfort",
+              "status": "COMPLEMENT_TEXTUEL",
+              "basis": "Reste après affectations explicites et fraction Rhône"
+            },
+            {
+              "departement": "Vosges",
+              "status": "COMPLEMENT_TEXTUEL",
+              "basis": "Reste après affectations explicites et fraction Rhône"
+            }
+          ],
+          "fractions": []
+        }
+      },
+      "counts": {
+        "CA-S34-H-01": {
+          "whole": 7,
+          "fractions": 0
+        },
+        "CA-S33-H-02": {
+          "whole": 7,
+          "fractions": 0
+        },
+        "CA-S33-H-03": {
+          "whole": 8,
+          "fractions": 0
+        },
+        "CA-S34-H-02": {
+          "whole": 7,
+          "fractions": 0
+        },
+        "CA-S33-H-05": {
+          "whole": 8,
+          "fractions": 0
+        },
+        "CA-S33-H-06": {
+          "whole": 8,
+          "fractions": 0
+        },
+        "CA-S33-H-07": {
+          "whole": 6,
+          "fractions": 0
+        },
+        "CA-S33-H-08": {
+          "whole": 6,
+          "fractions": 0
+        },
+        "CA-S33-H-09": {
+          "whole": 5,
+          "fractions": 0
+        },
+        "CA-S33-H-10": {
+          "whole": 5,
+          "fractions": 0
+        },
+        "CA-S33-H-11": {
+          "whole": 2,
+          "fractions": 0
+        },
+        "CA-S33-H-12": {
+          "whole": 4,
+          "fractions": 1
+        },
+        "CA-S33-H-13": {
+          "whole": 3,
+          "fractions": 1
+        },
+        "CA-S33-H-14": {
+          "whole": 6,
+          "fractions": 0
+        },
+        "CA-S33-H-15": {
+          "whole": 7,
+          "fractions": 0
+        }
+      },
+      "status_counts": {
+        "EXPLICITE": 82,
+        "COMPLEMENT_TEXTUEL": 7
+      }
+    }
+  },
+  "limits": [
+    "Univers comparatif des 90 départements de 1957; n'implique pas contrôle administratif effectif en 1942 ni frontières identiques.",
+    "Affectations directionnelles P tirées de la comparaison avec CA-S19; aucune continuité 1942–1945 présumée, hormis corroboration rétrospective distincte pour la Normandie.",
+    "La composition résiduelle P-06 est conditionnelle à ces hypothèses.",
+    "CA-S34-H-02 porte le label 4: remplacement par label, non suffixe de l'identifiant.",
+    "Les masques de Loire-Inférieure et Rhône restent à construire sur des limites historiques documentées.",
+    "Aucune géométrie, aucune continuité institutionnelle, aucune validation scientifique."
+  ]
+}

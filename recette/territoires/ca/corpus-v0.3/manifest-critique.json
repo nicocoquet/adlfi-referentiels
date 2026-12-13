@@ -1,0 +1,32 @@
+{
+  "base": "823eb5d76f753ac566f2d98ee2898575e402b51c",
+  "counts": {
+    "evenements": 57,
+    "relations_actes": 61,
+    "divergences": 14,
+    "lacunes": 21,
+    "observations_collation": 7
+  },
+  "checks": {
+    "evenements_sources": true,
+    "relations_references": true,
+    "divergences_sources": true,
+    "ids_uniques": true
+  },
+  "renvois_resolus": [
+    "CA-REL-X-004",
+    "CA-REL-X-005",
+    "CA-REL-X-006",
+    "CA-REL-044-12",
+    "CA-REL-044-13",
+    "CA-REL-045-04",
+    "CA-REL-045-08",
+    "CA-REL-045-09",
+    "CA-REL-046-02"
+  ],
+  "limites": [
+    "Relations documentaires conservées par provenance ; un même lien peut être attesté par plusieurs couches. Ne pas compter les occurrences comme relations distinctes.",
+    "Rapprochement de renvois sur numéro exact et unique ; libellé original préservé. 59-839/59-889 non corrigé. Dates d’effet non extrapolées.",
+    "Les recherches sont différées sauf validation éditoriale ; aucune clôture de question historique déduite d'une pièce acquise."
+  ]
+}

@@ -1,0 +1,106 @@
+[
+  {
+    "id": "GAP-01",
+    "priorite": "prioritaire",
+    "source_id": "CA-S08",
+    "reference": "JO 4–5 mars 1957 n°54 p.2448",
+    "manque": "Page entière : en-tête ministériel, signature si présente, pagination",
+    "note": "Fac-similé partiel déjà acquis"
+  },
+  {
+    "id": "GAP-02",
+    "priorite": "prioritaire",
+    "source_id": "CA-S09",
+    "reference": "JO 1–2 avril 1957 n°78 p.3463",
+    "manque": "Page entière : en-tête ministériel, signature si présente, pagination",
+    "note": "Fac-similé partiel déjà acquis"
+  },
+  {
+    "id": "GAP-03",
+    "priorite": "prioritaire",
+    "source_id": null,
+    "reference": "Arrêté du 9 avril 1957, Charles Picard",
+    "manque": "Date de publication, numéro, page, émetteur, texte de nomination",
+    "note": "Gallia 1957 p.349 n.1"
+  },
+  {
+    "id": "GAP-04",
+    "priorite": "prioritaire",
+    "source_id": null,
+    "reference": "Ordonnance n°45-2092 du 13 septembre 1945",
+    "manque": "Fac-similé, titre, publication, signataires, dispositif",
+    "note": "Nullité 1942 et validation 1941"
+  },
+  {
+    "id": "GAP-05",
+    "priorite": "prioritaire",
+    "source_id": null,
+    "reference": "Loi du 27 septembre 1941",
+    "manque": "Fac-similé, référence complète, signatures",
+    "note": "JO 15 octobre 1941 p.4438 sqq. piste antérieure"
+  },
+  {
+    "id": "GAP-06",
+    "priorite": "haute",
+    "source_id": null,
+    "reference": "Décret n°60-516 du 2 juin 1960 et modifications applicables en 1984",
+    "manque": "Texte et annexes, dates, références, signataires",
+    "note": "Fondement régional CA-S38"
+  },
+  {
+    "id": "GAP-07",
+    "priorite": "haute",
+    "source_id": null,
+    "reference": "1977–1984 : actes relatifs aux directions des antiquités",
+    "manque": "Réunification des deux séries, transfert DRAC, date d'effet",
+    "note": "Ne pas déduire du seul décret 84-1034"
+  },
+  {
+    "id": "GAP-08",
+    "priorite": "haute",
+    "source_id": null,
+    "reference": "Décret n°91-786 du 14 août 1991",
+    "manque": "Référence et signatures, effet, organisation des SRA",
+    "note": "Légifrance JORFTEXT000000538711"
+  },
+  {
+    "id": "GAP-09",
+    "priorite": "complément",
+    "source_id": "CA-S32 / CA-S33 / CA-S34 / CA-S37 / CA-S38",
+    "reference": "JO 14 février 1942, 28 mars 1942, 12 mars 1965, 24 novembre 1984",
+    "manque": "Numéros des éditions (non visibles dans les extraits)",
+    "note": "Ne pas demander de fac-similés déjà acquis"
+  },
+  {
+    "id": "GAP-10",
+    "priorite": "haute",
+    "source_id": "CA-S22",
+    "reference": "JO 7 décembre 1946 et éditions suivantes",
+    "manque": "Rectificatifs Hautes-Alpes/Nièvre, subdivisions",
+    "note": "Gallia documente restitution, pas rectificatif réglementaire"
+  },
+  {
+    "id": "GAP-11",
+    "priorite": "complément",
+    "source_id": "CA-S34 / CA-S36",
+    "reference": "Visas de l'arrêté du 21 janvier 1942",
+    "manque": "Vérifier s'il existe un arrêté distinct du 12 février",
+    "note": "Divergence des dates dans les visas"
+  },
+  {
+    "id": "GAP-12",
+    "priorite": "complément",
+    "source_id": null,
+    "reference": "Décrets 61-1354 et 61-1355 du 12 décembre 1961",
+    "manque": "Délimitations académiques et dates d'effet",
+    "note": "Chantier académies"
+  },
+  {
+    "id": "GAP-13",
+    "priorite": "haute",
+    "source_id": null,
+    "reference": "Décret n°78-1063 du 7 novembre 1978",
+    "manque": "Texte intégral, signatures et références",
+    "note": "CSRA et modification du cadre de 1945"
+  }
+]

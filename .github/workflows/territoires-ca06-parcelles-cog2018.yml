@@ -1,0 +1,43 @@
+name: CA06.9A — inventaire historique des échanges parcellaires
+on:
+  pull_request:
+    paths:
+      - 'recette/territoires/ca/inventorier_ca06_parcelles_cog2018.py'
+      - '.github/workflows/territoires-ca06-parcelles-cog2018.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inventaire:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Dépendances
+        run: python3 -m pip install 'pyshp==2.3.1' 'shapely==2.1.2' 'pyproj==3.7.2'
+      - name: Acquisition initiale de l'archive INSEE
+        run: |
+          set -euo pipefail
+          curl --fail --location --show-error --silent --retry 5 --retry-all-errors --connect-timeout 30 --max-time 120 'https://www.insee.fr/fr/statistiques/fichier/3363419/historiq2018-dbf.zip' -o "$RUNNER_TEMP/historiq2018-dbf.zip"
+          sha256sum "$RUNNER_TEMP/historiq2018-dbf.zip"
+      - name: Inventaire conservatoire et reproductibilité
+        run: |
+          set -euo pipefail
+          for run in a b; do
+            python3 recette/territoires/ca/inventorier_ca06_parcelles_cog2018.py --archive "$RUNNER_TEMP/historiq2018-dbf.zip" --output "$RUNNER_TEMP/ca06-parcelles-$run"
+          done
+          diff -r "$RUNNER_TEMP/ca06-parcelles-a" "$RUNNER_TEMP/ca06-parcelles-b"
+          git diff --exit-code -- docs/
+          test -z "$(git status --porcelain -- docs/)"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: CA06-9A-inventaire-COG2018-NON-PUBLIABLE
+          path: |
+            ${{ runner.temp }}/ca06-parcelles-a/
+            ${{ runner.temp }}/historiq2018-dbf.zip
+          if-no-files-found: warn
+          retention-days: 30

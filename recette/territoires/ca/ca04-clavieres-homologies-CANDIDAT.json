@@ -1,0 +1,163 @@
+{
+  "schema": "adlfi.recette.ca04.clavieres.homologies.v1",
+  "status": "INSTRUCTION_NON_VALIDEE_NON_PUBLIABLE",
+  "source": {
+    "volume": 939,
+    "page_1based": 385,
+    "pdf_sha256": "eeba64aeb065a79a94d1d8b5b3d78a385d1aba7c6bb994866cee94b343285a97",
+    "raster_sha256": "50a41db4a2bcab3cecab6d3f07425dbfd36be98a493dee53e79ddffe5af9e6dd",
+    "raster_dimensions": [
+      5100,
+      3300
+    ],
+    "dpi": 300
+  },
+  "inventory": {
+    "commit": "8fc5ae197416b4608dda3f18577b713544bb6c5e",
+    "run": 47395344315,
+    "job": 145259282986,
+    "artifact": 15871448577,
+    "counts": {
+      "ign": 27,
+      "piemonte": 34,
+      "excluded": 0
+    },
+    "inspection": "Journaux du job : inventaire normalisé et attributs ; ZIP non relu."
+  },
+  "observations": [
+    {
+      "id": "FORT",
+      "historical_label": "M. Fort du Boeuf, cote 2031",
+      "raster_label_zone_px": [
+        3400,
+        1500,
+        3800,
+        1900
+      ],
+      "historical_symbol_status": "Relief individualisé, position précise du point coté à confirmer ; rectangle de lecture, pas GCP.",
+      "modern": [
+        {
+          "provider": "IGN",
+          "id": "detail_orographique.100833",
+          "cleabs": "PAIOROGR0000000075589858",
+          "name": "Mont Fort du Bœuf",
+          "lonlat": [
+            6.75567233,
+            44.93378847
+          ],
+          "method": "BDNyme",
+          "declared_planimetric_precision_m": 30
+        },
+        {
+          "provider": "BDTRE",
+          "id": "pt_quo.77c6e175-6625-4861-b954-2c7997760af2",
+          "name": "Monte Fort du Boeuf",
+          "lonlat": [
+            6.755538069509977,
+            44.933535602017756
+          ],
+          "altitude_m": 2028.6,
+          "method": "rilievo speditivo - ortofoto",
+          "acquisition": "2019-01-01",
+          "update": "2023-07-01",
+          "nature": "su vetta di quarto ordine"
+        }
+      ],
+      "diagnostic": {
+        "distance_between_modern_points_m": 30.033442534105628,
+        "altitude_difference_m": -2.4,
+        "method": "pyproj.Geod WGS84 ; distance entre objets modernes, pas erreur cartographique historique."
+      },
+      "status": "CANDIDAT_A_VERIFIER",
+      "qualification": "Deux sources du même sommet, ne jamais compter deux GCP indépendants pour un même objet. Privilégier la géométrie du point coté BDTRE si homologie confirmée ; écart IGN/BDTRE conservé."
+    },
+    {
+      "id": "COTE1913",
+      "historical_label": "1913 (lecture à confirmer)",
+      "raster_label_zone_px": [
+        2740,
+        1800,
+        3060,
+        2080
+      ],
+      "modern": [
+        {
+          "provider": "BDTRE",
+          "id": "pt_quo.c81c5486-6c51-4be3-8220-7ae11a62a937",
+          "lonlat": [
+            6.765145542778376,
+            44.93492393238981
+          ],
+          "altitude_m": 1912,
+          "nature": "strada o infrastruttura di circolazione"
+        }
+      ],
+      "diagnostic": {
+        "distance_from_bdtre_fort_m": 773.9198441950208,
+        "azimuth_from_bdtre_fort_deg": 78.49728435286761
+      },
+      "status": "RAPPROCHEMENT_ALTITUDE_NON_RETENU",
+      "qualification": "Cote ancienne dans des courbes fermées au sud-ouest graphique du Fort ; point moderne sur route au nord-est géographique. Orientation précise de la carte non calculée. Ne pas inférer identité sur la cote."
+    },
+    {
+      "id": "COTE1773",
+      "historical_label": "1773",
+      "raster_label_zone_px": [
+        3500,
+        730,
+        3900,
+        1120
+      ],
+      "modern": [
+        {
+          "provider": "BDTRE",
+          "id": "pt_quo.aba07df8-d182-4e79-99f8-7c5eba03e1c5",
+          "lonlat": [
+            6.751152342828262,
+            44.940077312295784
+          ],
+          "altitude_m": 1770.1,
+          "nature": "strada o infrastruttura di circolazione"
+        },
+        {
+          "provider": "BDTRE",
+          "id": "pt_quo.b536ce9a-18b7-4a24-a25b-f5c060ff577f",
+          "lonlat": [
+            6.748268163093146,
+            44.93756290829711
+          ],
+          "altitude_m": 1769.9,
+          "nature": "strada o infrastruttura di circolazione"
+        }
+      ],
+      "status": "RAPPROCHEMENTS_ALTITUDE_NON_RETENUS",
+      "qualification": "Cote ancienne dans un ensemble de courbes fermées au nord du Fort, à droite du village ; les deux points modernes sont sur infrastructures. Aucune identité ponctuelle démontrée."
+    }
+  ],
+  "next_sources": [
+    {
+      "id": "ORTHO-IGN-HISTO",
+      "url": "https://www.data.gouv.fr/datasets/bd-ortho-r-historique",
+      "license": "Licence Ouverte 2.0",
+      "service": "https://data.geopf.fr/wms-r/wms",
+      "layers": [
+        "ORTHOIMAGERY.ORTHOPHOTOS.1950-1965",
+        "ORTHOIMAGERY.ORTHOPHOTOS.1965-1980"
+      ],
+      "purpose": "Contrôle de permanence des bâtiments, ponts et infrastructures ; années exactes et couverture locale à vérifier. Les couches ne garantissent pas la couverture italienne."
+    },
+    {
+      "id": "FOTOTECA-PIEMONTE",
+      "url": "https://igr.piemonte.it/servizi/fototeca-regionale",
+      "purpose": "Rechercher clichés proches de 1967 sur le versant italien ; missions locales non identifiées, accès et conditions de réutilisation à vérifier."
+    }
+  ],
+  "qualified_gcps": 0,
+  "georeferencing": null,
+  "masks_generated": 0,
+  "limits": [
+    "Zones pixel : rectangles de lecture approximatifs sur raster non réorienté, non coordonnées d'intersections.",
+    "Aucun point historique précisément homologué. Pas de calage avec un seul sommet ni d'ajustement à la frontière contemporaine.",
+    "Le rapprochement de deux sources modernes ne prouve pas l'identité historique."
+  ]
+}

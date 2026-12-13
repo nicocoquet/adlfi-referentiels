@@ -1,0 +1,32 @@
+name: CA06.3 — transitions documentaires 1957–1965
+on:
+  pull_request:
+    paths:
+      - 'recette/territoires/ca/recette_ca06_transitions.py'
+      - 'recette/territoires/ca/corpus-v0.3/ressorts.json'
+      - '.github/workflows/territoires-ca06-transitions.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  transitions:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Calcul et contrôle de reproductibilité
+        run: |
+          set -euo pipefail
+          python3 recette/territoires/ca/recette_ca06_transitions.py --output "$RUNNER_TEMP/ca06-a.json"
+          python3 recette/territoires/ca/recette_ca06_transitions.py --output "$RUNNER_TEMP/ca06-b.json"
+          cmp "$RUNNER_TEMP/ca06-a.json" "$RUNNER_TEMP/ca06-b.json"
+          git diff --exit-code -- docs/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CA06-3-transitions-CANDIDAT-NON-PUBLIABLE
+          path: ${{ runner.temp }}/ca06-a.json
+          if-no-files-found: error
+          retention-days: 30

@@ -1,0 +1,63 @@
+{
+  "schema": "adlfi.recette.ca04.chaberton-chronologie.v1",
+  "status": "DOCUMENTATION_VERIFIEE_GEOMETRIES_NON_VALIDEES",
+  "section": "FRIT47-S04",
+  "sheet": "FRIT47-M08",
+  "events": [
+    {
+      "id": "FRIT47-S04-1947",
+      "type": "cession Italie vers France",
+      "signature": "1947-02-10",
+      "entry_into_force": "1947-09-15",
+      "source": "UNTS n°747, vol.49 annexe II et vol.50 p.27 PDF",
+      "graphic_candidate": "ca04-traces-chaberton-CANDIDAT.json",
+      "geometry_certified": false
+    },
+    {
+      "id": "FRIT47-S04-1973",
+      "type": "rectification France vers Italie",
+      "signature": "1967-09-28",
+      "entry_into_force": "1973-06-30",
+      "registration": "1974-05-31",
+      "source": {
+        "title": "Échange de lettres constituant un accord relatif à une rectification du tracé de la frontière franco-italienne dans le secteur de Clavières",
+        "un_registration": 13371,
+        "volume": 939,
+        "printed_pages": "65–68 (français)",
+        "pdf_pages_1based": [
+          75,
+          76,
+          77,
+          78
+        ],
+        "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20939/v939.pdf#page=76",
+        "inspection": "fac-similés p.66–68 collationnés; date d'entrée en vigueur note 1 p.66",
+        "map": {
+          "pdf_page_1based": 385,
+          "scale_denominator": 10000,
+          "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20939/v939.pdf#page=385",
+          "inspection": "fac-similé contrôlé, légende distingue frontière traité 1947 et nouvelle frontière; quadrillage métrique explicite non identifié",
+          "georeferenced": false
+        }
+      },
+      "assertions": [
+        "Rectification issue des travaux d'abornement et d'une demande italienne; contournement du village au nord et à l'ouest, Rio Secco, route, Doire Ripaire, téléphérique laissé à la France, canal laissé à l'Italie jusqu'au pont sur le Gimont.",
+        "Restitution à l'Italie des maisons de Clavières à l'ouest du Rio Secco et de biens communaux précédemment sous souveraineté française.",
+        "Ne pas assimiler la répartition des droits de propriété entre communes à un changement de souveraineté."
+      ],
+      "secondary": {
+        "url": "https://www.comune.claviere.to.it/it-it/vivere-il-comune/territorio",
+        "reported_area_km2": 0.1,
+        "reported_demarcation_year": 1975,
+        "qualification": "Indications de la commune, non établies par l'accord lui-même; surface et date de matérialisation à corroborer."
+      },
+      "geometry": null
+    }
+  ],
+  "rules": [
+    "Distinguer le tracé prescrit en 1947, le tracé effectivement délimité, le tracé prescrit par l'accord de 1967 entré en vigueur en 1973 et le fond contemporain.",
+    "Pour retour 2020→1957 ou 1965, examiner une réintégration de la rétrocession de 1973; pour retour avant 1947, examiner séparément la cession de 1947. Aucun opérateur géométrique autorisé tant que les masques ne sont pas qualifiés.",
+    "Les écarts avec IGN 2020 peuvent provenir de la généralisation, du relevé graphique, du bornage ou d'une modification juridique; ne pas les attribuer automatiquement à 1973.",
+    "Carte de 1967 non géoréférencée; pas de surface mesurée ni de publication."
+  ]
+}

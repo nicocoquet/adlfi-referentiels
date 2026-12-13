@@ -1,0 +1,42 @@
+{
+  "schema": "adlfi.ca.ca09.cloture.v1",
+  "status": "CLOTURE_TECHNIQUE_CANDIDAT_NON_PUBLIABLE",
+  "historical_boundary_certified": false,
+  "publication_authorized": false,
+  "validated_commit": "b04541dd4fec0dccfa6553855efa34d853461f6e",
+  "workflow": {
+    "run_id": 47515761389,
+    "artifact_id": 15930966835,
+    "artifact_sha256": "5c291372d036e04b91c0cf6199b7fd860f08737d9b4efa9d0bb0fa788a9e89a8",
+    "success": 47,
+    "total": 47
+  },
+  "product": {
+    "filename": "CA09-4D-regions-FRANCE-1984-CANDIDAT.geojson",
+    "sha256": "7cbe6e573a44a25e35814a230c817545f28ca3f48e926b22ab00a161378402a7",
+    "regions": 26,
+    "metro": 22,
+    "outremer": 4,
+    "documentary_departments": 100,
+    "reference_components": 102
+  },
+  "sources": {
+    "metro_sha256": "cd1ffe023d3d06ba76f8f2d9aa8e2ec3a85b2ef015b56fd627834c2bc55fc718",
+    "outremer_sha256": "e439e6c49afa34673e69c8443c4d92c3c722024949b82fd5243fcb63288c2ed6"
+  },
+  "checks": {
+    "identical_source_coordinates": true,
+    "valid_geometries": true,
+    "positive_area_overlaps": 0,
+    "metro_coverage_valid": true,
+    "binary_reproducibility": true
+  },
+  "limits": [
+    "Annexe dans sa version strictement contemporaine de 1984 non collationnée.",
+    "Date d'effet exacte non établie.",
+    "Contours IGN 2020/2025 de substitution; correction Gernicourt candidate; transfert Les Angles/Avignon non corrigé; transferts parcellaires non exhaustifs.",
+    "Saint-Pierre-et-Miquelon: lacune de compétence; Mayotte non incluse.",
+    "Aucune assimilation des régions documentaires aux directions P/H ou SRA effectivement constitués."
+  ],
+  "next": "CA09.5 — histoire institutionnelle, preuves par région et par type de relation"
+}

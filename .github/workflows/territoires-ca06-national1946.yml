@@ -1,0 +1,46 @@
+name: CA06.5 — partitions nationales candidates 1946 IGN 2020
+on:
+  pull_request:
+    paths:
+      - 'recette/territoires/ca/projeter_ca06_national1946.py'
+      - 'recette/territoires/ca/projeter_ca06_correze.py'
+      - 'recette/territoires/ca/projeter_ca06_drome.py'
+      - 'recette/territoires/ca/projeter_ca06_landes.py'
+      - '.github/workflows/territoires-ca06-national1946.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  national1946:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Installer les dépendances épinglées
+        run: python3 -m pip install 'py7zr==1.0.0' 'pyshp==2.3.1' 'shapely==2.1.2' 'pyproj==3.7.2'
+      - name: Acquisition des sources contrôlées
+        run: |
+          set -euo pipefail
+          paquet=ADMIN-EXPRESS-COG_2-1__SHP__FRA_2020-11-20
+          curl --fail --location --show-error --silent --retry 8 --retry-all-errors --retry-delay 4 --connect-timeout 30 --max-time 1200 "https://data.geopf.fr/telechargement/download/ADMIN-EXPRESS-COG/$paquet/$paquet.7z" -o "$RUNNER_TEMP/$paquet.7z"
+          printf '%s  %s\n' ff7a732872a069cbc31f426b613a751cf990e80f4a98e984ecd81d9adbf0fd08 "$RUNNER_TEMP/$paquet.7z" | sha256sum --check
+          git show c378b16e8ab4c608d2f5ea63ba6ad24cd4654f07:scripts/recuperer_cog_2026.py > "$RUNNER_TEMP/recuperer_cog_2026.py"
+          python3 "$RUNNER_TEMP/recuperer_cog_2026.py" --sortie "$RUNNER_TEMP/cog"
+      - name: Recalculer les filiations et construire les masques
+        run: |
+          set -euo pipefail
+          python3 recette/territoires/ca/projeter_ca06_national1946.py --archive "$RUNNER_TEMP/ADMIN-EXPRESS-COG_2-1__SHP__FRA_2020-11-20.7z" --historique "$RUNNER_TEMP/cog/v_commune_depuis_1943.csv" --mouvements "$RUNNER_TEMP/cog/v_mvt_commune_2026.csv" --output "$RUNNER_TEMP/ca06-national1946"
+          git diff --exit-code -- docs/
+          test -z "$(git status --porcelain -- docs/)"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: CA06-5-National1946-IGN2020-NON-VALIDE
+          path: ${{ runner.temp }}/ca06-national1946/
+          if-no-files-found: warn
+          retention-days: 30
