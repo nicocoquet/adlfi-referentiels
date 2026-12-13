@@ -1,0 +1,331 @@
+{
+  "date_utc": "2026-11-30T20:21:21.125353+00:00",
+  "base": "https://nicocoquet.github.io/adlfi-referentiels/",
+  "manifest_sha256": "65bc5781d81d24952410ff51dc540f08103f3637249428b8d6749c62c3f850d1",
+  "commit": "a3d732cb5605555e94ac95b7cd682623b0e0d041",
+  "status": "OK",
+  "checks": [
+    {
+      "path": "assets/territoires-diffusion.js",
+      "url": "https://nicocoquet.github.io/adlfi-referentiels/assets/territoires-diffusion.js",
+      "status": 200,
+      "bytes": 4197,
+      "sha256": "9ee38b54d416f8804cedf4b1bbb3e7fc60f54bfa835c7adc5e25501699335478",
+      "content_type": "application/javascript; charset=utf-8",
+      "cache_control": "max-age=600",
+      "etag": "\"6b0dd80f-1065\""
+    },
+    {
+      "path": "assets/topojson-client-3.1.0.LICENSE",
+      "url": "https://nicocoquet.github.io/adlfi-referentiels/assets/topojson-client-3.1.0.LICENSE",
+      "status": 200,
+      "bytes": 734,
+      "sha256": "4c4d15b635e04e691825a76db7d33f7f2033b55669a7430011694f31e6c65999",
+      "content_type": "application/octet-stream",
+      "cache_control": "max-age=600",
+      "etag": "\"6b0dd80f-2de\""
+    },
+    {
+      "path": "assets/topojson-client-3.1.0.min.js",
+      "url": "https://nicocoquet.github.io/adlfi-referentiels/assets/topojson-client-3.1.0.min.js",
+      "status": 200,
+      "bytes": 7169,
+      "sha256": "25cd02ae486cc5063e0215a4e4cfb15de83700c87ac48bac4d57dc6aaf3ebb89",
+      "content_type": "application/javascript; charset=utf-8",
+      "cache_control": "max-age=600",
+      "etag": "\"6b0dd80f-1c01\""
+    },
+    {
+      "path": "data/territoires-diffusion/manifest.json?v=65bc5781d81d24952410ff51dc540f08103f3637249428b8d6749c62c3f850d1",
+      "url": "https://nicocoquet.github.io/adlfi-referentiels/data/territoires-diffusion/manifest.json?v=65bc5781d81d24952410ff51dc540f08103f3637249428b8d6749c62c3f850d1",
+      "status": 200,
+      "bytes": 23882,
+      "sha256": "65bc5781d81d24952410ff51dc540f08103f3637249428b8d6749c62c3f850d1",
+      "content_type": "application/json; charset=utf-8",
+      "cache_control": "max-age=600",
+      "etag": "\"6b0dd80f-5d4a\""
+    },
+    {
+      "path": "data/territoires-diffusion/metadata/0968e469db6060cbfde27f37bd24c9c911c589e1d52919330153bcdaeadbfa04.json",
+      "url": "https://nicocoquet.github.io/adlfi-referentiels/data/territoires-diffusion/metadata/0968e469db6060cbfde27f37bd24c9c911c589e1d52919330153bcdaeadbfa04.json",
+      "status": 200,
+      "bytes": 45499,
+      "sha256": "0968e469db6060cbfde27f37bd24c9c911c589e1d52919330153bcdaeadbfa04",
+      "content_type": "application/json; charset=utf-8",
+      "cache_control": "max-age=600",
+      "etag": "\"6b0dd80f-b1bb\""
+    },
+    {
+      "path": "data/territoires-diffusion/metadata/18d956c014a06154f6cd45c560c1e42c785d65ee623019a07248aea280e2ad33.json",
+      "url": "https://nicocoquet.github.io/adlfi-referentiels/data/territoires-diffusion/metadata/18d956c014a06154f6cd45c560c1e42c785d65ee623019a07248aea280e2ad33.json",
+      "status": 200,
+      "bytes": 45499,
+      "sha256": "18d956c014a06154f6cd45c560c1e42c785d65ee623019a07248aea280e2ad33",
+      "content_type": "application/json; charset=utf-8",
+      "cache_control": "max-age=600",
+      "etag": "\"6b0dd80f-b1bb\""
+    },
+    {
+      "path": "data/territoires-diffusion/metadata/39a338cc3f41cc4e924d1b43b1c8908ebc8f04086e42dd0ae2b5c65500a2ccb7.json",
+      "url": "https://nicocoquet.github.io/adlfi-referentiels/data/territoires-diffusion/metadata/39a338cc3f41cc4e924d1b43b1c8908ebc8f04086e42dd0ae2b5c65500a2ccb7.json",
+      "status": 200,
+      "bytes": 45499,
+      "sha256": "39a338cc3f41cc4e924d1b43b1c8908ebc8f04086e42dd0ae2b5c65500a2ccb7",
+      "content_type": "application/json; charset=utf-8",
+      "cache_control": "max-age=600",
+      "etag": "\"6b0dd80f-b1bb\""
+    },
+    {
+      "path": "data/territoires-diffusion/metadata/3ab045509d354eeea50aeaa102954e8de9c0436e3bf0ca3136329d6a964be268.json",
+      "url": "https://nicocoquet.github.io/adlfi-referentiels/data/territoires-diffusion/metadata/3ab045509d354eeea50aeaa102954e8de9c0436e3bf0ca3136329d6a964be268.json",
+      "status": 200,
+      "bytes": 45499,
+      "sha256": "3ab045509d354eeea50aeaa102954e8de9c0436e3bf0ca3136329d6a964be268",
+      "content_type": "application/json; charset=utf-8",
+      "cache_control": "max-age=600",
+      "etag": "\"6b0dd80f-b1bb\""
+    },
+    {
+      "path": "data/territoires-diffusion/metadata/685502da40eaf51d2b5da137ba368de5bf6b4df5a8bbc60090b14f6416651e1a.json",
+      "url": "https://nicocoquet.github.io/adlfi-referentiels/data/territoires-diffusion/metadata/685502da40eaf51d2b5da137ba368de5bf6b4df5a8bbc60090b14f6416651e1a.json",
+      "status": 200,
+      "bytes": 47904,
+      "sha256": "685502da40eaf51d2b5da137ba368de5bf6b4df5a8bbc60090b14f6416651e1a",
+      "content_type": "application/json; charset=utf-8",
+      "cache_control": "max-age=600",
+      "etag": "\"6b0dd80f-bb20\""
+    },
+    {
+      "path": "data/territoires-diffusion/metadata/6e0530fe409f34aeb7d91934e2db58a376a0e16fba93bd9428bcaaf00a549074.json",
+      "url": "https://nicocoquet.github.io/adlfi-referentiels/data/territoires-diffusion/metadata/6e0530fe409f34aeb7d91934e2db58a376a0e16fba93bd9428bcaaf00a549074.json",
+      "status": 200,
+      "bytes": 42705,
+      "sha256": "6e0530fe409f34aeb7d91934e2db58a376a0e16fba93bd9428bcaaf00a549074",
+      "content_type": "application/json; charset=utf-8",
+      "cache_control": "max-age=600",
+      "etag": "\"6b0dd80f-a6d1\""
+    },
+    {
+      "path": "data/territoires-diffusion/metadata/7e376221a5a2124a72fafb21ced779c9be8b0741e17b375c85553beb49ea167e.json",
+      "url": "https://nicocoquet.github.io/adlfi-referentiels/data/territoires-diffusion/metadata/7e376221a5a2124a72fafb21ced779c9be8b0741e17b375c85553beb49ea167e.json",
+      "status": 200,
+      "bytes": 48259,
+      "sha256": "7e376221a5a2124a72fafb21ced779c9be8b0741e17b375c85553beb49ea167e",
+      "content_type": "application/json; charset=utf-8",
+      "cache_control": "max-age=600",
+      "etag": "\"6b0dd80f-bc83\""
+    },
+    {
+      "path": "data/territoires-diffusion/metadata/84b5a6a6b145e433d1dc759ab868367d39a177bfed381d8b92a420aeafd1acc7.json",
+      "url": "https://nicocoquet.github.io/adlfi-referentiels/data/territoires-diffusion/metadata/84b5a6a6b145e433d1dc759ab868367d39a177bfed381d8b92a420aeafd1acc7.json",
+      "status": 200,
+      "bytes": 46581,
+      "sha256": "84b5a6a6b145e433d1dc759ab868367d39a177bfed381d8b92a420aeafd1acc7",
+      "content_type": "application/json; charset=utf-8",
+      "cache_control": "max-age=600",
+      "etag": "\"6b0dd80f-b5f5\""
+    },
+    {
+      "path": "data/territoires-diffusion/metadata/99301d3ff0267ebe555f6bf7f2fdecca88482959edf19905acbbe64f151d2e44.json",
+      "url": "https://nicocoquet.github.io/adlfi-referentiels/data/territoires-diffusion/metadata/99301d3ff0267ebe555f6bf7f2fdecca88482959edf19905acbbe64f151d2e44.json",
+      "status": 200,
+      "bytes": 2800,
+      "sha256": "99301d3ff0267ebe555f6bf7f2fdecca88482959edf19905acbbe64f151d2e44",
+      "content_type": "application/json; charset=utf-8",
+      "cache_control": "max-age=600",
+      "etag": "\"6b0dd80f-af0\""
+    },
+    {
+      "path": "data/territoires-diffusion/metadata/a78542951c12822450b6d5a2ac16681e8f75b3409702d2fd276cc6b8a1608059.json",
+      "url": "https://nicocoquet.github.io/adlfi-referentiels/data/territoires-diffusion/metadata/a78542951c12822450b6d5a2ac16681e8f75b3409702d2fd276cc6b8a1608059.json",
+      "status": 200,
+      "bytes": 45499,
+      "sha256": "a78542951c12822450b6d5a2ac16681e8f75b3409702d2fd276cc6b8a1608059",
+      "content_type": "application/json; charset=utf-8",
+      "cache_control": "max-age=600",
+      "etag": "\"6b0dd80f-b1bb\""
+    },
+    {
+      "path": "data/territoires-diffusion/metadata/ace6ddd8ed2cf7ab72d960970b4bfdcfa11306f2a324da3ef7d7e63528b71d69.json",
+      "url": "https://nicocoquet.github.io/adlfi-referentiels/data/territoires-diffusion/metadata/ace6ddd8ed2cf7ab72d960970b4bfdcfa11306f2a324da3ef7d7e63528b71d69.json",
+      "status": 200,
+      "bytes": 45499,
+      "sha256": "ace6ddd8ed2cf7ab72d960970b4bfdcfa11306f2a324da3ef7d7e63528b71d69",
+      "content_type": "application/json; charset=utf-8",
+      "cache_control": "max-age=600",
+      "etag": "\"6b0dd80f-b1bb\""
+    },
+    {
+      "path": "data/territoires-diffusion/metadata/b232fd3f315309461628080dfab4121aa3922a4e45eaf577fbc2a188b7051c39.json",
+      "url": "https://nicocoquet.github.io/adlfi-referentiels/data/territoires-diffusion/metadata/b232fd3f315309461628080dfab4121aa3922a4e45eaf577fbc2a188b7051c39.json",
+      "status": 200,
+      "bytes": 41799,
+      "sha256": "b232fd3f315309461628080dfab4121aa3922a4e45eaf577fbc2a188b7051c39",
+      "content_type": "application/json; charset=utf-8",
+      "cache_control": "max-age=600",
+      "etag": "\"6b0dd80f-a347\""
+    },
+    {
+      "path": "data/territoires-diffusion/metadata/c2014d2ff04474a49dc21965a0d498405a2122f4eed8939ed096a31c9167ccb2.json",
+      "url": "https://nicocoquet.github.io/adlfi-referentiels/data/territoires-diffusion/metadata/c2014d2ff04474a49dc21965a0d498405a2122f4eed8939ed096a31c9167ccb2.json",
+      "status": 200,
+      "bytes": 45489,
+      "sha256": "c2014d2ff04474a49dc21965a0d498405a2122f4eed8939ed096a31c9167ccb2",
+      "content_type": "application/json; charset=utf-8",
+      "cache_control": "max-age=600",
+      "etag": "\"6b0dd80f-b1b1\""
+    },
+    {
+      "path": "data/territoires-diffusion/metadata/fa1a0090e5397c289973cc388066a06377bd46cd38cfdf780e038924a53d3289.json",
+      "url": "https://nicocoquet.github.io/adlfi-referentiels/data/territoires-diffusion/metadata/fa1a0090e5397c289973cc388066a06377bd46cd38cfdf780e038924a53d3289.json",
+      "status": 200,
+      "bytes": 50438,
+      "sha256": "fa1a0090e5397c289973cc388066a06377bd46cd38cfdf780e038924a53d3289",
+      "content_type": "application/json; charset=utf-8",
+      "cache_control": "max-age=600",
+      "etag": "\"6b0dd80f-c506\""
+    },
+    {
+      "path": "data/territoires-diffusion/topologies/06b41ee50057ef4e6bd5ee1ab0e3819986387f1765c8f58894722cb0ff7eb56a.json",
+      "url": "https://nicocoquet.github.io/adlfi-referentiels/data/territoires-diffusion/topologies/06b41ee50057ef4e6bd5ee1ab0e3819986387f1765c8f58894722cb0ff7eb56a.json",
+      "status": 200,
+      "bytes": 1007844,
+      "sha256": "06b41ee50057ef4e6bd5ee1ab0e3819986387f1765c8f58894722cb0ff7eb56a",
+      "content_type": "application/json; charset=utf-8",
+      "cache_control": "max-age=600",
+      "etag": "\"6b0dd80f-f60e4\""
+    },
+    {
+      "path": "data/territoires-diffusion/topologies/10ab9b09048336ada72fa5e40d4f2d54bbf29e4363aec048ade5c5c3b96d836e.json",
+      "url": "https://nicocoquet.github.io/adlfi-referentiels/data/territoires-diffusion/topologies/10ab9b09048336ada72fa5e40d4f2d54bbf29e4363aec048ade5c5c3b96d836e.json",
+      "status": 200,
+      "bytes": 1312839,
+      "sha256": "10ab9b09048336ada72fa5e40d4f2d54bbf29e4363aec048ade5c5c3b96d836e",
+      "content_type": "application/json; charset=utf-8",
+      "cache_control": "max-age=600",
+      "etag": "\"6b0dd80f-140847\""
+    },
+    {
+      "path": "data/territoires-diffusion/topologies/1a6a74883c40ff2d62013cbe409d97aa0dc7964999e01c867544acfcbd10678c.json",
+      "url": "https://nicocoquet.github.io/adlfi-referentiels/data/territoires-diffusion/topologies/1a6a74883c40ff2d62013cbe409d97aa0dc7964999e01c867544acfcbd10678c.json",
+      "status": 200,
+      "bytes": 1312671,
+      "sha256": "1a6a74883c40ff2d62013cbe409d97aa0dc7964999e01c867544acfcbd10678c",
+      "content_type": "application/json; charset=utf-8",
+      "cache_control": "max-age=600",
+      "etag": "\"6b0dd80f-14079f\""
+    },
+    {
+      "path": "data/territoires-diffusion/topologies/1ec4935712572c9cd4a7036ac779e5c7016f51bc09980b316b5183798e3e1495.json",
+      "url": "https://nicocoquet.github.io/adlfi-referentiels/data/territoires-diffusion/topologies/1ec4935712572c9cd4a7036ac779e5c7016f51bc09980b316b5183798e3e1495.json",
+      "status": 200,
+      "bytes": 1962242,
+      "sha256": "1ec4935712572c9cd4a7036ac779e5c7016f51bc09980b316b5183798e3e1495",
+      "content_type": "application/json; charset=utf-8",
+      "cache_control": "max-age=600",
+      "etag": "\"6b0dd80f-1df102\""
+    },
+    {
+      "path": "data/territoires-diffusion/topologies/361e6d3068de4a583bf872a9ae6f54ba9c6a65a4d5689b1383d76e1fd85f2f68.json",
+      "url": "https://nicocoquet.github.io/adlfi-referentiels/data/territoires-diffusion/topologies/361e6d3068de4a583bf872a9ae6f54ba9c6a65a4d5689b1383d76e1fd85f2f68.json",
+      "status": 200,
+      "bytes": 1313018,
+      "sha256": "361e6d3068de4a583bf872a9ae6f54ba9c6a65a4d5689b1383d76e1fd85f2f68",
+      "content_type": "application/json; charset=utf-8",
+      "cache_control": "max-age=600",
+      "etag": "\"6b0dd80f-1408fa\""
+    },
+    {
+      "path": "data/territoires-diffusion/topologies/4555f6f59727a6a6d91f9dfd216792b364d4603d054af675943316d8c83024a3.json",
+      "url": "https://nicocoquet.github.io/adlfi-referentiels/data/territoires-diffusion/topologies/4555f6f59727a6a6d91f9dfd216792b364d4603d054af675943316d8c83024a3.json",
+      "status": 200,
+      "bytes": 1005316,
+      "sha256": "4555f6f59727a6a6d91f9dfd216792b364d4603d054af675943316d8c83024a3",
+      "content_type": "application/json; charset=utf-8",
+      "cache_control": "max-age=600",
+      "etag": "\"6b0dd80f-f5704\""
+    },
+    {
+      "path": "data/territoires-diffusion/topologies/6597e74ca1b5b0e32d451d907fd98a9778a30c0c6d34e40c66a5b98071273702.json",
+      "url": "https://nicocoquet.github.io/adlfi-referentiels/data/territoires-diffusion/topologies/6597e74ca1b5b0e32d451d907fd98a9778a30c0c6d34e40c66a5b98071273702.json",
+      "status": 200,
+      "bytes": 1603547,
+      "sha256": "6597e74ca1b5b0e32d451d907fd98a9778a30c0c6d34e40c66a5b98071273702",
+      "content_type": "application/json; charset=utf-8",
+      "cache_control": "max-age=600",
+      "etag": "\"6b0dd80f-1877db\""
+    },
+    {
+      "path": "data/territoires-diffusion/topologies/77b814c1d21ade1d27f00b04cbeeaa358340683fa29ef21b3cb0b5be62c1ffc2.json",
+      "url": "https://nicocoquet.github.io/adlfi-referentiels/data/territoires-diffusion/topologies/77b814c1d21ade1d27f00b04cbeeaa358340683fa29ef21b3cb0b5be62c1ffc2.json",
+      "status": 200,
+      "bytes": 1314810,
+      "sha256": "77b814c1d21ade1d27f00b04cbeeaa358340683fa29ef21b3cb0b5be62c1ffc2",
+      "content_type": "application/json; charset=utf-8",
+      "cache_control": "max-age=600",
+      "etag": "\"6b0dd80f-140ffa\""
+    },
+    {
+      "path": "data/territoires-diffusion/topologies/77d1b00e7010309b9fa17dde0bf80d52a59b55422b91212f6f6f0322bb8bd7ad.json",
+      "url": "https://nicocoquet.github.io/adlfi-referentiels/data/territoires-diffusion/topologies/77d1b00e7010309b9fa17dde0bf80d52a59b55422b91212f6f6f0322bb8bd7ad.json",
+      "status": 200,
+      "bytes": 1311846,
+      "sha256": "77d1b00e7010309b9fa17dde0bf80d52a59b55422b91212f6f6f0322bb8bd7ad",
+      "content_type": "application/json; charset=utf-8",
+      "cache_control": "max-age=600",
+      "etag": "\"6b0dd80f-140466\""
+    },
+    {
+      "path": "data/territoires-diffusion/topologies/9f66ce732e8e8d5d2a0aea0a62387f3126e99a520672e5a9f02d051ae2236641.json",
+      "url": "https://nicocoquet.github.io/adlfi-referentiels/data/territoires-diffusion/topologies/9f66ce732e8e8d5d2a0aea0a62387f3126e99a520672e5a9f02d051ae2236641.json",
+      "status": 200,
+      "bytes": 426587,
+      "sha256": "9f66ce732e8e8d5d2a0aea0a62387f3126e99a520672e5a9f02d051ae2236641",
+      "content_type": "application/json; charset=utf-8",
+      "cache_control": "max-age=600",
+      "etag": "\"6b0dd80f-6825b\""
+    },
+    {
+      "path": "data/territoires-diffusion/topologies/a124b848e743b721c8caf1d1c077779ed675e3e3f54f65d54ee35ebd87d75a84.json",
+      "url": "https://nicocoquet.github.io/adlfi-referentiels/data/territoires-diffusion/topologies/a124b848e743b721c8caf1d1c077779ed675e3e3f54f65d54ee35ebd87d75a84.json",
+      "status": 200,
+      "bytes": 1878556,
+      "sha256": "a124b848e743b721c8caf1d1c077779ed675e3e3f54f65d54ee35ebd87d75a84",
+      "content_type": "application/json; charset=utf-8",
+      "cache_control": "max-age=600",
+      "etag": "\"6b0dd80f-1caa1c\""
+    },
+    {
+      "path": "data/territoires-diffusion/topologies/b8029722f4805118401d520aa00d27108ff7acc3f8f76e0a490df473ae693195.json",
+      "url": "https://nicocoquet.github.io/adlfi-referentiels/data/territoires-diffusion/topologies/b8029722f4805118401d520aa00d27108ff7acc3f8f76e0a490df473ae693195.json",
+      "status": 200,
+      "bytes": 135421,
+      "sha256": "b8029722f4805118401d520aa00d27108ff7acc3f8f76e0a490df473ae693195",
+      "content_type": "application/json; charset=utf-8",
+      "cache_control": "max-age=600",
+      "etag": "\"6b0dd80f-210fd\""
+    },
+    {
+      "path": "data/territoires-diffusion/topologies/bd13d9196ff4a7077132b1beb2f9607f9324e9c5a8c33fccf484a5f9c5a3a303.json",
+      "url": "https://nicocoquet.github.io/adlfi-referentiels/data/territoires-diffusion/topologies/bd13d9196ff4a7077132b1beb2f9607f9324e9c5a8c33fccf484a5f9c5a3a303.json",
+      "status": 200,
+      "bytes": 1312402,
+      "sha256": "bd13d9196ff4a7077132b1beb2f9607f9324e9c5a8c33fccf484a5f9c5a3a303",
+      "content_type": "application/json; charset=utf-8",
+      "cache_control": "max-age=600",
+      "etag": "\"6b0dd80f-140692\""
+    },
+    {
+      "path": "lieux/",
+      "url": "https://nicocoquet.github.io/adlfi-referentiels/lieux/",
+      "status": 200,
+      "bytes": 27931,
+      "sha256": "3d6ca11338b1644e3e0642f7dc1c0425e9355ddb098e6d38a1ab03870ad5edf1",
+      "content_type": "text/html; charset=utf-8",
+      "cache_control": "max-age=600",
+      "etag": "\"6b0dd80f-6d1b\""
+    }
+  ],
+  "errors": [],
+  "limits": "Recette HTTP des octets servis, sans navigateur ni mesure du cache navigateur."
+}
