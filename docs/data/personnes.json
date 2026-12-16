@@ -2,9 +2,9 @@
   "schema_version": "0.6.0",
   "dataset": "adlfi-referentiels/personnes",
   "publication_status": "PUBLIC_PILOT",
-  "scope_note": "Catalogue pilote : autorités documentées par AdlFI, les articles de Gallia et Gallia Préhistoire ou des attestations institutionnelles ; couverture non exhaustive.",
+  "scope_note": "Catalogue pilote : autorités documentées par AdlFI, les articles de Gallia et Gallia Préhistoire, des attestations institutionnelles ou des fonctions éditoriales de Gallia ; couverture non exhaustive.",
   "totals": {
-    "authorities": 1534,
+    "authorities": 1547,
     "contributions": 1980,
     "notices": 1779
   },
@@ -22224,6 +22224,161 @@
       "identifiers": {
         "idref": "03053688X",
         "persee": "256258"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001535",
+      "name": "Michel Bats",
+      "family_name": "Bats",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "029295378"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001536",
+      "name": "Isabelle Bollard-Raineau",
+      "family_name": "Bollard-Raineau",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "114013217"
+      },
+      "contributions_count": 0,
+      "name_variants": [
+        {
+          "value": "Isabelle Bollard",
+          "kind": "variante_graphique",
+          "source": "https://education.persee.fr/authority/245862"
+        }
+      ]
+    },
+    {
+      "id": "PER-001537",
+      "name": "Mireille Corbier",
+      "family_name": "Corbier",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "075046180"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001538",
+      "name": "José Garanger",
+      "family_name": "Garanger",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "034700617"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001539",
+      "name": "Christophe J. Goddard",
+      "family_name": "Goddard",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "108090655"
+      },
+      "contributions_count": 0,
+      "name_variants": [
+        {
+          "value": "Christophe Goddard",
+          "kind": "variante_graphique",
+          "source": "HIST07.1b, matrice Gallia"
+        }
+      ]
+    },
+    {
+      "id": "PER-001540",
+      "name": "Ricardo González Villaescusa",
+      "family_name": "González Villaescusa",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "06061403X"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001541",
+      "name": "Roger Hanoune",
+      "family_name": "Hanoune",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "026914204"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001542",
+      "name": "Gilbert Kaenel",
+      "family_name": "Kaenel",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "029654394"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001543",
+      "name": "Loïc Langouët",
+      "family_name": "Langouët",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "026964759"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001544",
+      "name": "Daniel Paunier",
+      "family_name": "Paunier",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "029100860"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001545",
+      "name": "Patrick Périn",
+      "family_name": "Périn",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "027065316"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001546",
+      "name": "Emmanuelle Rosso",
+      "family_name": "Rosso",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "109352955"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001547",
+      "name": "Paul Van Ossel",
+      "family_name": "Van Ossel",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "031357385"
       },
       "contributions_count": 0,
       "name_variants": []

@@ -17,6 +17,7 @@ REPORTS = {
     "1.67": ROOT / "recette/organismes/hierarchie-historique/rapport_parite_167A.json",
     "1.67B1": ROOT / "recette/organismes/hierarchie-historique/rapport_parite_167B1.json",
     "1.68": ROOT / "recette/organismes/garance/rapport_parite_168.json",
+    "1.69": ROOT / "recette/organismes/hist07/rapport_parite_169.json",
 }
 
 
@@ -112,7 +113,13 @@ PERSONNES_CA09_1979_1981_MANIFEST = copy.deepcopy(PERSONNES_CA09_HISTORIQUE_MANI
 PERSONNES_CA09_1979_1981_MANIFEST["autorites_validees"] = 1534
 PERSONNES_CA09_1979_1981_MANIFEST["fonctions_liees"].update(sources=20, attestations=473, autorites_reliees=110)
 
+# HIST07 : projection reproductible et rapprochements visés.
+PERSONNES_HIST07_BLOBS = {'docs/assets/personnes-editoriales.js': 'ae04949e17fac8e4bcd8fe7005c0c3b49aa38c63', 'docs/assets/personnes-relations.js': '05d3271512c7d195ac22bfd3fad059aac99ca652', 'docs/assets/personnes.css': '89d1b3190159880eb286211a941cc2ee09b458c3', 'docs/assets/personnes.js': '9f080fc4d0aefe5c9863ae1876c1431151c03ae5', 'docs/data/personnes-articles.json': '20f4afaf74fce3de7d589236ea865c5c8fdd4d80', 'docs/data/personnes-fonctions-editoriales.json': '9395008ef9542def43df6c53c5e50291132e88b7', 'docs/data/personnes-fonctions.json': '8ee775f3eea74f6f3b397222670af7584d646344', 'docs/data/personnes-relations-institutionnelles.json': 'd58360684504d08e42b046386fe448edff2009ed', 'docs/data/personnes.json': '18cf6fcb5ad54bac353a8052c1f63352c17fdef4', 'docs/personnes/index.html': '7f1621b13764af8e7b5b6fe598fc9f01601152bf', 'docs/schemas/personnes-fonctions.schema.json': 'e73b1566865e8b5ab56721393eaabec25ee489bf', 'docs/schemas/personnes.schema.json': '66d019286427dd888aca4c412d4f536b1c2498fe'}
+PERSONNES_HIST07_MANIFEST = json.loads('{"status": "pilote", "data": "data/personnes.json", "data_schema": "0.6.0", "autorites_validees": 1547, "contributions_adlfi": 1980, "notices_adlfi": 1779, "page": "personnes/", "articles_lies": {"status": "pilote", "data": "data/personnes-articles.json", "data_schema": "0.1.0", "source": "Heurist, export du 27 novembre 2026", "autorites_reliees": 1516, "articles": 2334, "contributions": 4041, "auteurs": 3602, "collaborateurs": 439, "par_revue": {"gallia": 1600, "gallia_prehistoire": 734}, "perimetre": "Contributions bibliographiques des auteurs et collaborateurs aux articles ; couverture non exhaustive"}, "fonctions_liees": {"status": "pilote", "data": "data/personnes-fonctions.json", "data_schema": "0.1.0", "sources": 20, "attestations": 473, "autorites_reliees": 110, "perimetre": "Attestations institutionnelles validées, non mandats"}, "fonctions_editoriales": {"status": "pilote", "data": "data/personnes-fonctions-editoriales.json", "data_schema": "0.1.0", "attestations": 552, "mandats": 9, "autorites_reliees": 70, "perimetre": "Gallia, mentions annuelles jusqu’en 2026 et mandats de direction"}, "relations_institutionnelles": {"status": "pilote", "data": "data/personnes-relations-institutionnelles.json", "data_schema": "0.1.0", "relations": 116, "emplois": 66, "affiliations": 50, "autorites_reliees": 59, "organismes_relies": 54}}')
+
 def qualified_personnes_blobs(module):
+    if module == PERSONNES_HIST07_MANIFEST:
+        return PERSONNES_HIST07_BLOBS
     if module == PERSONNES_CA09_MANIFEST:
         return PERSONNES_CA09_BLOBS
     if module == PERSONNES_CA09_ANNUAIRES_MANIFEST:
@@ -128,9 +135,13 @@ def historical_personnes_file(path):
     return subprocess.check_output(["git", "show", PERSONNES_BASE + ":" + path], cwd=ROOT)
 
 
-def verify_personnes():
+def verify_personnes(ref=None):
     """Autorise uniquement les ressources publiques CA09 exactement qualifiées."""
-    actual = json.loads((ROOT / "docs/data/manifest.json").read_bytes())["modules"]["personnes"]
+    def read(path):
+        if ref is None:
+            return (ROOT / path).read_bytes()
+        return subprocess.check_output(["git", "show", ref + ":" + path], cwd=ROOT)
+    actual = json.loads(read("docs/data/manifest.json"))["modules"]["personnes"]
     old = json.loads(historical_personnes_file("docs/data/manifest.json"))["modules"]["personnes"]
     if actual == old:
         return set()
@@ -138,7 +149,7 @@ def verify_personnes():
     if qualified is None:
         raise ValueError("Manifeste Personnes non qualifié")
     for path, expected in qualified.items():
-        raw = (ROOT / path).read_bytes()
+        raw = read(path)
         digest = hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest()
         if digest != expected:
             raise ValueError("Ressource Personnes non qualifiée : " + path)

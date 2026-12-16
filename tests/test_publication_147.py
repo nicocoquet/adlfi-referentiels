@@ -7,6 +7,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'docs/data/organismes.json'
 SOURCES = {
+    'AdlFI_referentiel_HIST07_9_CANDIDAT.xlsx': '2d402f3fd2db4ecdb171db1a8138202754b404eb490abb737d37b071c440f4e0',
     'AdlFI_referentiel_1-68_Garance_CANDIDAT_NON_VALIDE.xlsx':
         '1bf556bfda54344dadcb6e132c60bd2839e82ad89d015d630e02f7fd5e90535c',
     'AdlFI_referentiel_1-47_20261111_echelons_competences_Inrap.xlsx':
@@ -65,18 +66,19 @@ class PublicationSnapshotsTests(unittest.TestCase):
         source = d['provenance']['source_filename']
         self.assertIn(source, SOURCES)
         self.assertEqual(d['provenance']['source_sha256'], SOURCES[source])
-        self.assertEqual(len(self.by_id), 958)
+        self.assertEqual(len(self.by_id), 961)
         self.assertEqual(len(self.relations), 619)
-        self.assertEqual(d['totals']['organismes'], 751)
+        self.assertEqual(d['totals']['organismes'], 754)
         self.assertEqual(d['totals']['services'], 207)
-        self.assertEqual(d['totals']['catalog_included'], 705)
+        self.assertEqual(d['totals']['catalog_included'], 708)
 
     def test_historical_publication_and_adera_correction(self):
         # Les historiques enrichis s'appliquent à toutes les versions >= 1.49.
         source = self.data['provenance']['source_filename']
         match = re.match(r'^AdlFI_referentiel_1-(\d+)(?:[A-Z]\d*)?_', source)
-        self.assertIsNotNone(match, 'Version du maître non reconnue')
-        is_149 = int(match.group(1)) >= 49
+        version = 69 if source == 'AdlFI_referentiel_HIST07_9_CANDIDAT.xlsx' else int(match.group(1)) if match else None
+        self.assertIsNotNone(version, 'Version du maître non reconnue')
+        is_149 = version >= 49
         histories = [
             (a['id'], h)
             for a in self.data['authorities'] if a['kind'] == 'ORG'
@@ -88,7 +90,8 @@ class PublicationSnapshotsTests(unittest.TestCase):
         ]
         # Le lot B1 ajoute exactement la variante éditoriale du CNRAS.
         is_167b1 = source in ('AdlFI_referentiel_1-67B1_services_specialises_VALIDE_RECETTE.xlsx',
-                              'AdlFI_referentiel_1-68_Garance_CANDIDAT_NON_VALIDE.xlsx')
+                              'AdlFI_referentiel_1-68_Garance_CANDIDAT_NON_VALIDE.xlsx',
+                              'AdlFI_referentiel_HIST07_9_CANDIDAT.xlsx')
         self.assertEqual(len(service_histories), 99 if is_167b1 else 98)
         if is_167b1:
             self.assertEqual(

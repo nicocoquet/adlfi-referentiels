@@ -1,0 +1,63 @@
+{
+  "version_maitre": "1.69",
+  "base_git_blob": "9bbe497eb6668c4210c756b0dca345dbbcd61ac8",
+  "candidate_sha256": "2d402f3fd2db4ecdb171db1a8138202754b404eb490abb737d37b071c440f4e0",
+  "candidate_totals": {
+    "authorities": 961,
+    "organismes": 754,
+    "services": 207,
+    "catalog_included": 708,
+    "catalog_excluded": 253,
+    "service_sector_resolution": {
+      "prive": 3,
+      "public": 204
+    },
+    "service_sector_unresolved_ids": [],
+    "service_level_resolution": {
+      "cantonal": 2,
+      "communal": 56,
+      "departemental": 43,
+      "intercommunal": 24,
+      "metropolitain": 1,
+      "national": 31,
+      "not_applicable": 8,
+      "provincial": 1,
+      "regional": 39,
+      "unresolved": 2
+    },
+    "service_level_unresolved_ids": [
+      "SER-0178",
+      "SER-0202"
+    ]
+  },
+  "export_sha256": "8185bcdbdac51832b971724ce14a92c45824b318e8d2226372daae1758de0f18",
+  "ajouts": [
+    "ORG-0773",
+    "ORG-0774",
+    "ORG-0775"
+  ],
+  "autorites_initiales_modifiees": [
+    "ORG-0002",
+    "ORG-0014",
+    "ORG-0087",
+    "ORG-0173",
+    "ORG-0196",
+    "ORG-0206",
+    "ORG-0339",
+    "ORG-0403",
+    "ORG-0491",
+    "ORG-0537",
+    "ORG-0588",
+    "ORG-0661",
+    "ORG-0671",
+    "ORG-0672",
+    "ORG-0673",
+    "ORG-0674",
+    "ORG-0687",
+    "ORG-0688",
+    "ORG-0717",
+    "ORG-0720",
+    "ORG-0746",
+    "ORG-0771"
+  ]
+}

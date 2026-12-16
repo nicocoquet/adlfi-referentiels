@@ -149,3 +149,19 @@
 .per-function-summary-line+.per-function-summary-line{margin-top:3px}
 .per-function-summary-label{font-weight:550}
 .per-function-summary-years{font-weight:400}
+
+/* HIST07.5c : options d’inclusion sur une ligne indépendante. */
+.per-include-functions{grid-column:1 / -1;display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;min-width:0}
+.per-include-functions label{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;color:var(--navy);line-height:1.5;cursor:pointer}
+.per-include-functions label[hidden]{display:none}
+.per-include-functions input[type=checkbox]{width:16px;min-height:16px;height:16px;flex:none;margin:0;padding:0;accent-color:var(--teal)}
+.per-include-functions #per-function-field{display:inline-flex;min-width:0}
+.per-include-functions #per-function-field[hidden]{display:none}
+@media(max-width:590px){.per-include-functions{align-items:flex-start;flex-direction:column}}
+/* HIST07.6 — relations compactes, sans données de provenance internes */
+.per-relations-group{margin:8px 0 0 17px;color:var(--ink)}
+.per-relations-label{font-size:11.5px;font-weight:650;color:var(--navy)}
+.per-card .per-relations-list{list-style:none;padding:0!important;margin:4px 0 0!important;max-height:none;overflow:visible}
+.per-card .per-relations-item{font-size:11.8px;line-height:1.55;margin:2px 0;color:var(--muted)}
+.per-relations-link{color:var(--teal);font-weight:600;text-decoration:none}
+.per-relations-link:hover{text-decoration:underline}

@@ -21,7 +21,7 @@ def base(name):
     return raw
 
 def current(name):
-    return (ROOT / "docs/data" / name).read_bytes()
+    return subprocess.check_output(["git", "show", '54630438ac986527a1542fe3a50c5bd86fb0b73d' + ":docs/data/" + name], cwd=ROOT)
 
 class TestCA09Annuaires19791981(unittest.TestCase):
     def test_exact_delivery_and_conservation(self):
@@ -62,7 +62,7 @@ class TestCA09Annuaires19791981(unittest.TestCase):
         old["fonctions_liees"].update(sources=20,attestations=473,autorites_reliees=110)
         self.assertEqual(new,old)
         self.assertEqual(v.qualified_personnes_blobs(new),v.PERSONNES_CA09_1979_1981_BLOBS)
-        self.assertEqual(v.verify_personnes(),set(v.PERSONNES_CA09_1979_1981_BLOBS))
+        self.assertEqual(v.verify_personnes('54630438ac986527a1542fe3a50c5bd86fb0b73d'),set(v.PERSONNES_CA09_1979_1981_BLOBS))
         self.assertEqual(v.qualified_personnes_blobs(v.PERSONNES_CA09_HISTORIQUE_MANIFEST),v.PERSONNES_CA09_HISTORIQUE_BLOBS)
         self.assertEqual({k for k in v.PERSONNES_CA09_HISTORIQUE_BLOBS if v.PERSONNES_CA09_HISTORIQUE_BLOBS[k] != v.PERSONNES_CA09_1979_1981_BLOBS[k]}, {"docs/data/personnes.json","docs/data/personnes-fonctions.json"})
         altered=copy.deepcopy(new); altered["fonctions_liees"]["attestations"]+=1

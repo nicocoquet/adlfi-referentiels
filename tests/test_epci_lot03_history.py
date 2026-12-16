@@ -73,10 +73,10 @@ class Lot03HistoryTests(unittest.TestCase):
         self.assertFalse(riom['quality']['end_missing'])
 
     def test_other_ids_and_historical_continuities_preserved(self):
-        self.assertEqual(self.d['totals']['authorities'],958)
-        self.assertEqual(self.d['totals']['organismes'],751)
+        self.assertEqual(self.d['totals']['authorities'],961)
+        self.assertEqual(self.d['totals']['organismes'],754)
         self.assertEqual(self.d['totals']['services'],207)
-        self.assertEqual(self.d['totals']['catalog_included'],705)
+        self.assertEqual(self.d['totals']['catalog_included'],708)
         self.assertEqual(len(self.d['relations']),619)
         rels={r['id']:r for r in self.d['relations']}
         for key,source,target in [

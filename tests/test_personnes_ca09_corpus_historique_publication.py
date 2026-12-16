@@ -78,7 +78,7 @@ class TestCA09CorpusHistorique(unittest.TestCase):
         old['fonctions_liees'].update(sources=18,attestations=382,autorites_reliees=92)
         self.assertEqual(new,old)
         self.assertEqual(v.qualified_personnes_blobs(new),v.PERSONNES_CA09_HISTORIQUE_BLOBS)
-        self.assertEqual(v.verify_personnes(),set(v.PERSONNES_CA09_HISTORIQUE_BLOBS))
+        self.assertEqual(v.verify_personnes('d0478274cc72a8ca01d8935cf88ca8d3588bd327'),set(v.PERSONNES_CA09_HISTORIQUE_BLOBS))
         self.assertEqual(v.qualified_personnes_blobs(v.PERSONNES_CA09_MANIFEST),v.PERSONNES_CA09_BLOBS)
         self.assertEqual(v.qualified_personnes_blobs(v.PERSONNES_CA09_ANNUAIRES_MANIFEST),v.PERSONNES_CA09_ANNUAIRES_BLOBS)
         self.assertEqual({k for k in v.PERSONNES_CA09_ANNUAIRES_BLOBS if v.PERSONNES_CA09_ANNUAIRES_BLOBS[k]!=v.PERSONNES_CA09_HISTORIQUE_BLOBS[k]}, {'docs/data/personnes.json','docs/data/personnes-fonctions.json'})

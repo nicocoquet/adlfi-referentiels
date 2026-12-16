@@ -21,7 +21,7 @@ def blob(raw):
 class Publication168(unittest.TestCase):
     def test_exact_delta(self):
         proof=json.loads(REPORT.read_bytes())
-        raw=(ROOT/'docs/data/organismes.json').read_bytes()
+        raw=subprocess.check_output(['git','show','54630438ac986527a1542fe3a50c5bd86fb0b73d'+':docs/data/organismes.json'],cwd=ROOT)
         self.assertEqual(sha(raw),'c428c9b74e3ca8e0e8fd8ccf2afacee02d949086755107f6ad0861ec5a27ebf1')
         self.assertEqual(sha(raw),proof['export_sha256'])
         self.assertEqual(blob(raw),proof['export_git_blob'])
@@ -85,7 +85,7 @@ class Publication168(unittest.TestCase):
             self.assertEqual(raw,resources[path].encode('utf-8'),path)
         schema=json.loads((ROOT/'docs/schemas/organismes.schema.json').read_bytes())
         Draft202012Validator(schema).validate(json.loads((ROOT/'docs/data/organismes.json').read_bytes()))
-        current=json.loads((ROOT/'docs/data/manifest.json').read_bytes())
+        current=json.loads(subprocess.check_output(['git','show','54630438ac986527a1542fe3a50c5bd86fb0b73d'+':docs/data/manifest.json'],cwd=ROOT))
         previous=json.loads(subprocess.check_output(['git','show',BASE+':docs/data/manifest.json'],cwd=ROOT))
         previous['modules']['organismes'].update(version_maitre='1.68',data_schema='0.4.0',
                                                  source_sha256=proof['candidate_sha256'])
