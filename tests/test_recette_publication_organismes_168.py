@@ -54,7 +54,10 @@ class Publication168(unittest.TestCase):
         html_path='docs/organismes/index.html'
         for path,expected in proof['resources_git_blobs'].items():
             self.assertEqual(blob(resources[path].encode('utf-8')),expected,path)
-        pair=tuple(blob((ROOT/path).read_bytes()) for path in (js_path,html_path))
+        # Le témoin 1.68 conserve exactement ses ressources, indépendamment de 1.69.
+        def historical_resource(path):
+            return subprocess.check_output(['git','show','54630438ac986527a1542fe3a50c5bd86fb0b73d:'+path],cwd=ROOT)
+        pair=tuple(blob(historical_resource(path)) for path in (js_path,html_path))
         initial=tuple(proof['resources_git_blobs'][path] for path in (js_path,html_path))
         migrated=('bc6ba6170ee220bd8729caf950d090059a4de779','30ccdea53e0684065608ca75059b05a4ed78f407')
         self.assertIn(pair,(initial,migrated),'Paire de ressources Organismes non qualifiée')
@@ -78,7 +81,7 @@ class Publication168(unittest.TestCase):
                     self.assertEqual(resources[path].count(before),1,(path,before))
                     resources[path]=resources[path].replace(before,after,1)
         for path,expected in proof['resources_git_blobs'].items():
-            raw=(ROOT/path).read_bytes()
+            raw=historical_resource(path)
             if pair==migrated and path in (js_path,html_path):
                 expected=migrated[(js_path,html_path).index(path)]
             self.assertEqual(blob(raw),expected,path)

@@ -592,11 +592,27 @@
     const csv='\ufeff'+[cols,...dataRows].map(row=>row.map(cell).join(';')).join('\r\n');
     let url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='adlfi-referentiels-organismes-selection.csv';document.body.append(a);a.click();a.remove();URL.revokeObjectURL(url);
   }
-  function init(d){
+  async function init(d){
     data=d;records=d.authorities;recordById=new Map(records.map(x=>[x.id,x]));relsById=new Map();
     const currentVersion=String(d.provenance?.source_filename||'').match(/^AdlFI_referentiel_(\d+)-(\d+(?:[A-Z]\d*)?)_/);
     const versionNode=$('#dataset-version');
-    if(versionNode)versionNode.textContent=currentVersion?currentVersion[1]+'.'+currentVersion[2]:'Non précisée';
+    let version=currentVersion?currentVersion[1]+'.'+currentVersion[2]:null;
+    // Un maître de recette peut porter un nom non versionné. Le manifeste
+    // fait foi uniquement si sa provenance correspond au catalogue chargé.
+    if(!version){
+      try{
+        const response=await fetch('../data/manifest.json',{cache:'no-store'});
+        if(response.ok){
+          const m=(await response.json()).modules?.organismes;
+          const source=d.provenance?.source_sha256;
+          if(m && /^[a-f0-9]{64}$/.test(source||'') && m.source_sha256===source &&
+             m.data_schema===d.schema_version && /^\d+\.\d+(?:[A-Z]\d*)?$/.test(m.version_maitre||'')){
+            version=m.version_maitre;
+          }
+        }
+      }catch{/* Sans manifeste concordant, ne pas inventer de version. */}
+    }
+    if(versionNode)versionNode.textContent=version||'Non précisée';
     indexIdentityAliases(d.aliases||[]);
     d.relations.forEach(x=>{if(!relsById.has(x.source))relsById.set(x.source,[]);relsById.get(x.source).push(x)});
     indexEvolutions(d.relations);

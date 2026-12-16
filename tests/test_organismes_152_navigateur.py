@@ -55,7 +55,7 @@ def main():
             assert modal.locator(f'button.attachment-link[data-detail="{unverified}"]').count()==0
 
         # Garance 1.68 : liens, absence de ligne vide, recherche et CSV.
-        if VERSION == '1.68':
+        if VERSION in ('1.68','1.69'):
             import csv
             prefix='https://rdf.archives-nationales.culture.gouv.fr/agent/'
             for ident,code in [('ORG-0315','003970'),('SER-0205','005170'),

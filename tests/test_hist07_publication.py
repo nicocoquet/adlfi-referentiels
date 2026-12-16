@@ -35,6 +35,14 @@ class PublicationHIST07(unittest.TestCase):
         for k in ('relations','locations','aliases'):self.assertEqual(a[k],b[k],k)
         self.assertIsNone(after['ORG-0774']['classification']['sector'])
         schema=json.loads((ROOT/'docs/schemas/organismes.schema.json').read_bytes());Draft202012Validator(schema).validate(b)
+    def test_organismes_resources(self):
+        expected={
+            'docs/assets/organismes.js':'189161396efb4cf6775acdcebe96d44dba5a8153',
+            'docs/organismes/index.html':'e34f0866dc4548bf0f49c8484084fa28084fb9bd',
+        }
+        for path, digest in expected.items():
+            raw=(ROOT/path).read_bytes()
+            self.assertEqual(hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest(),digest,path)
     def test_cross_catalogues(self):
         from recette.territoires import verifier_organismes_independant as v
         v.verify_organismes();self.assertEqual(v.verify_personnes(),set(v.PERSONNES_HIST07_BLOBS))
