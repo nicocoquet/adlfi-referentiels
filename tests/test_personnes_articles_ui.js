@@ -5,6 +5,10 @@ const fs=require('node:fs');
 const vm=require('node:vm');
 const path=require('node:path');
 const source=fs.readFileSync(path.join(__dirname,'../docs/assets/personnes.js'),'utf8');
+const modules=['personnes-editoriales.js','personnes-relations.js'].map(n=>fs.readFileSync(path.join(__dirname,'../docs/assets',n),'utf8'));
+const emptyEditorial=()=>({dataset:'adlfi-referentiels/personnes-fonctions-editoriales',schema_version:'0.1.0',publication_status:'PUBLIC_PILOT',attestations:[],mandats_direction:[],totals:{attestations:0,mandats:0,autorites:0}});
+const emptyRelations=()=>({dataset:'adlfi-referentiels/personnes-relations-institutionnelles',schema_version:'0.1.0',publication_status:'PUBLIC_PILOT',relations:[],totals:{relations:0,employment:0,affiliation:0,authorities:0,organisations:0}});
+const readData=n=>JSON.parse(fs.readFileSync(path.join(__dirname,'../docs/data',n+'.json'),'utf8'));
 
 class Element {
   constructor(tag,text=''){
@@ -61,7 +65,7 @@ const supplement=()=>({
     {article_id:'heurist:1519:73:718',person_id:'PER-000001',role:'collaborateur',position_in_role:1}
   ]
 });
-async function renderWith(optional, status=200, profile=base, functions=null){
+async function renderWith(optional, status=200, profile=base, functions=null, ed=emptyEditorial(), rel=emptyRelations(), org={authorities:[]}){
   const nodes=new Map();
   const document={
     querySelector(selector){
@@ -80,9 +84,14 @@ async function renderWith(optional, status=200, profile=base, functions=null){
       json:async()=>optional
     };
     if(url.endsWith('/personnes-fonctions.json'))return {ok:!!functions,status:functions?200:404,json:async()=>functions};
+    if(url.endsWith('/personnes-fonctions-editoriales.json'))return {ok:true,status:200,json:async()=>ed};
+    if(url.endsWith('/personnes-relations-institutionnelles.json'))return {ok:true,status:200,json:async()=>rel};
+    if(url.endsWith('/organismes.json'))return {ok:true,status:200,json:async()=>org};
     throw new Error('URL fetch inattendue : '+url);
   };
-  vm.runInNewContext(source,{document,fetch,URL,Intl,Promise,Set,Map,console});
+  const ctx=vm.createContext({document,fetch,URL,Intl,Promise,Set,Map,console,location:{hostname:'nicocoquet.github.io'}});
+  for(const module of modules)vm.runInContext(module,ctx);
+  vm.runInContext(source,ctx);
   await new Promise(resolve=>setImmediate(resolve));
   return nodes;
 }
@@ -139,7 +148,7 @@ async function renderWith(optional, status=200, profile=base, functions=null){
   assert.ok(galliaCard,'L’autorité sans notice AdlFI doit être affichée');
   assert.match(collectText(galliaCard),/Article de test/);
   assert.match(collectText(galliaCard),/Collaborateur/);
-  assert.doesNotMatch(collectText(galliaCard),/Consulter les notices AdlFI liées/);
+  assert.doesNotMatch(collectText(galliaCard),/Consulter les notices AdlFI/);
   assert.match(extra.get('#per-results').textContent,/2 autorités.*4 contributions/);
 
   const absent=await renderWith(null,404);
@@ -161,25 +170,25 @@ async function renderWith(optional, status=200, profile=base, functions=null){
       institution_id:null,territory_id:null,validation:'validated'}]
   });
   const functional=await renderWith(supplement(),200,functionalPeople,functionalData());
-  assert.equal(functional.get('#per-cards').children.length,2);
-  assert.match(collectText(functional.get('#per-cards')),/Fonctions institutionnelles attestées/);
-  assert.match(collectText(functional.get('#per-cards')),/Ressort fictif/);
-  assert.match(functional.get('#per-results').textContent,/3 contributions.*1 attestations fonctionnelles/);
+  assert.equal(functional.get('#per-cards').children.length,1,'Fonctions seules exclues par défaut');
   assert.equal(functional.get('#per-function-field').hidden,false);
   assert.match(functional.get('#per-intro-counts').textContent,/2 autorités documentées/);
   const toggle=functional.get('#per-functions-only');
   toggle.events.change({target:{checked:true}});
-  assert.equal(functional.get('#per-cards').children.length,1);
-  assert.match(collectText(functional.get('#per-cards')),/Personne Fonction uniquement/);
-  assert.match(functional.get('#per-results').textContent,/0 contribution/);
+  assert.equal(functional.get('#per-cards').children.length,2,'Inclusion additive');
+  assert.match(collectText(functional.get('#per-cards')),/Fonctions institutionnelles/);
+  assert.match(collectText(functional.get('#per-cards')),/Ressort fictif/);
+  assert.match(functional.get('#per-results').textContent,/3 contributions.*1 attestations fonctionnelles/);
   const role=collectNodes(functional.get('#per-role-facets'),'input').find(x=>x.value==='adlfi:');
   role.checked=true;role.events.change();
-  assert.match(functional.get('#per-results').textContent,/0 autorité/);
+  assert.match(functional.get('#per-results').textContent,/2 autorités.*1 contribution/);
   functional.get('#per-reset').events.click();
-  assert.equal(functional.get('#per-cards').children.length,2);
-  functional.get('#per-query').events.input({target:{value:'ressort fictif'}});
   assert.equal(functional.get('#per-cards').children.length,1);
-  // Le résumé regroupe les mêmes fonctions documentaires, jamais les mandats.
+  functional.get('#per-query').events.input({target:{value:'ressort fictif'}});
+  assert.match(functional.get('#per-results').textContent,/0 autorité/);
+  toggle.events.change({target:{checked:true}});
+  assert.match(functional.get('#per-results').textContent,/1 autorité.*0 contribution/);
+  // La section dépliable condense les fonctions documentaires, jamais les mandats.
   const summaryData=functionalData();
   const first=summaryData.attestations[0];
   first.source_scope='8';
@@ -198,19 +207,21 @@ async function renderWith(optional, status=200, profile=base, functions=null){
   );
   summaryData.totals={sources:4,attestations:6,authorities:1};
   const summarized=await renderWith(supplement(),200,functionalPeople,summaryData);
+  summarized.get('#per-functions-only').events.change({target:{checked:true}});
   const summaryCards=summarized.get('#per-cards').children;
   const summaryCard=summaryCards.find(x=>collectText(x).includes('Personne Fonction uniquement'));
-  const summaryZone=summaryCard.children.find(x=>x.className==='per-function-summary');
-  assert.ok(summaryZone,'Le résumé doit être directement accessible sous le nom');
-  assert.ok(summaryCard.children.indexOf(summaryZone)<summaryCard.children.findIndex(x=>x.className==='per-idlogos'));
-  assert.equal(summaryZone.children.length,3,'Séries et rôles distincts ; mentions non qualifiées exclues');
-  const summaryLines=summaryZone.children.map(x=>x.children.map(n=>n.textContent).join(''));
-  assert.ok(summaryLines.includes('Directeur de la 8ᵉ circonscription préhistorique (publ. 1952, 1956)'));
-  assert.ok(summaryLines.includes('Directeur de la 8ᵉ circonscription historique (publ. 1952)'));
-  assert.ok(summaryLines.includes('Adjoint au directeur de la 8ᵉ circonscription préhistorique (publ. 1956)'));
-  assert.doesNotMatch(collectText(summaryZone),/1980|1952[–-]1956/);
-  assert.match(collectText(summaryCard),/Fonctions institutionnelles attestées.*6/);
-  assert.match(collectText(summaryCard),/Contact non qualifié/);
+  assert.ok(summaryCard);
+  assert.ok(!summaryCard.children.some(x=>x.className==='per-function-summary'),'Pas de résumé sous le nom');
+  const section=summaryCard.children.find(x=>x.tag==='details'&&collectText(x).startsWith('Fonctions institutionnelles'));
+  assert.ok(section,'Section fonctionnelle dépliable');
+  const summaryLines=collectNodes(section,'li').map(collectText);
+  assert.equal(summaryLines.length,4,'Séries, rôles et mentions distincts ; doublons regroupés');
+  assert.ok(summaryLines.some(x=>x.includes('Direction de la 8ᵉ circonscription des Antiquités préhistoriques (1952, 1956)')));
+  assert.ok(summaryLines.some(x=>x.includes('Direction de la 8ᵉ circonscription des Antiquités historiques (1952)')));
+  assert.ok(summaryLines.some(x=>x.includes('Adjoint au directeur · 8ᵉ circonscription des Antiquités préhistoriques (1956)')));
+  assert.doesNotMatch(collectText(section),/1952[–-]1956/);
+  assert.match(collectText(section),/Contact non qualifié/);
+  assert.doesNotMatch(collectText(section),/Source répétée|Source fictive/);
   const ordinaryCard=summaryCards.find(x=>x!==summaryCard);
   assert.ok(!ordinaryCard.children.some(x=>x.className==='per-function-summary'));
   const mentionOnly=functionalData();
@@ -233,11 +244,20 @@ async function renderWith(optional, status=200, profile=base, functions=null){
   const realPeople=JSON.parse(fs.readFileSync(path.join(__dirname,'../docs/data/personnes.json'),'utf8'));
   const realArticles=JSON.parse(fs.readFileSync(path.join(__dirname,'../docs/data/personnes-articles.json'),'utf8'));
   const realFunctions=JSON.parse(fs.readFileSync(path.join(__dirname,'../docs/data/personnes-fonctions.json'),'utf8'));
-  const live=await renderWith(realArticles,200,()=>realPeople,realFunctions);
+  const live=await renderWith(realArticles,200,()=>realPeople,realFunctions,readData('personnes-fonctions-editoriales'),readData('personnes-relations-institutionnelles'),readData('organismes'));
+  const biblioIds=new Set([...realPeople.contributions,...realArticles.contributions].map(x=>x.person_id));
+  assert.equal(live.get('#per-cards').children.length,biblioIds.size,'Filtrage bibliographique par défaut');
+  live.get('#per-functions-only').events.change({target:{checked:true}});
+  live.get('#per-editorial-only').events.change({target:{checked:true}});
   const liveCards=live.get('#per-cards');
   // Les effectifs affichés doivent suivre les catalogues publiés et non rester
   // figés sur le troisième lot ; les jalons antérieurs restent contrôlés ci-dessous.
   assert.equal(liveCards.children.length,realPeople.totals.authorities);
+  const editorialOnly=liveCards.children.find(x=>collectText(x).includes('PER-001540'));
+  assert.ok(editorialOnly,'Nouvelle autorité éditoriale visible avec inclusion');
+  assert.match(collectText(editorialOnly),/Fonctions éditoriales/);
+  const affiliated=liveCards.children.find(x=>collectText(x).includes('PER-000243'));
+  assert.ok(collectNodes(affiliated,'a').some(a=>a.href==='../organismes/#ORG-0601'),'Lien HARTIS');
   assert.ok(liveCards.children.length>=602,'Le quatrième lot de 160 PER doit rester publié');
   assert.ok(liveCards.children.length>=802,'Le cinquième lot de 200 PER doit rester publié');
   assert.equal(realPeople.totals.contributions,1980,'Les contributions AdlFI restent constantes');
@@ -249,7 +269,7 @@ async function renderWith(optional, status=200, profile=base, functions=null){
   assert.ok(newPerson,'Une nouvelle autorité bibliographique doit apparaître');
   assert.match(collectText(newPerson),/Christine Oberlin/);
   assert.match(collectText(newPerson),/Gallia/);
-  assert.doesNotMatch(collectText(newPerson),/Consulter les notices AdlFI liées/);
+  assert.doesNotMatch(collectText(newPerson),/Consulter les notices AdlFI/);
   const noUrlPerson=liveCards.children.find(x=>collectText(x).includes('PER-000231'));
   assert.ok(noUrlPerson,'La fiche contenant un article dépourvu d’URL doit apparaître');
   const noUrlTitle='Découverte de la tombe d\'un oculiste à Lyon';
@@ -260,7 +280,7 @@ async function renderWith(optional, status=200, profile=base, functions=null){
   assert.ok(secondPilot,'Une autorité du deuxième pilote Heurist doit apparaître');
   assert.match(collectText(secondPilot),/Frédérique Blaizot/);
   assert.match(collectText(secondPilot),/Gallia/);
-  assert.doesNotMatch(collectText(secondPilot),/Consulter les notices AdlFI liées/);
+  assert.doesNotMatch(collectText(secondPilot),/Consulter les notices AdlFI/);
   const oldNoUrl=liveCards.children.find(x=>collectText(x).includes('PER-000312'));
   assert.ok(oldNoUrl,'La fiche du nouveau pilote liée à un article sans URL doit apparaître');
   assert.match(collectText(oldNoUrl),/XIIe Circonscription \[préhistorique\]/);
@@ -276,7 +296,7 @@ async function renderWith(optional, status=200, profile=base, functions=null){
   assert.ok(thirdPilot,'La première autorité du troisième pilote Heurist doit apparaître');
   assert.match(collectText(thirdPilot),/Aurélia Borvon/);
   assert.match(collectText(thirdPilot),/Gallia/);
-  assert.doesNotMatch(collectText(thirdPilot),/Consulter les notices AdlFI liées/);
+  assert.doesNotMatch(collectText(thirdPilot),/Consulter les notices AdlFI/);
   const thirdNoUrl=liveCards.children.find(x=>collectText(x).includes('PER-000442'));
   assert.ok(thirdNoUrl,'La dernière autorité du troisième pilote doit apparaître');
   const missingLinkRef=collectNodes(thirdNoUrl,'li').find(x=>
@@ -300,11 +320,11 @@ async function renderWith(optional, status=200, profile=base, functions=null){
   const fourthFirst=liveCards.children.find(x=>collectText(x).includes('PER-000443'));
   assert.ok(fourthFirst,'La première autorité du quatrième lot doit être affichée');
   assert.match(collectText(fourthFirst),/Yves Desfossés/);
-  assert.doesNotMatch(collectText(fourthFirst),/Consulter les notices AdlFI liées/);
+  assert.doesNotMatch(collectText(fourthFirst),/Consulter les notices AdlFI/);
   const fourthLast=liveCards.children.find(x=>collectText(x).includes('PER-000602'));
   assert.ok(fourthLast,'La dernière autorité du quatrième lot doit être affichée');
   assert.match(collectText(fourthLast),/Laurent Klaric/);
-  assert.doesNotMatch(collectText(fourthLast),/Consulter les notices AdlFI liées/);
+  assert.doesNotMatch(collectText(fourthLast),/Consulter les notices AdlFI/);
   // Cinquième lot : 200 autorités exclusivement bibliographiques.
   const fifthAuthorities=realPeople.authorities.filter(x=>{
     const num=Number(x.id.replace('PER-',''));
@@ -324,8 +344,8 @@ async function renderWith(optional, status=200, profile=base, functions=null){
   assert.ok(fifthFirst && fifthLast,'Les autorités extrêmes du cinquième lot doivent apparaître');
   assert.match(collectText(fifthFirst),/Claude Constantin/);
   assert.match(collectText(fifthLast),/Philippe Guillerault/);
-  assert.doesNotMatch(collectText(fifthFirst),/Consulter les notices AdlFI liées/);
-  assert.doesNotMatch(collectText(fifthLast),/Consulter les notices AdlFI liées/);
+  assert.doesNotMatch(collectText(fifthFirst),/Consulter les notices AdlFI/);
+  assert.doesNotMatch(collectText(fifthLast),/Consulter les notices AdlFI/);
   // Sixième lot : 200 autorités exclusivement bibliographiques, sans notices fictives.
   const sixthAuthorities=realPeople.authorities.filter(x=>{
     const num=Number(x.id.replace('PER-',''));
@@ -345,8 +365,8 @@ async function renderWith(optional, status=200, profile=base, functions=null){
   assert.ok(sixthFirst && sixthLast,'Les autorités extrêmes du sixième lot doivent apparaître');
   assert.match(collectText(sixthFirst),/Jean Le Gall/);
   assert.match(collectText(sixthLast),/Amable Audin/);
-  assert.doesNotMatch(collectText(sixthFirst),/Consulter les notices AdlFI liées/);
-  assert.doesNotMatch(collectText(sixthLast),/Consulter les notices AdlFI liées/);
+  assert.doesNotMatch(collectText(sixthFirst),/Consulter les notices AdlFI/);
+  assert.doesNotMatch(collectText(sixthLast),/Consulter les notices AdlFI/);
   assert.match(collectText(sixthFirst),/Gallia Préhistoire/);
   // Septième lot : 200 autorités exclusivement bibliographiques, sans notices fictives.
   const seventhAuthorities=realPeople.authorities.filter(x=>{
@@ -367,8 +387,8 @@ async function renderWith(optional, status=200, profile=base, functions=null){
   assert.ok(seventhFirst && seventhLast,'Les autorités extrêmes du septième lot doivent apparaître');
   assert.match(collectText(seventhFirst),/Guillaume Asselin/);
   assert.match(collectText(seventhLast),/Sandrine Paradis-Grenouillet/);
-  assert.doesNotMatch(collectText(seventhFirst),/Consulter les notices AdlFI liées/);
-  assert.doesNotMatch(collectText(seventhLast),/Consulter les notices AdlFI liées/);
+  assert.doesNotMatch(collectText(seventhFirst),/Consulter les notices AdlFI/);
+  assert.doesNotMatch(collectText(seventhLast),/Consulter les notices AdlFI/);
   assert.match(collectText(seventhFirst),/Gallia/);
   // Huitième lot : 200 autorités exclusivement bibliographiques, sans notices fictives.
   const eighthAuthorities=realPeople.authorities.filter(x=>{
@@ -389,8 +409,8 @@ async function renderWith(optional, status=200, profile=base, functions=null){
   assert.ok(eighthFirst && eighthLast,'Les autorités extrêmes du huitième lot doivent apparaître');
   assert.match(collectText(eighthFirst),/Benoît Mille/);
   assert.match(collectText(eighthLast),/Richard Boudet/);
-  assert.doesNotMatch(collectText(eighthFirst),/Consulter les notices AdlFI liées/);
-  assert.doesNotMatch(collectText(eighthLast),/Consulter les notices AdlFI liées/);
+  assert.doesNotMatch(collectText(eighthFirst),/Consulter les notices AdlFI/);
+  assert.doesNotMatch(collectText(eighthLast),/Consulter les notices AdlFI/);
   const eighthNoUrl=liveCards.children.find(x=>collectText(x).includes('PER-001235'));
   const eighthNoUrlArticle=collectNodes(eighthNoUrl,'li').find(x=>
     collectText(x).includes('Développement et abandon d') && collectText(x).includes('Sains-du-Nord'));

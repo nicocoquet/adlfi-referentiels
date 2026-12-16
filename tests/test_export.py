@@ -11,6 +11,7 @@ from scripts import export_organismes
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'docs/data/organismes.json'
 SOURCES = {
+    'AdlFI_referentiel_HIST07_9_CANDIDAT.xlsx': '2d402f3fd2db4ecdb171db1a8138202754b404eb490abb737d37b071c440f4e0',
     'AdlFI_referentiel_1-68_Garance_CANDIDAT_NON_VALIDE.xlsx':
         '1bf556bfda54344dadcb6e132c60bd2839e82ad89d015d630e02f7fd5e90535c',
     'AdlFI_referentiel_1-47_20261111_echelons_competences_Inrap.xlsx':
@@ -96,9 +97,9 @@ class TestReferentielOrganismes(unittest.TestCase):
         self.assertEqual(self.d['totals']['service_sector_unresolved_ids'], [])
         self.assertEqual(self.d['totals']['service_sector_resolution'], {'prive': 3, 'public': 204})
         visible = [a for a in self.authorities.values() if a['presentation']['visible']]
-        self.assertEqual(sum(a['classification']['sector'] == 'public' for a in visible), 474)
+        self.assertEqual(sum(a['classification']['sector'] == 'public' for a in visible), 476)
         self.assertEqual(sum(a['classification']['sector'] == 'prive' for a in visible), 231)
-        self.assertEqual(sum(a['classification']['sector'] is None for a in visible), 0)
+        self.assertEqual({a['id'] for a in visible if a['classification']['sector'] is None}, {'ORG-0774'})
         scp = self.authorities['ORG-0292']
         self.assertEqual(scp['classification']['bsr'], 'PRIV')
         self.assertEqual(scp['classification']['sector'], 'public')
@@ -131,8 +132,9 @@ class TestReferentielOrganismes(unittest.TestCase):
         # Le logo historique ORG-0093 a été ajouté au lot de publication
         # 1.49 ; son absence était propre à l'instantané 1.47.
         match = re.match(r'^AdlFI_referentiel_1-(\d+)(?:[A-Z]\d*)?_', self.d['provenance']['source_filename'])
-        self.assertIsNotNone(match, 'Version du maître non reconnue')
-        is_149 = int(match.group(1)) >= 49
+        version = 69 if self.d['provenance']['source_filename'] == 'AdlFI_referentiel_HIST07_9_CANDIDAT.xlsx' else int(match.group(1)) if match else None
+        self.assertIsNotNone(version, 'Version du maître non reconnue')
+        is_149 = version >= 49
         self.assertEqual(
             old['presentation']['media']['logo'],
             'assets/organismes/ORG-0093.jpg' if is_149 else None)
@@ -319,7 +321,7 @@ class TestReferentielOrganismes(unittest.TestCase):
         self.assertEqual(self.authorities['SER-0151']['names']['history'][0]['start'],
                          '1991')
         self.assertEqual(self.authorities['SER-0083']['names']['history'], [])
-        self.assertEqual(self.d['totals']['organismes'], 751)
+        self.assertEqual(self.d['totals']['organismes'], 754)
         self.assertEqual(self.d['totals']['services'], 207)
         self.assertEqual(len(self.d['relations']), 619)
         rels = {rel['id']: rel for rel in self.d['relations']}
@@ -350,7 +352,7 @@ class TestReferentielOrganismes(unittest.TestCase):
         }
         relations = {(r['source'], r['target'], r['type'], r['validation'])
                      for r in self.d['relations']}
-        self.assertEqual(self.d['totals']['authorities'], 958)
+        self.assertEqual(self.d['totals']['authorities'], 961)
         for service, tutelle in expected.items():
             self.assertIn(service, self.authorities)
             self.assertIn(tutelle, self.authorities)

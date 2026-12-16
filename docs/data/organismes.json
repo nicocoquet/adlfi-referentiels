@@ -2,16 +2,16 @@
   "schema_version": "0.4.0",
   "dataset": "adlfi-referentiels/organismes",
   "provenance": {
-    "source_filename": "AdlFI_referentiel_1-68_Garance_CANDIDAT_NON_VALIDE.xlsx",
-    "source_sha256": "1bf556bfda54344dadcb6e132c60bd2839e82ad89d015d630e02f7fd5e90535c",
-    "exported_at_utc": "2026-12-09T00:00:00+00:00",
+    "source_filename": "AdlFI_referentiel_HIST07_9_CANDIDAT.xlsx",
+    "source_sha256": "2d402f3fd2db4ecdb171db1a8138202754b404eb490abb737d37b071c440f4e0",
+    "exported_at_utc": null,
     "caution": "Villes déclarées non géocodées ; seules les relations validées sont présentées comme établies. Les statuts historiques non validés sont signalés comme provisoires. Le secteur des SER est déduit des rattachements validés, sauf attribution directe documentée dans le maître pour des services historiques, sans attribuer ce secteur à une date donnée. L’échelon institutionnel des SER est résolu par les rattachements validés applicables, indépendamment du périmètre de compétence."
   },
   "totals": {
-    "authorities": 958,
-    "organismes": 751,
+    "authorities": 961,
+    "organismes": 754,
     "services": 207,
-    "catalog_included": 705,
+    "catalog_included": 708,
     "catalog_excluded": 253,
     "service_sector_resolution": {
       "prive": 3,
@@ -128,7 +128,7 @@
       },
       "names": {
         "preferred": "Arkemine – Recherche & archéologie préventive",
-        "acronym": "Arkemine",
+        "acronym": null,
         "other_acronyms": [],
         "historical_free_text": null,
         "history": [],
@@ -827,7 +827,7 @@
       },
       "names": {
         "preferred": "Paléotime – Archéologie préventive",
-        "acronym": "Paléotime",
+        "acronym": null,
         "other_acronyms": [],
         "historical_free_text": null,
         "history": [],
@@ -5389,7 +5389,7 @@
       },
       "names": {
         "preferred": "Hadès – Bureau d’investigations archéologiques",
-        "acronym": "Hadès",
+        "acronym": null,
         "other_acronyms": [],
         "historical_free_text": null,
         "history": [],
@@ -11451,8 +11451,8 @@
         }
       },
       "names": {
-        "preferred": "JCB Lyannaj – Ingénierie du patrimoine et du tourisme culturels",
-        "acronym": "JCB Lyannaj",
+        "preferred": "JCB Lyannaj",
+        "acronym": null,
         "other_acronyms": [],
         "historical_free_text": null,
         "history": [],
@@ -13092,7 +13092,7 @@
       },
       "names": {
         "preferred": "Ausonius — Institut de recherche sur l’Antiquité et le Moyen Âge",
-        "acronym": "Ausonius",
+        "acronym": null,
         "other_acronyms": [],
         "historical_free_text": null,
         "history": [],
@@ -13777,7 +13777,7 @@
       },
       "names": {
         "preferred": "La Diana : Société archéologique et historique du Forez",
-        "acronym": "La Diana",
+        "acronym": null,
         "other_acronyms": [],
         "historical_free_text": null,
         "history": [],
@@ -22829,7 +22829,7 @@
       },
       "names": {
         "preferred": "Communauté d’agglomération Amiens Métropole",
-        "acronym": "Amiens Métropole",
+        "acronym": null,
         "other_acronyms": [],
         "historical_free_text": null,
         "history": [],
@@ -27000,7 +27000,7 @@
       },
       "names": {
         "preferred": "Communauté d’agglomération Cap Calaisis – Terre d’Opale",
-        "acronym": "Cap Calaisis",
+        "acronym": null,
         "other_acronyms": [],
         "historical_free_text": null,
         "history": [],
@@ -32589,7 +32589,7 @@
       },
       "names": {
         "preferred": "LandArc – Expertise et valorisation archéologique",
-        "acronym": "LandArc",
+        "acronym": null,
         "other_acronyms": [],
         "historical_free_text": null,
         "history": [],
@@ -35670,7 +35670,7 @@
       },
       "names": {
         "preferred": "Archéosciences Bordeaux : Matériaux, Temps, Images et Sociétés",
-        "acronym": "Archéosciences Bordeaux",
+        "acronym": null,
         "other_acronyms": [],
         "historical_free_text": null,
         "history": [],
@@ -38663,7 +38663,7 @@
       },
       "names": {
         "preferred": "Archisub – Archéologie et images subaquatiques",
-        "acronym": "Archisub",
+        "acronym": null,
         "other_acronyms": [],
         "historical_free_text": null,
         "history": [],
@@ -43588,7 +43588,7 @@
       },
       "names": {
         "preferred": "Association ADERA",
-        "acronym": "ADERA",
+        "acronym": null,
         "other_acronyms": [],
         "historical_free_text": null,
         "history": [],
@@ -44274,7 +44274,7 @@
       },
       "names": {
         "preferred": "Communauté d’agglomération Reims Métropole (avant 2013)",
-        "acronym": "Reims Métropole",
+        "acronym": null,
         "other_acronyms": [],
         "historical_free_text": null,
         "history": [],
@@ -44341,7 +44341,7 @@
       },
       "names": {
         "preferred": "Communauté d’agglomération Reims Métropole (2013–2016)",
-        "acronym": "Reims Métropole",
+        "acronym": null,
         "other_acronyms": [],
         "historical_free_text": null,
         "history": [],
@@ -44408,7 +44408,7 @@
       },
       "names": {
         "preferred": "Communauté d’agglomération de l’Artois",
-        "acronym": "Artois Comm.",
+        "acronym": null,
         "other_acronyms": [],
         "historical_free_text": null,
         "history": [],
@@ -44475,7 +44475,7 @@
       },
       "names": {
         "preferred": "Communauté d’agglomération de Béthune-Bruay-Nœux et environs",
-        "acronym": "Artois Comm.",
+        "acronym": null,
         "other_acronyms": [],
         "historical_free_text": null,
         "history": [],
@@ -45341,8 +45341,8 @@
         }
       },
       "names": {
-        "preferred": "Association d’archéologie Belisama",
-        "acronym": "Belisama",
+        "preferred": "Belisama",
+        "acronym": null,
         "other_acronyms": [],
         "historical_free_text": null,
         "history": [],
@@ -45405,8 +45405,8 @@
         }
       },
       "names": {
-        "preferred": "Association GraF&MERS",
-        "acronym": "GraF&MERS",
+        "preferred": "GraF&MERS",
+        "acronym": null,
         "other_acronyms": [],
         "historical_free_text": null,
         "history": [],
@@ -47368,7 +47368,7 @@
       },
       "names": {
         "preferred": "Bureau d’études géologiques TÉTHYS",
-        "acronym": "TÉTHYS",
+        "acronym": null,
         "other_acronyms": [],
         "historical_free_text": null,
         "history": [],
@@ -47561,8 +47561,8 @@
         }
       },
       "names": {
-        "preferred": "Terra novA (prospection géophysique)",
-        "acronym": "Terra novA",
+        "preferred": "Terra novA",
+        "acronym": null,
         "other_acronyms": [],
         "historical_free_text": null,
         "history": [],
@@ -49329,7 +49329,7 @@
       },
       "names": {
         "preferred": "Laboratoire de chrono-écologie",
-        "acronym": "Chrono-écologie",
+        "acronym": null,
         "other_acronyms": [],
         "historical_free_text": null,
         "history": [],
@@ -50998,7 +50998,7 @@
         "ror": null,
         "rnsr": null,
         "idref": null,
-        "wikidata": null,
+        "wikidata": "https://www.wikidata.org/wiki/Q2994162",
         "lab": null,
         "garance": null
       },
@@ -51007,7 +51007,7 @@
         "cities_label": null,
         "locations": []
       },
-      "website": null,
+      "website": "https://www.culture.gouv.fr/thematiques/archeologie/acteurs-formations/les-instances-scientifiques-de-l-archeologie/le-conseil-national-de-la-recherche-archeologique",
       "usage": {
         "affiliations_linked": 0,
         "affiliations_validated": 0,
@@ -51018,7 +51018,7 @@
         "end_missing": false,
         "city_unrecorded": true,
         "country_unrecorded": false,
-        "no_website": true
+        "no_website": false
       }
     },
     {
@@ -51083,6 +51083,198 @@
         "city_unrecorded": true,
         "country_unrecorded": false,
         "no_website": true
+      }
+    },
+    {
+      "id": "ORG-0773",
+      "kind": "ORG",
+      "validation": {
+        "status": "a_verifier",
+        "established": false
+      },
+      "presentation": {
+        "catalog": "inclure",
+        "visible": true,
+        "media": {
+          "image": null,
+          "logo": null
+        }
+      },
+      "names": {
+        "preferred": "University of Birmingham",
+        "acronym": "UoB",
+        "other_acronyms": [],
+        "historical_free_text": null,
+        "history": [],
+        "legal_status_history": []
+      },
+      "classification": {
+        "type": "universite",
+        "bsr": "UNIV",
+        "sector": "public",
+        "level": null,
+        "level_origin": null,
+        "territorial_competence": null
+      },
+      "activity": {
+        "active": true,
+        "start": null,
+        "end": null,
+        "catalog": "inclure"
+      },
+      "identifiers": {
+        "ror": "https://ror.org/03angcq70",
+        "rnsr": null,
+        "idref": null,
+        "wikidata": "https://www.wikidata.org/wiki/Q223429",
+        "lab": null,
+        "garance": null
+      },
+      "geography": {
+        "institutional_country_iso2": "GB",
+        "cities_label": "Birmingham",
+        "locations": []
+      },
+      "website": "https://www.birmingham.ac.uk/",
+      "usage": {
+        "affiliations_linked": 0,
+        "affiliations_validated": 0,
+        "source_occurrences_linked": 0
+      },
+      "quality": {
+        "activity_unknown": false,
+        "end_missing": false,
+        "city_unrecorded": false,
+        "country_unrecorded": false,
+        "no_website": false
+      }
+    },
+    {
+      "id": "ORG-0774",
+      "kind": "ORG",
+      "validation": {
+        "status": "a_verifier",
+        "established": false
+      },
+      "presentation": {
+        "catalog": "inclure",
+        "visible": true,
+        "media": {
+          "image": null,
+          "logo": null
+        }
+      },
+      "names": {
+        "preferred": "Histoire, arts, cultures des sociétés anciennes, médiévales et modernes",
+        "acronym": "sociAMM",
+        "other_acronyms": [],
+        "historical_free_text": null,
+        "history": [],
+        "legal_status_history": []
+      },
+      "classification": {
+        "type": "laboratoire",
+        "bsr": "LAB",
+        "sector": null,
+        "level": null,
+        "level_origin": null,
+        "territorial_competence": null
+      },
+      "activity": {
+        "active": true,
+        "start": "2009",
+        "end": null,
+        "catalog": "inclure"
+      },
+      "identifiers": {
+        "ror": null,
+        "rnsr": null,
+        "idref": null,
+        "wikidata": null,
+        "lab": null,
+        "garance": null
+      },
+      "geography": {
+        "institutional_country_iso2": "BE",
+        "cities_label": "Bruxelles",
+        "locations": []
+      },
+      "website": "https://sociamm.phisoc.ulb.be/",
+      "usage": {
+        "affiliations_linked": 0,
+        "affiliations_validated": 0,
+        "source_occurrences_linked": 0
+      },
+      "quality": {
+        "activity_unknown": false,
+        "end_missing": false,
+        "city_unrecorded": false,
+        "country_unrecorded": false,
+        "no_website": false
+      }
+    },
+    {
+      "id": "ORG-0775",
+      "kind": "ORG",
+      "validation": {
+        "status": "a_verifier",
+        "established": false
+      },
+      "presentation": {
+        "catalog": "inclure",
+        "visible": true,
+        "media": {
+          "image": null,
+          "logo": null
+        }
+      },
+      "names": {
+        "preferred": "Rome et ses renaissances : arts, archéologie, littératures et philosophie",
+        "acronym": null,
+        "other_acronyms": [],
+        "historical_free_text": null,
+        "history": [],
+        "legal_status_history": []
+      },
+      "classification": {
+        "type": "laboratoire",
+        "bsr": "LAB",
+        "sector": "public",
+        "level": null,
+        "level_origin": null,
+        "territorial_competence": null
+      },
+      "activity": {
+        "active": true,
+        "start": null,
+        "end": null,
+        "catalog": "inclure"
+      },
+      "identifiers": {
+        "ror": "https://ror.org/011hja523",
+        "rnsr": "200615327N",
+        "idref": null,
+        "wikidata": "https://www.wikidata.org/wiki/Q51780242",
+        "lab": "UR 4081",
+        "garance": null
+      },
+      "geography": {
+        "institutional_country_iso2": "FR",
+        "cities_label": "Paris",
+        "locations": []
+      },
+      "website": "https://www.sorbonne-universite.fr/structures-de-recherche/rome-et-ses-renaissances-art-archeologie-litteratures-et-philosophie",
+      "usage": {
+        "affiliations_linked": 0,
+        "affiliations_validated": 0,
+        "source_occurrences_linked": 0
+      },
+      "quality": {
+        "activity_unknown": false,
+        "end_missing": false,
+        "city_unrecorded": false,
+        "country_unrecorded": false,
+        "no_website": false
       }
     },
     {

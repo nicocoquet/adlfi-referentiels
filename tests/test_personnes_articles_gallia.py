@@ -250,6 +250,10 @@ class TestPiloteGalliaV02Publication(unittest.TestCase):
         functions = json.loads((ROOT / "docs/data/personnes-fonctions.json").read_text(encoding="utf-8"))
         qualified = {a["person_id"] for a in functions["attestations"]
                      if a["validation"] == "validated" and a["function_code"] != "named_contact_unqualified"}
+        # Une autorité peut être admise par une attestation ou un mandat éditorial public.
+        ed = json.loads((ROOT / "docs/data/personnes-fonctions-editoriales.json").read_bytes())
+        self.assertEqual(ed["publication_status"], "PUBLIC_PILOT")
+        editorial = {a["person_id"] for a in ed["attestations"] + ed["mandats_direction"]}
         all_people = {a["id"] for a in self.persons["authorities"]}
         self.assertEqual(len(all_people), len(self.persons["authorities"]))
         self.assertEqual(self.persons["schema_version"], "0.6.0")
@@ -259,7 +263,7 @@ class TestPiloteGalliaV02Publication(unittest.TestCase):
             with self.subTest(per=per):
                 self.assertEqual(authority["contributions_count"], count)
                 if count == 0:
-                    self.assertIn(per, gallia_people | qualified)
+                    self.assertIn(per, gallia_people | qualified | editorial)
 
     def test_manifest_bibliographique(self):
         obj = self.articles

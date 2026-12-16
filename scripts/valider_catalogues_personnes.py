@@ -14,6 +14,7 @@ from projeter_personnes_fonctions_ca09 import (
     blob_sha, regulariser_bnf_base, regulariser_doi_base,
 )
 from valider_personnes_fonctions import validate
+from valider_hist07_public import validate_public
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE_BLOBS = {
@@ -103,7 +104,18 @@ def check(root=ROOT, transitional=False):
     require(not errors, "\n".join(errors))
     # Les cibles non nulles nécessiteront un résolveur explicite des deux référentiels.
     # Pour le pilote, refuser de les admettre sans contrôle plutôt que les ignorer.
-    validate(people, bibliography, functions)
+    editorial_ids = None
+    if "fonctions_editoriales" in module or "relations_institutionnelles" in module:
+        ed = read(data / "personnes-fonctions-editoriales.json")
+        rel = read(data / "personnes-relations-institutionnelles.json")
+        org = read(data / "organismes.json")
+        editorial_ids = validate_public(people, ed, rel, org)
+        for key, payload, expected in (
+            ("fonctions_editoriales", ed, {"attestations":ed["totals"]["attestations"],"mandats":ed["totals"]["mandats"],"autorites_reliees":ed["totals"]["autorites"]}),
+            ("relations_institutionnelles", rel, {"relations":rel["totals"]["relations"],"emplois":rel["totals"]["employment"],"affiliations":rel["totals"]["affiliation"],"autorites_reliees":rel["totals"]["authorities"],"organismes_relies":rel["totals"]["organisations"]}),
+        ):
+            require(module[key]["data_schema"] == payload["schema_version"] and all(module[key][k] == v for k,v in expected.items()), "Manifeste HIST07 : " + key)
+    validate(people, bibliography, functions, editorial_ids=editorial_ids)
     check_manifest(module, people, bibliography, functions)
     return {"mode": "PUBLIC_STRICT", "personnes": people["totals"],
             "bibliographie": bibliography["totals"], "fonctions": functions["totals"]}

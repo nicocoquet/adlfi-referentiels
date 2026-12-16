@@ -75,7 +75,8 @@ def main():
         "docs/organismes/index.html":"7138e6f05c6c6ca649c822c4aa826a3335d3d679",
     }
     # Livraison 1.68 : trois ressources exactement qualifiées par la recette privée.
-    if json.loads((ROOT/MAN).read_bytes())["modules"]["organismes"]["version_maitre"] == "1.68":
+    version_organismes=json.loads((ROOT/MAN).read_bytes())["modules"]["organismes"]["version_maitre"]
+    if version_organismes in ("1.68","1.69"):
         organismes_ui = {
             "docs/assets/organismes.js":"cbeb781ebbf08565c99d9b1c253612bd94697fe6",
             "docs/organismes/index.html":"508fb0d1dd0c7b03116441af764cbd2afff5a441",
@@ -90,6 +91,10 @@ def main():
         if (js_blob,html_blob)==("bc6ba6170ee220bd8729caf950d090059a4de779","30ccdea53e0684065608ca75059b05a4ed78f407"):
             organismes_ui["docs/assets/organismes.js"]=js_blob
             organismes_ui["docs/organismes/index.html"]=html_blob
+        if version_organismes=="1.69":
+            # HIST07 : résolution de la version via le manifeste concordant.
+            organismes_ui["docs/assets/organismes.js"]="189161396efb4cf6775acdcebe96d44dba5a8153"
+            organismes_ui["docs/organismes/index.html"]="e34f0866dc4548bf0f49c8484084fa28084fb9bd"
     if changed.intersection(organismes_ui):
         require(set(organismes_ui)<=changed,"Livraison interface Organismes incomplète")
         for path,blob in organismes_ui.items():
@@ -111,8 +116,8 @@ def main():
                 "docs/lieux/index.html":"a05c048d5802e77efc1f90e4ad2ed597d60fbb2a",
                 "docs/assets/lieux-multiechelon.js":"e8fefbea839b09298b4243723a05e7e82fbc31f4",
                 "docs/assets/territoires.js":"3a53daad6a2a5712cc4aae7042bd93042683b730",
-                "docs/assets/organismes.js":"bc6ba6170ee220bd8729caf950d090059a4de779",
-                "docs/organismes/index.html":"30ccdea53e0684065608ca75059b05a4ed78f407",
+                "docs/assets/organismes.js":organismes_ui["docs/assets/organismes.js"] if version_organismes=="1.69" else "bc6ba6170ee220bd8729caf950d090059a4de779",
+                "docs/organismes/index.html":organismes_ui["docs/organismes/index.html"] if version_organismes=="1.69" else "30ccdea53e0684065608ca75059b05a4ed78f407",
             }.items():
                 require(subprocess.check_output(["git","hash-object",path],cwd=ROOT,text=True).strip()==blob,"Interface REG1991.56B3 non qualifiée : "+path)
         bm=json.loads((ROOT/beta_manifest).read_bytes())

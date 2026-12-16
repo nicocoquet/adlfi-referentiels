@@ -1,0 +1,4539 @@
+{
+  "dataset": "adlfi-referentiels/personnes-fonctions-editoriales",
+  "schema_version": "0.1.0",
+  "publication_status": "PUBLIC_PILOT",
+  "scope_note": "Gallia : mentions annuelles attestées jusqu’en 2026 et mandats de direction. Les périodes regroupent les millésimes consécutifs ; les bornes exactes de mandat ne sont pas déduites des mentions annuelles. La continuité est une qualification éditoriale de la dernière période attestée, non une attestation future.",
+  "attestations": [
+    {
+      "id": "ED-GALLIA-COM-PER-000329-1986",
+      "person_id": "PER-000329",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1986,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000337-1986",
+      "person_id": "PER-000337",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1986,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000497-1986",
+      "person_id": "PER-000497",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1986,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000627-1986",
+      "person_id": "PER-000627",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1986,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000922-1986",
+      "person_id": "PER-000922",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1986,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001538-1986",
+      "person_id": "PER-001538",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1986,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000171-1987",
+      "person_id": "PER-000171",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1987,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000327-1987",
+      "person_id": "PER-000327",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1987,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000549-1987",
+      "person_id": "PER-000549",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1987,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000627-1987",
+      "person_id": "PER-000627",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1987,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000922-1987",
+      "person_id": "PER-000922",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1987,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000930-1987",
+      "person_id": "PER-000930",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1987,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001051-1987",
+      "person_id": "PER-001051",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1987,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001054-1987",
+      "person_id": "PER-001054",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1987,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001056-1987",
+      "person_id": "PER-001056",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1987,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001165-1987",
+      "person_id": "PER-001165",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1987,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001171-1987",
+      "person_id": "PER-001171",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1987,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001535-1987",
+      "person_id": "PER-001535",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1987,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001543-1987",
+      "person_id": "PER-001543",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1987,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001544-1987",
+      "person_id": "PER-001544",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1987,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000171-1988",
+      "person_id": "PER-000171",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1988,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000327-1988",
+      "person_id": "PER-000327",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1988,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000549-1988",
+      "person_id": "PER-000549",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1988,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000627-1988",
+      "person_id": "PER-000627",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1988,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000922-1988",
+      "person_id": "PER-000922",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1988,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000930-1988",
+      "person_id": "PER-000930",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1988,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001051-1988",
+      "person_id": "PER-001051",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1988,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001054-1988",
+      "person_id": "PER-001054",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1988,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001056-1988",
+      "person_id": "PER-001056",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1988,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001165-1988",
+      "person_id": "PER-001165",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1988,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001171-1988",
+      "person_id": "PER-001171",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1988,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001535-1988",
+      "person_id": "PER-001535",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1988,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001543-1988",
+      "person_id": "PER-001543",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1988,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001544-1988",
+      "person_id": "PER-001544",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1988,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000171-1989",
+      "person_id": "PER-000171",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1989,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000327-1989",
+      "person_id": "PER-000327",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1989,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000549-1989",
+      "person_id": "PER-000549",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1989,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000627-1989",
+      "person_id": "PER-000627",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1989,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000922-1989",
+      "person_id": "PER-000922",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1989,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000930-1989",
+      "person_id": "PER-000930",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1989,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001051-1989",
+      "person_id": "PER-001051",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1989,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001054-1989",
+      "person_id": "PER-001054",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1989,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001056-1989",
+      "person_id": "PER-001056",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1989,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001165-1989",
+      "person_id": "PER-001165",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1989,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001171-1989",
+      "person_id": "PER-001171",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1989,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001535-1989",
+      "person_id": "PER-001535",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1989,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001543-1989",
+      "person_id": "PER-001543",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1989,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001544-1989",
+      "person_id": "PER-001544",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1989,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000171-1990",
+      "person_id": "PER-000171",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1990,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000327-1990",
+      "person_id": "PER-000327",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1990,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000549-1990",
+      "person_id": "PER-000549",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1990,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000627-1990",
+      "person_id": "PER-000627",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1990,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000922-1990",
+      "person_id": "PER-000922",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1990,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000930-1990",
+      "person_id": "PER-000930",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1990,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001051-1990",
+      "person_id": "PER-001051",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1990,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001054-1990",
+      "person_id": "PER-001054",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1990,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001056-1990",
+      "person_id": "PER-001056",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1990,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001165-1990",
+      "person_id": "PER-001165",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1990,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001171-1990",
+      "person_id": "PER-001171",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1990,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001535-1990",
+      "person_id": "PER-001535",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1990,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001543-1990",
+      "person_id": "PER-001543",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1990,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001544-1990",
+      "person_id": "PER-001544",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1990,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000171-1991",
+      "person_id": "PER-000171",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1991,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000327-1991",
+      "person_id": "PER-000327",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1991,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000549-1991",
+      "person_id": "PER-000549",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1991,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000627-1991",
+      "person_id": "PER-000627",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1991,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000922-1991",
+      "person_id": "PER-000922",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1991,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000930-1991",
+      "person_id": "PER-000930",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1991,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001051-1991",
+      "person_id": "PER-001051",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1991,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001054-1991",
+      "person_id": "PER-001054",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1991,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001056-1991",
+      "person_id": "PER-001056",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1991,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001165-1991",
+      "person_id": "PER-001165",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1991,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001535-1991",
+      "person_id": "PER-001535",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1991,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001543-1991",
+      "person_id": "PER-001543",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1991,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001544-1991",
+      "person_id": "PER-001544",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1991,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000044-1992",
+      "person_id": "PER-000044",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1992,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000171-1992",
+      "person_id": "PER-000171",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1992,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000327-1992",
+      "person_id": "PER-000327",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1992,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000549-1992",
+      "person_id": "PER-000549",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1992,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000627-1992",
+      "person_id": "PER-000627",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1992,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000922-1992",
+      "person_id": "PER-000922",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1992,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000930-1992",
+      "person_id": "PER-000930",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1992,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001051-1992",
+      "person_id": "PER-001051",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1992,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001054-1992",
+      "person_id": "PER-001054",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1992,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001055-1992",
+      "person_id": "PER-001055",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1992,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001056-1992",
+      "person_id": "PER-001056",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1992,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001543-1992",
+      "person_id": "PER-001543",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1992,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001544-1992",
+      "person_id": "PER-001544",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1992,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000044-1993",
+      "person_id": "PER-000044",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1993,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000083-1993",
+      "person_id": "PER-000083",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1993,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000171-1993",
+      "person_id": "PER-000171",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1993,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000327-1993",
+      "person_id": "PER-000327",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1993,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000549-1993",
+      "person_id": "PER-000549",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1993,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000627-1993",
+      "person_id": "PER-000627",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1993,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000922-1993",
+      "person_id": "PER-000922",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1993,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000930-1993",
+      "person_id": "PER-000930",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1993,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001051-1993",
+      "person_id": "PER-001051",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1993,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001054-1993",
+      "person_id": "PER-001054",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1993,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001055-1993",
+      "person_id": "PER-001055",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1993,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001056-1993",
+      "person_id": "PER-001056",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1993,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001543-1993",
+      "person_id": "PER-001543",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1993,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001544-1993",
+      "person_id": "PER-001544",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1993,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001547-1993",
+      "person_id": "PER-001547",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1993,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000044-1994",
+      "person_id": "PER-000044",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1994,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000083-1994",
+      "person_id": "PER-000083",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1994,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000171-1994",
+      "person_id": "PER-000171",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1994,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000327-1994",
+      "person_id": "PER-000327",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1994,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000437-1994",
+      "person_id": "PER-000437",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1994,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000549-1994",
+      "person_id": "PER-000549",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1994,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000627-1994",
+      "person_id": "PER-000627",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1994,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000922-1994",
+      "person_id": "PER-000922",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1994,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000930-1994",
+      "person_id": "PER-000930",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1994,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001051-1994",
+      "person_id": "PER-001051",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1994,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001054-1994",
+      "person_id": "PER-001054",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1994,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001055-1994",
+      "person_id": "PER-001055",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1994,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001056-1994",
+      "person_id": "PER-001056",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1994,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001543-1994",
+      "person_id": "PER-001543",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1994,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001544-1994",
+      "person_id": "PER-001544",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1994,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001547-1994",
+      "person_id": "PER-001547",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1994,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000044-1995",
+      "person_id": "PER-000044",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1995,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000083-1995",
+      "person_id": "PER-000083",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1995,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000281-1995",
+      "person_id": "PER-000281",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1995,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000437-1995",
+      "person_id": "PER-000437",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1995,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000543-1995",
+      "person_id": "PER-000543",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1995,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000627-1995",
+      "person_id": "PER-000627",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1995,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001055-1995",
+      "person_id": "PER-001055",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1995,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001075-1995",
+      "person_id": "PER-001075",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1995,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001541-1995",
+      "person_id": "PER-001541",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1995,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001544-1995",
+      "person_id": "PER-001544",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1995,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001547-1995",
+      "person_id": "PER-001547",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1995,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000044-1996",
+      "person_id": "PER-000044",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1996,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000083-1996",
+      "person_id": "PER-000083",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1996,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000281-1996",
+      "person_id": "PER-000281",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1996,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000437-1996",
+      "person_id": "PER-000437",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1996,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000543-1996",
+      "person_id": "PER-000543",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1996,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000627-1996",
+      "person_id": "PER-000627",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1996,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001055-1996",
+      "person_id": "PER-001055",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1996,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001075-1996",
+      "person_id": "PER-001075",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1996,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001541-1996",
+      "person_id": "PER-001541",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1996,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001544-1996",
+      "person_id": "PER-001544",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1996,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001547-1996",
+      "person_id": "PER-001547",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1996,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000083-1997",
+      "person_id": "PER-000083",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1997,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000281-1997",
+      "person_id": "PER-000281",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1997,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000437-1997",
+      "person_id": "PER-000437",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1997,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000543-1997",
+      "person_id": "PER-000543",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1997,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000627-1997",
+      "person_id": "PER-000627",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1997,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001075-1997",
+      "person_id": "PER-001075",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1997,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001537-1997",
+      "person_id": "PER-001537",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1997,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001541-1997",
+      "person_id": "PER-001541",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1997,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001544-1997",
+      "person_id": "PER-001544",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1997,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001547-1997",
+      "person_id": "PER-001547",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1997,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000044-1998",
+      "person_id": "PER-000044",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1998,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000083-1998",
+      "person_id": "PER-000083",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1998,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000281-1998",
+      "person_id": "PER-000281",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1998,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000437-1998",
+      "person_id": "PER-000437",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1998,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000543-1998",
+      "person_id": "PER-000543",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1998,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000627-1998",
+      "person_id": "PER-000627",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1998,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001055-1998",
+      "person_id": "PER-001055",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1998,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001075-1998",
+      "person_id": "PER-001075",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1998,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001537-1998",
+      "person_id": "PER-001537",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1998,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001541-1998",
+      "person_id": "PER-001541",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1998,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001544-1998",
+      "person_id": "PER-001544",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1998,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001547-1998",
+      "person_id": "PER-001547",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1998,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000281-1999",
+      "person_id": "PER-000281",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1999,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000437-1999",
+      "person_id": "PER-000437",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1999,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000543-1999",
+      "person_id": "PER-000543",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1999,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000627-1999",
+      "person_id": "PER-000627",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1999,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001056-1999",
+      "person_id": "PER-001056",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1999,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001065-1999",
+      "person_id": "PER-001065",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1999,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001075-1999",
+      "person_id": "PER-001075",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1999,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001537-1999",
+      "person_id": "PER-001537",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1999,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001541-1999",
+      "person_id": "PER-001541",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1999,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001544-1999",
+      "person_id": "PER-001544",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1999,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001545-1999",
+      "person_id": "PER-001545",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1999,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001547-1999",
+      "person_id": "PER-001547",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 1999,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000281-2000",
+      "person_id": "PER-000281",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2000,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000437-2000",
+      "person_id": "PER-000437",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2000,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000543-2000",
+      "person_id": "PER-000543",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2000,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000627-2000",
+      "person_id": "PER-000627",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2000,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001056-2000",
+      "person_id": "PER-001056",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2000,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001065-2000",
+      "person_id": "PER-001065",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2000,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001075-2000",
+      "person_id": "PER-001075",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2000,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001537-2000",
+      "person_id": "PER-001537",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2000,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001541-2000",
+      "person_id": "PER-001541",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2000,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001542-2000",
+      "person_id": "PER-001542",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2000,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001545-2000",
+      "person_id": "PER-001545",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2000,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001547-2000",
+      "person_id": "PER-001547",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2000,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000281-2001",
+      "person_id": "PER-000281",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2001,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000437-2001",
+      "person_id": "PER-000437",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2001,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000529-2001",
+      "person_id": "PER-000529",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2001,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000543-2001",
+      "person_id": "PER-000543",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2001,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000627-2001",
+      "person_id": "PER-000627",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2001,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001056-2001",
+      "person_id": "PER-001056",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2001,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001065-2001",
+      "person_id": "PER-001065",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2001,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001075-2001",
+      "person_id": "PER-001075",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2001,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001541-2001",
+      "person_id": "PER-001541",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2001,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001542-2001",
+      "person_id": "PER-001542",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2001,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001545-2001",
+      "person_id": "PER-001545",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2001,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001547-2001",
+      "person_id": "PER-001547",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2001,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000281-2002",
+      "person_id": "PER-000281",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2002,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000437-2002",
+      "person_id": "PER-000437",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2002,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000529-2002",
+      "person_id": "PER-000529",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2002,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000543-2002",
+      "person_id": "PER-000543",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2002,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000627-2002",
+      "person_id": "PER-000627",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2002,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001056-2002",
+      "person_id": "PER-001056",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2002,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001065-2002",
+      "person_id": "PER-001065",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2002,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001075-2002",
+      "person_id": "PER-001075",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2002,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001541-2002",
+      "person_id": "PER-001541",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2002,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001542-2002",
+      "person_id": "PER-001542",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2002,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001545-2002",
+      "person_id": "PER-001545",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2002,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001547-2002",
+      "person_id": "PER-001547",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2002,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000281-2003",
+      "person_id": "PER-000281",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2003,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000437-2003",
+      "person_id": "PER-000437",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2003,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000529-2003",
+      "person_id": "PER-000529",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2003,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000543-2003",
+      "person_id": "PER-000543",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2003,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000627-2003",
+      "person_id": "PER-000627",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2003,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001056-2003",
+      "person_id": "PER-001056",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2003,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001065-2003",
+      "person_id": "PER-001065",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2003,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001075-2003",
+      "person_id": "PER-001075",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2003,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001541-2003",
+      "person_id": "PER-001541",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2003,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001542-2003",
+      "person_id": "PER-001542",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2003,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001545-2003",
+      "person_id": "PER-001545",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2003,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001547-2003",
+      "person_id": "PER-001547",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2003,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000281-2004",
+      "person_id": "PER-000281",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2004,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000437-2004",
+      "person_id": "PER-000437",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2004,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000529-2004",
+      "person_id": "PER-000529",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2004,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000543-2004",
+      "person_id": "PER-000543",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2004,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000636-2004",
+      "person_id": "PER-000636",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2004,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001054-2004",
+      "person_id": "PER-001054",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2004,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001065-2004",
+      "person_id": "PER-001065",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2004,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001075-2004",
+      "person_id": "PER-001075",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2004,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001542-2004",
+      "person_id": "PER-001542",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2004,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001545-2004",
+      "person_id": "PER-001545",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2004,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001547-2004",
+      "person_id": "PER-001547",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2004,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000281-2005",
+      "person_id": "PER-000281",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2005,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000437-2005",
+      "person_id": "PER-000437",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2005,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000529-2005",
+      "person_id": "PER-000529",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2005,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000543-2005",
+      "person_id": "PER-000543",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2005,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000636-2005",
+      "person_id": "PER-000636",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2005,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001054-2005",
+      "person_id": "PER-001054",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2005,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001065-2005",
+      "person_id": "PER-001065",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2005,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001075-2005",
+      "person_id": "PER-001075",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2005,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001542-2005",
+      "person_id": "PER-001542",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2005,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001545-2005",
+      "person_id": "PER-001545",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2005,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001547-2005",
+      "person_id": "PER-001547",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2005,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000005-2006",
+      "person_id": "PER-000005",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2006,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000281-2006",
+      "person_id": "PER-000281",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2006,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000437-2006",
+      "person_id": "PER-000437",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2006,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000543-2006",
+      "person_id": "PER-000543",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2006,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000636-2006",
+      "person_id": "PER-000636",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2006,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001054-2006",
+      "person_id": "PER-001054",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2006,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001065-2006",
+      "person_id": "PER-001065",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2006,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001075-2006",
+      "person_id": "PER-001075",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2006,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001542-2006",
+      "person_id": "PER-001542",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2006,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001545-2006",
+      "person_id": "PER-001545",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2006,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001547-2006",
+      "person_id": "PER-001547",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2006,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000005-2007",
+      "person_id": "PER-000005",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2007,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000053-2007",
+      "person_id": "PER-000053",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2007,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000117-2007",
+      "person_id": "PER-000117",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2007,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000137-2007",
+      "person_id": "PER-000137",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2007,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000154-2007",
+      "person_id": "PER-000154",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2007,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000529-2007",
+      "person_id": "PER-000529",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2007,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000636-2007",
+      "person_id": "PER-000636",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2007,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000696-2007",
+      "person_id": "PER-000696",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2007,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001054-2007",
+      "person_id": "PER-001054",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2007,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001095-2007",
+      "person_id": "PER-001095",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2007,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001187-2007",
+      "person_id": "PER-001187",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2007,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001192-2007",
+      "person_id": "PER-001192",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2007,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001237-2007",
+      "person_id": "PER-001237",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2007,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001542-2007",
+      "person_id": "PER-001542",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2007,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001547-2007",
+      "person_id": "PER-001547",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2007,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000055-2008",
+      "person_id": "PER-000055",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2008,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000143-2008",
+      "person_id": "PER-000143",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2008,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000180-2008",
+      "person_id": "PER-000180",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2008,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000258-2008",
+      "person_id": "PER-000258",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2008,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000484-2008",
+      "person_id": "PER-000484",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2008,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000545-2008",
+      "person_id": "PER-000545",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2008,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001192-2008",
+      "person_id": "PER-001192",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2008,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001539-2008",
+      "person_id": "PER-001539",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2008,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001546-2008",
+      "person_id": "PER-001546",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2008,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000002-2009",
+      "person_id": "PER-000002",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2009,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000055-2009",
+      "person_id": "PER-000055",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2009,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000143-2009",
+      "person_id": "PER-000143",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2009,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000180-2009",
+      "person_id": "PER-000180",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2009,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000258-2009",
+      "person_id": "PER-000258",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2009,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000260-2009",
+      "person_id": "PER-000260",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2009,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000273-2009",
+      "person_id": "PER-000273",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2009,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000484-2009",
+      "person_id": "PER-000484",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2009,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000545-2009",
+      "person_id": "PER-000545",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2009,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001192-2009",
+      "person_id": "PER-001192",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2009,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001196-2009",
+      "person_id": "PER-001196",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2009,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001314-2009",
+      "person_id": "PER-001314",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2009,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001546-2009",
+      "person_id": "PER-001546",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2009,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000002-2010",
+      "person_id": "PER-000002",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2010,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000055-2010",
+      "person_id": "PER-000055",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2010,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000143-2010",
+      "person_id": "PER-000143",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2010,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000180-2010",
+      "person_id": "PER-000180",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2010,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000258-2010",
+      "person_id": "PER-000258",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2010,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000260-2010",
+      "person_id": "PER-000260",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2010,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000273-2010",
+      "person_id": "PER-000273",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2010,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000484-2010",
+      "person_id": "PER-000484",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2010,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000545-2010",
+      "person_id": "PER-000545",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2010,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001192-2010",
+      "person_id": "PER-001192",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2010,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001196-2010",
+      "person_id": "PER-001196",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2010,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001314-2010",
+      "person_id": "PER-001314",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2010,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001546-2010",
+      "person_id": "PER-001546",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2010,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000002-2011",
+      "person_id": "PER-000002",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2011,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000055-2011",
+      "person_id": "PER-000055",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2011,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000143-2011",
+      "person_id": "PER-000143",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2011,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000180-2011",
+      "person_id": "PER-000180",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2011,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000258-2011",
+      "person_id": "PER-000258",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2011,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000260-2011",
+      "person_id": "PER-000260",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2011,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000273-2011",
+      "person_id": "PER-000273",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2011,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000484-2011",
+      "person_id": "PER-000484",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2011,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000544-2011",
+      "person_id": "PER-000544",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2011,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000545-2011",
+      "person_id": "PER-000545",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2011,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001192-2011",
+      "person_id": "PER-001192",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2011,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001196-2011",
+      "person_id": "PER-001196",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2011,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001314-2011",
+      "person_id": "PER-001314",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2011,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001546-2011",
+      "person_id": "PER-001546",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2011,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000002-2012",
+      "person_id": "PER-000002",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2012,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000055-2012",
+      "person_id": "PER-000055",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2012,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000143-2012",
+      "person_id": "PER-000143",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2012,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000180-2012",
+      "person_id": "PER-000180",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2012,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000258-2012",
+      "person_id": "PER-000258",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2012,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000260-2012",
+      "person_id": "PER-000260",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2012,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000273-2012",
+      "person_id": "PER-000273",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2012,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000484-2012",
+      "person_id": "PER-000484",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2012,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000544-2012",
+      "person_id": "PER-000544",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2012,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000545-2012",
+      "person_id": "PER-000545",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2012,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001192-2012",
+      "person_id": "PER-001192",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2012,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001196-2012",
+      "person_id": "PER-001196",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2012,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001314-2012",
+      "person_id": "PER-001314",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2012,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001546-2012",
+      "person_id": "PER-001546",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2012,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000002-2013",
+      "person_id": "PER-000002",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2013,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000055-2013",
+      "person_id": "PER-000055",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2013,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000143-2013",
+      "person_id": "PER-000143",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2013,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000180-2013",
+      "person_id": "PER-000180",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2013,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000258-2013",
+      "person_id": "PER-000258",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2013,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000260-2013",
+      "person_id": "PER-000260",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2013,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000273-2013",
+      "person_id": "PER-000273",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2013,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000484-2013",
+      "person_id": "PER-000484",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2013,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000544-2013",
+      "person_id": "PER-000544",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2013,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000545-2013",
+      "person_id": "PER-000545",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2013,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001192-2013",
+      "person_id": "PER-001192",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2013,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001196-2013",
+      "person_id": "PER-001196",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2013,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001546-2013",
+      "person_id": "PER-001546",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2013,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000002-2014",
+      "person_id": "PER-000002",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2014,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000053-2014",
+      "person_id": "PER-000053",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2014,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000055-2014",
+      "person_id": "PER-000055",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2014,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000143-2014",
+      "person_id": "PER-000143",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2014,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000153-2014",
+      "person_id": "PER-000153",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2014,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000180-2014",
+      "person_id": "PER-000180",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2014,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000241-2014",
+      "person_id": "PER-000241",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2014,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000258-2014",
+      "person_id": "PER-000258",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2014,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000260-2014",
+      "person_id": "PER-000260",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2014,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000273-2014",
+      "person_id": "PER-000273",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2014,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000484-2014",
+      "person_id": "PER-000484",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2014,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000544-2014",
+      "person_id": "PER-000544",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2014,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000545-2014",
+      "person_id": "PER-000545",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2014,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001192-2014",
+      "person_id": "PER-001192",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2014,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001546-2014",
+      "person_id": "PER-001546",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2014,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000002-2015",
+      "person_id": "PER-000002",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2015,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000053-2015",
+      "person_id": "PER-000053",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2015,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000055-2015",
+      "person_id": "PER-000055",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2015,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000143-2015",
+      "person_id": "PER-000143",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2015,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000153-2015",
+      "person_id": "PER-000153",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2015,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000180-2015",
+      "person_id": "PER-000180",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2015,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000241-2015",
+      "person_id": "PER-000241",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2015,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000258-2015",
+      "person_id": "PER-000258",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2015,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000260-2015",
+      "person_id": "PER-000260",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2015,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000273-2015",
+      "person_id": "PER-000273",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2015,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000484-2015",
+      "person_id": "PER-000484",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2015,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000544-2015",
+      "person_id": "PER-000544",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2015,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000545-2015",
+      "person_id": "PER-000545",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2015,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001192-2015",
+      "person_id": "PER-001192",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2015,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001546-2015",
+      "person_id": "PER-001546",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2015,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000002-2016",
+      "person_id": "PER-000002",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2016,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000053-2016",
+      "person_id": "PER-000053",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2016,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000055-2016",
+      "person_id": "PER-000055",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2016,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000143-2016",
+      "person_id": "PER-000143",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2016,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000153-2016",
+      "person_id": "PER-000153",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2016,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000180-2016",
+      "person_id": "PER-000180",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2016,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000241-2016",
+      "person_id": "PER-000241",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2016,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000258-2016",
+      "person_id": "PER-000258",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2016,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000260-2016",
+      "person_id": "PER-000260",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2016,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000273-2016",
+      "person_id": "PER-000273",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2016,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000484-2016",
+      "person_id": "PER-000484",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2016,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000544-2016",
+      "person_id": "PER-000544",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2016,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000545-2016",
+      "person_id": "PER-000545",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2016,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001192-2016",
+      "person_id": "PER-001192",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2016,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001546-2016",
+      "person_id": "PER-001546",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2016,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000002-2017",
+      "person_id": "PER-000002",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2017,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000053-2017",
+      "person_id": "PER-000053",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2017,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000055-2017",
+      "person_id": "PER-000055",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2017,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000143-2017",
+      "person_id": "PER-000143",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2017,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000153-2017",
+      "person_id": "PER-000153",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2017,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000180-2017",
+      "person_id": "PER-000180",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2017,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000241-2017",
+      "person_id": "PER-000241",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2017,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000258-2017",
+      "person_id": "PER-000258",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2017,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000260-2017",
+      "person_id": "PER-000260",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2017,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000273-2017",
+      "person_id": "PER-000273",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2017,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000484-2017",
+      "person_id": "PER-000484",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2017,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000544-2017",
+      "person_id": "PER-000544",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2017,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000545-2017",
+      "person_id": "PER-000545",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2017,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001192-2017",
+      "person_id": "PER-001192",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2017,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001546-2017",
+      "person_id": "PER-001546",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2017,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000002-2018",
+      "person_id": "PER-000002",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2018,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000053-2018",
+      "person_id": "PER-000053",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2018,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000055-2018",
+      "person_id": "PER-000055",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2018,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000143-2018",
+      "person_id": "PER-000143",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2018,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000153-2018",
+      "person_id": "PER-000153",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2018,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000180-2018",
+      "person_id": "PER-000180",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2018,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000241-2018",
+      "person_id": "PER-000241",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2018,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000258-2018",
+      "person_id": "PER-000258",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2018,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000260-2018",
+      "person_id": "PER-000260",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2018,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000273-2018",
+      "person_id": "PER-000273",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2018,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000484-2018",
+      "person_id": "PER-000484",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2018,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000544-2018",
+      "person_id": "PER-000544",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2018,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000545-2018",
+      "person_id": "PER-000545",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2018,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001192-2018",
+      "person_id": "PER-001192",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2018,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001546-2018",
+      "person_id": "PER-001546",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2018,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000002-2019",
+      "person_id": "PER-000002",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2019,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000053-2019",
+      "person_id": "PER-000053",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2019,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000055-2019",
+      "person_id": "PER-000055",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2019,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000143-2019",
+      "person_id": "PER-000143",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2019,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000153-2019",
+      "person_id": "PER-000153",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2019,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000180-2019",
+      "person_id": "PER-000180",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2019,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000241-2019",
+      "person_id": "PER-000241",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2019,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000258-2019",
+      "person_id": "PER-000258",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2019,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000260-2019",
+      "person_id": "PER-000260",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2019,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000273-2019",
+      "person_id": "PER-000273",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2019,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000484-2019",
+      "person_id": "PER-000484",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2019,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000544-2019",
+      "person_id": "PER-000544",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2019,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000545-2019",
+      "person_id": "PER-000545",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2019,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001192-2019",
+      "person_id": "PER-001192",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2019,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001546-2019",
+      "person_id": "PER-001546",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2019,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000002-2020",
+      "person_id": "PER-000002",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2020,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000053-2020",
+      "person_id": "PER-000053",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2020,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000055-2020",
+      "person_id": "PER-000055",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2020,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000075-2020",
+      "person_id": "PER-000075",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2020,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000153-2020",
+      "person_id": "PER-000153",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2020,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000180-2020",
+      "person_id": "PER-000180",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2020,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000243-2020",
+      "person_id": "PER-000243",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2020,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000258-2020",
+      "person_id": "PER-000258",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2020,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000260-2020",
+      "person_id": "PER-000260",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2020,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000279-2020",
+      "person_id": "PER-000279",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2020,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000539-2020",
+      "person_id": "PER-000539",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2020,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000545-2020",
+      "person_id": "PER-000545",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2020,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001192-2020",
+      "person_id": "PER-001192",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2020,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001254-2020",
+      "person_id": "PER-001254",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2020,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001490-2020",
+      "person_id": "PER-001490",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2020,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001546-2020",
+      "person_id": "PER-001546",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2020,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000002-2021",
+      "person_id": "PER-000002",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2021,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000053-2021",
+      "person_id": "PER-000053",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2021,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000055-2021",
+      "person_id": "PER-000055",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2021,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000075-2021",
+      "person_id": "PER-000075",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2021,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000153-2021",
+      "person_id": "PER-000153",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2021,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000180-2021",
+      "person_id": "PER-000180",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2021,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000243-2021",
+      "person_id": "PER-000243",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2021,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000258-2021",
+      "person_id": "PER-000258",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2021,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000260-2021",
+      "person_id": "PER-000260",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2021,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000279-2021",
+      "person_id": "PER-000279",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2021,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000539-2021",
+      "person_id": "PER-000539",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2021,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000545-2021",
+      "person_id": "PER-000545",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2021,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001192-2021",
+      "person_id": "PER-001192",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2021,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001254-2021",
+      "person_id": "PER-001254",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2021,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001490-2021",
+      "person_id": "PER-001490",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2021,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001546-2021",
+      "person_id": "PER-001546",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2021,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000002-2022",
+      "person_id": "PER-000002",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2022,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000053-2022",
+      "person_id": "PER-000053",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2022,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000055-2022",
+      "person_id": "PER-000055",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2022,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000075-2022",
+      "person_id": "PER-000075",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2022,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000153-2022",
+      "person_id": "PER-000153",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2022,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000180-2022",
+      "person_id": "PER-000180",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2022,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000243-2022",
+      "person_id": "PER-000243",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2022,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000258-2022",
+      "person_id": "PER-000258",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2022,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000260-2022",
+      "person_id": "PER-000260",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2022,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000279-2022",
+      "person_id": "PER-000279",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2022,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000539-2022",
+      "person_id": "PER-000539",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2022,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000545-2022",
+      "person_id": "PER-000545",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2022,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001192-2022",
+      "person_id": "PER-001192",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2022,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001254-2022",
+      "person_id": "PER-001254",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2022,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001490-2022",
+      "person_id": "PER-001490",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2022,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001546-2022",
+      "person_id": "PER-001546",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2022,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000002-2023",
+      "person_id": "PER-000002",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2023,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000053-2023",
+      "person_id": "PER-000053",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2023,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000055-2023",
+      "person_id": "PER-000055",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2023,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000075-2023",
+      "person_id": "PER-000075",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2023,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000153-2023",
+      "person_id": "PER-000153",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2023,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000180-2023",
+      "person_id": "PER-000180",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2023,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000243-2023",
+      "person_id": "PER-000243",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2023,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000258-2023",
+      "person_id": "PER-000258",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2023,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000260-2023",
+      "person_id": "PER-000260",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2023,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000279-2023",
+      "person_id": "PER-000279",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2023,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000539-2023",
+      "person_id": "PER-000539",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2023,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000545-2023",
+      "person_id": "PER-000545",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2023,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001192-2023",
+      "person_id": "PER-001192",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2023,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001254-2023",
+      "person_id": "PER-001254",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2023,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001490-2023",
+      "person_id": "PER-001490",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2023,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001546-2023",
+      "person_id": "PER-001546",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2023,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000053-2024",
+      "person_id": "PER-000053",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2024,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000055-2024",
+      "person_id": "PER-000055",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2024,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000075-2024",
+      "person_id": "PER-000075",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2024,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000153-2024",
+      "person_id": "PER-000153",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2024,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000243-2024",
+      "person_id": "PER-000243",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2024,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000258-2024",
+      "person_id": "PER-000258",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2024,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000260-2024",
+      "person_id": "PER-000260",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2024,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000279-2024",
+      "person_id": "PER-000279",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2024,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000343-2024",
+      "person_id": "PER-000343",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2024,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000538-2024",
+      "person_id": "PER-000538",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2024,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000539-2024",
+      "person_id": "PER-000539",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2024,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000545-2024",
+      "person_id": "PER-000545",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2024,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001254-2024",
+      "person_id": "PER-001254",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2024,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001490-2024",
+      "person_id": "PER-001490",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2024,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001536-2024",
+      "person_id": "PER-001536",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2024,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001540-2024",
+      "person_id": "PER-001540",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2024,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001546-2024",
+      "person_id": "PER-001546",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2024,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000053-2025",
+      "person_id": "PER-000053",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2025,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000055-2025",
+      "person_id": "PER-000055",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2025,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000075-2025",
+      "person_id": "PER-000075",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2025,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000153-2025",
+      "person_id": "PER-000153",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2025,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000243-2025",
+      "person_id": "PER-000243",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2025,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000258-2025",
+      "person_id": "PER-000258",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2025,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000260-2025",
+      "person_id": "PER-000260",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2025,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000279-2025",
+      "person_id": "PER-000279",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2025,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000343-2025",
+      "person_id": "PER-000343",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2025,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000538-2025",
+      "person_id": "PER-000538",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2025,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000539-2025",
+      "person_id": "PER-000539",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2025,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000545-2025",
+      "person_id": "PER-000545",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2025,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001254-2025",
+      "person_id": "PER-001254",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2025,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001490-2025",
+      "person_id": "PER-001490",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2025,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001536-2025",
+      "person_id": "PER-001536",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2025,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001540-2025",
+      "person_id": "PER-001540",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2025,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001546-2025",
+      "person_id": "PER-001546",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2025,
+      "continuite": false
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000053-2026",
+      "person_id": "PER-000053",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2026,
+      "continuite": true
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000055-2026",
+      "person_id": "PER-000055",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2026,
+      "continuite": true
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000075-2026",
+      "person_id": "PER-000075",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2026,
+      "continuite": true
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000153-2026",
+      "person_id": "PER-000153",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2026,
+      "continuite": true
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000243-2026",
+      "person_id": "PER-000243",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2026,
+      "continuite": true
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000258-2026",
+      "person_id": "PER-000258",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2026,
+      "continuite": true
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000260-2026",
+      "person_id": "PER-000260",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2026,
+      "continuite": true
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000279-2026",
+      "person_id": "PER-000279",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2026,
+      "continuite": true
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000343-2026",
+      "person_id": "PER-000343",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2026,
+      "continuite": true
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000538-2026",
+      "person_id": "PER-000538",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2026,
+      "continuite": true
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000539-2026",
+      "person_id": "PER-000539",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2026,
+      "continuite": true
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-000545-2026",
+      "person_id": "PER-000545",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2026,
+      "continuite": true
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001254-2026",
+      "person_id": "PER-001254",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2026,
+      "continuite": true
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001490-2026",
+      "person_id": "PER-001490",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2026,
+      "continuite": true
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001536-2026",
+      "person_id": "PER-001536",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2026,
+      "continuite": true
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001540-2026",
+      "person_id": "PER-001540",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2026,
+      "continuite": true
+    },
+    {
+      "id": "ED-GALLIA-COM-PER-001546-2026",
+      "person_id": "PER-001546",
+      "revue": "Gallia",
+      "fonction": "membre_comite_redaction",
+      "millesime": 2026,
+      "continuite": true
+    }
+  ],
+  "mandats_direction": [
+    {
+      "id": "H07-DIR-01",
+      "person_id": "PER-000926",
+      "revue": "Gallia",
+      "fonction": "direction_revue",
+      "annee_debut": 1943,
+      "annee_fin": 1961,
+      "date_debut": null,
+      "date_fin": "1961-06-23",
+      "precision_debut": "annee",
+      "precision_fin": "jour"
+    },
+    {
+      "id": "H07-DIR-02",
+      "person_id": "PER-000329",
+      "revue": "Gallia",
+      "fonction": "direction_revue",
+      "annee_debut": 1961,
+      "annee_fin": 1986,
+      "date_debut": null,
+      "date_fin": null,
+      "precision_debut": "annee",
+      "precision_fin": "annee"
+    },
+    {
+      "id": "H07-DIR-03",
+      "person_id": "PER-001051",
+      "revue": "Gallia",
+      "fonction": "direction_revue",
+      "annee_debut": 1986,
+      "annee_fin": 1994,
+      "date_debut": null,
+      "date_fin": null,
+      "precision_debut": "annee",
+      "precision_fin": "annee"
+    },
+    {
+      "id": "H07-DIR-04",
+      "person_id": "PER-000437",
+      "revue": "Gallia",
+      "fonction": "direction_revue",
+      "annee_debut": 1994,
+      "annee_fin": 2001,
+      "date_debut": null,
+      "date_fin": null,
+      "precision_debut": "annee",
+      "precision_fin": "annee"
+    },
+    {
+      "id": "H07-DIR-05",
+      "person_id": "PER-001547",
+      "revue": "Gallia",
+      "fonction": "direction_revue",
+      "annee_debut": 2001,
+      "annee_fin": 2007,
+      "date_debut": null,
+      "date_fin": null,
+      "precision_debut": "annee",
+      "precision_fin": "annee"
+    },
+    {
+      "id": "H07-DIR-06",
+      "person_id": "PER-000545",
+      "revue": "Gallia",
+      "fonction": "direction_revue",
+      "annee_debut": 2008,
+      "annee_fin": 2015,
+      "date_debut": null,
+      "date_fin": null,
+      "precision_debut": "annee",
+      "precision_fin": "annee"
+    },
+    {
+      "id": "H07-DIR-07",
+      "person_id": "PER-000055",
+      "revue": "Gallia",
+      "fonction": "direction_revue",
+      "annee_debut": 2015,
+      "annee_fin": 2023,
+      "date_debut": null,
+      "date_fin": null,
+      "precision_debut": "annee",
+      "precision_fin": "annee"
+    },
+    {
+      "id": "H07-DIR-08",
+      "person_id": "PER-000279",
+      "revue": "Gallia",
+      "fonction": "direction_revue",
+      "annee_debut": 2024,
+      "annee_fin": 2025,
+      "date_debut": null,
+      "date_fin": null,
+      "precision_debut": "annee",
+      "precision_fin": "annee"
+    },
+    {
+      "id": "H07-DIR-09",
+      "person_id": "PER-001540",
+      "revue": "Gallia",
+      "fonction": "direction_revue",
+      "annee_debut": 2026,
+      "annee_fin": null,
+      "date_debut": null,
+      "date_fin": null,
+      "precision_debut": "annee",
+      "precision_fin": "ouverte"
+    }
+  ],
+  "totals": {
+    "attestations": 552,
+    "mandats": 9,
+    "autorites": 70
+  }
+}

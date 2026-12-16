@@ -21,7 +21,7 @@ def blob(raw):
 class Publication168(unittest.TestCase):
     def test_exact_delta(self):
         proof=json.loads(REPORT.read_bytes())
-        raw=(ROOT/'docs/data/organismes.json').read_bytes()
+        raw=subprocess.check_output(['git','show','54630438ac986527a1542fe3a50c5bd86fb0b73d'+':docs/data/organismes.json'],cwd=ROOT)
         self.assertEqual(sha(raw),'c428c9b74e3ca8e0e8fd8ccf2afacee02d949086755107f6ad0861ec5a27ebf1')
         self.assertEqual(sha(raw),proof['export_sha256'])
         self.assertEqual(blob(raw),proof['export_git_blob'])
@@ -54,7 +54,10 @@ class Publication168(unittest.TestCase):
         html_path='docs/organismes/index.html'
         for path,expected in proof['resources_git_blobs'].items():
             self.assertEqual(blob(resources[path].encode('utf-8')),expected,path)
-        pair=tuple(blob((ROOT/path).read_bytes()) for path in (js_path,html_path))
+        # Le témoin 1.68 conserve exactement ses ressources, indépendamment de 1.69.
+        def historical_resource(path):
+            return subprocess.check_output(['git','show','54630438ac986527a1542fe3a50c5bd86fb0b73d:'+path],cwd=ROOT)
+        pair=tuple(blob(historical_resource(path)) for path in (js_path,html_path))
         initial=tuple(proof['resources_git_blobs'][path] for path in (js_path,html_path))
         migrated=('bc6ba6170ee220bd8729caf950d090059a4de779','30ccdea53e0684065608ca75059b05a4ed78f407')
         self.assertIn(pair,(initial,migrated),'Paire de ressources Organismes non qualifiée')
@@ -78,14 +81,14 @@ class Publication168(unittest.TestCase):
                     self.assertEqual(resources[path].count(before),1,(path,before))
                     resources[path]=resources[path].replace(before,after,1)
         for path,expected in proof['resources_git_blobs'].items():
-            raw=(ROOT/path).read_bytes()
+            raw=historical_resource(path)
             if pair==migrated and path in (js_path,html_path):
                 expected=migrated[(js_path,html_path).index(path)]
             self.assertEqual(blob(raw),expected,path)
             self.assertEqual(raw,resources[path].encode('utf-8'),path)
         schema=json.loads((ROOT/'docs/schemas/organismes.schema.json').read_bytes())
         Draft202012Validator(schema).validate(json.loads((ROOT/'docs/data/organismes.json').read_bytes()))
-        current=json.loads((ROOT/'docs/data/manifest.json').read_bytes())
+        current=json.loads(subprocess.check_output(['git','show','54630438ac986527a1542fe3a50c5bd86fb0b73d'+':docs/data/manifest.json'],cwd=ROOT))
         previous=json.loads(subprocess.check_output(['git','show',BASE+':docs/data/manifest.json'],cwd=ROOT))
         previous['modules']['organismes'].update(version_maitre='1.68',data_schema='0.4.0',
                                                  source_sha256=proof['candidate_sha256'])

@@ -1,0 +1,52 @@
+"""Contrat de conservation de la livraison HIST07, indépendante des recettes anciennes."""
+import copy, hashlib, json, subprocess, unittest
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1]
+BASE='54630438ac986527a1542fe3a50c5bd86fb0b73d'
+
+def read(name):return json.loads((ROOT/'docs/data'/name).read_bytes())
+def old(name):return subprocess.check_output(['git','show',BASE+':docs/data/'+name],cwd=ROOT)
+class PublicationHIST07(unittest.TestCase):
+    def test_people(self):
+        a=json.loads(old('personnes.json'));b=read('personnes.json')
+        self.assertEqual(b['authorities'][:1534],a['authorities'])
+        self.assertEqual([x['id'] for x in b['authorities'][1534:]],[f'PER-{n:06d}' for n in range(1535,1548)])
+        self.assertEqual(b['totals'],{'authorities':1547,'contributions':1980,'notices':1779})
+        for k in a.keys()-{'authorities','totals','scope_note'}:self.assertEqual(a[k],b[k],k)
+        for n in ('personnes-articles.json','personnes-fonctions.json'):self.assertEqual((ROOT/'docs/data'/n).read_bytes(),old(n))
+    def test_organismes(self):
+        from jsonschema import Draft202012Validator
+        a=json.loads(old('organismes.json'));b=read('organismes.json')
+        raw=(ROOT/'docs/data/organismes.json').read_bytes()
+        self.assertEqual(hashlib.sha256(raw).hexdigest(),'8185bcdbdac51832b971724ce14a92c45824b318e8d2226372daae1758de0f18')
+        self.assertEqual(b['provenance']['source_sha256'],'2d402f3fd2db4ecdb171db1a8138202754b404eb490abb737d37b071c440f4e0')
+        before={x['id']:x for x in a['authorities']};after={x['id']:x for x in b['authorities']}
+        self.assertEqual(len(after),len(b['authorities']));self.assertTrue(before.keys()<=after.keys())
+        self.assertEqual(after.keys()-before.keys(),{'ORG-0773','ORG-0774','ORG-0775'})
+        acronyms={'ORG-'+x for x in '0002 0014 0087 0173 0196 0206 0339 0403 0491 0537 0588 0661 0671 0672 0673 0674 0687 0688 0717 0720 0746'.split()}
+        names={'ORG-0173':'JCB Lyannaj','ORG-0687':'Belisama','ORG-0688':'GraF&MERS','ORG-0720':'Terra novA'}
+        expected=copy.deepcopy(before)
+        for k in acronyms:expected[k]['names']['acronym']=None
+        for k,v in names.items():expected[k]['names']['preferred']=v
+        expected['ORG-0771']['identifiers']['wikidata']='https://www.wikidata.org/wiki/Q2994162'
+        expected['ORG-0771']['website']='https://www.culture.gouv.fr/thematiques/archeologie/acteurs-formations/les-instances-scientifiques-de-l-archeologie/le-conseil-national-de-la-recherche-archeologique'
+        expected['ORG-0771']['quality']['no_website']=False
+        self.assertEqual({k:after[k] for k in before},expected)
+        for k in ('relations','locations','aliases'):self.assertEqual(a[k],b[k],k)
+        self.assertIsNone(after['ORG-0774']['classification']['sector'])
+        schema=json.loads((ROOT/'docs/schemas/organismes.schema.json').read_bytes());Draft202012Validator(schema).validate(b)
+    def test_organismes_resources(self):
+        expected={
+            'docs/assets/organismes.js':'189161396efb4cf6775acdcebe96d44dba5a8153',
+            'docs/organismes/index.html':'e34f0866dc4548bf0f49c8484084fa28084fb9bd',
+        }
+        for path, digest in expected.items():
+            raw=(ROOT/path).read_bytes()
+            self.assertEqual(hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest(),digest,path)
+    def test_cross_catalogues(self):
+        from recette.territoires import verifier_organismes_independant as v
+        v.verify_organismes();self.assertEqual(v.verify_personnes(),set(v.PERSONNES_HIST07_BLOBS))
+        m=read('manifest.json');before=json.loads(old('manifest.json'))
+        self.assertEqual({k:w for k,w in m['modules'].items() if k not in ('organismes','personnes')},{k:w for k,w in before['modules'].items() if k not in ('organismes','personnes')})
+        self.assertEqual(m['modules']['organismes']['version_maitre'],'1.69')
+if __name__=='__main__':unittest.main()

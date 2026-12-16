@@ -85,7 +85,7 @@ class TestCA09AnnuairesPublication(unittest.TestCase):
         altered = copy.deepcopy(v.PERSONNES_CA09_ANNUAIRES_MANIFEST)
         altered["fonctions_liees"]["attestations"] += 1
         self.assertIsNone(v.qualified_personnes_blobs(altered))
-        self.assertEqual(v.verify_personnes(), set(v.PERSONNES_CA09_ANNUAIRES_BLOBS))
+        self.assertEqual(v.verify_personnes('540399a06f42a042c2a4e0aaaeee945b6f035ae5'), set(v.PERSONNES_CA09_ANNUAIRES_BLOBS))
 
 
 if __name__ == "__main__":

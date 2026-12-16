@@ -799,7 +799,7 @@
       "status": "pilote",
       "data": "data/personnes.json",
       "data_schema": "0.6.0",
-      "autorites_validees": 1534,
+      "autorites_validees": 1547,
       "contributions_adlfi": 1980,
       "notices_adlfi": 1779,
       "page": "personnes/",
@@ -827,18 +827,37 @@
         "attestations": 473,
         "autorites_reliees": 110,
         "perimetre": "Attestations institutionnelles validées, non mandats"
+      },
+      "fonctions_editoriales": {
+        "status": "pilote",
+        "data": "data/personnes-fonctions-editoriales.json",
+        "data_schema": "0.1.0",
+        "attestations": 552,
+        "mandats": 9,
+        "autorites_reliees": 70,
+        "perimetre": "Gallia, mentions annuelles jusqu’en 2026 et mandats de direction"
+      },
+      "relations_institutionnelles": {
+        "status": "pilote",
+        "data": "data/personnes-relations-institutionnelles.json",
+        "data_schema": "0.1.0",
+        "relations": 116,
+        "emplois": 66,
+        "affiliations": 50,
+        "autorites_reliees": 59,
+        "organismes_relies": 54
       }
     },
     "organismes": {
       "status": "prototype",
       "data": "data/organismes.json",
       "data_schema": "0.4.0",
-      "version_maitre": "1.68",
-      "source_sha256": "1bf556bfda54344dadcb6e132c60bd2839e82ad89d015d630e02f7fd5e90535c",
-      "autorites": 958,
-      "organismes": 751,
+      "version_maitre": "1.69",
+      "source_sha256": "2d402f3fd2db4ecdb171db1a8138202754b404eb490abb737d37b071c440f4e0",
+      "autorites": 961,
+      "organismes": 754,
       "services": 207,
-      "autorites_visibles": 705,
+      "autorites_visibles": 708,
       "autorites_exclues": 253,
       "relations": 619,
       "ressorts_lies": 13

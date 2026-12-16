@@ -10,8 +10,8 @@ from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[1]
 PUBLIC=ROOT/'docs/data/organismes.json'
-MASTER='AdlFI_referentiel_1-68_Garance_CANDIDAT_NON_VALIDE.xlsx'
-MASTER_SHA='1bf556bfda54344dadcb6e132c60bd2839e82ad89d015d630e02f7fd5e90535c'
+MASTER='AdlFI_referentiel_HIST07_9_CANDIDAT.xlsx'
+MASTER_SHA='2d402f3fd2db4ecdb171db1a8138202754b404eb490abb737d37b071c440f4e0'
 
 
 class OrganismesPublication920Tests(unittest.TestCase):
@@ -26,15 +26,15 @@ class OrganismesPublication920Tests(unittest.TestCase):
         self.assertEqual(d['schema_version'],'0.4.0')
         self.assertEqual(d['provenance']['source_filename'],MASTER)
         self.assertEqual(d['provenance']['source_sha256'],MASTER_SHA)
-        self.assertEqual(len(self.entities),958)
+        self.assertEqual(len(self.entities),961)
         self.assertEqual(len(self.relations),619)
-        self.assertEqual(d['totals']['organismes'],751)
+        self.assertEqual(d['totals']['organismes'],754)
         self.assertEqual(d['totals']['services'],207)
-        self.assertEqual(d['totals']['catalog_included'],705)
+        self.assertEqual(d['totals']['catalog_included'],708)
         self.assertEqual(d['totals']['catalog_excluded'],253)
-        self.assertEqual(sum(a['presentation']['visible'] for a in self.entities.values()),705)
+        self.assertEqual(sum(a['presentation']['visible'] for a in self.entities.values()),708)
         self.assertEqual(Counter(a['kind'] for a in self.entities.values()),
-                         Counter({'ORG':751,'SER':207}))
+                         Counter({'ORG':754,'SER':207}))
 
     def test_references_and_source_types(self):
         for rid, rel in self.relations.items():

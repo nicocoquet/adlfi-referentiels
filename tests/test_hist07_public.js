@@ -1,0 +1,20 @@
+'use strict';
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
+const root=path.resolve(process.argv[2]||path.join(__dirname,'..','docs'));
+const read=n=>JSON.parse(fs.readFileSync(path.join(root,'data',n+'.json'),'utf8'));
+globalThis.location={hostname:'nicocoquet.github.io'};
+require(path.join(root,'assets','personnes-editoriales.js'));require(path.join(root,'assets','personnes-relations.js'));
+const e=globalThis.AdlfiEditorial,r=globalThis.AdlfiRelations,p=read('personnes').authorities,ed=read('personnes-fonctions-editoriales'),rel=read('personnes-relations-institutionnelles'),org=read('organismes');
+const x=e.attach(ed,p),y=r.attach(rel,p,org);
+assert.deepEqual(x.totals,{attestations:552,mandats:9,autorites:70});assert.deepEqual(y.totals,{relations:116,employment:66,affiliation:50,authorities:59,organisations:54});
+assert.deepEqual(e.summaries(x.byPerson.get('PER-000055')),['Direction de Gallia (2015–2023)','Membre du comité de rédaction de Gallia (depuis 2008)']);
+assert.equal(ed.attestations.filter(a=>a.millesime>2026).length,0);
+assert.ok(p.slice(-13).every(a=>x.byPerson.has(a.id)));
+assert.ok(e.includePerson(0,0,1,{includeEditorial:true,includeInstitutional:false}));assert.ok(!e.includePerson(0,0,1,{includeEditorial:false,includeInstitutional:false}));assert.ok(e.includePerson(1,0,0,{}));
+const bad=structuredClone(ed);bad.attestations[0].person_id='PER-999999';assert.throws(()=>e.attach(bad,p));
+const badr=structuredClone(rel);badr.relations[0].organisation_id='ORG-9999';assert.throws(()=>r.attach(badr,p,org));
+for(const [api,payload,args] of [[e,ed,[p]],[r,rel,[p,org]]])assert.throws(()=>api.attach({...payload,publication_status:'PRIVATE_CANDIDATE'},...args));
+class El{constructor(tag){this.tagName=tag;this.children=[];this.textContent='';}appendChild(e){this.children.push(e);return e;}}
+globalThis.document={createElement:t=>new El(t),createTextNode:t=>({textContent:t})};
+const card=new El('article');r.renderDetails(card,y.byPerson.get('PER-000243'));const walk=n=>[n,...(n.children||[]).flatMap(walk)];assert(walk(card).some(a=>a.href==='../organismes/#ORG-0601'&&a.textContent==='HARTIS'));assert.equal(card.children[0].children[0].textContent,'Affiliations connues');
+console.log('HIST07 public : contrats, navigation, filtres, condensation et refus candidats OK');
