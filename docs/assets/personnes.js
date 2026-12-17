@@ -64,6 +64,65 @@
   };
   const formatCount=n=>new Intl.NumberFormat('fr-FR').format(n);
   let iconManifest={};
+  // MEDIA01 — index indépendant du catalogue des autorités.
+  let portraitManifest={};
+  // Dimension carrée égale à la hauteur du bloc identité, lorsque la largeur le permet.
+  const portraitSizer=typeof ResizeObserver==='function' ? new ResizeObserver(entries=>{
+    requestAnimationFrame(()=>{
+      for(const {target:body} of entries){
+        const identity=body.parentElement;
+        if(!identity?.isConnected)continue;
+        const limit=Math.min(160,Math.floor(identity.clientWidth*0.40));
+        const size=Math.max(1,Math.min(limit,Math.ceil(body.getBoundingClientRect().height)));
+        if(identity.style.getPropertyValue('--per-portrait-size')!==size+'px')
+          identity.style.setProperty('--per-portrait-size',size+'px');
+      }
+    });
+  }) : null;
+  const attachPortrait=(card,head,variant,logos,person)=>{
+    const entry=Object.prototype.hasOwnProperty.call(portraitManifest,person.id)?portraitManifest[person.id]:null;
+    if(!entry || !/^PER-\d{6}$/.test(person.id))return;
+    const identity=create('div','per-portrait-identity');
+    const body=create('div','per-portrait-body');
+    const figure=create('div','per-portrait');
+    const img=create('img','per-portrait-image');
+    img.alt='Portrait de '+person.name;img.width=320;img.height=320;img.loading='lazy';img.decoding='async';
+    const button=create('button','per-portrait-info','i');button.type='button';
+    button.setAttribute('aria-label','Crédits du portrait de '+person.name);
+    const panel=create('div','per-portrait-credit');panel.id='credit-'+person.id;panel.hidden=true;
+    button.setAttribute('aria-controls',panel.id);button.setAttribute('aria-expanded','false');
+    panel.appendChild(create('strong','','Crédits photographiques'));
+    for(const [label,value] of [['Auteur',entry.artist],['Attribution',entry.attribution],['Provenance',entry.credit],['Licence',entry.license],['Adaptation',entry.changes]]){
+      if(value)panel.appendChild(create('div','',label+' : '+value));
+    }
+    for(const [label,url] of [['Notice originale',entry.source],['Texte de la licence',entry.license_url]]){
+      const safe=safeSourceUrl(url);if(!safe)continue;
+      const link=create('a','',label);link.href=safe;link.target='_blank';link.rel='noopener noreferrer';panel.appendChild(link);
+    }
+    let pinned=false;
+    const show=()=>{panel.hidden=false;button.setAttribute('aria-expanded','true');};
+    const hide=()=>{panel.hidden=true;button.setAttribute('aria-expanded','false');pinned=false;};
+    button.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')show();});
+    figure.addEventListener('pointerleave',()=>{if(!pinned&&!figure.contains(document.activeElement))hide();});
+    button.addEventListener('focus',show);
+    button.addEventListener('click',()=>{if(pinned)hide();else{pinned=true;show();}});
+    figure.addEventListener('focusout',e=>{if(!figure.contains(e.relatedTarget))hide();});
+    figure.addEventListener('keydown',e=>{if(e.key==='Escape'){e.stopPropagation();button.focus();hide();}});
+    figure.append(img,button,panel);identity.append(figure,body);card.insertBefore(identity,head);
+    body.appendChild(head);if(variant)body.appendChild(variant);body.appendChild(logos);
+    portraitSizer?.observe(body);
+    img.addEventListener('error',()=>{portraitSizer?.unobserve(body);card.insertBefore(head,identity);if(variant)card.insertBefore(variant,identity);card.insertBefore(logos,identity);identity.remove();},{once:true});
+    img.src='../assets/personnes/'+person.id+'.jpg';
+  };
+  document.addEventListener('pointerdown',e=>{
+    for(const panel of document.querySelectorAll('.per-portrait-credit:not([hidden])')){
+      const figure=panel.closest('.per-portrait');if(figure&&!figure.contains(e.target)){
+        const button=figure.querySelector('button');panel.hidden=true;button.setAttribute('aria-expanded','false');
+        figure.dispatchEvent(new Event('focusout'));
+      }
+    }
+  });
+
   // Le catalogue AdlFI reste indépendant des éventuelles contributions aux articles.
   const allContributions = () => data.contributions.concat(articleWorks);
   const allowArticleUrl = raw => {
@@ -405,6 +464,7 @@
     const logos=create('div','per-idlogos');logos.setAttribute('aria-label','Identifiants pérennes et bases d’autorité');
     for(const descriptor of iconDefinitions)appendIdentifier(logos,descriptor,person);
     card.appendChild(logos);
+    attachPortrait(card,head,variants.length?card.querySelector('.per-variant-zone'):null,logos,person);
     institutionalRelations.renderDetails(card,relationsByPerson.get(person.id)||[]);
     editorial.renderDetails(card,editorials);
     editorial.renderInstitutionalDetails(card,functions);
@@ -414,6 +474,7 @@
   };
   function render() {
     if(!data)return;
+    portraitSizer?.disconnect();
     const container=$('#per-cards');container.replaceChildren();
     const works=allContributions();
     const filtered=works.filter(matchesSelection);
@@ -470,11 +531,13 @@
       .then(r=>r.ok?r.json():null).catch(()=>null),
     fetch('../data/personnes-fonctions-editoriales.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Catalogue éditorial absent');return r.json();}),
     fetch('../data/personnes-relations-institutionnelles.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Relations absentes');return r.json();}),
-    fetch('../data/organismes.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Organismes absents');return r.json();})
-  ]).then(([json,icons,articles,functions,editorials,relations,organismes])=>{
+    fetch('../data/organismes.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Organismes absents');return r.json();}),
+    fetch('../assets/personnes/manifest.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null)
+  ]).then(([json,icons,articles,functions,editorials,relations,organismes,portraits])=>{
     iconManifest=icons.available||{};
     if(json.publication_status!=='PUBLIC_PILOT'||json.totals.authorities!==json.authorities.length || json.totals.contributions!==json.contributions.length||!Array.isArray(json.contributions)||!Array.isArray(json.publication_sections))throw Error('Projection de recette inattendue');
     data=json;
+    portraitManifest=portraits?.schema_version==='1.0' && portraits.available ? portraits.available : {};
     if(articles){
       try {attachPublishedArticles(articles);}
       catch {console.warn('Catalogue bibliographique complémentaire écarté ; données AdlFI conservées.');}

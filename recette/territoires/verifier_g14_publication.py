@@ -130,6 +130,83 @@ def main():
             require(sha(raw)==m["sha256"] and len(raw)==m["bytes"],"Ressource REG1991.55 "+p)
         require(home in changed and subprocess.check_output(["git","hash-object",home],cwd=ROOT,text=True).strip()=="b3f3128936f041651ce207705582f352915e68c0","Accueil REG1991.55 non qualifié")
         allowed.update(expected|{home})
+    # MEDIA01 : qualification des fichiers binaires exacts de la livraison
+    # b72bb251, ainsi que des deux logos canoniques ajoutés précédemment.
+    # Aucun préfixe générique n'est autorisé ; le manifeste et les catalogues
+    # Personnes ont déjà été contrôlés par verify_personnes().
+    logos_media01={
+        "docs/assets/organismes/ORG-0534.jpg":"cacd0385a30b2e1329e20b1d531d34e1f4785606",
+        "docs/assets/organismes/SER-0118.jpg":"e12448891ab4214e9c2d2d5ca5573562c3008dcd",
+    }
+    portraits_media01={
+        "docs/assets/personnes/PER-000034.jpg":"a180519027564c6a62b5a3ba5f086ade22297d45",
+        "docs/assets/personnes/PER-000045.jpg":"ec57c70a81aaab3ad803c8ea03563168206f7461",
+        "docs/assets/personnes/PER-000092.jpg":"3e2811e993319e2921bd07a22a1fc8cb3c76196c",
+        "docs/assets/personnes/PER-000104.jpg":"a285fb3b7a34798f1df47fdb971082f62787a137",
+        "docs/assets/personnes/PER-000143.jpg":"715d267b39c003dff221be8c91d0f19914d1a4ab",
+        "docs/assets/personnes/PER-000149.jpg":"9bcd715f5b57d2c40dbb3ccdca81eb58fb819e14",
+        "docs/assets/personnes/PER-000154.jpg":"491ad14397e0473693d363ea45dd6ae9773dcc8e",
+        "docs/assets/personnes/PER-000200.jpg":"2032bea652f5363a5ad304f0da4d343883bb2910",
+        "docs/assets/personnes/PER-000216.jpg":"f179a9a94ee405c00378cf24c208930864c2a03c",
+        "docs/assets/personnes/PER-000238.jpg":"ac1793bde6380fd9454188b176bb30c7a340eee2",
+        "docs/assets/personnes/PER-000248.jpg":"dbc563ff430d0ded45bc9be24b8041b4f6ca81d4",
+        "docs/assets/personnes/PER-000262.jpg":"582956fb91d23078a83178ac306646742d1c7fe3",
+        "docs/assets/personnes/PER-000273.jpg":"a95ec3d26a09b45aea6a68eb70360a42d038ebb5",
+        "docs/assets/personnes/PER-000276.jpg":"338b1f6644e4a623d260115e394b724b434496aa",
+        "docs/assets/personnes/PER-000314.jpg":"4a5f3032697d56fd6566017bd094cf3680044456",
+        "docs/assets/personnes/PER-000318.jpg":"489503526600f761b94a1c2b2ccf8429cb35af76",
+        "docs/assets/personnes/PER-000341.jpg":"d35cbd28bff3c5ba7e5bbfa26428b98e6f553da5",
+        "docs/assets/personnes/PER-000392.jpg":"91894f3ef8ebe34d3a02edfa56ffc42ee0904ba7",
+        "docs/assets/personnes/PER-000394.jpg":"5b112fac1c60467af56cdcaa3a15d67e55fc4a48",
+        "docs/assets/personnes/PER-000447.jpg":"3cca403a276f9f34a5f83b84d085a72f38d17309",
+        "docs/assets/personnes/PER-000452.jpg":"0a92cb353bcfc81e65405ac758c2dd8a1c03c42f",
+        "docs/assets/personnes/PER-000501.jpg":"96187d5f1c7bc2d416eaea8fb0be6c78f9a55b29",
+        "docs/assets/personnes/PER-000516.jpg":"1300252252b4a5c9cc6b1aa474012b78c8efe607",
+        "docs/assets/personnes/PER-000567.jpg":"df59ebd1d7e30926c5fb5582063ac408f01c7707",
+        "docs/assets/personnes/PER-000579.jpg":"5e34bad2351c2b4c6ee04bc1a30c79bbd8d525f8",
+        "docs/assets/personnes/PER-000654.jpg":"bb5000dcb9534e04677e4280fbed427f92d404a0",
+        "docs/assets/personnes/PER-000658.jpg":"860523bb7ce0e6f7ebfa7f12e84c36cba28edaca",
+        "docs/assets/personnes/PER-000750.jpg":"6f4caff40495850bee373754c0acd287813bd0cf",
+        "docs/assets/personnes/PER-000753.jpg":"103adb7d1c9421e2801f9004830bec5709c6a4c1",
+        "docs/assets/personnes/PER-000760.jpg":"1aa497d1b7a2dcebd19b0f56e246260e32724162",
+        "docs/assets/personnes/PER-000861.jpg":"6be80962f05954d4a570f85b206df04a2352d839",
+        "docs/assets/personnes/PER-000899.jpg":"00421be78d45563784b2f85e088cf0f55cd09484",
+        "docs/assets/personnes/PER-000932.jpg":"68d9fcdb9d9a536b68486890e82294b20598079d",
+        "docs/assets/personnes/PER-000957.jpg":"4fcc6fea9b0577eb62ce38d1a40733c93c6083dd",
+        "docs/assets/personnes/PER-000969.jpg":"34e99d2eb1b3da0f738a45499dc9f1cec63da7b6",
+        "docs/assets/personnes/PER-000971.jpg":"0b6690614a1b73e5347de15c7b78aa6f94f47968",
+        "docs/assets/personnes/PER-001001.jpg":"9aecdfc96455243587b56c1c97b45b5c30134222",
+        "docs/assets/personnes/PER-001002.jpg":"ba995c8ad480c971b86e12dbac8e98a211f272b4",
+        "docs/assets/personnes/PER-001025.jpg":"629c620acc610a0a889bd3db8ebf95ebc9cdbc50",
+        "docs/assets/personnes/PER-001051.jpg":"2e9e686334cf48e7b8022e7263582cdcd311c510",
+        "docs/assets/personnes/PER-001054.jpg":"4e0473dc837672b4c826bac3a2a04e3b26138412",
+        "docs/assets/personnes/PER-001064.jpg":"be723d535cb43785b641e144f93ad824d3f29b2a",
+        "docs/assets/personnes/PER-001078.jpg":"82e81c8dd52399d0e7d6a39a99bcef245df267c3",
+        "docs/assets/personnes/PER-001087.jpg":"52994785e8a30f46a62c4f7e2e4a03aa87eacfec",
+        "docs/assets/personnes/PER-001194.jpg":"edca653954549b953f65e4ffa824ffa5c1b5e7de",
+        "docs/assets/personnes/PER-001201.jpg":"da60d6bc32747650c4fa8e7c9c6de4e6150ab317",
+        "docs/assets/personnes/PER-001229.jpg":"4a5f9917e2075587c6b64bc96fb7e067e37ab9f8",
+        "docs/assets/personnes/PER-001231.jpg":"9bf92dfd02832e919e2a317c8f61d315ac1b2d69",
+        "docs/assets/personnes/PER-001238.jpg":"4c698993dfc50f1a443f1dc4f5818d8268fe0952",
+        "docs/assets/personnes/PER-001353.jpg":"638336057bf0905d76d825e14ed57747e4483eca",
+        "docs/assets/personnes/PER-001362.jpg":"78658fff2ddd9b469d143beda2be11cd7c41baef",
+        "docs/assets/personnes/PER-001376.jpg":"e3fdad19ff70f2a94a78085efa0c754fead466d9",
+        "docs/assets/personnes/PER-001378.jpg":"07a8308c5b91618ee1eb48645098086e6d342dba",
+        "docs/assets/personnes/PER-001388.jpg":"c14433af85674a7c173dd4cbb2f2d91f953a7a04",
+        "docs/assets/personnes/manifest.json":"4b953afab76db5642ed68910f3aa4a540c274a6e",
+    }
+    portrait_manifest="docs/assets/personnes/manifest.json"
+    if changed.intersection(portraits_media01):
+        require(set(portraits_media01)<=changed,"Livraison iconographique MEDIA01 incomplète")
+        require(portrait_manifest in changed,"Manifeste MEDIA01 absent")
+    for path,blob in {**logos_media01,**portraits_media01}.items():
+        if path not in changed:
+            continue
+        target=ROOT/path
+        require(target.is_file() and not target.is_symlink(),"Média non régulier : "+path)
+        actual=subprocess.check_output(["git","hash-object","--no-filters",path],cwd=ROOT,text=True).strip()
+        require(actual==blob,"Média non qualifié : "+path)
+        allowed.add(path)
     require(changed<=allowed,"Autres fichiers publics modifiés : "+str(sorted(changed-allowed)))
     for path in UI:require(("20261130-g16" if path.endswith("index.html") and reader in changed else "20261130-g14") in (ROOT/path).read_text(),"Cache "+path)
     print("G14 publication OK : 124 géométries, 118 entrées administratives, 72 associations, 14 produits ; parité exacte et fonds antérieurs inchangés.")

@@ -1,0 +1,47 @@
+"""Contrat de livraison des portraits MEDIA01 (54 JPEG qualifiés)."""
+import json
+from pathlib import Path
+import unittest
+from unittest.mock import patch
+from recette.territoires import verifier_organismes_independant as v
+
+
+class TestPublicationMEDIA01(unittest.TestCase):
+    def setUp(self):
+        self.folder=v.ROOT/'docs/assets/personnes'
+        self.manifest=json.loads((self.folder/'manifest.json').read_bytes())
+        self.people={p['id'] for p in json.loads((v.ROOT/'docs/data/personnes.json').read_bytes())['authorities']}
+        self.names={p.name for p in self.folder.iterdir() if p.name!='.DS_Store'}
+
+    def test_exact_delivery_and_inventory(self):
+        self.assertEqual(v.verify_personnes(),set(v.PERSONNES_HIST07_BLOBS))
+        self.assertEqual(len(self.manifest['available']),54)
+        self.assertEqual(v.PERSONNES_HIST07_BLOBS['docs/assets/personnes.css'],'89d1b3190159880eb286211a941cc2ee09b458c3')
+        v.verify_media01_inventory(self.manifest,self.names,self.people)
+
+    def test_historical_delivery_still_qualified(self):
+        self.assertEqual(v.verify_personnes(ref="ba7494739022d651a39ad999ff6fb1bfe3ebb7fb"),set(v.PERSONNES_HIST07_BLOBS))
+
+    def test_unindexed_or_reserved_image_refused(self):
+        for name in ('PER-999999.jpg','PER-000500.jpg','PER-000785.jpg'):
+            with self.subTest(name=name), self.assertRaises(ValueError):
+                v.verify_media01_inventory(self.manifest,self.names|{name},self.people)
+
+    def test_missing_image_refused(self):
+        name=next(iter(self.manifest['available']))+'.jpg'
+        with self.assertRaises(ValueError):
+            v.verify_media01_inventory(self.manifest,self.names-{name},self.people)
+
+    def test_modified_resources_refused(self):
+        original=Path.read_bytes
+        for rel in ('docs/assets/personnes.js','docs/assets/personnes.css',
+                    'docs/assets/personnes/manifest.json','scripts/synchroniser_portraits_publies.py'):
+            target=v.ROOT/rel
+            def tampered(path):
+                raw=original(path)
+                return raw+b' ' if path==target else raw
+            with self.subTest(path=rel), patch.object(Path,'read_bytes',tampered):
+                with self.assertRaisesRegex(ValueError,'Ressource Personnes non qualifiée'):
+                    v.verify_personnes()
+
+if __name__=='__main__':unittest.main()

@@ -92,9 +92,17 @@ class OrganismesPublication920Tests(unittest.TestCase):
         # par un alias documenté et avoir exactement les mêmes octets que le
         # fichier canonique, sans ouvrir la porte à d'autres orphelins.
         from hashlib import sha256
-        legacy=logos-media
-        self.assertEqual(legacy,{'assets/organismes/SER-0063.jpg'})
         aliases={x['from']:x['to'] for x in self.data['aliases']}
+        # Le guide autorise les JPEG canoniques ajoutés indépendamment de
+        # l'export qualifié. Les références documentaires ne doivent jamais
+        # être cassées ; un JPEG non indexé doit appartenir à une autorité.
+        self.assertLessEqual(media, logos, 'Logo référencé mais absent')
+        canonical_unindexed={ref for ref in logos-media
+            if Path(ref).stem in self.entities
+            and Path(ref).stem not in aliases
+            and self.entities[Path(ref).stem]['presentation']['media']['logo'] is None}
+        legacy=logos-media-canonical_unindexed
+        self.assertEqual(legacy,{'assets/organismes/SER-0063.jpg'})
         for ref in legacy:
             old=Path(ref).stem
             self.assertIn(old,aliases)
