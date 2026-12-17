@@ -182,3 +182,8 @@
 .per-portrait-credit strong,.per-portrait-credit a{display:block;margin-bottom:4px}
 .per-portrait-credit a{margin-top:5px;color:#177987;text-decoration:underline}
 @media(max-width:380px){.per-portrait-identity{--per-portrait-size:80px}}
+
+/* HIST08.14f — identité et relations compactes, largeur du cartouche. */
+.per-cardhead .per-variant-zone{margin:0;min-width:0;max-width:100%;overflow-wrap:anywhere}
+.per-relations-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:10px 20px;margin:8px 0 0 17px;align-items:start}
+.per-relations-groups .per-relations-group{margin:0;min-width:0;overflow-wrap:anywhere}

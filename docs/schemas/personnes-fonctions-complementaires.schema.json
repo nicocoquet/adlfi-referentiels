@@ -1,0 +1,208 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HIST08 – synthèses de consultation CNRA et Inrap",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "dataset",
+    "publication_status",
+    "scope_note",
+    "totals",
+    "lignes"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.1.0"
+    },
+    "dataset": {
+      "const": "adlfi-referentiels/personnes-fonctions-complementaires"
+    },
+    "publication_status": {
+      "const": "PUBLIC_PILOT"
+    },
+    "scope_note": {
+      "type": "string",
+      "minLength": 1
+    },
+    "totals": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "lignes",
+        "autorites",
+        "directions",
+        "compositions"
+      ],
+      "properties": {
+        "lignes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "autorites": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "directions": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "compositions": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "lignes": {
+      "type": "array",
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "person_id",
+              "institution_id",
+              "annee_debut_tri",
+              "libelle",
+              "nature",
+              "fonction_code",
+              "annee_debut",
+              "annee_fin"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^SYN-HIST08-[0-9a-f]{20}$"
+              },
+              "person_id": {
+                "type": "string",
+                "pattern": "^PER-[0-9]{6}$"
+              },
+              "institution_id": {
+                "enum": [
+                  "ORG-0771",
+                  "ORG-0008"
+                ]
+              },
+              "annee_debut_tri": {
+                "type": "integer",
+                "minimum": 1994,
+                "maximum": 2026
+              },
+              "libelle": {
+                "type": "string",
+                "minLength": 1
+              },
+              "nature": {
+                "const": "synthese_direction"
+              },
+              "fonction_code": {
+                "enum": [
+                  "CNRA-VP",
+                  "INRAP-PRES"
+                ]
+              },
+              "annee_debut": {
+                "type": "integer",
+                "minimum": 1994,
+                "maximum": 2026
+              },
+              "annee_fin": {
+                "oneOf": [
+                  {
+                    "type": "integer",
+                    "minimum": 1994,
+                    "maximum": 2026
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "person_id",
+              "institution_id",
+              "annee_debut_tri",
+              "libelle",
+              "nature",
+              "fonction_code",
+              "instance",
+              "ressort",
+              "annees_attestees",
+              "mandatures_collectives"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^SYN-HIST08-[0-9a-f]{20}$"
+              },
+              "person_id": {
+                "type": "string",
+                "pattern": "^PER-[0-9]{6}$"
+              },
+              "institution_id": {
+                "const": "ORG-0771"
+              },
+              "annee_debut_tri": {
+                "type": "integer",
+                "minimum": 1994,
+                "maximum": 2026
+              },
+              "libelle": {
+                "type": "string",
+                "minLength": 1
+              },
+              "nature": {
+                "const": "mentions_composition"
+              },
+              "fonction_code": {
+                "enum": [
+                  "membre_elu",
+                  "membre_nomme",
+                  "membre_de_droit"
+                ]
+              },
+              "instance": {
+                "enum": [
+                  "pleniere",
+                  "commission_operations_sous_marines"
+                ]
+              },
+              "ressort": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "annees_attestees": {
+                "type": "array",
+                "items": {
+                  "type": "integer",
+                  "minimum": 1994,
+                  "maximum": 2026
+                },
+                "uniqueItems": true
+              },
+              "mandatures_collectives": {
+                "type": "array",
+                "items": {
+                  "const": "2025-2029"
+                },
+                "uniqueItems": true
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "$id": "https://nicocoquet.github.io/adlfi-referentiels/schemas/personnes-fonctions-complementaires.schema.json"
+}

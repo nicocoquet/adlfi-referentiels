@@ -799,7 +799,7 @@
       "status": "pilote",
       "data": "data/personnes.json",
       "data_schema": "0.6.0",
-      "autorites_validees": 1547,
+      "autorites_validees": 1621,
       "contributions_adlfi": 1980,
       "notices_adlfi": 1779,
       "page": "personnes/",
@@ -846,6 +846,16 @@
         "affiliations": 50,
         "autorites_reliees": 59,
         "organismes_relies": 54
+      },
+      "fonctions_complementaires": {
+        "status": "pilote",
+        "data": "data/personnes-fonctions-complementaires.json",
+        "data_schema": "0.1.0",
+        "lignes": 155,
+        "autorites_reliees": 146,
+        "directions": 9,
+        "compositions": 146,
+        "perimetre": "Synthèses de consultation CNRA et Inrap ; années attestées et mandatures collectives, non dates individuelles de mandat"
       }
     },
     "organismes": {

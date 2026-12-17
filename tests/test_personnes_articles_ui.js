@@ -5,7 +5,7 @@ const fs=require('node:fs');
 const vm=require('node:vm');
 const path=require('node:path');
 const source=fs.readFileSync(path.join(__dirname,'../docs/assets/personnes.js'),'utf8');
-const modules=['personnes-editoriales.js','personnes-relations.js'].map(n=>fs.readFileSync(path.join(__dirname,'../docs/assets',n),'utf8'));
+const modules=['personnes-editoriales.js','personnes-relations.js','personnes-hist08.js'].map(n=>fs.readFileSync(path.join(__dirname,'../docs/assets',n),'utf8'));
 const emptyEditorial=()=>({dataset:'adlfi-referentiels/personnes-fonctions-editoriales',schema_version:'0.1.0',publication_status:'PUBLIC_PILOT',attestations:[],mandats_direction:[],totals:{attestations:0,mandats:0,autorites:0}});
 const emptyRelations=()=>({dataset:'adlfi-referentiels/personnes-relations-institutionnelles',schema_version:'0.1.0',publication_status:'PUBLIC_PILOT',relations:[],totals:{relations:0,employment:0,affiliation:0,authorities:0,organisations:0}});
 const readData=n=>JSON.parse(fs.readFileSync(path.join(__dirname,'../docs/data',n+'.json'),'utf8'));
@@ -115,7 +115,7 @@ const supplement=()=>({
     {article_id:'heurist:1519:73:718',person_id:'PER-000001',role:'collaborateur',position_in_role:1}
   ]
 });
-async function renderWith(optional, status=200, profile=base, functions=null, ed=emptyEditorial(), rel=emptyRelations(), org={authorities:[]}, portraits=null){
+async function renderWith(optional, status=200, profile=base, functions=null, ed=emptyEditorial(), rel=emptyRelations(), org={authorities:[]}, portraits=null, hist08=null){
   const nodes=new Map();
   const document={
     querySelector(selector){
@@ -140,6 +140,7 @@ async function renderWith(optional, status=200, profile=base, functions=null, ed
       ok:status!==404,status,
       json:async()=>optional
     };
+    if(url.endsWith('/personnes-fonctions-complementaires.json'))return {ok:!!hist08,status:hist08?200:404,json:async()=>hist08};
     if(url.endsWith('/personnes-fonctions.json'))return {ok:!!functions,status:functions?200:404,json:async()=>functions};
     if(url.endsWith('/personnes-fonctions-editoriales.json'))return {ok:true,status:200,json:async()=>ed};
     if(url.endsWith('/personnes-relations-institutionnelles.json'))return {ok:true,status:200,json:async()=>rel};
@@ -158,7 +159,7 @@ async function renderWith(optional, status=200, profile=base, functions=null, ed
   assert.equal(cards.children.length,1);
   assert.match(collectText(cards),/Article de test/);
   assert.match(collectText(cards),/Gallia, 77.*2020.*1–8/);
-  assert.match(collectText(cards),/Auteur.*Collaborateur/);
+  assert.deepEqual(collectNodes(cards,'span').filter(x=>x.className==='per-doc-role').map(x=>x.textContent),['Auteur'],'Rôles AdlFI seuls affichés');
   assert.match(valid.get('#per-results').textContent,/3 contributions/);
   const links=collectNodes(cards,'a');
   assert.ok(links.some(link=>link.href==='https://www.persee.fr/doc/xyz'));
@@ -204,7 +205,7 @@ async function renderWith(optional, status=200, profile=base, functions=null, ed
   const galliaCard=extendedCards.children.find(x=>collectText(x).includes('Personne Gallia uniquement'));
   assert.ok(galliaCard,'L’autorité sans notice AdlFI doit être affichée');
   assert.match(collectText(galliaCard),/Article de test/);
-  assert.match(collectText(galliaCard),/Collaborateur/);
+  assert.equal(collectNodes(galliaCard,'span').filter(x=>x.className==='per-doc-role').length,0,'Rôle Gallia masqué');
   assert.doesNotMatch(collectText(galliaCard),/Consulter les notices AdlFI/);
   assert.match(extra.get('#per-results').textContent,/2 autorités.*4 contributions/);
 
@@ -304,7 +305,7 @@ async function renderWith(optional, status=200, profile=base, functions=null, ed
   const live=await renderWith(realArticles,200,()=>realPeople,realFunctions,readData('personnes-fonctions-editoriales'),readData('personnes-relations-institutionnelles'),readData('organismes'),
     JSON.parse(fs.readFileSync(
       path.join(__dirname,
-        '../docs/assets/personnes/manifest.json'),'utf8')));
+        '../docs/assets/personnes/manifest.json'),'utf8')),readData('personnes-fonctions-complementaires'));
   const biblioIds=new Set([...realPeople.contributions,...realArticles.contributions].map(x=>x.person_id));
   assert.equal(live.get('#per-cards').children.length,biblioIds.size,'Filtrage bibliographique par défaut');
   live.get('#per-functions-only').events.change({target:{checked:true}});
@@ -313,6 +314,13 @@ async function renderWith(optional, status=200, profile=base, functions=null, ed
   // Les effectifs affichés doivent suivre les catalogues publiés et non rester
   // figés sur le troisième lot ; les jalons antérieurs restent contrôlés ci-dessous.
   assert.equal(liveCards.children.length,realPeople.totals.authorities);
+  assert.equal(realPeople.totals.authorities,1621);
+  const hist08Cards=liveCards.children.filter(x=>collectNodes(x,'span').some(n=>n.className==='per-identifier'&&/^PER-001(?:5(?:4[8-9]|[5-9][0-9])|6(?:[01][0-9]|2[01]))$/.test(n.textContent)));
+  assert.equal(hist08Cards.length,74,'Inclusion des 74 nouvelles autorités');
+  assert.ok(hist08Cards.every(c=>collectText(c).includes('Fonctions institutionnelles')));
+  const garcia=liveCards.children.find(x=>collectNodes(x,'span').some(n=>n.className==='per-identifier'&&n.textContent==='PER-000276'));
+  const garciaSection=collectNodes(garcia,'details').find(x=>collectText(x).startsWith('Fonctions institutionnelles'));
+  assert.deepEqual(collectNodes(garciaSection,'span').filter(x=>x.className==='per-doc-title').map(x=>x.textContent),['Présidence de l’Inrap (depuis 2014)','Vice-présidence du CNRA (2012–2014)']);
 
   // MEDIA01 : tous les portraits indexés et eux seuls.
   const portraitIndex=JSON.parse(fs.readFileSync(

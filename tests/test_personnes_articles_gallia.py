@@ -254,7 +254,12 @@ class TestPiloteGalliaV02Publication(unittest.TestCase):
         ed = json.loads((ROOT / "docs/data/personnes-fonctions-editoriales.json").read_bytes())
         self.assertEqual(ed["publication_status"], "PUBLIC_PILOT")
         editorial = {a["person_id"] for a in ed["attestations"] + ed["mandats_direction"]}
+        # HIST08 : une synthèse institutionnelle publique justifie aussi une autorité.
+        hist08 = json.loads((ROOT / "docs/data/personnes-fonctions-complementaires.json").read_bytes())
+        self.assertEqual(hist08["publication_status"], 'PUBLIC_PILOT')
+        institutional = {a['person_id'] for a in hist08['lignes']}
         all_people = {a["id"] for a in self.persons["authorities"]}
+        self.assertTrue(institutional <= all_people)
         self.assertEqual(len(all_people), len(self.persons["authorities"]))
         self.assertEqual(self.persons["schema_version"], "0.6.0")
         for authority in self.persons["authorities"]:
@@ -263,7 +268,7 @@ class TestPiloteGalliaV02Publication(unittest.TestCase):
             with self.subTest(per=per):
                 self.assertEqual(authority["contributions_count"], count)
                 if count == 0:
-                    self.assertIn(per, gallia_people | qualified | editorial)
+                    self.assertIn(per, gallia_people | qualified | editorial | institutional)
 
     def test_manifest_bibliographique(self):
         obj = self.articles

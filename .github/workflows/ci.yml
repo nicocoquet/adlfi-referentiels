@@ -39,6 +39,11 @@ jobs:
         run: node tests/test_personnes_articles_ui.js
       - name: Vérifier les projections HIST07 publiques
         run: node tests/test_hist07_public.js
+      - name: Vérifier les projections et cartouches HIST08
+        run: |
+          node --check docs/assets/personnes-hist08.js
+          node tests/test_personnes_hist08_public.js
+          node tests/test_personnes_cartouches_hist08.js docs/assets/personnes.js docs/assets/personnes-relations.js
       - name: Vérifier la recherche et les sélections géographiques
         run: node tests/test_lieux_search.js
       - name: Vérifier les classements de tutelles

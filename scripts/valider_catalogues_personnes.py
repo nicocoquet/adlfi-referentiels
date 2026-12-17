@@ -15,6 +15,7 @@ from projeter_personnes_fonctions_ca09 import (
 )
 from valider_personnes_fonctions import validate
 from valider_hist07_public import validate_public
+from valider_personnes_hist08 import validate_hist08
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE_BLOBS = {
@@ -115,7 +116,17 @@ def check(root=ROOT, transitional=False):
             ("relations_institutionnelles", rel, {"relations":rel["totals"]["relations"],"emplois":rel["totals"]["employment"],"affiliations":rel["totals"]["affiliation"],"autorites_reliees":rel["totals"]["authorities"],"organismes_relies":rel["totals"]["organisations"]}),
         ):
             require(module[key]["data_schema"] == payload["schema_version"] and all(module[key][k] == v for k,v in expected.items()), "Manifeste HIST07 : " + key)
-    validate(people, bibliography, functions, editorial_ids=editorial_ids)
+    hist_path = data / "personnes-fonctions-complementaires.json"
+    complementary_ids = None
+    require(hist_path.exists() == ("fonctions_complementaires" in module), "Manifeste HIST08 : présence")
+    if hist_path.exists():
+        hist = read(hist_path)
+        org = read(data / "organismes.json")
+        complementary_ids = validate_hist08(hist, people, org, read(schemas / "personnes-fonctions-complementaires.schema.json"))
+        h = module["fonctions_complementaires"]
+        require(h["status"] == "pilote" and h["data"] == "data/personnes-fonctions-complementaires.json" and h["data_schema"] == hist["schema_version"], "Manifeste HIST08 : contrat")
+        require([h[k] for k in ("lignes", "autorites_reliees", "directions", "compositions")] == [hist["totals"][k] for k in ("lignes", "autorites", "directions", "compositions")], "Manifeste HIST08 : effectifs")
+    validate(people, bibliography, functions, editorial_ids=editorial_ids, complementary_ids=complementary_ids)
     check_manifest(module, people, bibliography, functions)
     return {"mode": "PUBLIC_STRICT", "personnes": people["totals"],
             "bibliographie": bibliography["totals"], "fonctions": functions["totals"]}

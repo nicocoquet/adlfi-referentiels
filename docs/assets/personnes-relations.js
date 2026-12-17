@@ -38,6 +38,7 @@
     if(!rows.length)return;
     const details=make('details','per-doc-section per-relations-section');
     details.appendChild(make('summary','per-doc-summary','Affiliations connues'));
+    const groups=make('div','per-relations-groups');
     for(const [type,label] of [['employment','Employeur'],['affiliation','Affiliation']]){
       const group=rows.filter(r=>r.relation_type===type);
       if(!group.length)continue;
@@ -52,9 +53,9 @@
         a.title=r.org.names.preferred+' · '+r.organisation_id;
         li.appendChild(a);li.appendChild(document.createTextNode(' ('+period(r)+')'));list.appendChild(li);
       }
-      zone.appendChild(list);details.appendChild(zone);
+      zone.appendChild(list);groups.appendChild(zone);
     }
-    card.appendChild(details);
+    details.appendChild(groups);card.appendChild(details);
   }
   const searchable=rows=>rows.flatMap(r=>[r.label,r.org.names.preferred,r.org.names.acronym??'',r.organisation_id,r.relation_type==='employment'?'Employeur':'Affiliation']);
   globalThis.AdlfiRelations={attach,period,renderDetails,searchable};

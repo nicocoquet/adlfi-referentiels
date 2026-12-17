@@ -47,7 +47,7 @@ def check_https(value):
         return False
 
 
-def validate(people, bibliography, functions, *, institution_ids=None, territory_ids=None, editorial_ids=None):
+def validate(people, bibliography, functions, *, institution_ids=None, territory_ids=None, editorial_ids=None, complementary_ids=None):
     """Refuse toute admission sans preuve et toute référence orpheline.
 
     Les cibles institutionnelles/territoriales non résolues restent nulles.
@@ -64,6 +64,8 @@ def validate(people, bibliography, functions, *, institution_ids=None, territory
     authorities = unique_index(people["authorities"], "id", "PER")
     editorial_ids = set(editorial_ids or ())
     require(editorial_ids <= set(authorities), "Autorité éditoriale orpheline")
+    complementary_ids = set(complementary_ids or ())
+    require(complementary_ids <= set(authorities), "Autorité institutionnelle complémentaire orpheline")
     ppns = set()
     for pid, row in authorities.items():
         require(matches(r"PER-[0-9]{6}", pid), f"PER mal formé : {pid}")
@@ -122,7 +124,7 @@ def validate(people, bibliography, functions, *, institution_ids=None, territory
     for pid, row in authorities.items():
         count = row.get("contributions_count")
         require(type(count) is int and count == adlfi[pid], f"Compteur AdlFI incohérent : {pid}")
-        require(pid in adlfi or pid in bibliographic or pid in qualified or pid in editorial_ids, f"Autorité sans preuve admissible : {pid}")
+        require(pid in adlfi or pid in bibliographic or pid in qualified or pid in editorial_ids or pid in complementary_ids, f"Autorité sans preuve admissible : {pid}")
     totals = {"sources": len(sources), "attestations": len(attestations), "authorities": len(functional)}
     require(functions.get("totals") == totals, "Effectifs fonctions incohérents")
     require(people.get("totals") == {"authorities": len(authorities), "contributions": len(people["contributions"]),

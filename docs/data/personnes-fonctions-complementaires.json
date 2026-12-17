@@ -1,0 +1,2382 @@
+{
+  "schema_version": "0.1.0",
+  "dataset": "adlfi-referentiels/personnes-fonctions-complementaires",
+  "publication_status": "PUBLIC_PILOT",
+  "scope_note": "Synthèses de consultation CNRA et Inrap. Les années des mentions ne sont pas des bornes individuelles de mandat ; les séquences de direction sont des synthèses éditoriales à la précision annuelle. Une séquence ouverte ne garantit pas à elle seule une fonction actuelle. Les mandatures collectives ne sont pas des durées individuelles attestées.",
+  "totals": {
+    "lignes": 155,
+    "autorites": 146,
+    "directions": 9,
+    "compositions": 146
+  },
+  "lignes": [
+    {
+      "person_id": "PER-000003",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Sud-Ouest",
+      "annee_debut_tri": 2012,
+      "annees_attestees": [
+        2012
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Sud-Ouest (2012)",
+      "id": "SYN-HIST08-573c3f7344389041d847"
+    },
+    {
+      "person_id": "PER-000010",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 2016,
+      "annees_attestees": [
+        2016
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (2016)",
+      "id": "SYN-HIST08-e76b260982a3ea91ee12"
+    },
+    {
+      "person_id": "PER-000017",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Centre-Est",
+      "annee_debut_tri": 2012,
+      "annees_attestees": [
+        2012
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Centre-Est (2012)",
+      "id": "SYN-HIST08-e4322cedd63af3f9d8b6"
+    },
+    {
+      "person_id": "PER-000021",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Ouest",
+      "annee_debut_tri": 2025,
+      "annees_attestees": [],
+      "mandatures_collectives": [
+        "2025-2029"
+      ],
+      "libelle": "Membre élu du CNRA · Ouest (mandature 2025–2029)",
+      "id": "SYN-HIST08-f747a8cd11c936877593"
+    },
+    {
+      "person_id": "PER-000025",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Est",
+      "annee_debut_tri": 1994,
+      "annees_attestees": [
+        1994,
+        1995
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Est (1994, 1995)",
+      "id": "SYN-HIST08-70592a381f34247fd82d"
+    },
+    {
+      "person_id": "PER-000055",
+      "institution_id": "ORG-0771",
+      "nature": "synthese_direction",
+      "fonction_code": "CNRA-VP",
+      "annee_debut_tri": 2024,
+      "annee_debut": 2024,
+      "annee_fin": null,
+      "libelle": "Vice-présidence du CNRA (depuis 2024)",
+      "id": "SYN-HIST08-4e96e997ae03121d43ee"
+    },
+    {
+      "person_id": "PER-000083",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Centre-Est",
+      "annee_debut_tri": 1999,
+      "annees_attestees": [
+        1999
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Centre-Est (1999)",
+      "id": "SYN-HIST08-894c2f27b1b486ca39dc"
+    },
+    {
+      "person_id": "PER-000087",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "commission_operations_sous_marines",
+      "ressort": "Sud-Ouest",
+      "annee_debut_tri": 2015,
+      "annees_attestees": [
+        2015
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Commission des opérations sous-marines · Sud-Ouest (2015)",
+      "id": "SYN-HIST08-a888db3550133c8505ca"
+    },
+    {
+      "person_id": "PER-000087",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 2012,
+      "annees_attestees": [
+        2012
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (2012)",
+      "id": "SYN-HIST08-9fc903d98f44331a31ae"
+    },
+    {
+      "person_id": "PER-000091",
+      "institution_id": "ORG-0771",
+      "nature": "synthese_direction",
+      "fonction_code": "CNRA-VP",
+      "annee_debut_tri": 1994,
+      "annee_debut": 1994,
+      "annee_fin": 1999,
+      "libelle": "Vice-présidence du CNRA (1994–1999)",
+      "id": "SYN-HIST08-954386ac91c2926f31ec"
+    },
+    {
+      "person_id": "PER-000092",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Centre-Nord",
+      "annee_debut_tri": 2025,
+      "annees_attestees": [],
+      "mandatures_collectives": [
+        "2025-2029"
+      ],
+      "libelle": "Membre élu du CNRA · Centre-Nord (mandature 2025–2029)",
+      "id": "SYN-HIST08-dd392063b3faa8b4cbda"
+    },
+    {
+      "person_id": "PER-000092",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Sud-Ouest",
+      "annee_debut_tri": 1994,
+      "annees_attestees": [
+        1994,
+        1995
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Sud-Ouest (1994, 1995)",
+      "id": "SYN-HIST08-f60be32860dc5b309ed6"
+    },
+    {
+      "person_id": "PER-000095",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Sud-Est",
+      "annee_debut_tri": 2008,
+      "annees_attestees": [
+        2008
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Sud-Est (2008)",
+      "id": "SYN-HIST08-b23a50093e3b7dd311c8"
+    },
+    {
+      "person_id": "PER-000103",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Ouest",
+      "annee_debut_tri": 1994,
+      "annees_attestees": [
+        1994,
+        1995
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Ouest (1994, 1995)",
+      "id": "SYN-HIST08-8cc1e973cd2b53510694"
+    },
+    {
+      "person_id": "PER-000117",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Est",
+      "annee_debut_tri": 1994,
+      "annees_attestees": [
+        1994,
+        1995
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Est (1994, 1995)",
+      "id": "SYN-HIST08-d774aa9901a952ac1c04"
+    },
+    {
+      "person_id": "PER-000119",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Sud-Ouest",
+      "annee_debut_tri": 2012,
+      "annees_attestees": [
+        2012
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Sud-Ouest (2012)",
+      "id": "SYN-HIST08-75a9c85044a10d4ff97a"
+    },
+    {
+      "person_id": "PER-000122",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 2012,
+      "annees_attestees": [
+        2012
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (2012)",
+      "id": "SYN-HIST08-2c058e5df024fe17ca39"
+    },
+    {
+      "person_id": "PER-000133",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Outre-mer",
+      "annee_debut_tri": 2008,
+      "annees_attestees": [
+        2008,
+        2012
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Outre-mer (2008, 2012)",
+      "id": "SYN-HIST08-3760668233ee1f0492f0"
+    },
+    {
+      "person_id": "PER-000135",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Ouest",
+      "annee_debut_tri": 1999,
+      "annees_attestees": [
+        1999
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Ouest (1999)",
+      "id": "SYN-HIST08-9ae9ad1ce459f2af19be"
+    },
+    {
+      "person_id": "PER-000139",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 2024,
+      "annees_attestees": [
+        2024
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (2024)",
+      "id": "SYN-HIST08-9162e329ccdef4803f99"
+    },
+    {
+      "person_id": "PER-000139",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Centre-Nord",
+      "annee_debut_tri": 2008,
+      "annees_attestees": [
+        2008
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Centre-Nord (2008)",
+      "id": "SYN-HIST08-626211238ad0f61fcb02"
+    },
+    {
+      "person_id": "PER-000176",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Est",
+      "annee_debut_tri": 2012,
+      "annees_attestees": [
+        2012,
+        2015,
+        2016
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Est (2012, 2015, 2016)",
+      "id": "SYN-HIST08-ee4da198768b7565498e"
+    },
+    {
+      "person_id": "PER-000217",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 1994,
+      "annees_attestees": [
+        1994,
+        1995
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (1994, 1995)",
+      "id": "SYN-HIST08-4358bacf0f1b72091d84"
+    },
+    {
+      "person_id": "PER-000223",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 1999,
+      "annees_attestees": [
+        1999
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (1999)",
+      "id": "SYN-HIST08-0784b7a591f49318df15"
+    },
+    {
+      "person_id": "PER-000224",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 2012,
+      "annees_attestees": [
+        2012
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (2012)",
+      "id": "SYN-HIST08-d8476cb0567c7ce95769"
+    },
+    {
+      "person_id": "PER-000250",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Centre-Nord",
+      "annee_debut_tri": 2004,
+      "annees_attestees": [
+        2004
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Centre-Nord (2004)",
+      "id": "SYN-HIST08-5bb80d3f83c617519d5a"
+    },
+    {
+      "person_id": "PER-000260",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 2016,
+      "annees_attestees": [
+        2016,
+        2020
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (2016, 2020)",
+      "id": "SYN-HIST08-0dc320a2c670f5a29e31"
+    },
+    {
+      "person_id": "PER-000268",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "commission_operations_sous_marines",
+      "ressort": "Centre-Nord",
+      "annee_debut_tri": 2015,
+      "annees_attestees": [
+        2015
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Commission des opérations sous-marines · Centre-Nord (2015)",
+      "id": "SYN-HIST08-7999a3e1e4f83b98430a"
+    },
+    {
+      "person_id": "PER-000270",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 2021,
+      "annees_attestees": [
+        2021,
+        2024
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (2021, 2024)",
+      "id": "SYN-HIST08-b631a9aeb9c1ebe17a47"
+    },
+    {
+      "person_id": "PER-000276",
+      "institution_id": "ORG-0008",
+      "nature": "synthese_direction",
+      "fonction_code": "INRAP-PRES",
+      "annee_debut_tri": 2014,
+      "annee_debut": 2014,
+      "annee_fin": null,
+      "libelle": "Présidence de l’Inrap (depuis 2014)",
+      "id": "SYN-HIST08-a9a4b5298daffb23c508"
+    },
+    {
+      "person_id": "PER-000276",
+      "institution_id": "ORG-0771",
+      "nature": "synthese_direction",
+      "fonction_code": "CNRA-VP",
+      "annee_debut_tri": 2012,
+      "annee_debut": 2012,
+      "annee_fin": 2014,
+      "libelle": "Vice-présidence du CNRA (2012–2014)",
+      "id": "SYN-HIST08-20865733d29d748b763e"
+    },
+    {
+      "person_id": "PER-000280",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 2024,
+      "annees_attestees": [
+        2024
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (2024)",
+      "id": "SYN-HIST08-d21674c6bad526383a7e"
+    },
+    {
+      "person_id": "PER-000283",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Ouest",
+      "annee_debut_tri": 2004,
+      "annees_attestees": [
+        2004
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Ouest (2004)",
+      "id": "SYN-HIST08-d41402befee093255b15"
+    },
+    {
+      "person_id": "PER-000285",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Sud-Ouest",
+      "annee_debut_tri": 2014,
+      "annees_attestees": [
+        2014,
+        2015,
+        2016
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Sud-Ouest (2014, 2015, 2016)",
+      "id": "SYN-HIST08-287fd1b87d583baf7b79"
+    },
+    {
+      "person_id": "PER-000300",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 1999,
+      "annees_attestees": [
+        1999
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (1999)",
+      "id": "SYN-HIST08-cc8575d0b26126578f5c"
+    },
+    {
+      "person_id": "PER-000308",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 1994,
+      "annees_attestees": [
+        1994,
+        1995
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (1994, 1995)",
+      "id": "SYN-HIST08-b32efe2d55be6b7d61af"
+    },
+    {
+      "person_id": "PER-000318",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 1994,
+      "annees_attestees": [
+        1994,
+        1995
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (1994, 1995)",
+      "id": "SYN-HIST08-69887887c33fff682c31"
+    },
+    {
+      "person_id": "PER-000327",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 1994,
+      "annees_attestees": [
+        1994,
+        1995
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (1994, 1995)",
+      "id": "SYN-HIST08-1f46881666b13950459b"
+    },
+    {
+      "person_id": "PER-000331",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 2004,
+      "annees_attestees": [
+        2004,
+        2008
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (2004, 2008)",
+      "id": "SYN-HIST08-b1aa83babd74539ac011"
+    },
+    {
+      "person_id": "PER-000387",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 2012,
+      "annees_attestees": [
+        2012,
+        2016
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (2012, 2016)",
+      "id": "SYN-HIST08-1a7211cecf198c11340e"
+    },
+    {
+      "person_id": "PER-000459",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 2012,
+      "annees_attestees": [
+        2012
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (2012)",
+      "id": "SYN-HIST08-a1383e7f1340298c8933"
+    },
+    {
+      "person_id": "PER-000459",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Sud-Ouest",
+      "annee_debut_tri": 2004,
+      "annees_attestees": [
+        2004
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Sud-Ouest (2004)",
+      "id": "SYN-HIST08-8503e8e1a126a40996e1"
+    },
+    {
+      "person_id": "PER-000465",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "commission_operations_sous_marines",
+      "ressort": "Ouest",
+      "annee_debut_tri": 2015,
+      "annees_attestees": [
+        2015
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Commission des opérations sous-marines · Ouest (2015)",
+      "id": "SYN-HIST08-c63a0d1ce5bba100284a"
+    },
+    {
+      "person_id": "PER-000476",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Sud-Ouest",
+      "annee_debut_tri": 1999,
+      "annees_attestees": [
+        1999
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Sud-Ouest (1999)",
+      "id": "SYN-HIST08-235464a68cd789c43bb4"
+    },
+    {
+      "person_id": "PER-000479",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Sud-Est",
+      "annee_debut_tri": 1994,
+      "annees_attestees": [
+        1994,
+        1995
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Sud-Est (1994, 1995)",
+      "id": "SYN-HIST08-36cfbea04c8350836152"
+    },
+    {
+      "person_id": "PER-000536",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 1994,
+      "annees_attestees": [
+        1994,
+        1995
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (1994, 1995)",
+      "id": "SYN-HIST08-e7442ba7d52f43772705"
+    },
+    {
+      "person_id": "PER-000582",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 2020,
+      "annees_attestees": [
+        2020,
+        2024
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (2020, 2024)",
+      "id": "SYN-HIST08-79f52ffb0c87d810ec17"
+    },
+    {
+      "person_id": "PER-000639",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 2012,
+      "annees_attestees": [
+        2012,
+        2016
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (2012, 2016)",
+      "id": "SYN-HIST08-e976e08412fbb619b864"
+    },
+    {
+      "person_id": "PER-000639",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Sud-Ouest",
+      "annee_debut_tri": 2004,
+      "annees_attestees": [
+        2004,
+        2008
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Sud-Ouest (2004, 2008)",
+      "id": "SYN-HIST08-9f0ce312dd45cd9972d6"
+    },
+    {
+      "person_id": "PER-000701",
+      "institution_id": "ORG-0771",
+      "nature": "synthese_direction",
+      "fonction_code": "CNRA-VP",
+      "annee_debut_tri": 2004,
+      "annee_debut": 2004,
+      "annee_fin": 2012,
+      "libelle": "Vice-présidence du CNRA (2004–2012)",
+      "id": "SYN-HIST08-02f619e1bfa388be32c0"
+    },
+    {
+      "person_id": "PER-000723",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Sud-Est",
+      "annee_debut_tri": 2004,
+      "annees_attestees": [
+        2004,
+        2008
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Sud-Est (2004, 2008)",
+      "id": "SYN-HIST08-929aad304a3c72629a48"
+    },
+    {
+      "person_id": "PER-000731",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 2024,
+      "annees_attestees": [
+        2024
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (2024)",
+      "id": "SYN-HIST08-5a1ceaaee41be1b1dc7b"
+    },
+    {
+      "person_id": "PER-000750",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 1994,
+      "annees_attestees": [
+        1994
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (1994)",
+      "id": "SYN-HIST08-a7c89ce1186bbdaf3aa2"
+    },
+    {
+      "person_id": "PER-000779",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Est",
+      "annee_debut_tri": 1999,
+      "annees_attestees": [
+        1999,
+        2004
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Est (1999, 2004)",
+      "id": "SYN-HIST08-e06921ab16c87c93d872"
+    },
+    {
+      "person_id": "PER-000813",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 2004,
+      "annees_attestees": [
+        2004
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (2004)",
+      "id": "SYN-HIST08-be888e76d46f7cd0f559"
+    },
+    {
+      "person_id": "PER-000852",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 2004,
+      "annees_attestees": [
+        2004,
+        2008
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (2004, 2008)",
+      "id": "SYN-HIST08-d8b1c835f9261201c7e9"
+    },
+    {
+      "person_id": "PER-000887",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 1994,
+      "annees_attestees": [
+        1994,
+        1995
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (1994, 1995)",
+      "id": "SYN-HIST08-04f7c65ea2524f71378a"
+    },
+    {
+      "person_id": "PER-000890",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Est",
+      "annee_debut_tri": 2025,
+      "annees_attestees": [],
+      "mandatures_collectives": [
+        "2025-2029"
+      ],
+      "libelle": "Membre élu du CNRA · Est (mandature 2025–2029)",
+      "id": "SYN-HIST08-f962d5239bbb8079a883"
+    },
+    {
+      "person_id": "PER-000921",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 1994,
+      "annees_attestees": [
+        1994,
+        1995
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (1994, 1995)",
+      "id": "SYN-HIST08-9af8885b0a46a07f2093"
+    },
+    {
+      "person_id": "PER-000953",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Sud-Est",
+      "annee_debut_tri": 2025,
+      "annees_attestees": [],
+      "mandatures_collectives": [
+        "2025-2029"
+      ],
+      "libelle": "Membre élu du CNRA · Sud-Est (mandature 2025–2029)",
+      "id": "SYN-HIST08-68fa642edfef50a5dffa"
+    },
+    {
+      "person_id": "PER-000957",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Sud-Ouest",
+      "annee_debut_tri": 1999,
+      "annees_attestees": [
+        1999
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Sud-Ouest (1999)",
+      "id": "SYN-HIST08-47f7e8d9bf8fe9e147c3"
+    },
+    {
+      "person_id": "PER-001065",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 1999,
+      "annees_attestees": [
+        1999
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (1999)",
+      "id": "SYN-HIST08-d8e751ecbbbff5e3f585"
+    },
+    {
+      "person_id": "PER-001072",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Sud-Ouest",
+      "annee_debut_tri": 1994,
+      "annees_attestees": [
+        1994,
+        1995
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Sud-Ouest (1994, 1995)",
+      "id": "SYN-HIST08-05c2c47932fa00d9baac"
+    },
+    {
+      "person_id": "PER-001075",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Sud-Est",
+      "annee_debut_tri": 1994,
+      "annees_attestees": [
+        1994,
+        1995,
+        1999
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Sud-Est (1994, 1995, 1999)",
+      "id": "SYN-HIST08-fc126dcf87ef781968fc"
+    },
+    {
+      "person_id": "PER-001111",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Sud-Ouest",
+      "annee_debut_tri": 2015,
+      "annees_attestees": [
+        2015,
+        2016
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Sud-Ouest (2015, 2016)",
+      "id": "SYN-HIST08-51cf5ee7b64dab27723d"
+    },
+    {
+      "person_id": "PER-001164",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Est",
+      "annee_debut_tri": 2008,
+      "annees_attestees": [
+        2008
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Est (2008)",
+      "id": "SYN-HIST08-a5bdc24c7ff3a68f7fd7"
+    },
+    {
+      "person_id": "PER-001193",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 1999,
+      "annees_attestees": [
+        1999,
+        2004,
+        2008
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (1999, 2004, 2008)",
+      "id": "SYN-HIST08-4ac24c6e079df15cbad0"
+    },
+    {
+      "person_id": "PER-001196",
+      "institution_id": "ORG-0008",
+      "nature": "synthese_direction",
+      "fonction_code": "INRAP-PRES",
+      "annee_debut_tri": 2008,
+      "annee_debut": 2008,
+      "annee_fin": 2014,
+      "libelle": "Présidence de l’Inrap (2008–2014)",
+      "id": "SYN-HIST08-de75e0760b7601eb1a47"
+    },
+    {
+      "person_id": "PER-001330",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Est",
+      "annee_debut_tri": 2025,
+      "annees_attestees": [],
+      "mandatures_collectives": [
+        "2025-2029"
+      ],
+      "libelle": "Membre élu du CNRA · Est (mandature 2025–2029)",
+      "id": "SYN-HIST08-c4cf8aa5ac3e450f1535"
+    },
+    {
+      "person_id": "PER-001330",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Centre-Est",
+      "annee_debut_tri": 2012,
+      "annees_attestees": [
+        2012,
+        2015,
+        2016
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Centre-Est (2012, 2015, 2016)",
+      "id": "SYN-HIST08-90e6c70a9985594ed9ed"
+    },
+    {
+      "person_id": "PER-001333",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 2008,
+      "annees_attestees": [
+        2008,
+        2012
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (2008, 2012)",
+      "id": "SYN-HIST08-298845e1f625e308aa1e"
+    },
+    {
+      "person_id": "PER-001357",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 2004,
+      "annees_attestees": [
+        2004,
+        2008
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (2004, 2008)",
+      "id": "SYN-HIST08-f68756d2eaeceba67411"
+    },
+    {
+      "person_id": "PER-001361",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 1999,
+      "annees_attestees": [
+        1999,
+        2014,
+        2016
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (1999, 2014, 2016)",
+      "id": "SYN-HIST08-7c31a127f8c4b3d30b71"
+    },
+    {
+      "person_id": "PER-001388",
+      "institution_id": "ORG-0771",
+      "nature": "synthese_direction",
+      "fonction_code": "CNRA-VP",
+      "annee_debut_tri": 1999,
+      "annee_debut": 1999,
+      "annee_fin": 2003,
+      "libelle": "Vice-présidence du CNRA (1999–2003)",
+      "id": "SYN-HIST08-df42a7eae69a549589c0"
+    },
+    {
+      "person_id": "PER-001475",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 1994,
+      "annees_attestees": [
+        1994,
+        1995
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (1994, 1995)",
+      "id": "SYN-HIST08-f9c58c4b5b9c625eae5f"
+    },
+    {
+      "person_id": "PER-001492",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Sud-Est",
+      "annee_debut_tri": 2015,
+      "annees_attestees": [
+        2015,
+        2016
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Sud-Est (2015, 2016)",
+      "id": "SYN-HIST08-c74f48cd17b307389fa2"
+    },
+    {
+      "person_id": "PER-001527",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Centre-Est",
+      "annee_debut_tri": 1994,
+      "annees_attestees": [
+        1994,
+        1995,
+        1999
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Centre-Est (1994, 1995, 1999)",
+      "id": "SYN-HIST08-dd01193c2fa77df1227d"
+    },
+    {
+      "person_id": "PER-001541",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Centre-Nord",
+      "annee_debut_tri": 1994,
+      "annees_attestees": [
+        1994,
+        1995,
+        1999
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Centre-Nord (1994, 1995, 1999)",
+      "id": "SYN-HIST08-163e3f27c8d37b0e28e2"
+    },
+    {
+      "person_id": "PER-001545",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 1994,
+      "annees_attestees": [
+        1994,
+        1995
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (1994, 1995)",
+      "id": "SYN-HIST08-c459348c36c55f90901d"
+    },
+    {
+      "person_id": "PER-001548",
+      "institution_id": "ORG-0771",
+      "nature": "synthese_direction",
+      "fonction_code": "CNRA-VP",
+      "annee_debut_tri": 2015,
+      "annee_debut": 2015,
+      "annee_fin": 2024,
+      "libelle": "Vice-présidence du CNRA (2015–2024)",
+      "id": "SYN-HIST08-76e0568280f7ee32693e"
+    },
+    {
+      "person_id": "PER-001549",
+      "institution_id": "ORG-0008",
+      "nature": "synthese_direction",
+      "fonction_code": "INRAP-PRES",
+      "annee_debut_tri": 2002,
+      "annee_debut": 2002,
+      "annee_fin": 2008,
+      "libelle": "Présidence de l’Inrap (2002–2008)",
+      "id": "SYN-HIST08-c0abcd28fd43abaec97a"
+    },
+    {
+      "person_id": "PER-001549",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 1999,
+      "annees_attestees": [
+        1999,
+        2004
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (1999, 2004)",
+      "id": "SYN-HIST08-d9565a2fe12a0165e8f1"
+    },
+    {
+      "person_id": "PER-001550",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 2020,
+      "annees_attestees": [
+        2020
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (2020)",
+      "id": "SYN-HIST08-dd2ef6539dc8cb87396a"
+    },
+    {
+      "person_id": "PER-001551",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 2008,
+      "annees_attestees": [
+        2008,
+        2012
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (2008, 2012)",
+      "id": "SYN-HIST08-e641e4351451d6c67550"
+    },
+    {
+      "person_id": "PER-001552",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 2021,
+      "annees_attestees": [
+        2021,
+        2024
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (2021, 2024)",
+      "id": "SYN-HIST08-2a9d2424e2df992dd407"
+    },
+    {
+      "person_id": "PER-001553",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 2024,
+      "annees_attestees": [
+        2024
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (2024)",
+      "id": "SYN-HIST08-0e6476ae5013032871ea"
+    },
+    {
+      "person_id": "PER-001554",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 2020,
+      "annees_attestees": [
+        2020,
+        2024
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (2020, 2024)",
+      "id": "SYN-HIST08-61b61d76dc08873bfc14"
+    },
+    {
+      "person_id": "PER-001555",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Centre-Nord",
+      "annee_debut_tri": 2015,
+      "annees_attestees": [
+        2015,
+        2016
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Centre-Nord (2015, 2016)",
+      "id": "SYN-HIST08-046a8ae411d9a8ccba79"
+    },
+    {
+      "person_id": "PER-001556",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Centre-Nord",
+      "annee_debut_tri": 2004,
+      "annees_attestees": [
+        2004
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Centre-Nord (2004)",
+      "id": "SYN-HIST08-90614f783bf7ffc90697"
+    },
+    {
+      "person_id": "PER-001557",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Centre-Nord",
+      "annee_debut_tri": 2008,
+      "annees_attestees": [
+        2008,
+        2012
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Centre-Nord (2008, 2012)",
+      "id": "SYN-HIST08-ef69f1b5cc55a9379b89"
+    },
+    {
+      "person_id": "PER-001558",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_de_droit",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 1994,
+      "annees_attestees": [
+        1994
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre de droit du CNRA (1994)",
+      "id": "SYN-HIST08-374b5a883d0aae1e2a05"
+    },
+    {
+      "person_id": "PER-001559",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Centre-Nord",
+      "annee_debut_tri": 2015,
+      "annees_attestees": [
+        2015
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Centre-Nord (2015)",
+      "id": "SYN-HIST08-c95e09af1ff637991c33"
+    },
+    {
+      "person_id": "PER-001560",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Centre-Est",
+      "annee_debut_tri": 2008,
+      "annees_attestees": [
+        2008
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Centre-Est (2008)",
+      "id": "SYN-HIST08-4af4f71ded1faf15ea45"
+    },
+    {
+      "person_id": "PER-001561",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 2024,
+      "annees_attestees": [
+        2024
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (2024)",
+      "id": "SYN-HIST08-191cdf90d8533ac28ca9"
+    },
+    {
+      "person_id": "PER-001562",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 2016,
+      "annees_attestees": [
+        2016,
+        2020
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (2016, 2020)",
+      "id": "SYN-HIST08-9223c7fcd46220936e86"
+    },
+    {
+      "person_id": "PER-001563",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_de_droit",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 1994,
+      "annees_attestees": [
+        1994
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre de droit du CNRA (1994)",
+      "id": "SYN-HIST08-2775b22c66be0bee5082"
+    },
+    {
+      "person_id": "PER-001564",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Outre-mer",
+      "annee_debut_tri": 2015,
+      "annees_attestees": [
+        2015,
+        2016
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Outre-mer (2015, 2016)",
+      "id": "SYN-HIST08-b5d184845d25b362f7e8"
+    },
+    {
+      "person_id": "PER-001565",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 1999,
+      "annees_attestees": [
+        1999
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (1999)",
+      "id": "SYN-HIST08-8e8712089e700c7711d1"
+    },
+    {
+      "person_id": "PER-001566",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Ouest",
+      "annee_debut_tri": 2015,
+      "annees_attestees": [
+        2015,
+        2016
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Ouest (2015, 2016)",
+      "id": "SYN-HIST08-c5da5e373773eef02bd2"
+    },
+    {
+      "person_id": "PER-001567",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Sud-Est",
+      "annee_debut_tri": 2012,
+      "annees_attestees": [
+        2012
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Sud-Est (2012)",
+      "id": "SYN-HIST08-ab20607a8e8a59464cc2"
+    },
+    {
+      "person_id": "PER-001568",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 2024,
+      "annees_attestees": [
+        2024
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (2024)",
+      "id": "SYN-HIST08-fd644e40807c3e01daf5"
+    },
+    {
+      "person_id": "PER-001569",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Outre-mer",
+      "annee_debut_tri": 2015,
+      "annees_attestees": [
+        2015,
+        2016
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Outre-mer (2015, 2016)",
+      "id": "SYN-HIST08-dc283b49b44b198aa0de"
+    },
+    {
+      "person_id": "PER-001570",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 2024,
+      "annees_attestees": [
+        2024
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (2024)",
+      "id": "SYN-HIST08-389e2dba32c092d73423"
+    },
+    {
+      "person_id": "PER-001571",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 2012,
+      "annees_attestees": [
+        2012,
+        2016
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (2012, 2016)",
+      "id": "SYN-HIST08-c5fa5f6bb61e0776a2e9"
+    },
+    {
+      "person_id": "PER-001572",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_de_droit",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 1994,
+      "annees_attestees": [
+        1994
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre de droit du CNRA (1994)",
+      "id": "SYN-HIST08-5878dd70ba163243fc58"
+    },
+    {
+      "person_id": "PER-001573",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Outre-mer",
+      "annee_debut_tri": 2008,
+      "annees_attestees": [
+        2008
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Outre-mer (2008)",
+      "id": "SYN-HIST08-b87bdb7a2dc99fc56477"
+    },
+    {
+      "person_id": "PER-001574",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 1999,
+      "annees_attestees": [
+        1999
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (1999)",
+      "id": "SYN-HIST08-4a0d96dba89038093654"
+    },
+    {
+      "person_id": "PER-001575",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Sud-Est",
+      "annee_debut_tri": 2015,
+      "annees_attestees": [
+        2015,
+        2016
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Sud-Est (2015, 2016)",
+      "id": "SYN-HIST08-a5a7d075e75502dd0816"
+    },
+    {
+      "person_id": "PER-001576",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Ouest",
+      "annee_debut_tri": 1994,
+      "annees_attestees": [
+        1994,
+        1995,
+        1999,
+        2012
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Ouest (1994, 1995, 1999, 2012)",
+      "id": "SYN-HIST08-be1ab85aa76b741eaf03"
+    },
+    {
+      "person_id": "PER-001577",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 2016,
+      "annees_attestees": [
+        2016,
+        2020
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (2016, 2020)",
+      "id": "SYN-HIST08-515e7f50716f1ebe0202"
+    },
+    {
+      "person_id": "PER-001578",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Ouest",
+      "annee_debut_tri": 2008,
+      "annees_attestees": [
+        2008,
+        2012
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Ouest (2008, 2012)",
+      "id": "SYN-HIST08-5f59794b2138815cdb37"
+    },
+    {
+      "person_id": "PER-001579",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 2024,
+      "annees_attestees": [
+        2024
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (2024)",
+      "id": "SYN-HIST08-ec3bc584dcfe28dc73c1"
+    },
+    {
+      "person_id": "PER-001580",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "commission_operations_sous_marines",
+      "ressort": "Outre-mer",
+      "annee_debut_tri": 2015,
+      "annees_attestees": [
+        2015
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Commission des opérations sous-marines · Outre-mer (2015)",
+      "id": "SYN-HIST08-4bf7f9dc33fdca88e431"
+    },
+    {
+      "person_id": "PER-001581",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Est",
+      "annee_debut_tri": 2012,
+      "annees_attestees": [
+        2012
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Est (2012)",
+      "id": "SYN-HIST08-432d7d563dd9f70b3677"
+    },
+    {
+      "person_id": "PER-001582",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 2014,
+      "annees_attestees": [
+        2014
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (2014)",
+      "id": "SYN-HIST08-aa6bdfd594e0989350ba"
+    },
+    {
+      "person_id": "PER-001583",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 2008,
+      "annees_attestees": [
+        2008,
+        2012
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (2008, 2012)",
+      "id": "SYN-HIST08-256baa4867c1e9572614"
+    },
+    {
+      "person_id": "PER-001584",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Centre-Nord",
+      "annee_debut_tri": 2012,
+      "annees_attestees": [
+        2012
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Centre-Nord (2012)",
+      "id": "SYN-HIST08-1a756b4efd0fc383ca3c"
+    },
+    {
+      "person_id": "PER-001585",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Ouest",
+      "annee_debut_tri": 2015,
+      "annees_attestees": [
+        2015,
+        2016
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Ouest (2015, 2016)",
+      "id": "SYN-HIST08-2a739a38b70687c66387"
+    },
+    {
+      "person_id": "PER-001586",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Centre-Est",
+      "annee_debut_tri": 2004,
+      "annees_attestees": [
+        2004
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Centre-Est (2004)",
+      "id": "SYN-HIST08-335111581a0be897b749"
+    },
+    {
+      "person_id": "PER-001587",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Sud-Ouest",
+      "annee_debut_tri": 2008,
+      "annees_attestees": [
+        2008
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Sud-Ouest (2008)",
+      "id": "SYN-HIST08-a9be4cb16aa303f88930"
+    },
+    {
+      "person_id": "PER-001588",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Est",
+      "annee_debut_tri": 2012,
+      "annees_attestees": [
+        2012
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Est (2012)",
+      "id": "SYN-HIST08-e88c668412a7d883cf72"
+    },
+    {
+      "person_id": "PER-001588",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Ouest",
+      "annee_debut_tri": 2008,
+      "annees_attestees": [
+        2008
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Ouest (2008)",
+      "id": "SYN-HIST08-1ab625b89f89b1ca6cbd"
+    },
+    {
+      "person_id": "PER-001589",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Centre-Est",
+      "annee_debut_tri": 2008,
+      "annees_attestees": [
+        2008
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Centre-Est (2008)",
+      "id": "SYN-HIST08-6cd6bb73dc6c37f5e157"
+    },
+    {
+      "person_id": "PER-001590",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 2008,
+      "annees_attestees": [
+        2008
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (2008)",
+      "id": "SYN-HIST08-9e296700c6316534524c"
+    },
+    {
+      "person_id": "PER-001591",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 2020,
+      "annees_attestees": [
+        2020
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (2020)",
+      "id": "SYN-HIST08-3d41473cf3f0b9aa4a93"
+    },
+    {
+      "person_id": "PER-001592",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Outre-mer",
+      "annee_debut_tri": 2012,
+      "annees_attestees": [
+        2012
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Outre-mer (2012)",
+      "id": "SYN-HIST08-a96e9ac6238918e98f0a"
+    },
+    {
+      "person_id": "PER-001593",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Centre-Nord",
+      "annee_debut_tri": 2016,
+      "annees_attestees": [
+        2016
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Centre-Nord (2016)",
+      "id": "SYN-HIST08-971994c226206f8c1242"
+    },
+    {
+      "person_id": "PER-001594",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Ouest",
+      "annee_debut_tri": 2004,
+      "annees_attestees": [
+        2004
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Ouest (2004)",
+      "id": "SYN-HIST08-0960ac9babf928c7e307"
+    },
+    {
+      "person_id": "PER-001595",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Centre-Est",
+      "annee_debut_tri": 2015,
+      "annees_attestees": [
+        2015,
+        2016
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Centre-Est (2015, 2016)",
+      "id": "SYN-HIST08-37c0f206c2d6c53eda61"
+    },
+    {
+      "person_id": "PER-001596",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "commission_operations_sous_marines",
+      "ressort": "Sud-Est",
+      "annee_debut_tri": 2015,
+      "annees_attestees": [
+        2015
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Commission des opérations sous-marines · Sud-Est (2015)",
+      "id": "SYN-HIST08-f8ca26053095d7dd195c"
+    },
+    {
+      "person_id": "PER-001597",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 1999,
+      "annees_attestees": [
+        1999
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (1999)",
+      "id": "SYN-HIST08-dd94b60d07ddae3a778c"
+    },
+    {
+      "person_id": "PER-001598",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Centre-Nord",
+      "annee_debut_tri": 1999,
+      "annees_attestees": [
+        1999
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Centre-Nord (1999)",
+      "id": "SYN-HIST08-3453440582f8cb0ada34"
+    },
+    {
+      "person_id": "PER-001599",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Sud-Est",
+      "annee_debut_tri": 2012,
+      "annees_attestees": [
+        2012
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Sud-Est (2012)",
+      "id": "SYN-HIST08-ce5637e6409e1f7bcb2a"
+    },
+    {
+      "person_id": "PER-001600",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Est",
+      "annee_debut_tri": 2015,
+      "annees_attestees": [
+        2015,
+        2016
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Est (2015, 2016)",
+      "id": "SYN-HIST08-0a3473d374f3b66d3531"
+    },
+    {
+      "person_id": "PER-001601",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Centre-Nord",
+      "annee_debut_tri": 1994,
+      "annees_attestees": [
+        1994,
+        1995
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Centre-Nord (1994, 1995)",
+      "id": "SYN-HIST08-f23bed029c3a79d3c1ff"
+    },
+    {
+      "person_id": "PER-001602",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Est",
+      "annee_debut_tri": 1999,
+      "annees_attestees": [
+        1999
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Est (1999)",
+      "id": "SYN-HIST08-703b320cf7ba162d5ce3"
+    },
+    {
+      "person_id": "PER-001603",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 2020,
+      "annees_attestees": [
+        2020,
+        2024
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (2020, 2024)",
+      "id": "SYN-HIST08-52aab761c34379392a53"
+    },
+    {
+      "person_id": "PER-001604",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 2004,
+      "annees_attestees": [
+        2004,
+        2008
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (2004, 2008)",
+      "id": "SYN-HIST08-9ad5f33e4807462e0c67"
+    },
+    {
+      "person_id": "PER-001605",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 2012,
+      "annees_attestees": [
+        2012
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (2012)",
+      "id": "SYN-HIST08-960838f1fa68b4dd8ccc"
+    },
+    {
+      "person_id": "PER-001606",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 2016,
+      "annees_attestees": [
+        2016,
+        2020
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (2016, 2020)",
+      "id": "SYN-HIST08-5578a01f021ecb30d9ae"
+    },
+    {
+      "person_id": "PER-001607",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Centre-Est",
+      "annee_debut_tri": 1994,
+      "annees_attestees": [
+        1994,
+        1995
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Centre-Est (1994, 1995)",
+      "id": "SYN-HIST08-2a1a15c68e970415ea44"
+    },
+    {
+      "person_id": "PER-001608",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 1994,
+      "annees_attestees": [
+        1994,
+        1995,
+        2004
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (1994, 1995, 2004)",
+      "id": "SYN-HIST08-f2f33ca0b315fc64a011"
+    },
+    {
+      "person_id": "PER-001609",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 2020,
+      "annees_attestees": [
+        2020
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (2020)",
+      "id": "SYN-HIST08-86543a53a58402f1a9f3"
+    },
+    {
+      "person_id": "PER-001610",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 2016,
+      "annees_attestees": [
+        2016,
+        2020
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (2016, 2020)",
+      "id": "SYN-HIST08-18fb2a7f15cf08720c31"
+    },
+    {
+      "person_id": "PER-001611",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 2004,
+      "annees_attestees": [
+        2004,
+        2008
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (2004, 2008)",
+      "id": "SYN-HIST08-0154e7db529b6dc63f82"
+    },
+    {
+      "person_id": "PER-001612",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Sud-Est",
+      "annee_debut_tri": 1999,
+      "annees_attestees": [
+        1999,
+        2004
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Sud-Est (1999, 2004)",
+      "id": "SYN-HIST08-830af974744f69eb75a8"
+    },
+    {
+      "person_id": "PER-001613",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Est",
+      "annee_debut_tri": 2004,
+      "annees_attestees": [
+        2004,
+        2008
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Est (2004, 2008)",
+      "id": "SYN-HIST08-9dc28e2011c694aaa1e1"
+    },
+    {
+      "person_id": "PER-001614",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Centre-Est",
+      "annee_debut_tri": 2004,
+      "annees_attestees": [
+        2004
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre élu du CNRA · Centre-Est (2004)",
+      "id": "SYN-HIST08-427700aa5156d95e2031"
+    },
+    {
+      "person_id": "PER-001615",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annee_debut_tri": 2020,
+      "annees_attestees": [
+        2020,
+        2024
+      ],
+      "mandatures_collectives": [],
+      "libelle": "Membre nommé du CNRA (2020, 2024)",
+      "id": "SYN-HIST08-a3071b68d3947057261a"
+    },
+    {
+      "person_id": "PER-001616",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Ouest",
+      "annee_debut_tri": 2025,
+      "annees_attestees": [],
+      "mandatures_collectives": [
+        "2025-2029"
+      ],
+      "libelle": "Membre élu du CNRA · Ouest (mandature 2025–2029)",
+      "id": "SYN-HIST08-0870e8f7d820c691a8e9"
+    },
+    {
+      "person_id": "PER-001617",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Outre-mer",
+      "annee_debut_tri": 2025,
+      "annees_attestees": [],
+      "mandatures_collectives": [
+        "2025-2029"
+      ],
+      "libelle": "Membre élu du CNRA · Outre-mer (mandature 2025–2029)",
+      "id": "SYN-HIST08-8f0bc840cbe20bb55601"
+    },
+    {
+      "person_id": "PER-001618",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Outre-mer",
+      "annee_debut_tri": 2025,
+      "annees_attestees": [],
+      "mandatures_collectives": [
+        "2025-2029"
+      ],
+      "libelle": "Membre élu du CNRA · Outre-mer (mandature 2025–2029)",
+      "id": "SYN-HIST08-751e7eed0e95a7e4a6c6"
+    },
+    {
+      "person_id": "PER-001619",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Sud-Est",
+      "annee_debut_tri": 2025,
+      "annees_attestees": [],
+      "mandatures_collectives": [
+        "2025-2029"
+      ],
+      "libelle": "Membre élu du CNRA · Sud-Est (mandature 2025–2029)",
+      "id": "SYN-HIST08-75c0f5f7b65f857785d1"
+    },
+    {
+      "person_id": "PER-001620",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Sud-Ouest",
+      "annee_debut_tri": 2025,
+      "annees_attestees": [],
+      "mandatures_collectives": [
+        "2025-2029"
+      ],
+      "libelle": "Membre élu du CNRA · Sud-Ouest (mandature 2025–2029)",
+      "id": "SYN-HIST08-df245e80f96122971d8f"
+    },
+    {
+      "person_id": "PER-001621",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Sud-Ouest",
+      "annee_debut_tri": 2025,
+      "annees_attestees": [],
+      "mandatures_collectives": [
+        "2025-2029"
+      ],
+      "libelle": "Membre élu du CNRA · Sud-Ouest (mandature 2025–2029)",
+      "id": "SYN-HIST08-cd31f6f7ff213cee698f"
+    }
+  ]
+}
