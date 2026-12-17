@@ -21,6 +21,8 @@
   let data;
   let articleWorks=[];
   let functionWorks=[];
+  const hist=globalThis.AdlfiHist08;
+  let histByPerson=new Map();
   const editorial=globalThis.AdlfiEditorial;
   let editorialByPerson=new Map();
   const institutionalRelations=globalThis.AdlfiRelations;
@@ -357,7 +359,7 @@
       }
       const taxonomy=data.role_taxonomy.find(x=>x.journal===section.journal);
       const roles=[...row.roles].map(x=>taxonomy?.roles.find(r=>r.code===x)?.label||x).join(' · ');
-      li.appendChild(create('span','per-doc-role',roles));
+      if(section.journal==='adlfi')li.appendChild(create('span','per-doc-role',roles));
       list.appendChild(li);
     }
     details.appendChild(list);root.appendChild(details);
@@ -425,8 +427,8 @@
   };
   const renderFunctionControls=()=>{
     const zone=$('#per-function-field'), toggle=$('#per-functions-only');
-    if(zone)zone.hidden=!functionWorks.length;
-    if(toggle){toggle.disabled=!functionWorks.length;toggle.checked=state.includeInstitutional;}
+    if(zone)zone.hidden=!(functionWorks.length||histByPerson.size);
+    if(toggle){toggle.disabled=!(functionWorks.length||histByPerson.size);toggle.checked=state.includeInstitutional;}
 
   };
   const renderEditorialControls=()=>{
@@ -445,29 +447,29 @@
       (functionWorks.length?' ; '+formatCount(functionWorks.length)+' attestations fonctionnelles pour '+
        formatCount(new Set(functionWorks.map(c=>c.person_id)).size)+' personnes':'')+
       '. La couverture demeure progressive et non exhaustive.';
-    intro.textContent=text+(editorialByPerson.size?' Fonctions éditoriales : '+formatCount(editorialByPerson.size)+' personnes.':'');
+    intro.textContent=text+(histByPerson.size?' Fonctions institutionnelles complémentaires : '+formatCount(histByPerson.size)+' personnes.':'')+(editorialByPerson.size?' Fonctions éditoriales : '+formatCount(editorialByPerson.size)+' personnes.':'');
   };
   const renderCard = (person, matchingWorks, allWorks, functions=[]) => {
     const card=create('article','per-card');
     const head=create('div','per-cardhead');
     head.appendChild(create('h2','',person.name));
-    head.appendChild(create('span','per-identifier',person.id));
     card.appendChild(head);
     const variants=(person.name_variants||[]).filter(x=>x && typeof x.value==='string' && x.value.trim() && x.source && x.kind);
     if(variants.length){
       const variantZone=create('div','per-variant-zone');
       variantZone.appendChild(create('span','per-variant-label',variants.length===1?'Autre forme : ':'Autres formes : '));
       variantZone.appendChild(create('span','per-variant-values',variants.map(v=>v.value.trim()).join(' · ')));
-      card.appendChild(variantZone);
+      head.appendChild(variantZone);
     }
+    head.appendChild(create('span','per-identifier',person.id));
     const editorials=editorialByPerson.get(person.id)||[];
     const logos=create('div','per-idlogos');logos.setAttribute('aria-label','Identifiants pérennes et bases d’autorité');
     for(const descriptor of iconDefinitions)appendIdentifier(logos,descriptor,person);
     card.appendChild(logos);
-    attachPortrait(card,head,variants.length?card.querySelector('.per-variant-zone'):null,logos,person);
+    attachPortrait(card,head,null,logos,person);
     institutionalRelations.renderDetails(card,relationsByPerson.get(person.id)||[]);
     editorial.renderDetails(card,editorials);
-    editorial.renderInstitutionalDetails(card,functions);
+    hist.render(card,functions,histByPerson.get(person.id));
     for(const section of data.publication_sections){renderPublicationSection(card,section,allWorks);}
 
     return card;
@@ -496,15 +498,16 @@
       const matching=matchingByPerson.get(person.id)||[];
       const functions=functionsByPerson.get(person.id)||[];
       const editorials=editorialByPerson.get(person.id)||[];
-      if(!editorial.includePerson(matching.length,functions.length,editorials.length,state))return false;
+      if(!editorial.includePerson(matching.length,functions.length+hist.count(histByPerson.get(person.id)),editorials.length,state))return false;
 
       if(!state.q)return true;
       const all=allByPerson.get(person.id)||[];
-      const haystack=[person.id,person.name,person.name_idref,...(person.name_variants||[]).map(v=>v.value),...Object.values(person.identifiers),...all.map(c=>c.notice.title),...functions.flatMap(a=>[functionLabels[a.function_code],a.source_scope,a.source.citation,a.source_name]),...editorial.searchable(editorials),...institutionalRelations.searchable(relationsByPerson.get(person.id)||[])].join(' ');
+      const haystack=[person.id,person.name,person.name_idref,...(person.name_variants||[]).map(v=>v.value),...Object.values(person.identifiers),...all.map(c=>c.notice.title),...functions.flatMap(a=>[functionLabels[a.function_code],a.source_scope,a.source.citation,a.source_name]),...hist.searchable(histByPerson.get(person.id)),...editorial.searchable(editorials),...institutionalRelations.searchable(relationsByPerson.get(person.id)||[])].join(' ');
       return norm(haystack).includes(norm(state.q));
     }).sort(surnameOrder);
     const visibleContributions=people.reduce((n,p)=>n+(matchingByPerson.get(p.id)||[]).length,0);
     $('#per-results').textContent=`${people.length} autorité${people.length>1?'s':''} affichée${people.length>1?'s':''} · ${visibleContributions} contribution${visibleContributions>1?'s':''} correspondant aux filtres${functionWorks.length?' · '+people.reduce((n,p)=>n+(functionsByPerson.get(p.id)||[]).length,0)+' attestations fonctionnelles':''}`;
+    if(histByPerson.size)$('#per-results').textContent+=' · '+people.filter(p=>histByPerson.has(p.id)).length+' personnes avec fonctions institutionnelles complémentaires';
     if(editorialByPerson.size)$('#per-results').textContent+=' · '+people.filter(p=>editorialByPerson.has(p.id)).length+' personnes avec fonctions éditoriales';
     if(!people.length){
       const pending=data.role_taxonomy.filter(g=>g.data_status!=='present' && state.selected.has(key(g.journal)));
@@ -532,8 +535,9 @@
     fetch('../data/personnes-fonctions-editoriales.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Catalogue éditorial absent');return r.json();}),
     fetch('../data/personnes-relations-institutionnelles.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Relations absentes');return r.json();}),
     fetch('../data/organismes.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Organismes absents');return r.json();}),
-    fetch('../assets/personnes/manifest.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null)
-  ]).then(([json,icons,articles,functions,editorials,relations,organismes,portraits])=>{
+    fetch('../assets/personnes/manifest.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null),
+    fetch('../data/personnes-fonctions-complementaires.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null)
+  ]).then(([json,icons,articles,functions,editorials,relations,organismes,portraits,hist08])=>{
     iconManifest=icons.available||{};
     if(json.publication_status!=='PUBLIC_PILOT'||json.totals.authorities!==json.authorities.length || json.totals.contributions!==json.contributions.length||!Array.isArray(json.contributions)||!Array.isArray(json.publication_sections))throw Error('Projection de recette inattendue');
     data=json;
@@ -548,6 +552,7 @@
     }
     editorialByPerson=editorial.attach(editorials,data.authorities).byPerson;
     relationsByPerson=institutionalRelations.attach(relations,data.authorities,organismes).byPerson;
+    if(hist08){try{histByPerson=hist.attach(hist08,data.authorities,organismes).byPerson;}catch{console.warn('Catalogue institutionnel complémentaire écarté ; données antérieures conservées.');}}
     renderIntro();renderFunctionControls();renderEditorialControls();renderFacets();render();
   }).catch(()=>{$('#per-results').textContent='Données indisponibles. Ouvrez ce prototype depuis un serveur HTTP local.';});
 })();

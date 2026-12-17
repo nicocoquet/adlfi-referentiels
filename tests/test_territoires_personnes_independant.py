@@ -16,7 +16,8 @@ class TestPersonnesIndependant(unittest.TestCase):
         self.historical["modules"]["personnes"] = old["modules"]["personnes"]
 
     def test_exact_delivery(self):
-        self.assertEqual(verifier.verify_personnes(), set(verifier.PERSONNES_HIST07_BLOBS))
+        self.assertEqual(verifier.verify_personnes(ref="e3cae02642d4c27578868b698684c502bb099f1e"), set(verifier.PERSONNES_HIST07_BLOBS))
+        self.assertEqual(verifier.verify_personnes(), set(verifier.PERSONNES_HIST08_BLOBS))
         self.assertEqual(len(verifier.PERSONNES_CA09_BLOBS), 8)
         with patch.object(verifier, "verify_organismes"):
             self.assertTrue(verifier.manifest_territoires_equal(self.manifest, self.historical))

@@ -8,7 +8,7 @@ def read(name):return json.loads((ROOT/'docs/data'/name).read_bytes())
 def old(name):return subprocess.check_output(['git','show',BASE+':docs/data/'+name],cwd=ROOT)
 class PublicationHIST07(unittest.TestCase):
     def test_people(self):
-        a=json.loads(old('personnes.json'));b=read('personnes.json')
+        a=json.loads(old('personnes.json'));b=json.loads(subprocess.check_output(['git','show','e3cae02642d4c27578868b698684c502bb099f1e:docs/data/personnes.json'],cwd=ROOT))
         self.assertEqual(b['authorities'][:1534],a['authorities'])
         self.assertEqual([x['id'] for x in b['authorities'][1534:]],[f'PER-{n:06d}' for n in range(1535,1548)])
         self.assertEqual(b['totals'],{'authorities':1547,'contributions':1980,'notices':1779})
@@ -45,7 +45,8 @@ class PublicationHIST07(unittest.TestCase):
             self.assertEqual(hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest(),digest,path)
     def test_cross_catalogues(self):
         from recette.territoires import verifier_organismes_independant as v
-        v.verify_organismes();self.assertEqual(v.verify_personnes(),set(v.PERSONNES_HIST07_BLOBS))
+        v.verify_organismes();self.assertEqual(v.verify_personnes(ref='e3cae02642d4c27578868b698684c502bb099f1e'),set(v.PERSONNES_HIST07_BLOBS))
+        self.assertEqual(v.verify_personnes(),set(v.PERSONNES_HIST08_BLOBS))
         m=read('manifest.json');before=json.loads(old('manifest.json'))
         self.assertEqual({k:w for k,w in m['modules'].items() if k not in ('organismes','personnes')},{k:w for k,w in before['modules'].items() if k not in ('organismes','personnes')})
         self.assertEqual(m['modules']['organismes']['version_maitre'],'1.69')

@@ -146,7 +146,14 @@ def verify_media01_inventory(manifest, names, people):
         raise ValueError("Bibliothèque MEDIA01 différente du manifeste")
 
 
+
+# HIST08.15b : livraison additive distincte de MEDIA01 et des témoins HIST07.
+PERSONNES_HIST08_MANIFEST = json.loads('{"status": "pilote", "data": "data/personnes.json", "data_schema": "0.6.0", "autorites_validees": 1621, "contributions_adlfi": 1980, "notices_adlfi": 1779, "page": "personnes/", "articles_lies": {"status": "pilote", "data": "data/personnes-articles.json", "data_schema": "0.1.0", "source": "Heurist, export du 27 novembre 2026", "autorites_reliees": 1516, "articles": 2334, "contributions": 4041, "auteurs": 3602, "collaborateurs": 439, "par_revue": {"gallia": 1600, "gallia_prehistoire": 734}, "perimetre": "Contributions bibliographiques des auteurs et collaborateurs aux articles ; couverture non exhaustive"}, "fonctions_liees": {"status": "pilote", "data": "data/personnes-fonctions.json", "data_schema": "0.1.0", "sources": 20, "attestations": 473, "autorites_reliees": 110, "perimetre": "Attestations institutionnelles validées, non mandats"}, "fonctions_editoriales": {"status": "pilote", "data": "data/personnes-fonctions-editoriales.json", "data_schema": "0.1.0", "attestations": 552, "mandats": 9, "autorites_reliees": 70, "perimetre": "Gallia, mentions annuelles jusqu’en 2026 et mandats de direction"}, "relations_institutionnelles": {"status": "pilote", "data": "data/personnes-relations-institutionnelles.json", "data_schema": "0.1.0", "relations": 116, "emplois": 66, "affiliations": 50, "autorites_reliees": 59, "organismes_relies": 54}, "fonctions_complementaires": {"status": "pilote", "data": "data/personnes-fonctions-complementaires.json", "data_schema": "0.1.0", "lignes": 155, "autorites_reliees": 146, "directions": 9, "compositions": 146, "perimetre": "Synthèses de consultation CNRA et Inrap ; années attestées et mandatures collectives, non dates individuelles de mandat"}}')
+PERSONNES_HIST08_BLOBS = {'docs/assets/personnes-editoriales.js': 'ae04949e17fac8e4bcd8fe7005c0c3b49aa38c63', 'docs/assets/personnes-hist08.js': '23d5d3cbfd20f4ced73a6782c10f880dae0cdd63', 'docs/assets/personnes-relations.js': 'ae5eb506b3380d955f21ee1bd633c3358038403f', 'docs/assets/personnes.css': 'f0c93536283cf19087baf6262f1b6be44e8d802f', 'docs/assets/personnes.js': 'fe550731345d98898a83ce228a481b93f943c09f', 'docs/data/personnes-articles.json': '20f4afaf74fce3de7d589236ea865c5c8fdd4d80', 'docs/data/personnes-fonctions-complementaires.json': 'cf8cb4fe613c64d28564e653ad4e476949b22676', 'docs/data/personnes-fonctions-editoriales.json': '9395008ef9542def43df6c53c5e50291132e88b7', 'docs/data/personnes-fonctions.json': '8ee775f3eea74f6f3b397222670af7584d646344', 'docs/data/personnes-relations-institutionnelles.json': 'd58360684504d08e42b046386fe448edff2009ed', 'docs/data/personnes.json': '30c6e918f0747a5aa0742b638e283cc60d71e601', 'docs/personnes/index.html': '08c770a221f7b6f1cd350659af72cfa0468149e3', 'docs/schemas/personnes-fonctions-complementaires.schema.json': '3e011c91e5c933bea481cae3b204720be2249674', 'docs/schemas/personnes-fonctions.schema.json': 'e73b1566865e8b5ab56721393eaabec25ee489bf', 'docs/schemas/personnes.schema.json': '66d019286427dd888aca4c412d4f536b1c2498fe'}
+
 def qualified_personnes_blobs(module):
+    if module == PERSONNES_HIST08_MANIFEST:
+        return PERSONNES_HIST08_BLOBS
     if module == PERSONNES_HIST07_MANIFEST:
         return PERSONNES_HIST07_BLOBS
     if module == PERSONNES_CA09_MANIFEST:
@@ -185,9 +192,10 @@ def verify_personnes(ref=None):
                               cwd=ROOT, stdout=subprocess.DEVNULL,
                               stderr=subprocess.DEVNULL).returncode == 0
 
-    media01 = actual == PERSONNES_HIST07_MANIFEST and any(
-        exists(p) for p in PERSONNES_MEDIA01_AUX_BLOBS)
-    if media01:
+    hist08 = actual == PERSONNES_HIST08_MANIFEST
+    media01 = hist08 or (actual == PERSONNES_HIST07_MANIFEST and any(
+        exists(p) for p in PERSONNES_MEDIA01_AUX_BLOBS))
+    if media01 and not hist08:
         qualified = PERSONNES_MEDIA01_BLOBS
     checked = dict(qualified)
     if media01:
