@@ -1,0 +1,49 @@
+"""JASPER : qualification fermée de l'interface, maintien des témoins historiques."""
+import hashlib
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+from recette.territoires import verifier_organismes_independant as v
+
+
+class TestJasperPublication(unittest.TestCase):
+    def test_exact_delivery(self):
+        self.assertEqual(len(v.JASPER_UI_BLOBS), 13)
+        self.assertEqual(v.verify_jasper(), v.JASPER_UI_BLOBS)
+        self.assertEqual(v.PERSONNES_HIST08_BLOBS['docs/personnes/index.html'],
+                         '08c770a221f7b6f1cd350659af72cfa0468149e3')
+        self.assertEqual(v.verify_personnes(), set(v.PERSONNES_HIST08_BLOBS))
+
+    def test_tampered_interface_refused(self):
+        original = Path.read_bytes
+        for rel in ('docs/assets/site.css', 'docs/personnes/index.html',
+                    'docs/territoires/manifest-beta.json'):
+            target = v.ROOT / rel
+            def tampered(path):
+                raw = original(path)
+                return raw + b' ' if path == target else raw
+            with self.subTest(path=rel), patch.object(Path, 'read_bytes', tampered):
+                with self.assertRaisesRegex(ValueError, 'Ressource JASPER non qualifiée'):
+                    v.verify_jasper()
+                if rel == 'docs/personnes/index.html':
+                    with self.assertRaisesRegex(ValueError, 'Ressource Personnes non qualifiée'):
+                        v.verify_personnes()
+
+    def test_comparators_byte_parity(self):
+        import subprocess
+        base = '76ecd2d6b17345b6eb81781cf49a07f8a02b3675'
+        old = '<header>Référentiels AdlFI · Territoires</header>'.encode()
+        new = '<header>JASPER · Territoires</header>'.encode()
+        for name in ('comparaison-commissions.html', 'comparaison-historique.html'):
+            rel = 'docs/territoires/' + name
+            before = subprocess.check_output(['git', 'show', base + ':' + rel], cwd=v.ROOT)
+            after = (v.ROOT / rel).read_bytes()
+            with self.subTest(path=rel):
+                self.assertEqual(before.count(old), 1)
+                self.assertEqual(after.count(new), 1)
+                self.assertEqual(hashlib.sha256(after.replace(new, old, 1)).digest(),
+                                 hashlib.sha256(before).digest())
+
+
+if __name__ == '__main__':
+    unittest.main()

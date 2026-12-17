@@ -295,3 +295,18 @@ button.evolution-link:focus-visible{outline:3px solid #74b6c1;outline-offset:2px
 
 /* Fiches contextuelles : visibles par leurs relations, sans cartouche dans les résultats. */
 .detail-context-note{font-size:11.5px;line-height:1.5;color:#5b7380;margin:9px 0 0;max-width:590px}
+
+/* JASPER : conserver les initiales visibles et laisser respirer le sous-titre sur mobile. */
+.brand-sub strong{font-weight:750;color:#fff}
+@media(max-width:760px){
+  header .site-top{height:auto;min-height:72px}
+  .site-top>.brand{flex:1 1 auto;padding-block:8px}
+  .site-top>.brand>span{min-width:0}
+  .site-top .brand-sub{max-width:none;line-height:1.35}
+  .site-top .header-adlfi-link{height:auto;align-self:center}
+  .site-top .header-adlfi-logo{height:72px;width:auto}
+}
+@media(max-width:480px){
+  header .site-top{min-height:66px}
+  .site-top .header-adlfi-logo{height:66px;max-width:38vw;object-fit:contain}
+}

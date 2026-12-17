@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """G14 : vérifier la projection publique et la conservation des témoins antérieurs."""
 import json
-from verifier_organismes_independant import manifest_territoires_equal, verify_personnes
+from verifier_organismes_independant import manifest_territoires_equal, verify_personnes, verify_jasper
 import subprocess
 from preparer_g14_publication import ROOT,BASE,QUAL,PATHS,SHA,BUDGET,COUNTS,REG,MAN,INDEX,UI,KEY,projection,make_registry,make_manifest,require,serial,sha,original
 
@@ -43,6 +43,8 @@ def main():
     changed=set(subprocess.check_output(["git","diff","--name-only",BASE,"--","docs"],cwd=ROOT,text=True).splitlines())
     allowed={REG,MAN,INDEX,*UI,*PATHS.values(),"docs/data/organismes.json"}  # Export qualifié contrôlé ci-dessus.
     allowed.update(verify_personnes())  # Huit fichiers CA09, chacun contrôlé par son empreinte.
+    jasper = verify_jasper()
+    allowed.update(jasper)  # Seulement les blobs qualifiés, pas de préfixe ouvert.
     # G16.2 : autorisation limitée à la livraison qualifiée, jamais à un préfixe ouvert.
     # Les 28 fichiers sont de plus vérifiés intégralement par la CI G16.
     dist="docs/data/territoires-diffusion/"
@@ -94,7 +96,7 @@ def main():
         if version_organismes=="1.69":
             # HIST07 : résolution de la version via le manifeste concordant.
             organismes_ui["docs/assets/organismes.js"]="189161396efb4cf6775acdcebe96d44dba5a8153"
-            organismes_ui["docs/organismes/index.html"]="e34f0866dc4548bf0f49c8484084fa28084fb9bd"
+            organismes_ui["docs/organismes/index.html"]=jasper.get("docs/organismes/index.html", "e34f0866dc4548bf0f49c8484084fa28084fb9bd")
     if changed.intersection(organismes_ui):
         require(set(organismes_ui)<=changed,"Livraison interface Organismes incomplète")
         for path,blob in organismes_ui.items():
@@ -109,11 +111,14 @@ def main():
     beta_changed={p for p in changed if p.startswith(beta)}
     if beta_changed:
         beta_blob=subprocess.check_output(["git","hash-object",beta_manifest],cwd=ROOT,text=True).strip()
-        require(beta_blob in {"d0b2701eb71b1da01cc3809846d61f47ffe11322","1d88229c67621429f23ab9958c93e97177adfb94","d7908a19d281e5bb1f6e9b194c8640bb2de877f0"},"Manifeste REG1991.55/56B non qualifié")
-        migration=beta_blob=="d7908a19d281e5bb1f6e9b194c8640bb2de877f0"
+        qualified_beta = {"d0b2701eb71b1da01cc3809846d61f47ffe11322","1d88229c67621429f23ab9958c93e97177adfb94","d7908a19d281e5bb1f6e9b194c8640bb2de877f0"}
+        if jasper:
+            qualified_beta.add(jasper[beta_manifest])
+        require(beta_blob in qualified_beta,"Manifeste REG1991.55/56B/JASPER non qualifié")
+        migration=beta_blob in {"d7908a19d281e5bb1f6e9b194c8640bb2de877f0", jasper.get(beta_manifest)}
         if migration:
             for path,blob in {
-                "docs/lieux/index.html":"a05c048d5802e77efc1f90e4ad2ed597d60fbb2a",
+                "docs/lieux/index.html":jasper.get("docs/lieux/index.html", "a05c048d5802e77efc1f90e4ad2ed597d60fbb2a"),
                 "docs/assets/lieux-multiechelon.js":"e8fefbea839b09298b4243723a05e7e82fbc31f4",
                 "docs/assets/territoires.js":"3a53daad6a2a5712cc4aae7042bd93042683b730",
                 "docs/assets/organismes.js":organismes_ui["docs/assets/organismes.js"] if version_organismes=="1.69" else "bc6ba6170ee220bd8729caf950d090059a4de779",
@@ -128,7 +133,7 @@ def main():
         for p,m in bm["files"].items():
             raw=(ROOT/(beta+p)).read_bytes()
             require(sha(raw)==m["sha256"] and len(raw)==m["bytes"],"Ressource REG1991.55 "+p)
-        require(home in changed and subprocess.check_output(["git","hash-object",home],cwd=ROOT,text=True).strip()=="b3f3128936f041651ce207705582f352915e68c0","Accueil REG1991.55 non qualifié")
+        require(home in changed and subprocess.check_output(["git","hash-object",home],cwd=ROOT,text=True).strip()==jasper.get(home, "b3f3128936f041651ce207705582f352915e68c0"),"Accueil REG1991.55 non qualifié")
         allowed.update(expected|{home})
     # MEDIA01 : qualification des fichiers binaires exacts de la livraison
     # b72bb251, ainsi que des deux logos canoniques ajoutés précédemment.
