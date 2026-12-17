@@ -117,6 +117,35 @@ PERSONNES_CA09_1979_1981_MANIFEST["fonctions_liees"].update(sources=20, attestat
 PERSONNES_HIST07_BLOBS = {'docs/assets/personnes-editoriales.js': 'ae04949e17fac8e4bcd8fe7005c0c3b49aa38c63', 'docs/assets/personnes-relations.js': '05d3271512c7d195ac22bfd3fad059aac99ca652', 'docs/assets/personnes.css': '89d1b3190159880eb286211a941cc2ee09b458c3', 'docs/assets/personnes.js': '9f080fc4d0aefe5c9863ae1876c1431151c03ae5', 'docs/data/personnes-articles.json': '20f4afaf74fce3de7d589236ea865c5c8fdd4d80', 'docs/data/personnes-fonctions-editoriales.json': '9395008ef9542def43df6c53c5e50291132e88b7', 'docs/data/personnes-fonctions.json': '8ee775f3eea74f6f3b397222670af7584d646344', 'docs/data/personnes-relations-institutionnelles.json': 'd58360684504d08e42b046386fe448edff2009ed', 'docs/data/personnes.json': '18cf6fcb5ad54bac353a8052c1f63352c17fdef4', 'docs/personnes/index.html': '7f1621b13764af8e7b5b6fe598fc9f01601152bf', 'docs/schemas/personnes-fonctions.schema.json': 'e73b1566865e8b5ab56721393eaabec25ee489bf', 'docs/schemas/personnes.schema.json': '66d019286427dd888aca4c412d4f536b1c2498fe'}
 PERSONNES_HIST07_MANIFEST = json.loads('{"status": "pilote", "data": "data/personnes.json", "data_schema": "0.6.0", "autorites_validees": 1547, "contributions_adlfi": 1980, "notices_adlfi": 1779, "page": "personnes/", "articles_lies": {"status": "pilote", "data": "data/personnes-articles.json", "data_schema": "0.1.0", "source": "Heurist, export du 27 novembre 2026", "autorites_reliees": 1516, "articles": 2334, "contributions": 4041, "auteurs": 3602, "collaborateurs": 439, "par_revue": {"gallia": 1600, "gallia_prehistoire": 734}, "perimetre": "Contributions bibliographiques des auteurs et collaborateurs aux articles ; couverture non exhaustive"}, "fonctions_liees": {"status": "pilote", "data": "data/personnes-fonctions.json", "data_schema": "0.1.0", "sources": 20, "attestations": 473, "autorites_reliees": 110, "perimetre": "Attestations institutionnelles validées, non mandats"}, "fonctions_editoriales": {"status": "pilote", "data": "data/personnes-fonctions-editoriales.json", "data_schema": "0.1.0", "attestations": 552, "mandats": 9, "autorites_reliees": 70, "perimetre": "Gallia, mentions annuelles jusqu’en 2026 et mandats de direction"}, "relations_institutionnelles": {"status": "pilote", "data": "data/personnes-relations-institutionnelles.json", "data_schema": "0.1.0", "relations": 116, "emplois": 66, "affiliations": 50, "autorites_reliees": 59, "organismes_relies": 54}}')
 
+# MEDIA01 : livraison graphique visée séparément, sans changement des catalogues.
+# Les témoins HIST07 restent immuables. Les deux ressources auxiliaires sont
+# qualifiées elles aussi, sans étendre les chemins comparés aux témoins historiques.
+PERSONNES_MEDIA01_BLOBS = dict(PERSONNES_HIST07_BLOBS)
+PERSONNES_MEDIA01_BLOBS.update({
+    "docs/assets/personnes.js": "fe601beac79bbc84952884ffb33c17406246bced",
+    "docs/assets/personnes.css": "bb59f52c7836f129de97390644872f1422c87f2f",
+})
+PERSONNES_MEDIA01_AUX_BLOBS = {
+    "docs/assets/personnes/manifest.json": "4b953afab76db5642ed68910f3aa4a540c274a6e",
+    "scripts/synchroniser_portraits_publies.py": "bfa60854284a4ff17780576a96bff1da92b7950c",
+}
+PERSONNES_MEDIA01_COUNT = 54
+
+
+def verify_media01_inventory(manifest, names, people):
+    """Contrôle strict de la bibliothèque, y compris les JPEG non indexés."""
+    entries = manifest.get("available")
+    if manifest.get("schema_version") != "1.0" or not isinstance(entries, dict):
+        raise ValueError("Manifeste iconographique MEDIA01 invalide")
+    if len(entries) != PERSONNES_MEDIA01_COUNT or not set(entries) <= set(people):
+        raise ValueError("Effectifs ou autorités MEDIA01 incohérents")
+    if {"PER-000500", "PER-000785"} & set(entries):
+        raise ValueError("Portrait en réserve dans MEDIA01")
+    expected = {p + ".jpg" for p in entries} | {"manifest.json"}
+    if set(names) != expected:
+        raise ValueError("Bibliothèque MEDIA01 différente du manifeste")
+
+
 def qualified_personnes_blobs(module):
     if module == PERSONNES_HIST07_MANIFEST:
         return PERSONNES_HIST07_BLOBS
@@ -148,11 +177,46 @@ def verify_personnes(ref=None):
     qualified = qualified_personnes_blobs(actual)
     if qualified is None:
         raise ValueError("Manifeste Personnes non qualifié")
-    for path, expected in qualified.items():
-        raw = read(path)
+    def exists(path):
+        if ref is None:
+            p = ROOT / path
+            return p.exists() or p.is_symlink()
+        return subprocess.run(["git", "cat-file", "-e", ref + ":" + path],
+                              cwd=ROOT, stdout=subprocess.DEVNULL,
+                              stderr=subprocess.DEVNULL).returncode == 0
+
+    media01 = actual == PERSONNES_HIST07_MANIFEST and any(
+        exists(p) for p in PERSONNES_MEDIA01_AUX_BLOBS)
+    if media01:
+        qualified = PERSONNES_MEDIA01_BLOBS
+    checked = dict(qualified)
+    if media01:
+        checked.update(PERSONNES_MEDIA01_AUX_BLOBS)
+    for path, expected in checked.items():
+        try:
+            raw = read(path)
+        except (OSError, subprocess.CalledProcessError) as exc:
+            raise ValueError("Ressource Personnes absente : " + path) from exc
         digest = hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest()
         if digest != expected:
             raise ValueError("Ressource Personnes non qualifiée : " + path)
+    if media01:
+        folder = "docs/assets/personnes"
+        if ref is None:
+            names = []
+            for p in (ROOT / folder).iterdir():
+                if p.name == ".DS_Store" and p.is_file():
+                    continue
+                if not p.is_file() or p.is_symlink():
+                    raise ValueError("Ressource MEDIA01 non régulière : " + p.name)
+                names.append(p.name)
+        else:
+            names = subprocess.check_output(
+                ["git", "ls-tree", "--name-only", ref + ":" + folder],
+                cwd=ROOT, text=True).splitlines()
+        manifest = json.loads(read(folder + "/manifest.json"))
+        people = {p["id"] for p in json.loads(read("docs/data/personnes.json"))["authorities"]}
+        verify_media01_inventory(manifest, names, people)
     return set(qualified)
 
 

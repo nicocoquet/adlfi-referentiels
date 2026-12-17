@@ -16,11 +16,61 @@ class Element {
     this.events={};this.checked=false;this.hidden=false;this.open=false;
     this.classList={add(){},toggle(){},remove(){}};
   }
-  appendChild(item){this.children.push(item);return item;}
-  replaceChildren(...items){this.children=items;}
+  appendChild(item){
+    if(item.parentElement)item.remove();
+    this.children.push(item);
+    item.parentElement=this;
+    return item;
+  }
+  append(...items){
+    for(const item of items)this.appendChild(item);
+  }
+  insertBefore(item,reference){
+    if(item===reference)return item;
+    if(item.parentElement)item.remove();
+    const index=this.children.indexOf(reference);
+    if(index<0)throw new Error('Référence DOM absente');
+    this.children.splice(index,0,item);
+    item.parentElement=this;
+    return item;
+  }
+  matches(selector){
+    if(selector.startsWith('.')){
+      return (this.className||'').split(/\s+/)
+        .includes(selector.slice(1));
+    }
+    return this.tag===selector;
+  }
+  querySelector(selector){
+    for(const child of this.children){
+      if(child.matches(selector))return child;
+      const found=child.querySelector(selector);
+      if(found)return found;
+    }
+    return null;
+  }
+  contains(item){
+    return this===item ||
+      this.children.some(child=>child.contains(item));
+  }
+  closest(selector){
+    if(this.matches(selector))return this;
+    return this.parentElement?.closest(selector)||null;
+  }
+  replaceChildren(...items){
+    for(const child of this.children)child.parentElement=null;
+    this.children=[];
+    this.append(...items);
+  }
   setAttribute(name,value){this[name]=value;}
   addEventListener(name,fn){this.events[name]=fn;}
-  remove(){}
+  remove(){
+    if(!this.parentElement)return;
+    const siblings=this.parentElement.children;
+    const index=siblings.indexOf(this);
+    if(index>=0)siblings.splice(index,1);
+    this.parentElement=null;
+  }
   focus(){}
 }
 const collectText=e=>(e.textContent||'')+e.children.map(collectText).join(' ');
@@ -65,7 +115,7 @@ const supplement=()=>({
     {article_id:'heurist:1519:73:718',person_id:'PER-000001',role:'collaborateur',position_in_role:1}
   ]
 });
-async function renderWith(optional, status=200, profile=base, functions=null, ed=emptyEditorial(), rel=emptyRelations(), org={authorities:[]}){
+async function renderWith(optional, status=200, profile=base, functions=null, ed=emptyEditorial(), rel=emptyRelations(), org={authorities:[]}, portraits=null){
   const nodes=new Map();
   const document={
     querySelector(selector){
@@ -78,6 +128,13 @@ async function renderWith(optional, status=200, profile=base, functions=null, ed
   };
   const fetch=async url=>{
     if(url.endsWith('/personnes.json'))return {ok:true,status:200,json:async()=>profile()};
+    if(url.endsWith('/personnes/manifest.json')){
+      return {
+        ok:!!portraits,
+        status:portraits?200:404,
+        json:async()=>portraits
+      };
+    }
     if(url.endsWith('/manifest.json'))return {ok:true,status:200,json:async()=>({available:{}})};
     if(url.endsWith('/personnes-articles.json'))return {
       ok:status!==404,status,
@@ -244,7 +301,10 @@ async function renderWith(optional, status=200, profile=base, functions=null, ed
   const realPeople=JSON.parse(fs.readFileSync(path.join(__dirname,'../docs/data/personnes.json'),'utf8'));
   const realArticles=JSON.parse(fs.readFileSync(path.join(__dirname,'../docs/data/personnes-articles.json'),'utf8'));
   const realFunctions=JSON.parse(fs.readFileSync(path.join(__dirname,'../docs/data/personnes-fonctions.json'),'utf8'));
-  const live=await renderWith(realArticles,200,()=>realPeople,realFunctions,readData('personnes-fonctions-editoriales'),readData('personnes-relations-institutionnelles'),readData('organismes'));
+  const live=await renderWith(realArticles,200,()=>realPeople,realFunctions,readData('personnes-fonctions-editoriales'),readData('personnes-relations-institutionnelles'),readData('organismes'),
+    JSON.parse(fs.readFileSync(
+      path.join(__dirname,
+        '../docs/assets/personnes/manifest.json'),'utf8')));
   const biblioIds=new Set([...realPeople.contributions,...realArticles.contributions].map(x=>x.person_id));
   assert.equal(live.get('#per-cards').children.length,biblioIds.size,'Filtrage bibliographique par défaut');
   live.get('#per-functions-only').events.change({target:{checked:true}});
@@ -253,6 +313,26 @@ async function renderWith(optional, status=200, profile=base, functions=null, ed
   // Les effectifs affichés doivent suivre les catalogues publiés et non rester
   // figés sur le troisième lot ; les jalons antérieurs restent contrôlés ci-dessous.
   assert.equal(liveCards.children.length,realPeople.totals.authorities);
+
+  // MEDIA01 : tous les portraits indexés et eux seuls.
+  const portraitIndex=JSON.parse(fs.readFileSync(
+    path.join(__dirname,
+      '../docs/assets/personnes/manifest.json'),'utf8'));
+  const portraits=collectNodes(liveCards,'img')
+    .filter(x=>x.className==='per-portrait-image');
+  assert.equal(Object.keys(portraitIndex.available).length,54);
+  assert.equal(portraits.length,54);
+  assert.deepEqual(
+    portraits.map(x=>x.src).sort(),
+    Object.keys(portraitIndex.available)
+      .map(id=>'../assets/personnes/'+id+'.jpg').sort()
+  );
+  for(const image of portraits){
+    assert.equal(image.loading,'lazy');
+    assert.equal(image.width,320);
+    assert.equal(image.height,320);
+    assert.ok(image.alt.startsWith('Portrait de '));
+  }
   const editorialOnly=liveCards.children.find(x=>collectText(x).includes('PER-001540'));
   assert.ok(editorialOnly,'Nouvelle autorité éditoriale visible avec inclusion');
   assert.match(collectText(editorialOnly),/Fonctions éditoriales/);
