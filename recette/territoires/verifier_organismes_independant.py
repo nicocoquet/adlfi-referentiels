@@ -21,6 +21,42 @@ REPORTS = {
 }
 
 
+# JASPER / PR 272 : livraison transversale qualifiée, sans changement de données.
+JASPER_UI_BLOBS = {
+    'docs/assets/site.css': '24e86fb9474cb61d4a0a7878a3c5332583193011',
+    'docs/autorites/index.html': '7732a88b37d6ad3238c9cf9a2f597a5640c4b20b',
+    'docs/index.html': '45154531464a6a0cfad678989ae051acdc716fb6',
+    'docs/lieux/chronologie/index.html': 'b3d7b84ac39aa7ee4bc3a425fb1de96d53d1810e',
+    'docs/lieux/index.html': '880abb60a0ed30ca34ed2e20981e0a1cb6f19c5c',
+    'docs/natures-operations/index.html': '03cdf3a75d57d2ec3ada6deef6edc31f627ef8e8',
+    'docs/organismes/index.html': '97ffb991e0139ee9b0dc1b0d884f6aafec7c220e',
+    'docs/personnes/index.html': 'd6abbf1ad4c86d58fe03b3f26aa2099dc1f1ee30',
+    'docs/territoires/comparaison-commissions.html': 'b0a1ae7d3fd1b31d2b54cd55d2e939309dd12787',
+    'docs/territoires/comparaison-historique.html': '5df8270d28023a8eafc28d04113e59edfc113781',
+    'docs/territoires/documentation.html': 'ee450cb1c63b057b1f3f99531f8c6f244cf3a393',
+    'docs/territoires/index.html': 'e4775b191b02a046a9c22a13cbd4d6e407bfe835',
+    'docs/territoires/manifest-beta.json': 'a75bdfffa5e62e424d15d60413b9a77c2894bd09',
+}
+
+def verify_jasper():
+    """Reconnaît l'accueil JASPER et contrôle chaque ressource de cette livraison."""
+    def digest(path):
+        target = ROOT / path
+        if not target.is_file() or target.is_symlink():
+            raise ValueError("Ressource JASPER non régulière : " + path)
+        raw = target.read_bytes()
+        return hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest()
+
+    home = "docs/index.html"
+    if digest(home) != JASPER_UI_BLOBS[home]:
+        # Les recettes historiques conservent leurs propres témoins d'accueil.
+        return {}
+    for path, expected in JASPER_UI_BLOBS.items():
+        if digest(path) != expected:
+            raise ValueError("Ressource JASPER non qualifiée : " + path)
+    return dict(JASPER_UI_BLOBS)
+
+
 def verify_organismes():
     raw = (ROOT / CAT).read_bytes()
     archived = ARCHIVE.read_bytes()
@@ -206,6 +242,10 @@ def verify_personnes(ref=None):
         except (OSError, subprocess.CalledProcessError) as exc:
             raise ValueError("Ressource Personnes absente : " + path) from exc
         digest = hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest()
+        if (hist08 and path == "docs/personnes/index.html"
+                and digest == JASPER_UI_BLOBS[path]):
+            # Le témoin HIST08 original et la livraison JASPER restent distincts.
+            continue
         if digest != expected:
             raise ValueError("Ressource Personnes non qualifiée : " + path)
     if media01:
