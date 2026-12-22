@@ -1,0 +1,27 @@
+{
+  "base_commit": "bf62412d4e14a3ed3fd5899b20e46f3812860687",
+  "counts": {
+    "sources": 23,
+    "actes": 15,
+    "ressorts": 157,
+    "fonctions_existantes": 307,
+    "evenements": 15,
+    "relations_internes": 11,
+    "renvois_externes": 6,
+    "divergences": 12,
+    "fonctions_complementaires": 36
+  },
+  "checks": {
+    "ids_uniques": true,
+    "integrite_sources": true,
+    "integrite_actes": true,
+    "aucune_date_effet_inventee": true,
+    "tables_editoriales_inchangees": true
+  },
+  "limites": [
+    "Contrôle structurel des nouvelles tables, non recette exhaustive des transcriptions anciennes.",
+    "Pas d'autorités PER/ORG/SER attribuées.",
+    "Pas de géométrie ni d'intervalles de validité déduits.",
+    "Compléments de fonctions : liste ciblée, non exhaustivité de Gallia 1957."
+  ]
+}

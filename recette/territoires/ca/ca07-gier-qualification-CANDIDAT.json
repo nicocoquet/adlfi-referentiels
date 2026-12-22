@@ -1,0 +1,63 @@
+{
+  "schema": "adlfi.recette.ca07.gier.qualification_documentaire.v1",
+  "status": "PREFERENCE_TECHNIQUE_NON_PUBLIABLE",
+  "historical_boundary_certified": false,
+  "masks_generated": 0,
+  "source_runs": {
+    "acquisition_complements": 47480998677,
+    "artifact": 15916002627,
+    "rhone": 47435588507
+  },
+  "hashes": {
+    "rhone": "87fcec8db416bad8683ece95fdc627a2efef14e41132bdfd709df642d5a5851a",
+    "line_A": "e59ec0bc894a96bd69820dfb1cb35027e86d11654043db835c5987943dce2846",
+    "line_B": "962a681d0fd74b4a70e1a54cd0ba8c2db86277a740a1d8cb0710d237be8c7fca",
+    "gml_bifurcation": "aed6837d222b174251dae2c0424d4b199416e8e5a2715c5a54ec501c6839cf1a",
+    "gml_amont": "32cf63d7b82d763b8858e6331625da9d6adb632a4ad8a91985779cba00db52e2",
+    "rapport_local": "3914b9ec8935eab6bb86d57c3ee0edfad97572b41ea1fc393e3e9a1d2c2715e1"
+  },
+  "branches": {
+    "A": {
+      "id": "TRON_EAU0000000317340522",
+      "length_m": 73.35002312567033,
+      "principal": true,
+      "type_de_bras": "Principal",
+      "fictif": true,
+      "precision_planimetrique_m": 2.5,
+      "exact_topological_match": true
+    },
+    "B": {
+      "id": "TRON_EAU0000000317340525",
+      "length_m": 68.36919605099433,
+      "principal": false,
+      "type_de_bras": "Inconnu",
+      "fictif": true,
+      "precision_planimetrique_m": 2.5,
+      "exact_topological_match": true
+    }
+  },
+  "common_surface": "SURF_EAU0000000317340499",
+  "technical_preference": "A",
+  "historical_preference": null,
+  "documentation_ign": "https://geoservices.ign.fr/sites/default/files/2025-08/DC_BDTOPO_3-5.pdf",
+  "visual_review": {
+    "bifurcation": "Deux axes de représentation dans la même surface hydrographique ; orthophotographies insuffisantes pour arbitrage historique. Transformation des aménagements routiers au nord.",
+    "amont": "Corridor reconnaissable; divergences locales du cours contemporain et de la limite départementale candidate, notamment près des méandres et des aménagements. Aucune mesure indépendante du déplacement."
+  },
+  "local_reproducibility": {
+    "identical_files": 13,
+    "raster_hashes_verified": 6
+  },
+  "remaining": {
+    "historical_map_1939": "NON_ACQUISE",
+    "local_dates": "NON_ETABLIES",
+    "western_fragments": "NON_ARBITRES",
+    "exact_union": "NON_ACQUISE_CA07_2D"
+  },
+  "limits": [
+    "Les deux tronçons fictifs IGN servent à représenter le réseau à l'intérieur d'une surface hydrographique.",
+    "Ne pas assimiler le bras principal contemporain à la limite historique.",
+    "Les fragments amont et le résidu de découpage ne sont pas corrigés.",
+    "Aucun nouveau polygone ni modification publique."
+  ]
+}

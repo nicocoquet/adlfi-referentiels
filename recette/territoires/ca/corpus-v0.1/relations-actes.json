@@ -1,0 +1,101 @@
+[
+  {
+    "id": "CA-REL-A-001",
+    "acte_source": "CA-A33",
+    "acte_cible": "CA-A32",
+    "relation": "application",
+    "source_id": "CA-S33",
+    "preuve": "visa art. 2 de la loi du 21 janvier 1942",
+    "statut": "atteste"
+  },
+  {
+    "id": "CA-REL-A-002",
+    "acte_source": "CA-A34",
+    "acte_cible": "CA-A33",
+    "relation": "modifie",
+    "source_id": "CA-S34",
+    "preuve": "article unique : dispositif du 12 février 1942 ; visa discordant",
+    "statut": "atteste"
+  },
+  {
+    "id": "CA-REL-A-003",
+    "acte_source": "CA-A36",
+    "acte_cible": "CA-A32",
+    "relation": "application",
+    "source_id": "CA-S36",
+    "preuve": "visa art. 3 et 9",
+    "statut": "atteste"
+  },
+  {
+    "id": "CA-REL-A-004",
+    "acte_source": "CA-A19",
+    "acte_cible": "CA-A16",
+    "relation": "application",
+    "source_id": "CA-S19",
+    "preuve": "visa décret du 13 septembre 1945",
+    "statut": "atteste"
+  },
+  {
+    "id": "CA-REL-A-005",
+    "acte_source": "CA-A20",
+    "acte_cible": "CA-A19",
+    "relation": "vise",
+    "source_id": "CA-S20",
+    "preuve": "visa de l'arrêté de délimitation du même jour",
+    "statut": "atteste"
+  },
+  {
+    "id": "CA-REL-A-006",
+    "acte_source": "CA-A21",
+    "acte_cible": "CA-A19",
+    "relation": "vise",
+    "source_id": "CA-S21",
+    "preuve": "visa art. 2",
+    "statut": "atteste"
+  },
+  {
+    "id": "CA-REL-A-007",
+    "acte_source": "CA-A21",
+    "acte_cible": "CA-A20",
+    "relation": "vise",
+    "source_id": "CA-S21",
+    "preuve": "visa art. 4 : fonctions provisoires",
+    "statut": "atteste"
+  },
+  {
+    "id": "CA-REL-A-008",
+    "acte_source": "CA-A22",
+    "acte_cible": "CA-A19",
+    "relation": "modifie",
+    "source_id": "CA-S22",
+    "preuve": "modification explicite de l'arrêté du 14 décembre 1945",
+    "statut": "atteste"
+  },
+  {
+    "id": "CA-REL-A-009",
+    "acte_source": "CA-A15",
+    "acte_cible": "CA-A16",
+    "relation": "vise",
+    "source_id": "CA-S15",
+    "preuve": "visa art. 2 du décret modifié",
+    "statut": "atteste"
+  },
+  {
+    "id": "CA-REL-A-010",
+    "acte_source": "CA-A38",
+    "acte_cible": "CA-A16",
+    "relation": "vise",
+    "source_id": "CA-S38",
+    "preuve": "visa art. 2 du décret modifié",
+    "statut": "atteste"
+  },
+  {
+    "id": "CA-REL-A-011",
+    "acte_source": "CA-A38",
+    "acte_cible": "CA-A15",
+    "relation": "abroge",
+    "source_id": "CA-S38",
+    "preuve": "article 2 : abrogation expresse",
+    "statut": "atteste"
+  }
+]

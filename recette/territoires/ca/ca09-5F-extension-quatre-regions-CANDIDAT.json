@@ -1,0 +1,638 @@
+{
+  "schema": "adlfi.ca.ca09.institutions.pilot-extension.v1",
+  "status": "DOCUMENTATION_CANDIDATE_NON_PUBLIABLE",
+  "publication_authorized": false,
+  "input_commit": "4bcb956e15dda8a76e5d6ed57132220d447dec52",
+  "inputs": [
+    {
+      "path": "recette/territoires/ca/ca09-5D-matrice-nationale-CANDIDAT.json",
+      "blob": "441ba3d5c052e5fd1275cced7b9e1b70f7a2edfa"
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5E-rapprochement-organismes-CANDIDAT.json",
+      "blob": "9eeec51592bdcc4f9428d4d647434f6399be36a7"
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5F-pilotes-successions-CANDIDAT.json",
+      "blob": "79c21e0e0a70bac2cab69dec59da18e47e0de085"
+    }
+  ],
+  "source_review_policy": "Réutilisation des assertions de CA09.5D ; aucune nouvelle collation de fac-similé ni vérification bibliographique externe dans ce lot.",
+  "dossiers": [
+    {
+      "id": "CA09-5F-BRE",
+      "regions": [
+        "CA09-REG-07"
+      ],
+      "nodes": [
+        {
+          "id": "BRE-P",
+          "label": "Direction P — libellé de travail",
+          "region": "CA09-REG-07",
+          "authority_id": null,
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "BRE-H",
+          "label": "Direction H — libellé de travail",
+          "region": "CA09-REG-07",
+          "authority_id": null,
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "BRE-U",
+          "label": "Service unifié — état analytique",
+          "region": "CA09-REG-07",
+          "authority_id": null,
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "BRE-SRA",
+          "label": "Service régional de l’archéologie Bretagne",
+          "region": "CA09-REG-07",
+          "authority_id": "SER-0006",
+          "kind": "EXISTING_SER_REFERENCE",
+          "authority_creation_authorized": false
+        }
+      ],
+      "events": [
+        {
+          "id": "BRE-E01",
+          "type": "REUNION_SERVICES_RAPPORTEE",
+          "assertion_ids": [
+            "CA09-5-A27"
+          ],
+          "legal_effective_date": null,
+          "reported_year": 1983,
+          "precision": "YEAR",
+          "participants": [
+            "BRE-P",
+            "BRE-H",
+            "BRE-U"
+          ],
+          "note": "Source rétrospective explicite ; réunion après départ de René Sanquer. Charles-Tanguy Le Roux et Michel Clément cités, sans date de mandat ni alignement Personnes."
+        },
+        {
+          "id": "BRE-E02",
+          "type": "DIRECTION_COMMUNE_MENTIONNEE",
+          "assertion_ids": [
+            "CA09-5-A17"
+          ],
+          "legal_effective_date": null,
+          "bibliographic_year": 1985,
+          "participants": [
+            "BRE-U"
+          ],
+          "person_name": "Charles-Tanguy Le Roux",
+          "person_id": null,
+          "note": "Mention commune, qualité de l'adjoint à collationner."
+        },
+        {
+          "id": "BRE-E03",
+          "type": "DENOMINATION_COMMUNE_ATTESTEE",
+          "assertion_ids": [
+            "CA09-5-A28"
+          ],
+          "legal_effective_date": null,
+          "bibliographic_year": 1988,
+          "literal_label": "Direction des Antiquités historiques et préhistoriques",
+          "participants": [
+            "BRE-U"
+          ],
+          "note": "Affiliation indexée, ne date pas la dénomination initiale."
+        },
+        {
+          "id": "BRE-E04",
+          "type": "DENOMINATION_NATIONALE",
+          "assertion_ids": [
+            "CA09-5-A04"
+          ],
+          "legal_effective_date": null,
+          "act_date": "1991-10-07",
+          "participants": [
+            "BRE-U",
+            "BRE-SRA"
+          ],
+          "note": "Date nationale, non date locale ; aucune priorité temporelle à l'intérieur de 1991 en Bourgogne."
+        }
+      ],
+      "supplementary_observations": [],
+      "hypotheses": [
+        {
+          "id": "BRE-H01",
+          "type": "CONTINUITE_AVEC_CHANGEMENT_DENOMINATION",
+          "participants": [
+            "BRE-U",
+            "BRE-SRA"
+          ],
+          "assertion_ids": [
+            "CA09-5-A27",
+            "CA09-5-A04"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "Hypothèse à instruire, aucune équivalence d'autorité établie.",
+          "proposed_master_relation": null
+        },
+        {
+          "id": "BRE-H02",
+          "type": "SUCCESSION_ENTRE_SERVICES_DISTINCTS",
+          "participants": [
+            "BRE-U",
+            "BRE-SRA"
+          ],
+          "assertion_ids": [
+            "CA09-5-A27",
+            "CA09-5-A04"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "Alternative si preuve de rupture institutionnelle.",
+          "proposed_master_relation": null
+        },
+        {
+          "id": "BRE-H03",
+          "type": "REUNION_ORGANIQUE_IDENTITES_PREDECESSEURS_A_QUALIFIER",
+          "participants": [
+            "BRE-P",
+            "BRE-H",
+            "BRE-U"
+          ],
+          "assertion_ids": [
+            "CA09-5-A27"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "Ne pas décider entre absorption, création nouvelle ou continuité d'un prédécesseur.",
+          "proposed_master_relation": null
+        }
+      ],
+      "existing_relation_ids": [
+        "RSE-0006"
+      ],
+      "decision": "Conserver SER-0006 et activity.start 1991. Aucune modification du maître ; participants analytiques non autorités."
+    },
+    {
+      "id": "CA09-5F-LOR",
+      "regions": [
+        "CA09-REG-14"
+      ],
+      "nodes": [
+        {
+          "id": "LOR-P",
+          "label": "Direction P — libellé de travail",
+          "region": "CA09-REG-14",
+          "authority_id": null,
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "LOR-H",
+          "label": "Direction H — libellé de travail",
+          "region": "CA09-REG-14",
+          "authority_id": null,
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "LOR-U",
+          "label": "Service unifié — état analytique",
+          "region": "CA09-REG-14",
+          "authority_id": null,
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "LOR-SRA",
+          "label": "Service régional de l’archéologie Lorraine",
+          "region": "CA09-REG-14",
+          "authority_id": "SER-0021",
+          "kind": "EXISTING_SER_REFERENCE",
+          "authority_creation_authorized": false
+        }
+      ],
+      "events": [
+        {
+          "id": "LOR-E01",
+          "type": "REUNION_SERVICES_RAPPORTEE",
+          "assertion_ids": [
+            "CA09-5-A14"
+          ],
+          "legal_effective_date": null,
+          "reported_year": 1983,
+          "reported_date_text": "fin de l’année 1983",
+          "precision": "YEAR",
+          "participants": [
+            "LOR-P",
+            "LOR-H",
+            "LOR-U"
+          ],
+          "note": "Étude rétrospective ; pas d'intervalle journalier ni mensuel dérivé de la formulation. Arrivée de Michel Colardelle en novembre 1983 distincte de la date de réunion."
+        },
+        {
+          "id": "LOR-E02",
+          "type": "DIRECTION_COMMUNE_MENTIONNEE",
+          "assertion_ids": [
+            "CA09-5-A22"
+          ],
+          "legal_effective_date": null,
+          "bibliographic_year": 1986,
+          "participants": [
+            "LOR-U"
+          ],
+          "person_name": "Jean-Luc Massy",
+          "person_id": null
+        },
+        {
+          "id": "LOR-E04",
+          "type": "DENOMINATION_NATIONALE",
+          "assertion_ids": [
+            "CA09-5-A04"
+          ],
+          "legal_effective_date": null,
+          "act_date": "1991-10-07",
+          "participants": [
+            "LOR-U",
+            "LOR-SRA"
+          ],
+          "note": "Date nationale, non date locale ; aucune priorité temporelle à l'intérieur de 1991 en Bourgogne."
+        }
+      ],
+      "supplementary_observations": [],
+      "hypotheses": [
+        {
+          "id": "LOR-H01",
+          "type": "CONTINUITE_AVEC_CHANGEMENT_DENOMINATION",
+          "participants": [
+            "LOR-U",
+            "LOR-SRA"
+          ],
+          "assertion_ids": [
+            "CA09-5-A14",
+            "CA09-5-A04"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "Hypothèse à instruire, aucune équivalence d'autorité établie.",
+          "proposed_master_relation": null
+        },
+        {
+          "id": "LOR-H02",
+          "type": "SUCCESSION_ENTRE_SERVICES_DISTINCTS",
+          "participants": [
+            "LOR-U",
+            "LOR-SRA"
+          ],
+          "assertion_ids": [
+            "CA09-5-A14",
+            "CA09-5-A04"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "Alternative si preuve de rupture institutionnelle.",
+          "proposed_master_relation": null
+        },
+        {
+          "id": "LOR-H03",
+          "type": "REUNION_ORGANIQUE_IDENTITES_PREDECESSEURS_A_QUALIFIER",
+          "participants": [
+            "LOR-P",
+            "LOR-H",
+            "LOR-U"
+          ],
+          "assertion_ids": [
+            "CA09-5-A14"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "Ne pas décider entre absorption, création nouvelle ou continuité d'un prédécesseur.",
+          "proposed_master_relation": null
+        }
+      ],
+      "existing_relation_ids": [
+        "RSE-0021",
+        "RSE-0037"
+      ],
+      "decision": "Conserver SER-0021 et activity.start 1991. Aucune modification du maître ; participants analytiques non autorités."
+    },
+    {
+      "id": "CA09-5F-PAC",
+      "regions": [
+        "CA09-REG-21"
+      ],
+      "nodes": [
+        {
+          "id": "PAC-P",
+          "label": "Direction P — libellé de travail",
+          "region": "CA09-REG-21",
+          "authority_id": null,
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "PAC-H",
+          "label": "Direction H — libellé de travail",
+          "region": "CA09-REG-21",
+          "authority_id": null,
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "PAC-U",
+          "label": "Service unifié — état analytique",
+          "region": "CA09-REG-21",
+          "authority_id": null,
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "PAC-SRA",
+          "label": "Service régional de l’archéologie Provence-Alpes-Côte d’Azur",
+          "region": "CA09-REG-21",
+          "authority_id": "SER-0001",
+          "kind": "EXISTING_SER_REFERENCE",
+          "authority_creation_authorized": false
+        }
+      ],
+      "events": [
+        {
+          "id": "PAC-E01",
+          "type": "REUNION_SERVICES",
+          "assertion_ids": [
+            "CA09-5-A01"
+          ],
+          "legal_effective_date": null,
+          "reported_date": "1986-01",
+          "precision": "MONTH",
+          "participants": [
+            "PAC-P",
+            "PAC-H",
+            "PAC-U"
+          ],
+          "note": "Attestation contemporaine dans les NIL 1986, p.3 : réunion en un service, directeur unique et directeur adjoint. Aucune date juridique ni dénomination nouvelle inférée."
+        },
+        {
+          "id": "PAC-E04",
+          "type": "DENOMINATION_NATIONALE",
+          "assertion_ids": [
+            "CA09-5-A04"
+          ],
+          "legal_effective_date": null,
+          "act_date": "1991-10-07",
+          "participants": [
+            "PAC-U",
+            "PAC-SRA"
+          ],
+          "note": "Date nationale, non date locale ; aucune priorité temporelle à l'intérieur de 1991 en Bourgogne."
+        }
+      ],
+      "supplementary_observations": [],
+      "hypotheses": [
+        {
+          "id": "PAC-H01",
+          "type": "CONTINUITE_AVEC_CHANGEMENT_DENOMINATION",
+          "participants": [
+            "PAC-U",
+            "PAC-SRA"
+          ],
+          "assertion_ids": [
+            "CA09-5-A01",
+            "CA09-5-A04"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "Hypothèse à instruire, aucune équivalence d'autorité établie.",
+          "proposed_master_relation": null
+        },
+        {
+          "id": "PAC-H02",
+          "type": "SUCCESSION_ENTRE_SERVICES_DISTINCTS",
+          "participants": [
+            "PAC-U",
+            "PAC-SRA"
+          ],
+          "assertion_ids": [
+            "CA09-5-A01",
+            "CA09-5-A04"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "Alternative si preuve de rupture institutionnelle.",
+          "proposed_master_relation": null
+        },
+        {
+          "id": "PAC-H03",
+          "type": "REUNION_ORGANIQUE_IDENTITES_PREDECESSEURS_A_QUALIFIER",
+          "participants": [
+            "PAC-P",
+            "PAC-H",
+            "PAC-U"
+          ],
+          "assertion_ids": [
+            "CA09-5-A01"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "Ne pas décider entre absorption, création nouvelle ou continuité d'un prédécesseur.",
+          "proposed_master_relation": null
+        }
+      ],
+      "existing_relation_ids": [
+        "RSE-0001"
+      ],
+      "decision": "Conserver SER-0001 et activity.start 1991. Aucune modification du maître ; participants analytiques non autorités."
+    },
+    {
+      "id": "CA09-5F-BOU",
+      "regions": [
+        "CA09-REG-17"
+      ],
+      "nodes": [
+        {
+          "id": "BOU-P",
+          "label": "Direction P — libellé de travail",
+          "region": "CA09-REG-17",
+          "authority_id": null,
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "BOU-H",
+          "label": "Direction H — libellé de travail",
+          "region": "CA09-REG-17",
+          "authority_id": null,
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "BOU-U",
+          "label": "Service unifié — état analytique",
+          "region": "CA09-REG-17",
+          "authority_id": null,
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "BOU-SRA",
+          "label": "Service régional de l’archéologie Bourgogne",
+          "region": "CA09-REG-17",
+          "authority_id": "SER-0026",
+          "kind": "EXISTING_SER_REFERENCE",
+          "authority_creation_authorized": false
+        }
+      ],
+      "events": [
+        {
+          "id": "BOU-E00",
+          "type": "TITULAIRES_DISTINCTS_MENTIONNES",
+          "assertion_ids": [
+            "CA09-5-A42"
+          ],
+          "legal_effective_date": null,
+          "bibliographic_year": 1986,
+          "participants": [
+            "BOU-P",
+            "BOU-H"
+          ],
+          "note": "Deux noms distincts, pas de date de mandat déduite."
+        },
+        {
+          "id": "BOU-E01",
+          "type": "REUNION_SERVICES_RAPPORTEE",
+          "assertion_ids": [
+            "CA09-5-A38"
+          ],
+          "legal_effective_date": null,
+          "reported_year": 1991,
+          "precision": "YEAR",
+          "participants": [
+            "BOU-P",
+            "BOU-H",
+            "BOU-U"
+          ],
+          "note": "Bilan contemporain transcrit, corroboré par témoignage rétrospectif ; fac-similé du bilan à acquérir. Réunion effective et changement de nom non ordonnés à l'intérieur de 1991."
+        },
+        {
+          "id": "BOU-E04",
+          "type": "DENOMINATION_NATIONALE",
+          "assertion_ids": [
+            "CA09-5-A04"
+          ],
+          "legal_effective_date": null,
+          "act_date": "1991-10-07",
+          "participants": [
+            "BOU-U",
+            "BOU-SRA"
+          ],
+          "note": "Date nationale, non date locale ; aucune priorité temporelle à l'intérieur de 1991 en Bourgogne."
+        }
+      ],
+      "supplementary_observations": [],
+      "hypotheses": [
+        {
+          "id": "BOU-H01",
+          "type": "CONTINUITE_AVEC_CHANGEMENT_DENOMINATION",
+          "participants": [
+            "BOU-U",
+            "BOU-SRA"
+          ],
+          "assertion_ids": [
+            "CA09-5-A38",
+            "CA09-5-A04"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "Hypothèse à instruire, aucune équivalence d'autorité établie.",
+          "proposed_master_relation": null
+        },
+        {
+          "id": "BOU-H02",
+          "type": "SUCCESSION_ENTRE_SERVICES_DISTINCTS",
+          "participants": [
+            "BOU-U",
+            "BOU-SRA"
+          ],
+          "assertion_ids": [
+            "CA09-5-A38",
+            "CA09-5-A04"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "Alternative si preuve de rupture institutionnelle.",
+          "proposed_master_relation": null
+        },
+        {
+          "id": "BOU-H03",
+          "type": "REUNION_ORGANIQUE_IDENTITES_PREDECESSEURS_A_QUALIFIER",
+          "participants": [
+            "BOU-P",
+            "BOU-H",
+            "BOU-U"
+          ],
+          "assertion_ids": [
+            "CA09-5-A38"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "Ne pas décider entre absorption, création nouvelle ou continuité d'un prédécesseur.",
+          "proposed_master_relation": null
+        }
+      ],
+      "existing_relation_ids": [
+        "RSE-0026",
+        "RSE-0042"
+      ],
+      "decision": "Conserver SER-0026 et activity.start 1991. Aucune modification du maître ; participants analytiques non autorités."
+    }
+  ],
+  "acquisition_followup": [
+    {
+      "id": "CA09-5F-L01",
+      "document": "BSR Picardie 1991",
+      "parts": [
+        "page de titre et mentions éditoriales",
+        "avant-propos",
+        "organigramme ou liste du personnel s'il existe"
+      ],
+      "regions": [
+        "CA09-REG-02"
+      ],
+      "status": "SCAN_ENVISAGE_SEMAINE_SUIVANTE_SELON_UTILISATEUR",
+      "blocking": false
+    },
+    {
+      "id": "CA09-5F-L02",
+      "document": "BSR Haute-Normandie 1991 et 1992",
+      "parts": [
+        "page de titre et mentions éditoriales de chaque volume",
+        "avant-propos",
+        "organigramme ou liste du personnel s'il existe"
+      ],
+      "regions": [
+        "CA09-REG-05"
+      ],
+      "status": "SCAN_ENVISAGE_SEMAINE_SUIVANTE_SELON_UTILISATEUR",
+      "blocking": false
+    },
+    {
+      "id": "CA09-5F-L03",
+      "document": "BSR Bourgogne 1991",
+      "parts": [
+        "p.7–16",
+        "page de titre et organigramme éventuel"
+      ],
+      "regions": [
+        "CA09-REG-17"
+      ],
+      "status": "LACUNE_EXISTANTE_D35_NON_ACQUISE",
+      "blocking": false
+    }
+  ],
+  "counts": {
+    "dossiers": 4,
+    "regions": 4,
+    "events": 12,
+    "hypotheses": 12,
+    "supplementary_observations": 0,
+    "existing_ser_references": 4,
+    "analytical_placeholders": 12,
+    "authorized_master_changes": 0
+  },
+  "limits": [
+    "Le modèle ne crée aucune autorité ou relation de succession. Les états analytiques n'ont pas d'identité institutionnelle validée.",
+    "Les dates et qualifications sont reprises des registres, sans nouvelle collation externe.",
+    "Une mention bibliographique ne date pas la création ou le mandat.",
+    "Aucune publication."
+  ]
+}

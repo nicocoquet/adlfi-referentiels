@@ -1,0 +1,35 @@
+name: CA06.6 — transitions documentaires 1945–1946–1957
+on:
+  pull_request:
+    paths:
+      - 'recette/territoires/ca/recette_ca06_transitions_fondatrices.py'
+      - 'recette/territoires/ca/corpus-v0.3/ressorts.json'
+      - '.github/workflows/territoires-ca06-transitions-fondatrices.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  transitions:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Calcul et contrôle de reproductibilité
+        run: |
+          set -euo pipefail
+          python3 recette/territoires/ca/recette_ca06_transitions_fondatrices.py --output "$RUNNER_TEMP/ca06-fondatrices-a.json"
+          python3 recette/territoires/ca/recette_ca06_transitions_fondatrices.py --output "$RUNNER_TEMP/ca06-fondatrices-b.json"
+          cmp "$RUNNER_TEMP/ca06-fondatrices-a.json" "$RUNNER_TEMP/ca06-fondatrices-b.json"
+          git diff --exit-code -- docs/
+          test -z "$(git status --porcelain -- docs/)"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CA06-6-transitions-fondatrices-CANDIDAT-NON-PUBLIABLE
+          path: ${{ runner.temp }}/ca06-fondatrices-a.json
+          if-no-files-found: error
+          retention-days: 30

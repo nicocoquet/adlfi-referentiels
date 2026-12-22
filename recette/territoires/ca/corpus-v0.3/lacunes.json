@@ -1,0 +1,193 @@
+[
+  {
+    "id": "GAP-01",
+    "priorite": "prioritaire",
+    "source_id": "CA-S08",
+    "reference": "JO 4–5 mars 1957 n°54 p.2448",
+    "manque": "Page entière : en-tête ministériel, signature si présente, pagination",
+    "note": "Fac-similé partiel déjà acquis",
+    "origine": "v0.1",
+    "decision": "voir recette_lacunes et collation CA04.3 ; état à arbitrer"
+  },
+  {
+    "id": "GAP-02",
+    "priorite": "prioritaire",
+    "source_id": "CA-S09",
+    "reference": "JO 1–2 avril 1957 n°78 p.3463",
+    "manque": "Page entière : en-tête ministériel, signature si présente, pagination",
+    "note": "Fac-similé partiel déjà acquis",
+    "origine": "v0.1",
+    "decision": "voir recette_lacunes et collation CA04.3 ; état à arbitrer"
+  },
+  {
+    "id": "GAP-03",
+    "priorite": "prioritaire",
+    "source_id": null,
+    "reference": "Arrêté du 9 avril 1957, Charles Picard",
+    "manque": "Date de publication, numéro, page, émetteur, texte de nomination",
+    "note": "Gallia 1957 p.349 n.1",
+    "origine": "v0.1",
+    "decision": "voir recette_lacunes et collation CA04.3 ; état à arbitrer"
+  },
+  {
+    "id": "GAP-04",
+    "priorite": "prioritaire",
+    "source_id": null,
+    "reference": "Ordonnance n°45-2092 du 13 septembre 1945",
+    "manque": "Fac-similé, titre, publication, signataires, dispositif",
+    "note": "Nullité 1942 et validation 1941",
+    "origine": "v0.1",
+    "decision": "voir recette_lacunes et collation CA04.3 ; état à arbitrer"
+  },
+  {
+    "id": "GAP-05",
+    "priorite": "prioritaire",
+    "source_id": null,
+    "reference": "Loi du 27 septembre 1941",
+    "manque": "Fac-similé, référence complète, signatures",
+    "note": "JO 15 octobre 1941 p.4438 sqq. piste antérieure",
+    "origine": "v0.1",
+    "decision": "voir recette_lacunes et collation CA04.3 ; état à arbitrer"
+  },
+  {
+    "id": "GAP-06",
+    "priorite": "haute",
+    "source_id": null,
+    "reference": "Décret n°60-516 du 2 juin 1960 et modifications applicables en 1984",
+    "manque": "Texte et annexes, dates, références, signataires",
+    "note": "Fondement régional CA-S38",
+    "origine": "v0.1",
+    "decision": "voir recette_lacunes et collation CA04.3 ; état à arbitrer"
+  },
+  {
+    "id": "GAP-07",
+    "priorite": "haute",
+    "source_id": null,
+    "reference": "1977–1984 : actes relatifs aux directions des antiquités",
+    "manque": "Réunification des deux séries, transfert DRAC, date d'effet",
+    "note": "Ne pas déduire du seul décret 84-1034",
+    "origine": "v0.1",
+    "decision": "voir recette_lacunes et collation CA04.3 ; état à arbitrer"
+  },
+  {
+    "id": "GAP-08",
+    "priorite": "haute",
+    "source_id": null,
+    "reference": "Décret n°91-786 du 14 août 1991",
+    "manque": "Référence et signatures, effet, organisation des SRA",
+    "note": "Légifrance JORFTEXT000000538711",
+    "origine": "v0.1",
+    "decision": "voir recette_lacunes et collation CA04.3 ; état à arbitrer"
+  },
+  {
+    "id": "GAP-09",
+    "priorite": "complément",
+    "source_id": "CA-S32 / CA-S33 / CA-S34 / CA-S37 / CA-S38",
+    "reference": "JO 14 février 1942, 28 mars 1942, 12 mars 1965, 24 novembre 1984",
+    "manque": "Numéros des éditions (non visibles dans les extraits)",
+    "note": "Ne pas demander de fac-similés déjà acquis",
+    "origine": "v0.1",
+    "decision": "voir recette_lacunes et collation CA04.3 ; état à arbitrer"
+  },
+  {
+    "id": "GAP-10",
+    "priorite": "haute",
+    "source_id": "CA-S22",
+    "reference": "JO 7 décembre 1946 et éditions suivantes",
+    "manque": "Rectificatifs Hautes-Alpes/Nièvre, subdivisions",
+    "note": "Gallia documente restitution, pas rectificatif réglementaire",
+    "origine": "v0.1",
+    "decision": "voir recette_lacunes et collation CA04.3 ; état à arbitrer"
+  },
+  {
+    "id": "GAP-11",
+    "priorite": "complément",
+    "source_id": "CA-S34 / CA-S36",
+    "reference": "Visas de l'arrêté du 21 janvier 1942",
+    "manque": "Vérifier s'il existe un arrêté distinct du 12 février",
+    "note": "Divergence des dates dans les visas",
+    "origine": "v0.1",
+    "decision": "voir recette_lacunes et collation CA04.3 ; état à arbitrer"
+  },
+  {
+    "id": "GAP-12",
+    "priorite": "complément",
+    "source_id": null,
+    "reference": "Décrets 61-1354 et 61-1355 du 12 décembre 1961",
+    "manque": "Délimitations académiques et dates d'effet",
+    "note": "Chantier académies",
+    "origine": "v0.1",
+    "decision": "voir recette_lacunes et collation CA04.3 ; état à arbitrer"
+  },
+  {
+    "id": "GAP-13",
+    "priorite": "haute",
+    "source_id": null,
+    "reference": "Décret n°78-1063 du 7 novembre 1978",
+    "manque": "Texte intégral, signatures et références",
+    "note": "CSRA et modification du cadre de 1945",
+    "origine": "v0.1",
+    "decision": "voir recette_lacunes et collation CA04.3 ; état à arbitrer"
+  },
+  {
+    "texte": "Décret 78-1013 du 13 octobre 1978",
+    "priorite": "haute",
+    "motif": "Création direction du patrimoine, visé explicitement en 1982.",
+    "id": "CA-GAP-045-1",
+    "origine": "CA04.5",
+    "decision": "pièce acquise CA04.6"
+  },
+  {
+    "texte": "Décret 64-501 du 30 mai 1964",
+    "priorite": "haute",
+    "motif": "Dispositif indemnitaire abrogé en 1971 ; vérifier l'intitulé original.",
+    "id": "CA-GAP-045-2",
+    "origine": "CA04.5",
+    "decision": "pièce acquise CA04.6"
+  },
+  {
+    "texte": "Décret 79-355 du 7 mai 1979",
+    "priorite": "haute",
+    "motif": "Organisation ministérielle antérieure abrogée par 82-394.",
+    "id": "CA-GAP-045-3",
+    "origine": "CA04.5",
+    "decision": "pièce acquise CA04.6"
+  },
+  {
+    "texte": "Arrêtés organisant la direction du patrimoine et ses subdivisions, 1978–1982",
+    "priorite": "a_cibler",
+    "motif": "Art.3 décret 82-394 ; date et références non établies, rechercher avant demande éditeur.",
+    "id": "CA-GAP-045-4",
+    "origine": "CA04.5",
+    "decision": "différée"
+  },
+  {
+    "texte": "Décret 62-254 du 6 mars 1962",
+    "motif": "Antécédent indemnitaire expressément abrogé par CA-S57.",
+    "id": "CA-GAP-046-1",
+    "origine": "CA04.6",
+    "decision": "pièce acquise CA04.7"
+  },
+  {
+    "texte": "Décret 59-889 du 24 juillet 1959 et éventuel rectificatif de 79-355",
+    "motif": "Organisation initiale et discordance 59-839/59-889 ; aucun rapprochement correctif automatique.",
+    "id": "CA-GAP-046-2",
+    "origine": "CA04.6",
+    "decision": "différée"
+  },
+  {
+    "texte": "Arrêtés d'organisation de la direction du patrimoine en 1978–1982",
+    "motif": "Art.4 CA-S60 et art.3 CA-S54 ; déterminer organisation interne et éventuelle fusion territoriale, aucune date précise établie.",
+    "id": "CA-GAP-046-3",
+    "origine": "CA04.6",
+    "decision": "différée"
+  },
+  {
+    "texte": "Décret n° 57-1262 du 11 décembre 1957",
+    "motif": "Antécédent indemnitaire visé et abrogé, original non acquis.",
+    "priorite": "differee",
+    "id": "CA-GAP-047-1",
+    "origine": "CA04.7",
+    "decision": "différée"
+  }
+]

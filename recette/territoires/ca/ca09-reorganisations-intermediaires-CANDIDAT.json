@@ -1,0 +1,398 @@
+{
+  "schema": "adlfi.ca.ca09.intermediaires.v1",
+  "status": "DOCUMENTATION_CANDIDATE_NON_PUBLIABLE",
+  "corpus_blob": "da15072a3e5d08f12c78d984d10ca5efae4b409d",
+  "regionalisation_blob": "9b42442f17cd604210b02f262d7216f5863edc1e",
+  "sources": [
+    {
+      "id": "CA09-2-D01",
+      "title": "Avis sur le projet de loi de finances pour 1971, Affaires culturelles — Arts et Lettres",
+      "author": "Jean de Bagneux",
+      "date": "1970-11-19",
+      "number": "55",
+      "volume": "I",
+      "pages": "13",
+      "uri": "https://www.senat.fr/rap/1970-1971/i1970_1971_0055_01.pdf#page=12",
+      "access": "FACSIMILE_LU",
+      "scope": "Mesure nouvelle 01.7.72 de 200 000 F au chapitre 43-02 art. 1, justifiée notamment par les nouvelles directions P et H de Corse. Numéro de mesure, non date."
+    },
+    {
+      "id": "CA09-2-D02",
+      "title": "Rapport général sur le projet de loi de finances pour 1972, Affaires culturelles",
+      "author": "Édouard Bonnefous (rapporteur spécial)",
+      "date": "1971-11-18",
+      "number": "27",
+      "volume": "III, annexe 1",
+      "pages": "101",
+      "uri": "https://www.senat.fr/rap/1971-1972/i1971_1972_0027_03_01.pdf#page=92",
+      "access": "FACSIMILE_LU",
+      "scope": "Annexe II, réponse administrative : emploi contractuel P prévu en Corse; dédoublements envisagés Nord-Picardie, Haute/Basse-Normandie, Auvergne-Limousin."
+    },
+    {
+      "id": "CA09-2-D03",
+      "title": "Liste des Directeurs et carte des circonscriptions des antiquités préhistoriques et historiques",
+      "journal": "Gallia",
+      "year": 1966,
+      "volume": "24-2",
+      "uri": "https://www.persee.fr/doc/galia_0016-4119_1966_num_24_2_2459",
+      "access": "EXTRAIT_INDEXE"
+    },
+    {
+      "id": "CA09-2-D04",
+      "title": "Liste des directeurs de circonscriptions archéologiques",
+      "journal": "Gallia Préhistoire",
+      "year": 1966,
+      "volume": "9-2",
+      "uri": "https://www.persee.fr/doc/galip_0016-4127_1966_num_9_2_1279",
+      "access": "EXTRAIT_INDEXE",
+      "scope": "Nord et Picardie communs dans intitulé; subdivision H de Provence : Salviat pour Vaucluse, Basses-Alpes, Hautes-Alpes."
+    },
+    {
+      "id": "CA09-2-D05",
+      "title": "Listes des Directeurs et carte des circonscriptions des Antiquités historiques et préhistoriques",
+      "journal": "Gallia",
+      "year": 1968,
+      "volume": "26-2",
+      "uri": "https://www.persee.fr/doc/galia_0016-4119_1968_num_26_2_2513",
+      "access": "EXTRAIT_INDEXE",
+      "scope": "Salviat couvre Vaucluse, Basses-Alpes, Hautes-Alpes, Bouches-du-Rhône; Nord-Picardie regroupé dans l'intitulé."
+    },
+    {
+      "id": "CA09-2-D06",
+      "title": "Nord et Picardie",
+      "journal": "Gallia Préhistoire",
+      "year": 1968,
+      "volume": "11-2",
+      "uri": "https://www.persee.fr/doc/galip_0016-4127_1968_num_11_2_1323",
+      "access": "EXTRAIT_INDEXE",
+      "scope": "Chronique sous une rubrique commune, direction Agache."
+    },
+    {
+      "id": "CA09-2-D07",
+      "title": "Circonscription de Côte-d'Azur",
+      "journal": "Gallia",
+      "year": 1973,
+      "volume": "31-2",
+      "uri": "https://www.persee.fr/doc/galia_0016-4119_1973_num_31_2_2648",
+      "access": "EXTRAIT_INDEXE",
+      "scope": "Note 1 : direction créée en Corse en 1971; depuis cette date, Côte-d'Azur limitée au Var et aux Alpes-Maritimes. Source contemporaine rétrospective, date exacte et texte juridique non acquis."
+    },
+    {
+      "id": "CA09-2-D08",
+      "title": "Liste des Directeurs de circonscriptions des Antiquités historiques et préhistoriques",
+      "journal": "Gallia",
+      "year": 1974,
+      "volume": "32-2",
+      "uri": "https://www.persee.fr/doc/galia_0016-4119_1974_num_32_2_2680",
+      "access": "EXTRAIT_INDEXE",
+      "scope": "Picardie : Aisne, Oise, Somme; P Roger Agache, H Jean-Michel Desbordes. Région parisienne : huit départements."
+    },
+    {
+      "id": "CA09-2-D09",
+      "title": "Liste des Directeurs de circonscriptions des Antiquités historiques et préhistoriques",
+      "journal": "Gallia",
+      "year": 1974,
+      "volume": "32-2",
+      "pages": "536 (repère pageId)",
+      "uri": "https://www.persee.fr/doc/galia_0016-4119_1974_num_32_2_2680?pageId=T1_536",
+      "access": "EXTRAIT_INDEXE",
+      "scope": "P Provence-Côte-d'Azur : six départements, Escalon de Fonton; H Provence : Hautes-Alpes, Alpes-de-Haute-Provence, Vaucluse, Bouches-du-Rhône, Salviat; H Côte-d'Azur : Alpes-Maritimes, Var, Goudineau; Corse : Jehasse H et intérim P."
+    },
+    {
+      "id": "CA09-2-D10",
+      "title": "Corse",
+      "journal": "Gallia Préhistoire",
+      "year": 1974,
+      "volume": "17-2",
+      "uri": "https://www.persee.fr/doc/galip_0016-4127_1974_num_17_2_1484",
+      "access": "EXTRAIT_INDEXE",
+      "scope": "Chronique de la Corse distincte, Jehasse directeur par intérim."
+    },
+    {
+      "id": "CA09-2-D11",
+      "title": "Provence-Côte d'Azur-Corse",
+      "journal": "Gallia Préhistoire",
+      "year": 1972,
+      "volume": "15-2",
+      "uri": "https://www.persee.fr/doc/galip_0016-4127_1972_num_15_2_1432",
+      "access": "EXTRAIT_INDEXE",
+      "scope": "Intitulé éditorial conservant la Corse. Ne prouve pas maintien du ressort au jour de publication."
+    }
+  ],
+  "bibliographie_a_collationner": [
+    {
+      "journal": "Gallia",
+      "year": 1969,
+      "volume": "27-2",
+      "uri": "https://www.persee.fr/doc/galia_0016-4119_1969_num_27_2_2541",
+      "status": "NOTICE_IDENTIFIEE_A_COLLATIONNER"
+    },
+    {
+      "journal": "Gallia",
+      "year": 1970,
+      "volume": "28-2",
+      "uri": "https://www.persee.fr/doc/galia_0016-4119_1970_num_28_2_2566",
+      "status": "NOTICE_IDENTIFIEE_A_COLLATIONNER"
+    },
+    {
+      "journal": "Gallia Préhistoire",
+      "year": 1971,
+      "volume": "14-2",
+      "uri": "https://www.persee.fr/doc/galip_0016-4127_1971_num_14_2_1397",
+      "status": "NOTICE_IDENTIFIEE_A_COLLATIONNER"
+    },
+    {
+      "journal": "Gallia Préhistoire",
+      "year": 1972,
+      "volume": "15-2",
+      "uri": "https://www.persee.fr/doc/galip_0016-4127_1972_num_15_2_1433",
+      "status": "NOTICE_IDENTIFIEE_A_COLLATIONNER"
+    },
+    {
+      "journal": "Gallia Préhistoire",
+      "year": 1973,
+      "volume": "16-2",
+      "uri": "https://www.persee.fr/doc/galip_0016-4127_1973_num_16_2_1459",
+      "status": "NOTICE_IDENTIFIEE_A_COLLATIONNER"
+    },
+    {
+      "journal": "Gallia",
+      "year": 1975,
+      "volume": "33-2",
+      "uri": "https://www.persee.fr/doc/galia_0016-4119_1975_num_33_2_1541",
+      "status": "NOTICE_IDENTIFIEE_A_COLLATIONNER"
+    },
+    {
+      "journal": "Gallia",
+      "year": 1977,
+      "volume": "35-2",
+      "uri": "https://www.persee.fr/doc/galia_0016-4119_1977_num_35_2_1582",
+      "status": "NOTICE_IDENTIFIEE_A_COLLATIONNER"
+    },
+    {
+      "journal": "Gallia",
+      "year": 1978,
+      "volume": "36-2",
+      "uri": "https://www.persee.fr/doc/galia_0016-4119_1978_num_36_2_1656",
+      "status": "NOTICE_IDENTIFIEE_A_COLLATIONNER"
+    },
+    {
+      "journal": "Gallia",
+      "year": 1980,
+      "volume": "38-2",
+      "uri": "https://www.persee.fr/doc/galia_0016-4119_1980_num_38_2_1815",
+      "status": "NOTICE_IDENTIFIEE_A_COLLATIONNER"
+    },
+    {
+      "journal": "Gallia Préhistoire",
+      "year": 1985,
+      "volume": "28-2",
+      "uri": "https://www.persee.fr/doc/galip_0016-4127_1985_num_28_2_2238",
+      "status": "NOTICE_IDENTIFIEE_A_COLLATIONNER"
+    },
+    {
+      "journal": "Gallia Préhistoire",
+      "year": 1986,
+      "volume": "29-2",
+      "uri": "https://www.persee.fr/doc/galip_0016-4127_1986_num_29_2_2390",
+      "status": "NOTICE_IDENTIFIEE_A_COLLATIONNER"
+    }
+  ],
+  "observations": [
+    {
+      "id": "CA09-2-O01",
+      "type": "projet_budgetaire",
+      "date_source": "1970-11-19",
+      "territory": "Corse",
+      "series": [
+        "P",
+        "H"
+      ],
+      "sources": [
+        "CA09-2-D01"
+      ],
+      "date_effet": null
+    },
+    {
+      "id": "CA09-2-O02",
+      "type": "projet_administratif",
+      "date_source": "1971-11-18",
+      "territory": "Corse",
+      "series": [
+        "P"
+      ],
+      "sources": [
+        "CA09-2-D02"
+      ],
+      "date_effet": null
+    },
+    {
+      "id": "CA09-2-O03",
+      "type": "projet_dedoublement",
+      "date_source": "1971-11-18",
+      "territory": "Nord-Picardie",
+      "series": null,
+      "sources": [
+        "CA09-2-D02"
+      ],
+      "date_effet": null
+    },
+    {
+      "id": "CA09-2-O04",
+      "type": "projet_dedoublement",
+      "date_source": "1971-11-18",
+      "territory": "Haute et Basse-Normandie",
+      "series": null,
+      "sources": [
+        "CA09-2-D02"
+      ],
+      "date_effet": null
+    },
+    {
+      "id": "CA09-2-O05",
+      "type": "projet_dedoublement",
+      "date_source": "1971-11-18",
+      "territory": "Auvergne-Limousin",
+      "series": null,
+      "sources": [
+        "CA09-2-D02"
+      ],
+      "date_effet": null
+    },
+    {
+      "id": "CA09-2-O06",
+      "type": "affectation_documentaire_divergente",
+      "territory": "Bouches-du-Rhône",
+      "series": [
+        "H"
+      ],
+      "before": {
+        "date_acte": "1965-01-11",
+        "observation_id": "CA-S15-H-22"
+      },
+      "after": {
+        "year_publication": 1968,
+        "group": "Provence",
+        "director": "François Salviat"
+      },
+      "sources": [
+        "CA09-2-D04",
+        "CA09-2-D05",
+        "CA09-2-D09"
+      ],
+      "date_effet": null,
+      "qualification": "Changement attesté dans listes indexées au plus tard en 1968; acte, date, nature juridique non établis; ne pas réécrire CA-S15."
+    },
+    {
+      "id": "CA09-2-O07",
+      "type": "creation_direction_rapportee",
+      "territory": "Corse",
+      "series": null,
+      "year_reported": 1971,
+      "year_publication": 1973,
+      "sources": [
+        "CA09-2-D07"
+      ],
+      "date_effet": null,
+      "qualification": "Direction des Antiquités non spécifiée P/H dans note; attestation de retrait de la Corse du ressort H Côte-d'Azur."
+    },
+    {
+      "id": "CA09-2-O08",
+      "type": "direction_distincte_attestee",
+      "territory": "Corse",
+      "year_publication": 1974,
+      "series": [
+        "P",
+        "H"
+      ],
+      "functions": [
+        {
+          "serie": "P",
+          "name": "Jean Jehasse",
+          "role": "interim"
+        },
+        {
+          "serie": "H",
+          "name": "Jean Jehasse",
+          "role": "direction"
+        }
+      ],
+      "sources": [
+        "CA09-2-D09",
+        "CA09-2-D10"
+      ],
+      "date_effet": null
+    },
+    {
+      "id": "CA09-2-O09",
+      "type": "direction_distincte_attestee",
+      "territory": "Picardie",
+      "year_publication": 1974,
+      "series": [
+        "P",
+        "H"
+      ],
+      "departements": [
+        "Aisne",
+        "Oise",
+        "Somme"
+      ],
+      "functions": [
+        {
+          "serie": "P",
+          "name": "Roger Agache"
+        },
+        {
+          "serie": "H",
+          "name": "Jean-Michel Desbordes"
+        }
+      ],
+      "sources": [
+        "CA09-2-D08"
+      ],
+      "date_effet": null
+    },
+    {
+      "id": "CA09-2-O10",
+      "type": "rubrique_editoriale_regroupee",
+      "territory": "Nord-Picardie",
+      "year_publication": 1968,
+      "series": [
+        "P"
+      ],
+      "sources": [
+        "CA09-2-D04",
+        "CA09-2-D05",
+        "CA09-2-D06"
+      ],
+      "date_effet": null
+    },
+    {
+      "id": "CA09-2-O11",
+      "type": "rubrique_editoriale_regroupee",
+      "territory": "Provence-Côte d'Azur-Corse",
+      "year_publication": 1972,
+      "series": [
+        "P"
+      ],
+      "sources": [
+        "CA09-2-D11"
+      ],
+      "date_effet": null,
+      "qualification": "Décalage éditorial possible; aucune contradiction juridique déduite."
+    }
+  ],
+  "limits": [
+    "Seuls les deux rapports sénatoriaux ont fait l'objet d'une lecture du fac-similé dans cette étape.",
+    "Les extraits indexés Persée sont des indices de collation; listes et cartes complètes indisponibles.",
+    "Une prévision budgétaire n'établit pas une date de création ni la réalisation du projet.",
+    "La note Gallia de 1973 mentionne une direction en 1971 sans établir l'organisation de chacune des deux séries.",
+    "Les regroupements éditoriaux, fonctions, ressorts et autorités sont distincts.",
+    "Aucun état national intermédiaire complet, aucune autorité SER, aucune succession institutionnelle ni géométrie nouvelle."
+  ],
+  "next": [
+    "Recherche dans les rapports budgétaires 1972–1985 et les inventaires des archives administratives.",
+    "Recette indépendante du modèle régional 1984 et projection candidate sans postuler deux directions par région.",
+    "Collation des listes et cartes quand Persée redevient accessible."
+  ]
+}

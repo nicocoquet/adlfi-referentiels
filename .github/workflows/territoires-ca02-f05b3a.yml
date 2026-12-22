@@ -1,0 +1,50 @@
+name: CA02 F05B3A — diagnostic cadastral de Dommerville
+on:
+  pull_request:
+    paths:
+      - 'recette/territoires/ca/diagnostiquer_ca02_dommerville.py'
+      - '.github/workflows/territoires-ca02-f05b3a.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  diagnostic:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Installer les outils géomatiques
+        run: python3 -m pip install 'shapely==2.1.2' 'pyproj==3.7.2'
+      - name: Acquérir les trois couches cadastrales datées
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/cadastre"
+          base=https://cadastre.data.gouv.fr/data/etalab-cadastre/2026-09-01/geojson/communes/91/91016
+          for layer in communes prefixes_sections sections; do
+            name="cadastre-91016-$layer.json.gz"
+            curl --fail --location --show-error --silent --retry 4 --retry-all-errors --connect-timeout 20 --max-time 120 "$base/$name" -o "$RUNNER_TEMP/cadastre/$name"
+            gzip -t "$RUNNER_TEMP/cadastre/$name"
+            sha256sum "$RUNNER_TEMP/cadastre/$name"
+          done
+      - name: Inventorier et comparer sans correction géométrique
+        run: |
+          set -euo pipefail
+          for n in 1 2; do
+            python3 recette/territoires/ca/diagnostiquer_ca02_dommerville.py --sources "$RUNNER_TEMP/cadastre" --output "$RUNNER_TEMP/f05b3a-$n"
+          done
+          diff -rq "$RUNNER_TEMP/f05b3a-1" "$RUNNER_TEMP/f05b3a-2"
+          git diff --exit-code -- docs/
+          test -z "$(git status --porcelain -- docs/)"
+      - name: Conserver le rapport et les trois petites sources
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: CA02-F05B3A-cadastre-Dommerville-NON-VALIDE
+          path: |
+            ${{ runner.temp }}/f05b3a-1/
+            ${{ runner.temp }}/cadastre/
+          retention-days: 30
+          if-no-files-found: warn

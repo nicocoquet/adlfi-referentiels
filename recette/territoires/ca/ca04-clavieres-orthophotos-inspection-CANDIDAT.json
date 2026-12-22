@@ -1,0 +1,105 @@
+{
+  "schema": "adlfi.recette.ca04.clavieres.orthophotos.inspection.v1",
+  "status": "INSPECTION_DOCUMENTAIRE_NON_VALIDEE",
+  "historical_map": {
+    "source": "UNTS vol.939 p.385 PDF",
+    "pdf_sha256": "eeba64aeb065a79a94d1d8b5b3d78a385d1aba7c6bb994866cee94b343285a97",
+    "raster_sha256": "50a41db4a2bcab3cecab6d3f07425dbfd36be98a493dee53e79ddffe5af9e6dd",
+    "raster_dimensions": [
+      5100,
+      3300
+    ],
+    "inspection_crop_px_edges": [
+      2350,
+      710,
+      3450,
+      1400
+    ]
+  },
+  "ortho_acquisition": {
+    "commit": "e7aa588395ddb622972e3e266d8a7ee0e60b929d",
+    "run": 47397459783,
+    "job": 145266691147,
+    "artifact": 15876360783,
+    "acquired_at_utc": "2026-12-04T18:26:09.794959+00:00",
+    "crs": 2154,
+    "bbox": [
+      994630,
+      6432176,
+      996960,
+      6434834
+    ],
+    "dimensions": [
+      1165,
+      1329
+    ],
+    "pixel_m": 2,
+    "images": [
+      {
+        "layer": "ORTHOIMAGERY.ORTHOPHOTOS.1950-1965",
+        "sha256": "2b2bc3e5fcf4aa88ef60e7d6f0e2e3326fabc89d00096ee5f7202df9fc4c682a",
+        "bytes": 1976598,
+        "department_year": 1948,
+        "year_source": "https://data.geopf.fr/annexes/ressources/documentation/DC_BDORTHOHisto_1-0.pdf#page=16",
+        "local_date": null
+      },
+      {
+        "layer": "ORTHOIMAGERY.ORTHOPHOTOS.1965-1980",
+        "sha256": "ce056b9290cb5d4181d47dfd5e0ce5bc6dc9e4222dd25bcca135d8b4debae3a7",
+        "bytes": 1997983,
+        "department_year": 1971,
+        "year_source": "https://data.geopf.fr/annexes/ressources/fiches/photographies-aeriennes-1965-1980/dates_des_prises_de_vues_aeriennes-1965-1980.pdf",
+        "local_date": null
+      }
+    ],
+    "inspection": "ZIP effectivement téléchargé dans l'environnement de calcul. Deux PNG ouverts et empreintes comparées aux logs. Extraits entiers et recadrages du village comparés visuellement."
+  },
+  "observations": [
+    {
+      "id": "VILLAGE",
+      "description": "Noyau villageois de Clavières et ses abords visibles dans les deux couvertures ; pas de lacune manifeste au droit du village côté italien. Couverture constatée visuellement, non certifiée par graphe de mosaïquage."
+    },
+    {
+      "id": "AXE",
+      "description": "Axe routier principal oblique SW–NE et organisation générale du noyau reconnaissables sur le fac-similé et les deux orthophotographies. Le tracé détaillé et les intersections restent à comparer, pas d'identité ponctuelle présumée."
+    },
+    {
+      "id": "BATI",
+      "description": "Plusieurs groupes bâtis dans le noyau ancien, constructions et modifications nombreuses dans l'orthophoto plus récente. Les centres ou angles des toitures ne peuvent pas être assimilés d'emblée à des angles de bâtiments au sol."
+    },
+    {
+      "id": "RELIEF",
+      "description": "Fort du Bœuf et relief environnant : contours et ombres à interpréter avec la topographie indépendante ; ne pas choisir un sommet par simple coïncidence de teinte."
+    }
+  ],
+  "detail_window": {
+    "selection_method": "Recadrage visuel des deux orthophotos à 2 m : bords de pixels [300,420,750,800], pour le noyau villageois et ses abords immédiats ; indépendant des frontières.",
+    "parent_crop_px_edges": [
+      300,
+      420,
+      750,
+      800
+    ],
+    "bbox_lambert93": [
+      995230,
+      6433234,
+      996130,
+      6433994
+    ],
+    "dimensions_at_half_metre": [
+      1800,
+      1520
+    ],
+    "pixel_m": 0.5,
+    "purpose": "Discriminer les repères ponctuels homologues et les changements de voirie et bâti, sans calage forcé. Résolution de rendu, non exactitude absolue.",
+    "acquisition_status": "A_VERIFIER"
+  },
+  "qualified_gcps": 0,
+  "georeferencing": null,
+  "masks_generated": 0,
+  "limits": [
+    "Les dates départementales IGN ne suffisent pas à dater chaque cellule de mosaïque.",
+    "Les deux images ne sont pas un contrôle indépendant de l'exactitude absolue si elles partagent des sources de rectification.",
+    "Les observations visuelles ne constituent pas encore des couples de points homologues."
+  ]
+}

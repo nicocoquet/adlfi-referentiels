@@ -1,0 +1,123 @@
+{
+  "schema": "adlfi.recette.ca04.gcp.v1",
+  "status": "GCP_CANDIDATS_NON_VALIDES",
+  "sheet": "FRIT47-M01",
+  "pdf_sha256": "e12719f6020096bd25ffc55f5dd18dd3038b3ebecf0d0951e1c4e2c9dd3e2f0c",
+  "raster_sha256": "3d5d9b77a167bdfe849a5c08b3f2da7e148803129184729cde60013e4cca3a46",
+  "page_1based": 11,
+  "source_epsg": 27562,
+  "grid_labels_verified": true,
+  "grid_labels_observed": "Est 951–964 km ; Nord 90–80 km ; Lambert II zone centrale. Attribution NTF Lambert Centre confirmée par localisation indicative.",
+  "pixel_convention": "Coordonnées continues sur raster non réorienté, origine coin supérieur gauche ; centre pixel (i+0.5,j+0.5).",
+  "method": {
+    "raster": "PyMuPDF 1.26.7, grayscale 300 dpi, empreinte identique à 1.26.5",
+    "opencv": "4.13.0",
+    "numpy": "2.3.5",
+    "initialization": "Hough sur lignes longues et lecture des labels marginaux ; prédictions seulement, non observations.",
+    "local_measurement": "Rotation 90 degrés horaire pour lecture ; maximisation indépendante de l'intensité noire le long de deux segments locaux de chaque ligne (t=-65…-9 et 9…65 px), pente 0.040…0.074 par 0.002, décalage -8…8 px par 0.25, interpolation bilinéaire OpenCV. Intersection des deux lignes, retour dans le raster original et arrondi au millième de pixel (non précision réelle). Contrôle visuel des 12 vignettes.",
+    "independence": "Six intersections fit, six check non utilisées dans l'ajustement affine ; toutes relevées sur le même quadrillage et avec le même procédé, pas contrôle géodésique externe."
+  },
+  "points": [
+    {
+      "id": "GCP-952-89",
+      "role": "fit",
+      "x_px": 457.362,
+      "y_px": 2410.168,
+      "easting_m": 952000,
+      "northing_m": 89000
+    },
+    {
+      "id": "GCP-957-89",
+      "role": "fit",
+      "x_px": 499.478,
+      "y_px": 1621.745,
+      "easting_m": 957000,
+      "northing_m": 89000
+    },
+    {
+      "id": "GCP-963-89",
+      "role": "fit",
+      "x_px": 557.923,
+      "y_px": 674.668,
+      "easting_m": 963000,
+      "northing_m": 89000
+    },
+    {
+      "id": "GCP-952-82",
+      "role": "fit",
+      "x_px": 1577.632,
+      "y_px": 2470.894,
+      "easting_m": 952000,
+      "northing_m": 82000
+    },
+    {
+      "id": "GCP-957-81",
+      "role": "fit",
+      "x_px": 1787.334,
+      "y_px": 1693.619,
+      "easting_m": 957000,
+      "northing_m": 81000
+    },
+    {
+      "id": "GCP-963-82",
+      "role": "fit",
+      "x_px": 1681.689,
+      "y_px": 735.348,
+      "easting_m": 963000,
+      "northing_m": 82000
+    },
+    {
+      "id": "GCP-954-87",
+      "role": "check",
+      "x_px": 796.729,
+      "y_px": 2112.958,
+      "easting_m": 954000,
+      "northing_m": 87000
+    },
+    {
+      "id": "GCP-960-86",
+      "role": "check",
+      "x_px": 1011.175,
+      "y_px": 1174.858,
+      "easting_m": 960000,
+      "northing_m": 86000
+    },
+    {
+      "id": "GCP-956-84",
+      "role": "check",
+      "x_px": 1297.294,
+      "y_px": 1824.795,
+      "easting_m": 956000,
+      "northing_m": 84000
+    },
+    {
+      "id": "GCP-962-83",
+      "role": "check",
+      "x_px": 1512.846,
+      "y_px": 884.769,
+      "easting_m": 962000,
+      "northing_m": 83000
+    },
+    {
+      "id": "GCP-953-81",
+      "role": "check",
+      "x_px": 1749.012,
+      "y_px": 2325.377,
+      "easting_m": 953000,
+      "northing_m": 81000
+    },
+    {
+      "id": "GCP-959-88",
+      "role": "check",
+      "x_px": 680.33,
+      "y_px": 1315.432,
+      "easting_m": 959000,
+      "northing_m": 88000
+    }
+  ],
+  "limits": [
+    "Aucune validation de l'exactitude absolue ni de la frontière.",
+    "Résolution du scan et bruit de trait limitent la précision ; pas d'inférence de précision subpixel réelle.",
+    "Coordonnées géographiques de contrôle indicatives, transformation de datum à qualifier."
+  ]
+}

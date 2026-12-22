@@ -1,0 +1,154 @@
+[
+  {
+    "source_id": "CA-S32",
+    "person_id": "CA-P-SIG-001",
+    "institution_id": "CA-I-001",
+    "forme_imprimee": "PH. PÉTAIN",
+    "role": "signature",
+    "fonction_source": "Maréchal de France, chef de l'État français"
+  },
+  {
+    "source_id": "CA-S32",
+    "person_id": "CA-P-SIG-002",
+    "institution_id": "CA-I-003",
+    "forme_imprimee": "YVES BOUTHILLIER",
+    "role": "contresignature",
+    "fonction_source": "Ministre secrétaire d'État à l'économie nationale et aux finances"
+  },
+  {
+    "source_id": "CA-S32",
+    "person_id": "CA-P-SIG-003",
+    "institution_id": "CA-I-004",
+    "forme_imprimee": "PIERRE PUCHEU",
+    "role": "contresignature",
+    "fonction_source": "Ministre secrétaire d'État à l'intérieur"
+  },
+  {
+    "source_id": "CA-S32",
+    "person_id": "CA-P-SIG-004",
+    "institution_id": "CA-I-002",
+    "forme_imprimee": "JÉRÔME CARCOPINO",
+    "role": "contresignature",
+    "fonction_source": "Secrétaire d'État à l'éducation nationale et à la jeunesse"
+  },
+  {
+    "source_id": "CA-S33",
+    "person_id": "CA-P-SIG-004",
+    "institution_id": "CA-I-002",
+    "forme_imprimee": "JÉRÔME CARCOPINO",
+    "role": "signature",
+    "fonction_source": "Secrétaire d'État à l'éducation nationale et à la jeunesse"
+  },
+  {
+    "source_id": "CA-S34",
+    "person_id": "CA-P-SIG-004",
+    "institution_id": "CA-I-002",
+    "forme_imprimee": "JÉRÔME CARCOPINO",
+    "role": "signature",
+    "fonction_source": "Secrétaire d'État à l'éducation nationale et à la jeunesse"
+  },
+  {
+    "source_id": "CA-S36",
+    "person_id": "CA-P-SIG-004",
+    "institution_id": "CA-I-002",
+    "forme_imprimee": "JÉRÔME CARCOPINO",
+    "role": "signature",
+    "fonction_source": "Secrétaire d'État à l'éducation nationale et à la jeunesse"
+  },
+  {
+    "source_id": "CA-S16",
+    "person_id": "CA-P-SIG-005",
+    "institution_id": "CA-I-005",
+    "forme_imprimee": "C. DE GAULLE",
+    "role": "signature",
+    "fonction_source": "Gouvernement provisoire de la République française"
+  },
+  {
+    "source_id": "CA-S16",
+    "person_id": "CA-P-SIG-006",
+    "institution_id": "CA-I-006",
+    "forme_imprimee": "RENÉ CAPITANT",
+    "role": "contresignature",
+    "fonction_source": "Ministre de l'éducation nationale"
+  },
+  {
+    "source_id": "CA-S19",
+    "person_id": "CA-P-SIG-007",
+    "institution_id": "CA-I-006",
+    "forme_imprimee": "P. GIACOBBI",
+    "role": "signature",
+    "fonction_source": "Ministre de l'éducation nationale"
+  },
+  {
+    "source_id": "CA-S20",
+    "person_id": "CA-P-SIG-007",
+    "institution_id": "CA-I-006",
+    "forme_imprimee": "P. GIACOBBI",
+    "role": "signature",
+    "fonction_source": "Ministre de l'éducation nationale"
+  },
+  {
+    "source_id": "CA-S21",
+    "person_id": "CA-P-SIG-008",
+    "institution_id": "CA-I-007",
+    "forme_imprimee": "MARCEL DURRY",
+    "role": "signature_par_delegation",
+    "fonction_source": "Directeur du cabinet, pour le ministre et par délégation"
+  },
+  {
+    "source_id": "CA-S22",
+    "person_id": "CA-P-SIG-009",
+    "institution_id": "CA-I-006",
+    "forme_imprimee": "M.-E. NAEGELEN",
+    "role": "signature",
+    "fonction_source": "Ministre de l'éducation nationale"
+  },
+  {
+    "source_id": "CA-S15",
+    "person_id": "CA-P-SIG-005",
+    "institution_id": "CA-I-008",
+    "forme_imprimee": "C. DE GAULLE",
+    "role": "signature",
+    "fonction_source": "Président de la République"
+  },
+  {
+    "source_id": "CA-S15",
+    "person_id": "CA-P-SIG-010",
+    "institution_id": "CA-I-009",
+    "forme_imprimee": "GEORGES POMPIDOU",
+    "role": "contresignature",
+    "fonction_source": "Premier ministre"
+  },
+  {
+    "source_id": "CA-S15",
+    "person_id": "CA-P-SIG-011",
+    "institution_id": "CA-I-010",
+    "forme_imprimee": "ANDRÉ MALRAUX",
+    "role": "contresignature",
+    "fonction_source": "Ministre d'État chargé des affaires culturelles"
+  },
+  {
+    "source_id": "CA-S15",
+    "person_id": "CA-P-SIG-012",
+    "institution_id": "CA-I-011",
+    "forme_imprimee": "LOUIS JOXE",
+    "role": "contresignature",
+    "fonction_source": "Ministre d'État chargé de la réforme administrative"
+  },
+  {
+    "source_id": "CA-S38",
+    "person_id": "CA-P-SIG-013",
+    "institution_id": "CA-I-009",
+    "forme_imprimee": "LAURENT FABIUS",
+    "role": "signature",
+    "fonction_source": "Premier ministre"
+  },
+  {
+    "source_id": "CA-S38",
+    "person_id": "CA-P-SIG-014",
+    "institution_id": "CA-I-014",
+    "forme_imprimee": "JACK LANG",
+    "role": "contresignature",
+    "fonction_source": "Ministre délégué à la culture"
+  }
+]

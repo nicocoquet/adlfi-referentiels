@@ -1,0 +1,62 @@
+[
+  {
+    "id": "CA-REL-X-001",
+    "acte_source": "CA-A32",
+    "cible_texte": "loi du 27 septembre 1941",
+    "acte_cible": null,
+    "relation": "application",
+    "source_id": "CA-S32",
+    "preuve": "art. 3",
+    "statut": "cible_a_integrer"
+  },
+  {
+    "id": "CA-REL-X-002",
+    "acte_source": "CA-A16",
+    "cible_texte": "loi validée du 27 septembre 1941",
+    "acte_cible": null,
+    "relation": "application",
+    "source_id": "CA-S16",
+    "preuve": "titre et dispositif",
+    "statut": "cible_a_integrer"
+  },
+  {
+    "id": "CA-REL-X-003",
+    "acte_source": "CA-A19",
+    "cible_texte": "ordonnance du 13 septembre 1945",
+    "acte_cible": null,
+    "relation": "vise",
+    "source_id": "CA-S19",
+    "preuve": "visa : validation de 1941 et nullité de 1942",
+    "statut": "cible_a_integrer"
+  },
+  {
+    "id": "CA-REL-X-004",
+    "acte_source": "CA-A15",
+    "cible_texte": "décret n°60-516 du 2 juin 1960",
+    "acte_cible": null,
+    "relation": "vise",
+    "source_id": "CA-S15",
+    "preuve": "préambule",
+    "statut": "cible_a_integrer"
+  },
+  {
+    "id": "CA-REL-X-005",
+    "acte_source": "CA-A38",
+    "cible_texte": "décret n°60-516 du 2 juin 1960 modifié",
+    "acte_cible": null,
+    "relation": "renvoi_limites",
+    "source_id": "CA-S38",
+    "preuve": "art. 1",
+    "statut": "cible_a_integrer"
+  },
+  {
+    "id": "CA-REL-X-006",
+    "acte_source": "CA-A38",
+    "cible_texte": "décret n°78-1063 du 7 novembre 1978",
+    "acte_cible": null,
+    "relation": "vise",
+    "source_id": "CA-S38",
+    "preuve": "préambule",
+    "statut": "cible_a_integrer"
+  }
+]
