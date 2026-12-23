@@ -73,7 +73,7 @@ class TestRecettePubliquePilote30(unittest.TestCase):
     def test_unicite_globale_des_identifiants(self):
         p = self.persons["authorities"]
         ids = [row["id"] for row in p]
-        ppns = [row["identifiers"]["idref"] for row in p]
+        ppns = [row["identifiers"]["idref"] for row in p if "idref" in row["identifiers"]]
         self.assertFalse(collisions(ids), "PER répétés")
         self.assertFalse(collisions(ppns), "IdRef répétés")
         self.assertTrue(all(valid_ppn(ppn) for ppn in ppns))

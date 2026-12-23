@@ -43,8 +43,8 @@ class PublicationPilote200(unittest.TestCase):
                          [f"PER-{i:06d}" for i in range(603,803)])
         self.assertTrue(all(x["contributions_count"] == 0 for x in new))
         self.assertEqual(sum(bool(x["name_variants"]) for x in new), 25)
-        self.assertEqual(len({x["identifiers"]["idref"] for x in self.p["authorities"]}),
-                         len(self.p["authorities"]))
+        ppns = [x["identifiers"]["idref"] for x in self.p["authorities"] if "idref" in x["identifiers"]]
+        self.assertEqual(len(set(ppns)), len(ppns))
         newa = self.b["articles"][1286:1518]
         self.assertEqual(Counter(a["journal"] for a in newa),
                          {"gallia": 63, "gallia_prehistoire": 169})

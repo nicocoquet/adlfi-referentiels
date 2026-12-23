@@ -20,6 +20,7 @@
   };
   let data;
   let articleWorks=[];
+  let adlfiNoticeMetadata=new Map();
   let functionWorks=[];
   const hist=globalThis.AdlfiHist08;
   let histByPerson=new Map();
@@ -40,7 +41,7 @@
   };
   const nonblank=x=>typeof x==='string' && !!x.trim();
   const attachPublishedFunctions=payload=>{
-    if(data.schema_version!=='0.6.0' || !payload || payload.publication_status!=='PUBLIC_PILOT' ||
+    if(!['0.6.0','0.7.0'].includes(data.schema_version) || !payload || payload.publication_status!=='PUBLIC_PILOT' ||
        payload.dataset!=='adlfi-referentiels/personnes-fonctions' || payload.schema_version!=='0.1.0' ||
        !Array.isArray(payload.sources) || !Array.isArray(payload.attestations))throw Error('Catalogue fonctionnel non publiable');
     const sources=new Map(), people=new Set(data.authorities.map(p=>p.id)), keys=new Set(), linked=new Set(), works=[];
@@ -314,6 +315,41 @@
     }
     root.appendChild(a);
   };
+  // Index indépendant : rapprochement exact Handle/URL et couverture intégrale.
+  const attachAdlfiChronologie=payload=>{
+    if(!payload || payload.dataset!=='adlfi-referentiels/personnes-chronologie-adlfi' ||
+       payload.schema_version!=='0.2.0' || payload.publication_status!=='PUBLIC_PILOT' ||
+       payload.source?.field!=='sous_titre_oai' || !/^[0-9a-f]{64}$/.test(payload.source?.sha256||'') ||
+       payload.publication_source?.field!=='date_publication' || !/^[0-9a-f]{64}$/.test(payload.publication_source?.sha256||'') ||
+       !Array.isArray(payload.notices))throw Error('Chronologie AdlFI non publiable');
+    const notices=new Map();
+    for(const c of data.contributions){
+      const url=c.notice?.url;
+      if(notices.has(c.handle)&&notices.get(c.handle)!==url)throw Error('Handle non univoque');
+      notices.set(c.handle,url);
+    }
+    const metadata=new Map(),urls=new Set();
+    let dated=0;
+    for(const row of payload.notices){
+      if(metadata.has(row.handle)||urls.has(row.url)||!notices.has(row.handle)||notices.get(row.handle)!==row.url||
+         !Number.isInteger(row.publication_year)||row.publication_year<1991||row.publication_year>2026||
+         typeof row.subtitle!=='string')throw Error('Métadonnées AdlFI non qualifiées');
+      const match=row.subtitle.match(/\(([0-9]{4})(?:[-–,]\s*([0-9]{4}))?\)\s*$/);
+      if(row.subtitle && !match)throw Error('Sous-titre sans date de terrain qualifiée');
+      const first=match?Number(match[1]):null;
+      const last=match?Number(match[2]||match[1]):null;
+      if(row.operation_year!==last || (last!==null&&(first<1991||last>2026||first>last)))throw Error('Date de terrain non qualifiée');
+      if(last!==null)dated++;
+      metadata.set(row.handle,row);urls.add(row.url);
+    }
+    if(metadata.size!==notices.size||payload.totals?.notices!==metadata.size||
+       payload.totals?.operation_dated!==dated||payload.totals?.operation_undated!==metadata.size-dated)throw Error('Chronologie AdlFI incomplète');
+    adlfiNoticeMetadata=metadata;
+  };
+  const chronologyYear=(row,journal)=>{
+    const y=journal==='adlfi'?adlfiNoticeMetadata.get(row.handle)?.operation_year:row.bibliography?.year;
+    return Number.isInteger(y)&&y>0?y:null;
+  };
   const decorateJournal = (node, section) => {
     const segments={adlfi:['Consulter les notices ','AdlFI',''],gallia:['Consulter les articles dans ','Gallia',''],gallia_prehistoire:['Consulter les articles dans ','Gallia Préhistoire','']}[section.journal];
     if(!segments){node.appendChild(document.createTextNode(section.label));return;}
@@ -343,23 +379,34 @@
     const summary=create('summary','per-doc-summary');decorateJournal(summary,section);
     summary.appendChild(create('span','per-doc-count',' ('+count+')'));
     details.appendChild(summary);
-    const list=create('ul','per-doc-list');
-    for(const row of byDoc.values()){
+    const list=create('ul','per-doc-list per-doc-list--publications');
+    // Tri stable ; les dates absentes restent à la fin, sans modifier les contributions.
+    const ordered=[...byDoc.values()].sort((a,b)=>(chronologyYear(b,section.journal)??0)-(chronologyYear(a,section.journal)??0));
+    for(const row of ordered){
       const li=create('li','per-doc-item');
       const url=section.journal==='adlfi' ? allowUrl(row.notice?.url,'journals.openedition.org') : allowArticleUrl(row.notice?.url);
       const title=row.notice?.title||'Publication sans titre';
       if(url){const a=create('a','per-doc-link',title);a.href=url;a.target='_blank';a.rel='noopener noreferrer';li.appendChild(a);}
       else li.appendChild(create('span','per-doc-title',title));
-      if(row.bibliography){
+      if(section.journal==='adlfi'){
+        const subtitle=adlfiNoticeMetadata.get(row.handle)?.subtitle;
+        if(subtitle)li.appendChild(create('span','per-doc-subtitle',subtitle));
+      }else if(row.bibliography){
         const b=row.bibliography;
         const pages=b.first_page && b.last_page ? 'p. '+b.first_page+'–'+b.last_page
           : b.first_page ? 'p. '+b.first_page : '';
-        const reference=[b.volume,b.year,pages].filter(Boolean).join(' · ');
-        if(reference)li.appendChild(create('span','per-doc-biblio',reference));
+        const journal=section.journal==='gallia'?'Gallia':'Gallia Préhistoire';
+        // Le champ volume contient déjà le nom de la revue ; ne pas le dupliquer.
+        const volume=String(b.volume||'');
+        const prefix=journal+', ';
+        const number=volume.startsWith(prefix)?volume.slice(prefix.length):volume===journal?'':volume;
+        const parts=[number,b.year,pages].filter(Boolean);
+        const reference=create('span','per-doc-biblio');
+        reference.appendChild(document.createTextNode('dans '));
+        reference.appendChild(create('em','',journal));
+        if(parts.length)reference.appendChild(document.createTextNode(', '+parts.join(', ')));
+        li.appendChild(reference);
       }
-      const taxonomy=data.role_taxonomy.find(x=>x.journal===section.journal);
-      const roles=[...row.roles].map(x=>taxonomy?.roles.find(r=>r.code===x)?.label||x).join(' · ');
-      if(section.journal==='adlfi')li.appendChild(create('span','per-doc-role',roles));
       list.appendChild(li);
     }
     details.appendChild(list);root.appendChild(details);
@@ -536,11 +583,13 @@
     fetch('../data/personnes-relations-institutionnelles.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Relations absentes');return r.json();}),
     fetch('../data/organismes.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Organismes absents');return r.json();}),
     fetch('../assets/personnes/manifest.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null),
-    fetch('../data/personnes-fonctions-complementaires.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null)
-  ]).then(([json,icons,articles,functions,editorials,relations,organismes,portraits,hist08])=>{
+    fetch('../data/personnes-fonctions-complementaires.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null),
+    fetch('../data/personnes-chronologie-adlfi.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null)
+  ]).then(([json,icons,articles,functions,editorials,relations,organismes,portraits,hist08,chronologie])=>{
     iconManifest=icons.available||{};
     if(json.publication_status!=='PUBLIC_PILOT'||json.totals.authorities!==json.authorities.length || json.totals.contributions!==json.contributions.length||!Array.isArray(json.contributions)||!Array.isArray(json.publication_sections))throw Error('Projection de recette inattendue');
     data=json;
+    if(chronologie){try{attachAdlfiChronologie(chronologie);}catch{console.warn("Index chronologique AdlFI écarté ; notices conservées.");}}
     portraitManifest=portraits?.schema_version==='1.0' && portraits.available ? portraits.available : {};
     if(articles){
       try {attachPublishedArticles(articles);}

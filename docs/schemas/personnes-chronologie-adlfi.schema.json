@@ -1,0 +1,135 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nicocoquet.github.io/adlfi-referentiels/schemas/personnes-chronologie-adlfi.schema.json",
+  "title": "Index des sous-titres et dates de terrain des notices AdlFI liées aux Personnes",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "dataset",
+    "publication_status",
+    "source",
+    "publication_source",
+    "totals",
+    "notices"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.2.0"
+    },
+    "dataset": {
+      "const": "adlfi-referentiels/personnes-chronologie-adlfi"
+    },
+    "publication_status": {
+      "const": "PUBLIC_PILOT"
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "label",
+        "field",
+        "sha256"
+      ],
+      "properties": {
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "field": {
+          "const": "sous_titre_oai"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      }
+    },
+    "totals": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "notices",
+        "operation_dated",
+        "operation_undated"
+      ],
+      "properties": {
+        "notices": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "operation_dated": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "operation_undated": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "notices": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "handle",
+          "url",
+          "publication_year",
+          "subtitle",
+          "operation_year"
+        ],
+        "properties": {
+          "handle": {
+            "type": "string",
+            "pattern": "^20[.]500[.]13089/[0-9a-z]+$"
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https://journals[.]openedition[.]org/adlfi/[0-9]+$"
+          },
+          "publication_year": {
+            "type": "integer",
+            "minimum": 1991,
+            "maximum": 2026
+          },
+          "subtitle": {
+            "type": "string"
+          },
+          "operation_year": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 1991,
+            "maximum": 2026
+          }
+        }
+      }
+    },
+    "publication_source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "label",
+        "field",
+        "sha256"
+      ],
+      "properties": {
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "field": {
+          "const": "date_publication"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      }
+    }
+  }
+}

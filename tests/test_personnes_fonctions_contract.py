@@ -1,5 +1,6 @@
 """Contrat v0.6 préparatoire. La projection publique reste en v0.5 à ce jalon."""
 import copy
+import subprocess
 import json
 from pathlib import Path
 import sys
@@ -49,7 +50,7 @@ def fixture():
 
 class TestFonctionsContract(unittest.TestCase):
     def test_staged_schema_preserves_authority_shape(self):
-        old = load("docs/schemas/personnes.schema.json")
+        old = json.loads(subprocess.check_output(["git", "show", "dde1873d7bca3c6ca91c2b98061877cb50bdf415:docs/schemas/personnes.schema.json"], cwd=ROOT))
         new = load("recette/personnes/schemas/personnes-v06.schema.json")
         old["properties"]["schema_version"]["const"] = "0.6.0"
         old["description"] = new["description"]

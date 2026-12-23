@@ -16,6 +16,7 @@ from projeter_personnes_fonctions_ca09 import (
 from valider_personnes_fonctions import validate
 from valider_hist07_public import validate_public
 from valider_personnes_hist08 import validate_hist08
+from projeter_personnes_chronologie_adlfi import SOURCE, PUBLICATION_SOURCE, SCOPE, operation_year
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE_BLOBS = {
@@ -69,6 +70,34 @@ def check_manifest(module, people, bibliography, functions):
         require("fonctions_liees" not in module, "Manifeste fonctions prématuré")
 
 
+def validate_adlfi_chronologie(payload, people, module):
+    """Le schéma est contrôlé en amont ; ici, jointure, provenance et effectifs."""
+    require(payload["source"] == SOURCE and payload["publication_source"] == PUBLICATION_SOURCE,
+            "Chronologie AdlFI : provenance")
+    expected = {(r["handle"], r["notice"]["url"]) for r in people["contributions"]
+                if r["journal"] == "adlfi"}
+    rows = payload["notices"]
+    observed = {(r["handle"], r["url"]) for r in rows}
+    require(observed == expected and len(rows) == len(expected) and
+            len({r["handle"] for r in rows}) == len(rows) and
+            len({r["url"] for r in rows}) == len(rows),
+            "Chronologie AdlFI : jointure ou doublon")
+    require(payload["totals"]["notices"] == len(rows) == people["totals"]["notices"],
+            "Chronologie AdlFI : effectifs")
+    require(all(r["operation_year"] == operation_year(r["subtitle"]) for r in rows),
+            "Chronologie AdlFI : date de terrain incohérente avec le sous-titre")
+    dated = sum(r["operation_year"] is not None for r in rows)
+    require(payload["totals"] == {"notices":len(rows),"operation_dated":dated,
+                                   "operation_undated":len(rows)-dated}, "Chronologie AdlFI : dates")
+    require(module == {"status":"pilote","data":"data/personnes-chronologie-adlfi.json",
+                       "data_schema":payload["schema_version"],"source":SOURCE["label"],
+                       "source_sha256":SOURCE["sha256"],
+                       "publication_source_sha256":PUBLICATION_SOURCE["sha256"],"notices":len(rows),
+                       "operation_dated":dated,"operation_undated":len(rows)-dated,
+                       "perimetre":SCOPE},
+            "Chronologie AdlFI : manifeste")
+
+
 def check(root=ROOT, transitional=False):
     data = root / "docs/data"
     schemas = root / "docs/schemas"
@@ -97,7 +126,7 @@ def check(root=ROOT, transitional=False):
         validate(people, bibliography, functions)
         return {"mode": "RECETTE_TRANSITOIRE_NON_PUBLIEE", "bnf": len(bnf), "doi": len(doi),
                 "personnes": people["totals"], "bibliographie": bibliography["totals"]}
-    require(people.get("schema_version") == "0.6.0", "Basculement Personnes 0.6 non effectué")
+    require(people.get("schema_version") in {"0.6.0", "0.7.0"}, "Version Personnes publique non qualifiée")
     functions = read(data / "personnes-fonctions.json")
     errors = schema_errors(people, schemas / "personnes.schema.json")
     errors += schema_errors(bibliography, schemas / "personnes-articles.schema.json")
@@ -126,6 +155,13 @@ def check(root=ROOT, transitional=False):
         h = module["fonctions_complementaires"]
         require(h["status"] == "pilote" and h["data"] == "data/personnes-fonctions-complementaires.json" and h["data_schema"] == hist["schema_version"], "Manifeste HIST08 : contrat")
         require([h[k] for k in ("lignes", "autorites_reliees", "directions", "compositions")] == [hist["totals"][k] for k in ("lignes", "autorites", "directions", "compositions")], "Manifeste HIST08 : effectifs")
+    chrono_path = data / "personnes-chronologie-adlfi.json"
+    require(chrono_path.exists() == ("chronologie_notices" in module), "Chronologie AdlFI : présence")
+    if chrono_path.exists():
+        chronology = read(chrono_path)
+        errors = schema_errors(chronology, schemas / "personnes-chronologie-adlfi.schema.json")
+        require(not errors, "\n".join(errors))
+        validate_adlfi_chronologie(chronology, people, module["chronologie_notices"])
     validate(people, bibliography, functions, editorial_ids=editorial_ids, complementary_ids=complementary_ids)
     check_manifest(module, people, bibliography, functions)
     return {"mode": "PUBLIC_STRICT", "personnes": people["totals"],

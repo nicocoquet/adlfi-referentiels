@@ -1,13 +1,13 @@
 {
-  "schema_version": "0.1.0",
+  "schema_version": "0.2.0",
   "dataset": "adlfi-referentiels/personnes-fonctions-complementaires",
   "publication_status": "PUBLIC_PILOT",
-  "scope_note": "Synthèses de consultation CNRA et Inrap. Les années des mentions ne sont pas des bornes individuelles de mandat ; les séquences de direction sont des synthèses éditoriales à la précision annuelle. Une séquence ouverte ne garantit pas à elle seule une fonction actuelle. Les mandatures collectives ne sont pas des durées individuelles attestées.",
+  "scope_note": "Synthèses de consultation CNRA et Inrap. Les années des mentions ne sont pas des bornes individuelles de mandat ; les séquences de direction sont des synthèses éditoriales à la précision annuelle. Une séquence ouverte ne garantit pas à elle seule une fonction actuelle. Les mandatures collectives ne sont pas des durées individuelles attestées. La présidence du CNRA est statutaire de droit ; les bornes annuelles ne prouvent pas la présidence effective de séances.",
   "totals": {
-    "lignes": 155,
-    "autorites": 146,
-    "directions": 9,
-    "compositions": 146
+    "lignes": 237,
+    "autorites": 178,
+    "directions": 26,
+    "compositions": 211
   },
   "lignes": [
     {
@@ -17,12 +17,13 @@
       "fonction_code": "membre_elu",
       "instance": "pleniere",
       "ressort": "Sud-Ouest",
-      "annee_debut_tri": 2012,
+      "annee_debut_tri": 2011,
       "annees_attestees": [
+        2011,
         2012
       ],
       "mandatures_collectives": [],
-      "libelle": "Membre élu du CNRA · Sud-Ouest (2012)",
+      "libelle": "Membre élu du CNRA · Sud-Ouest (2011, 2012)",
       "id": "SYN-HIST08-573c3f7344389041d847"
     },
     {
@@ -47,12 +48,13 @@
       "fonction_code": "membre_elu",
       "instance": "pleniere",
       "ressort": "Centre-Est",
-      "annee_debut_tri": 2012,
+      "annee_debut_tri": 2011,
       "annees_attestees": [
+        2011,
         2012
       ],
       "mandatures_collectives": [],
-      "libelle": "Membre élu du CNRA · Centre-Est (2012)",
+      "libelle": "Membre élu du CNRA · Centre-Est (2011, 2012)",
       "id": "SYN-HIST08-e4322cedd63af3f9d8b6"
     },
     {
@@ -238,12 +240,13 @@
       "fonction_code": "membre_elu",
       "instance": "pleniere",
       "ressort": "Sud-Ouest",
-      "annee_debut_tri": 2012,
+      "annee_debut_tri": 2011,
       "annees_attestees": [
+        2011,
         2012
       ],
       "mandatures_collectives": [],
-      "libelle": "Membre élu du CNRA · Sud-Ouest (2012)",
+      "libelle": "Membre élu du CNRA · Sud-Ouest (2011, 2012)",
       "id": "SYN-HIST08-75a9c85044a10d4ff97a"
     },
     {
@@ -271,10 +274,11 @@
       "annee_debut_tri": 2008,
       "annees_attestees": [
         2008,
+        2011,
         2012
       ],
       "mandatures_collectives": [],
-      "libelle": "Membre élu du CNRA · Outre-mer (2008, 2012)",
+      "libelle": "Membre élu du CNRA · Outre-mer (2008, 2011, 2012)",
       "id": "SYN-HIST08-3760668233ee1f0492f0"
     },
     {
@@ -618,12 +622,13 @@
       "fonction_code": "membre_nomme",
       "instance": "pleniere",
       "ressort": null,
-      "annee_debut_tri": 2012,
+      "annee_debut_tri": 2011,
       "annees_attestees": [
+        2011,
         2012
       ],
       "mandatures_collectives": [],
-      "libelle": "Membre nommé du CNRA (2012)",
+      "libelle": "Membre nommé du CNRA (2011, 2012)",
       "id": "SYN-HIST08-a1383e7f1340298c8933"
     },
     {
@@ -1061,14 +1066,15 @@
       "fonction_code": "membre_elu",
       "instance": "pleniere",
       "ressort": "Centre-Est",
-      "annee_debut_tri": 2012,
+      "annee_debut_tri": 2011,
       "annees_attestees": [
+        2011,
         2012,
         2015,
         2016
       ],
       "mandatures_collectives": [],
-      "libelle": "Membre élu du CNRA · Centre-Est (2012, 2015, 2016)",
+      "libelle": "Membre élu du CNRA · Centre-Est (2011, 2012, 2015, 2016)",
       "id": "SYN-HIST08-90e6c70a9985594ed9ed"
     },
     {
@@ -1370,10 +1376,11 @@
       "annee_debut_tri": 2008,
       "annees_attestees": [
         2008,
+        2011,
         2012
       ],
       "mandatures_collectives": [],
-      "libelle": "Membre élu du CNRA · Centre-Nord (2008, 2012)",
+      "libelle": "Membre élu du CNRA · Centre-Nord (2008, 2011, 2012)",
       "id": "SYN-HIST08-ef69f1b5cc55a9379b89"
     },
     {
@@ -1521,12 +1528,13 @@
       "fonction_code": "membre_elu",
       "instance": "pleniere",
       "ressort": "Sud-Est",
-      "annee_debut_tri": 2012,
+      "annee_debut_tri": 2011,
       "annees_attestees": [
+        2011,
         2012
       ],
       "mandatures_collectives": [],
-      "libelle": "Membre élu du CNRA · Sud-Est (2012)",
+      "libelle": "Membre élu du CNRA · Sud-Est (2011, 2012)",
       "id": "SYN-HIST08-ab20607a8e8a59464cc2"
     },
     {
@@ -1664,10 +1672,11 @@
         1994,
         1995,
         1999,
+        2011,
         2012
       ],
       "mandatures_collectives": [],
-      "libelle": "Membre élu du CNRA · Ouest (1994, 1995, 1999, 2012)",
+      "libelle": "Membre élu du CNRA · Ouest (1994, 1995, 1999, 2011, 2012)",
       "id": "SYN-HIST08-be1ab85aa76b741eaf03"
     },
     {
@@ -1696,10 +1705,11 @@
       "annee_debut_tri": 2008,
       "annees_attestees": [
         2008,
+        2011,
         2012
       ],
       "mandatures_collectives": [],
-      "libelle": "Membre élu du CNRA · Ouest (2008, 2012)",
+      "libelle": "Membre élu du CNRA · Ouest (2008, 2011, 2012)",
       "id": "SYN-HIST08-5f59794b2138815cdb37"
     },
     {
@@ -1739,12 +1749,13 @@
       "fonction_code": "membre_elu",
       "instance": "pleniere",
       "ressort": "Est",
-      "annee_debut_tri": 2012,
+      "annee_debut_tri": 2011,
       "annees_attestees": [
+        2011,
         2012
       ],
       "mandatures_collectives": [],
-      "libelle": "Membre élu du CNRA · Est (2012)",
+      "libelle": "Membre élu du CNRA · Est (2011, 2012)",
       "id": "SYN-HIST08-432d7d563dd9f70b3677"
     },
     {
@@ -1785,12 +1796,13 @@
       "fonction_code": "membre_elu",
       "instance": "pleniere",
       "ressort": "Centre-Nord",
-      "annee_debut_tri": 2012,
+      "annee_debut_tri": 2011,
       "annees_attestees": [
+        2011,
         2012
       ],
       "mandatures_collectives": [],
-      "libelle": "Membre élu du CNRA · Centre-Nord (2012)",
+      "libelle": "Membre élu du CNRA · Centre-Nord (2011, 2012)",
       "id": "SYN-HIST08-1a756b4efd0fc383ca3c"
     },
     {
@@ -1846,12 +1858,13 @@
       "fonction_code": "membre_elu",
       "instance": "pleniere",
       "ressort": "Est",
-      "annee_debut_tri": 2012,
+      "annee_debut_tri": 2011,
       "annees_attestees": [
+        2011,
         2012
       ],
       "mandatures_collectives": [],
-      "libelle": "Membre élu du CNRA · Est (2012)",
+      "libelle": "Membre élu du CNRA · Est (2011, 2012)",
       "id": "SYN-HIST08-e88c668412a7d883cf72"
     },
     {
@@ -1921,12 +1934,13 @@
       "fonction_code": "membre_elu",
       "instance": "pleniere",
       "ressort": "Outre-mer",
-      "annee_debut_tri": 2012,
+      "annee_debut_tri": 2011,
       "annees_attestees": [
+        2011,
         2012
       ],
       "mandatures_collectives": [],
-      "libelle": "Membre élu du CNRA · Outre-mer (2012)",
+      "libelle": "Membre élu du CNRA · Outre-mer (2011, 2012)",
       "id": "SYN-HIST08-a96e9ac6238918e98f0a"
     },
     {
@@ -2121,12 +2135,13 @@
       "fonction_code": "membre_nomme",
       "instance": "pleniere",
       "ressort": null,
-      "annee_debut_tri": 2012,
+      "annee_debut_tri": 2011,
       "annees_attestees": [
+        2011,
         2012
       ],
       "mandatures_collectives": [],
-      "libelle": "Membre nommé du CNRA (2012)",
+      "libelle": "Membre nommé du CNRA (2011, 2012)",
       "id": "SYN-HIST08-960838f1fa68b4dd8ccc"
     },
     {
@@ -2377,6 +2392,1188 @@
       ],
       "libelle": "Membre élu du CNRA · Sud-Ouest (mandature 2025–2029)",
       "id": "SYN-HIST08-cd31f6f7ff213cee698f"
+    },
+    {
+      "id": "SYN-HIST08-a7ed8e04ceff592ef707",
+      "person_id": "PER-001603",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "commission_operations_sous_marines",
+      "ressort": null,
+      "annees_attestees": [
+        2021
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 2021,
+      "libelle": "Membre nommé de la Commission des opérations sous-marines du CNRA (2021)"
+    },
+    {
+      "id": "SYN-HIST08-b636a2ea86266585090a",
+      "person_id": "PER-001554",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "commission_operations_sous_marines",
+      "ressort": null,
+      "annees_attestees": [
+        2021
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 2021,
+      "libelle": "Membre nommé de la Commission des opérations sous-marines du CNRA (2021)"
+    },
+    {
+      "id": "SYN-HIST08-7e957709b755c873deea",
+      "person_id": "PER-001623",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "commission_operations_sous_marines",
+      "ressort": null,
+      "annees_attestees": [
+        2021
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 2021,
+      "libelle": "Membre nommé de la Commission des opérations sous-marines du CNRA (2021)"
+    },
+    {
+      "id": "SYN-HIST08-d03635914be3b89e5b3b",
+      "person_id": "PER-001622",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "commission_operations_sous_marines",
+      "ressort": null,
+      "annees_attestees": [
+        2021
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 2021,
+      "libelle": "Membre nommé de la Commission des opérations sous-marines du CNRA (2021)"
+    },
+    {
+      "id": "SYN-HIST08-a691aaa6dc4f241e0909",
+      "person_id": "PER-000133",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "delegation_permanente",
+      "ressort": null,
+      "annees_attestees": [
+        2011,
+        2012
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 2011,
+      "libelle": "Membre élu du CNRA · Délégation permanente (2011, 2012)"
+    },
+    {
+      "id": "SYN-HIST08-c22bbd2cd289a68364a6",
+      "person_id": "PER-001576",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "delegation_permanente",
+      "ressort": null,
+      "annees_attestees": [
+        2012
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 2012,
+      "libelle": "Membre élu du CNRA · Délégation permanente (2012)"
+    },
+    {
+      "id": "SYN-HIST08-8e9578747196956620aa",
+      "person_id": "PER-000119",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "delegation_permanente",
+      "ressort": null,
+      "annees_attestees": [
+        2012
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 2012,
+      "libelle": "Membre élu du CNRA · Délégation permanente (2012)"
+    },
+    {
+      "id": "SYN-HIST08-7df1f72321f0972a1625",
+      "person_id": "PER-000639",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "delegation_permanente",
+      "ressort": null,
+      "annees_attestees": [
+        2008,
+        2012,
+        2015
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 2008,
+      "libelle": "Membre élu du CNRA · Délégation permanente (2008, 2012, 2015)"
+    },
+    {
+      "id": "SYN-HIST08-5f57804563d655b34063",
+      "person_id": "PER-000122",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "delegation_permanente",
+      "ressort": null,
+      "annees_attestees": [
+        2012
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 2012,
+      "libelle": "Membre élu du CNRA · Délégation permanente (2012)"
+    },
+    {
+      "id": "SYN-HIST08-06a3005b7aef64d2dc03",
+      "person_id": "PER-001583",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "delegation_permanente",
+      "ressort": null,
+      "annees_attestees": [
+        2008,
+        2011,
+        2012
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 2008,
+      "libelle": "Membre élu du CNRA · Délégation permanente (2008, 2011, 2012)"
+    },
+    {
+      "id": "SYN-HIST08-50d667d66d327a490418",
+      "person_id": "PER-001551",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "commission_operations_sous_marines",
+      "ressort": null,
+      "annees_attestees": [
+        2008,
+        2012
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 2008,
+      "libelle": "Membre nommé de la Commission des opérations sous-marines du CNRA (2008, 2012)"
+    },
+    {
+      "id": "SYN-HIST08-ad0c8007b000af386e04",
+      "person_id": "PER-001571",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "commission_operations_sous_marines",
+      "ressort": null,
+      "annees_attestees": [
+        2012
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 2012,
+      "libelle": "Membre nommé de la Commission des opérations sous-marines du CNRA (2012)"
+    },
+    {
+      "id": "SYN-HIST08-563f4ceb6237b92e45d8",
+      "person_id": "PER-001624",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "commission_operations_sous_marines",
+      "ressort": null,
+      "annees_attestees": [
+        2012
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 2012,
+      "libelle": "Membre nommé de la Commission des opérations sous-marines du CNRA (2012)"
+    },
+    {
+      "id": "SYN-HIST08-daa85096be81945b4988",
+      "person_id": "PER-001625",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "commission_operations_sous_marines",
+      "ressort": null,
+      "annees_attestees": [
+        2012
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 2012,
+      "libelle": "Membre nommé de la Commission des opérations sous-marines du CNRA (2012)"
+    },
+    {
+      "id": "SYN-HIST08-507c4938e4d8a676dbea",
+      "person_id": "PER-000094",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "commission_operations_sous_marines",
+      "ressort": "Centre-Nord",
+      "annees_attestees": [
+        2011,
+        2012
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 2011,
+      "libelle": "Membre élu du CNRA · Commission des opérations sous-marines · Centre-Nord (2011, 2012)"
+    },
+    {
+      "id": "SYN-HIST08-8b4869ddc73bbc31ae55",
+      "person_id": "PER-001578",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "commission_operations_sous_marines",
+      "ressort": "Ouest",
+      "annees_attestees": [
+        2011,
+        2012
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 2011,
+      "libelle": "Membre élu du CNRA · Commission des opérations sous-marines · Ouest (2011, 2012)"
+    },
+    {
+      "id": "SYN-HIST08-ce45be420c8b193c558d",
+      "person_id": "PER-001626",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "commission_operations_sous_marines",
+      "ressort": "Sud-Est",
+      "annees_attestees": [
+        2008,
+        2011,
+        2012
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 2008,
+      "libelle": "Membre élu du CNRA · Commission des opérations sous-marines · Sud-Est (2008, 2011, 2012)"
+    },
+    {
+      "id": "SYN-HIST08-23a233ae847f0448ae15",
+      "person_id": "PER-001627",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "commission_operations_sous_marines",
+      "ressort": "Sud-Ouest",
+      "annees_attestees": [
+        2011,
+        2012
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 2011,
+      "libelle": "Membre élu du CNRA · Commission des opérations sous-marines · Sud-Ouest (2011, 2012)"
+    },
+    {
+      "id": "SYN-HIST08-736fecb99bd48b7a0680",
+      "person_id": "PER-001592",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "commission_operations_sous_marines",
+      "ressort": "Outre-mer",
+      "annees_attestees": [
+        2011,
+        2012
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 2011,
+      "libelle": "Membre élu du CNRA · Commission des opérations sous-marines · Outre-mer (2011, 2012)"
+    },
+    {
+      "id": "SYN-HIST08-090ec0c3b0cacbb2cfe1",
+      "person_id": "PER-001551",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "delegation_permanente",
+      "ressort": null,
+      "annees_attestees": [
+        2011,
+        2015
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 2011,
+      "libelle": "Membre élu du CNRA · Délégation permanente (2011, 2015)"
+    },
+    {
+      "id": "SYN-HIST08-6aa4d721f234fe60093a",
+      "person_id": "PER-001559",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "delegation_permanente",
+      "ressort": null,
+      "annees_attestees": [
+        2015
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 2015,
+      "libelle": "Membre élu du CNRA · Délégation permanente (2015)"
+    },
+    {
+      "id": "SYN-HIST08-ce363f22c2a3814d9b12",
+      "person_id": "PER-001569",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "delegation_permanente",
+      "ressort": null,
+      "annees_attestees": [
+        2015
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 2015,
+      "libelle": "Membre élu du CNRA · Délégation permanente (2015)"
+    },
+    {
+      "id": "SYN-HIST08-93cf69e12f0a22eb49ab",
+      "person_id": "PER-000387",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "delegation_permanente",
+      "ressort": null,
+      "annees_attestees": [
+        2015
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 2015,
+      "libelle": "Membre élu du CNRA · Délégation permanente (2015)"
+    },
+    {
+      "id": "SYN-HIST08-8d3854e1a9db15a4955e",
+      "person_id": "PER-001605",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "delegation_permanente",
+      "ressort": null,
+      "annees_attestees": [
+        2015
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 2015,
+      "libelle": "Membre élu du CNRA · Délégation permanente (2015)"
+    },
+    {
+      "id": "SYN-HIST08-009dd46f0714434d3752",
+      "person_id": "PER-001628",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annees_attestees": [
+        2007,
+        2008
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 2007,
+      "libelle": "Membre nommé du CNRA (2007, 2008)"
+    },
+    {
+      "id": "SYN-HIST08-b30cef23b0a8739abbb4",
+      "person_id": "PER-001590",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "commission_operations_sous_marines",
+      "ressort": null,
+      "annees_attestees": [
+        2008
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 2008,
+      "libelle": "Membre nommé de la Commission des opérations sous-marines du CNRA (2008)"
+    },
+    {
+      "id": "SYN-HIST08-957fed3d52af337c9c7e",
+      "person_id": "PER-000076",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "commission_operations_sous_marines",
+      "ressort": null,
+      "annees_attestees": [
+        2008
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 2008,
+      "libelle": "Membre nommé de la Commission des opérations sous-marines du CNRA (2008)"
+    },
+    {
+      "id": "SYN-HIST08-79f3a00b8c7a2564f1c8",
+      "person_id": "PER-000536",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "commission_operations_sous_marines",
+      "ressort": null,
+      "annees_attestees": [
+        2008
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 2008,
+      "libelle": "Membre nommé de la Commission des opérations sous-marines du CNRA (2008)"
+    },
+    {
+      "id": "SYN-HIST08-c3e7ec5bfa9d6c69d78d",
+      "person_id": "PER-001358",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "commission_operations_sous_marines",
+      "ressort": "Centre-Nord",
+      "annees_attestees": [
+        2008
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 2008,
+      "libelle": "Membre élu du CNRA · Commission des opérations sous-marines · Centre-Nord (2008)"
+    },
+    {
+      "id": "SYN-HIST08-3e78aa826d2aae9358e2",
+      "person_id": "PER-001588",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "commission_operations_sous_marines",
+      "ressort": "Ouest",
+      "annees_attestees": [
+        2008
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 2008,
+      "libelle": "Membre élu du CNRA · Commission des opérations sous-marines · Ouest (2008)"
+    },
+    {
+      "id": "SYN-HIST08-1d52a13821fb2a796cfc",
+      "person_id": "PER-000639",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "commission_operations_sous_marines",
+      "ressort": "Sud-Ouest",
+      "annees_attestees": [
+        2008
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 2008,
+      "libelle": "Membre élu du CNRA · Commission des opérations sous-marines · Sud-Ouest (2008)"
+    },
+    {
+      "id": "SYN-HIST08-b7ef6be2139f0c6f02bb",
+      "person_id": "PER-001573",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "commission_operations_sous_marines",
+      "ressort": "Outre-mer",
+      "annees_attestees": [
+        2008
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 2008,
+      "libelle": "Membre élu du CNRA · Commission des opérations sous-marines · Outre-mer (2008)"
+    },
+    {
+      "id": "SYN-HIST08-c6d20d063a3761d7f665",
+      "person_id": "PER-001604",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "delegation_permanente",
+      "ressort": null,
+      "annees_attestees": [
+        2008
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 2008,
+      "libelle": "Membre élu du CNRA · Délégation permanente (2008)"
+    },
+    {
+      "id": "SYN-HIST08-79c87863f3fe7f9204a4",
+      "person_id": "PER-001357",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "delegation_permanente",
+      "ressort": null,
+      "annees_attestees": [
+        2008
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 2008,
+      "libelle": "Membre élu du CNRA · Délégation permanente (2008)"
+    },
+    {
+      "id": "SYN-HIST08-e0bdffb8bc147ad556a7",
+      "person_id": "PER-000139",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "delegation_permanente",
+      "ressort": null,
+      "annees_attestees": [
+        2008
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 2008,
+      "libelle": "Membre élu du CNRA · Délégation permanente (2008)"
+    },
+    {
+      "id": "SYN-HIST08-97d451737c90d4bc498e",
+      "person_id": "PER-000852",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "delegation_permanente",
+      "ressort": null,
+      "annees_attestees": [
+        2008
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 2008,
+      "libelle": "Membre élu du CNRA · Délégation permanente (2008)"
+    },
+    {
+      "id": "SYN-HIST08-260897cfea80169f8418",
+      "person_id": "PER-000222",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annees_attestees": [
+        2011
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 2011,
+      "libelle": "Membre nommé du CNRA (2011)"
+    },
+    {
+      "id": "SYN-HIST08-fccbf5481c89e3441fcc",
+      "person_id": "PER-000265",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annees_attestees": [
+        2011
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 2011,
+      "libelle": "Membre nommé du CNRA (2011)"
+    },
+    {
+      "id": "SYN-HIST08-3e0fa934d78009f1ff2d",
+      "person_id": "PER-000276",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "pleniere",
+      "ressort": "Sud-Est",
+      "annees_attestees": [
+        2011
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 2011,
+      "libelle": "Membre élu du CNRA · Sud-Est (2011)"
+    },
+    {
+      "id": "SYN-HIST08-4f2d1705cbc535fcc6b7",
+      "person_id": "PER-001590",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "delegation_permanente",
+      "ressort": null,
+      "annees_attestees": [
+        2011
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 2011,
+      "libelle": "Membre élu du CNRA · Délégation permanente (2011)"
+    },
+    {
+      "id": "SYN-HIST08-285df9f76e29c8660fb2",
+      "person_id": "PER-000265",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "delegation_permanente",
+      "ressort": null,
+      "annees_attestees": [
+        2011
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 2011,
+      "libelle": "Membre élu du CNRA · Délégation permanente (2011)"
+    },
+    {
+      "id": "SYN-HIST08-662a742bd90ce1ca7c77",
+      "person_id": "PER-001557",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_elu",
+      "instance": "delegation_permanente",
+      "ressort": null,
+      "annees_attestees": [
+        2011
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 2011,
+      "libelle": "Membre élu du CNRA · Délégation permanente (2011)"
+    },
+    {
+      "id": "SYN-HIST08-97fa5e030dd41ee245be",
+      "person_id": "PER-000627",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annees_attestees": [
+        1995
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 1995,
+      "libelle": "Membre nommé du CNRA (1995)"
+    },
+    {
+      "id": "SYN-HIST08-8d3ae09bb89b65d97307",
+      "person_id": "PER-000921",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "delegation_permanente",
+      "ressort": null,
+      "annees_attestees": [
+        1997
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 1997,
+      "libelle": "Membre nommé du CNRA · Délégation permanente (1997)"
+    },
+    {
+      "id": "SYN-HIST08-8c267dc74a6d303e2134",
+      "person_id": "PER-000103",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "delegation_permanente",
+      "ressort": null,
+      "annees_attestees": [
+        1997
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 1997,
+      "libelle": "Membre nommé du CNRA · Délégation permanente (1997)"
+    },
+    {
+      "id": "SYN-HIST08-67c071b798581f11b0ae",
+      "person_id": "PER-001608",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "delegation_permanente",
+      "ressort": null,
+      "annees_attestees": [
+        1997
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 1997,
+      "libelle": "Membre nommé du CNRA · Délégation permanente (1997)"
+    },
+    {
+      "id": "SYN-HIST08-427c0f8bc8b9a4c84fa7",
+      "person_id": "PER-000092",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "delegation_permanente",
+      "ressort": null,
+      "annees_attestees": [
+        1997
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 1997,
+      "libelle": "Membre nommé du CNRA · Délégation permanente (1997)"
+    },
+    {
+      "id": "SYN-HIST08-a1bc5daaf6a8c92a3423",
+      "person_id": "PER-000887",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "delegation_permanente",
+      "ressort": null,
+      "annees_attestees": [
+        1997
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 1997,
+      "libelle": "Membre nommé du CNRA · Délégation permanente (1997)"
+    },
+    {
+      "id": "SYN-HIST08-f97320973b488eadd368",
+      "person_id": "PER-000308",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "delegation_permanente",
+      "ressort": null,
+      "annees_attestees": [
+        1997
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 1997,
+      "libelle": "Membre nommé du CNRA · Délégation permanente (1997)"
+    },
+    {
+      "id": "SYN-HIST08-6fa2580ba501886483d5",
+      "person_id": "PER-001629",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annees_attestees": [
+        1999
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 1999,
+      "libelle": "Membre nommé du CNRA (1999)"
+    },
+    {
+      "id": "SYN-HIST08-808074b0d611689cf4e0",
+      "person_id": "PER-001075",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "delegation_permanente",
+      "ressort": null,
+      "annees_attestees": [
+        1999,
+        2002
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 1999,
+      "libelle": "Membre nommé du CNRA · Délégation permanente (1999, 2002)"
+    },
+    {
+      "id": "SYN-HIST08-9dde7dbc3b3204eae725",
+      "person_id": "PER-000223",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "delegation_permanente",
+      "ressort": null,
+      "annees_attestees": [
+        1999,
+        2002
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 1999,
+      "libelle": "Membre nommé du CNRA · Délégation permanente (1999, 2002)"
+    },
+    {
+      "id": "SYN-HIST08-5d36d75e2712d5b41f52",
+      "person_id": "PER-001602",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "delegation_permanente",
+      "ressort": null,
+      "annees_attestees": [
+        1999,
+        2002
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 1999,
+      "libelle": "Membre nommé du CNRA · Délégation permanente (1999, 2002)"
+    },
+    {
+      "id": "SYN-HIST08-6112218551b21085a3de",
+      "person_id": "PER-001065",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "delegation_permanente",
+      "ressort": null,
+      "annees_attestees": [
+        1999,
+        2002
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 1999,
+      "libelle": "Membre nommé du CNRA · Délégation permanente (1999, 2002)"
+    },
+    {
+      "id": "SYN-HIST08-fc2efa18c29954547df1",
+      "person_id": "PER-000957",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "delegation_permanente",
+      "ressort": null,
+      "annees_attestees": [
+        1999,
+        2002
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 1999,
+      "libelle": "Membre nommé du CNRA · Délégation permanente (1999, 2002)"
+    },
+    {
+      "id": "SYN-HIST08-37b902d55bde868ad0ca",
+      "person_id": "PER-000476",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "delegation_permanente",
+      "ressort": null,
+      "annees_attestees": [
+        1999,
+        2002
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 1999,
+      "libelle": "Membre nommé du CNRA · Délégation permanente (1999, 2002)"
+    },
+    {
+      "id": "SYN-HIST08-28b1414c6b204e6d474e",
+      "person_id": "PER-001075",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "commission_fouilles_sous_marines",
+      "ressort": null,
+      "annees_attestees": [
+        1999
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 1999,
+      "libelle": "Membre nommé du CNRA · Commission des fouilles sous-marines (1999)"
+    },
+    {
+      "id": "SYN-HIST08-3d440e80556360721c10",
+      "person_id": "PER-001576",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "commission_fouilles_sous_marines",
+      "ressort": null,
+      "annees_attestees": [
+        1999
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 1999,
+      "libelle": "Membre nommé du CNRA · Commission des fouilles sous-marines (1999)"
+    },
+    {
+      "id": "SYN-HIST08-929b06c84f74f959d77a",
+      "person_id": "PER-001361",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "commission_fouilles_sous_marines",
+      "ressort": null,
+      "annees_attestees": [
+        1999
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 1999,
+      "libelle": "Membre nommé du CNRA · Commission des fouilles sous-marines (1999)"
+    },
+    {
+      "id": "SYN-HIST08-c7a0aad28f2807d4704f",
+      "person_id": "PER-000476",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "commission_fouilles_sous_marines",
+      "ressort": null,
+      "annees_attestees": [
+        1999
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 1999,
+      "libelle": "Membre nommé du CNRA · Commission des fouilles sous-marines (1999)"
+    },
+    {
+      "id": "SYN-HIST08-19ecd5551fc612ddee93",
+      "person_id": "PER-000223",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "commission_archeologie_outre_mer",
+      "ressort": null,
+      "annees_attestees": [
+        1999
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 1999,
+      "libelle": "Membre nommé du CNRA · Commission pour l’archéologie d’outre-mer (1999)"
+    },
+    {
+      "id": "SYN-HIST08-ce9ed1dd4e8298889b3d",
+      "person_id": "PER-001597",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "commission_archeologie_outre_mer",
+      "ressort": null,
+      "annees_attestees": [
+        1999
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 1999,
+      "libelle": "Membre nommé du CNRA · Commission pour l’archéologie d’outre-mer (1999)"
+    },
+    {
+      "id": "SYN-HIST08-2dc986f258a4dd0ebbe6",
+      "person_id": "PER-001527",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "commission_archeologie_outre_mer",
+      "ressort": null,
+      "annees_attestees": [
+        1999
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 1999,
+      "libelle": "Membre nommé du CNRA · Commission pour l’archéologie d’outre-mer (1999)"
+    },
+    {
+      "id": "SYN-HIST08-cde5d5c176f3d6f701fe",
+      "person_id": "PER-001574",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "commission_archeologie_outre_mer",
+      "ressort": null,
+      "annees_attestees": [
+        1999
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 1999,
+      "libelle": "Membre nommé du CNRA · Commission pour l’archéologie d’outre-mer (1999)"
+    },
+    {
+      "id": "SYN-HIST08-c40d074f8fe3455fe7d9",
+      "person_id": "PER-001630",
+      "institution_id": "ORG-0771",
+      "nature": "mentions_composition",
+      "fonction_code": "membre_nomme",
+      "instance": "pleniere",
+      "ressort": null,
+      "annees_attestees": [
+        2004
+      ],
+      "mandatures_collectives": [],
+      "annee_debut_tri": 2004,
+      "libelle": "Membre nommé du CNRA (2004)"
+    },
+    {
+      "id": "SYN-HIST08-41814e65acf535bbb540",
+      "person_id": "PER-001631",
+      "institution_id": "ORG-0771",
+      "nature": "synthese_direction",
+      "fonction_code": "CNRA-PRES",
+      "annee_debut_tri": 1994,
+      "annee_debut": 1994,
+      "annee_fin": 1995,
+      "libelle": "Ministre de la Culture, présidence du CNRA (1994–1995)"
+    },
+    {
+      "id": "SYN-HIST08-0ee25bc43d424bd851fd",
+      "person_id": "PER-001632",
+      "institution_id": "ORG-0771",
+      "nature": "synthese_direction",
+      "fonction_code": "CNRA-PRES",
+      "annee_debut_tri": 1995,
+      "annee_debut": 1995,
+      "annee_fin": 1997,
+      "libelle": "Ministre de la Culture, présidence du CNRA (1995–1997)"
+    },
+    {
+      "id": "SYN-HIST08-7ccda8626905424cfca1",
+      "person_id": "PER-001633",
+      "institution_id": "ORG-0771",
+      "nature": "synthese_direction",
+      "fonction_code": "CNRA-PRES",
+      "annee_debut_tri": 1997,
+      "annee_debut": 1997,
+      "annee_fin": 2000,
+      "libelle": "Ministre de la Culture, présidence du CNRA (1997–2000)"
+    },
+    {
+      "id": "SYN-HIST08-e206537d06cb91c89df3",
+      "person_id": "PER-001634",
+      "institution_id": "ORG-0771",
+      "nature": "synthese_direction",
+      "fonction_code": "CNRA-PRES",
+      "annee_debut_tri": 2000,
+      "annee_debut": 2000,
+      "annee_fin": 2002,
+      "libelle": "Ministre de la Culture, présidence du CNRA (2000–2002)"
+    },
+    {
+      "id": "SYN-HIST08-56554dbca5ff37e18b5b",
+      "person_id": "PER-001635",
+      "institution_id": "ORG-0771",
+      "nature": "synthese_direction",
+      "fonction_code": "CNRA-PRES",
+      "annee_debut_tri": 2002,
+      "annee_debut": 2002,
+      "annee_fin": 2004,
+      "libelle": "Ministre de la Culture, présidence du CNRA (2002–2004)"
+    },
+    {
+      "id": "SYN-HIST08-2de89c75ddb791e6287a",
+      "person_id": "PER-001636",
+      "institution_id": "ORG-0771",
+      "nature": "synthese_direction",
+      "fonction_code": "CNRA-PRES",
+      "annee_debut_tri": 2004,
+      "annee_debut": 2004,
+      "annee_fin": 2007,
+      "libelle": "Ministre de la Culture, présidence du CNRA (2004–2007)"
+    },
+    {
+      "id": "SYN-HIST08-47d0cb97e1efd1ea5b66",
+      "person_id": "PER-001637",
+      "institution_id": "ORG-0771",
+      "nature": "synthese_direction",
+      "fonction_code": "CNRA-PRES",
+      "annee_debut_tri": 2007,
+      "annee_debut": 2007,
+      "annee_fin": 2009,
+      "libelle": "Ministre de la Culture, présidence du CNRA (2007–2009)"
+    },
+    {
+      "id": "SYN-HIST08-7e6fc58d37566ef0fd6a",
+      "person_id": "PER-001638",
+      "institution_id": "ORG-0771",
+      "nature": "synthese_direction",
+      "fonction_code": "CNRA-PRES",
+      "annee_debut_tri": 2009,
+      "annee_debut": 2009,
+      "annee_fin": 2012,
+      "libelle": "Ministre de la Culture, présidence du CNRA (2009–2012)"
+    },
+    {
+      "id": "SYN-HIST08-f92d6b9b3f5925d09d55",
+      "person_id": "PER-001639",
+      "institution_id": "ORG-0771",
+      "nature": "synthese_direction",
+      "fonction_code": "CNRA-PRES",
+      "annee_debut_tri": 2012,
+      "annee_debut": 2012,
+      "annee_fin": 2014,
+      "libelle": "Ministre de la Culture, présidence du CNRA (2012–2014)"
+    },
+    {
+      "id": "SYN-HIST08-7c0df2d520c351eff885",
+      "person_id": "PER-001640",
+      "institution_id": "ORG-0771",
+      "nature": "synthese_direction",
+      "fonction_code": "CNRA-PRES",
+      "annee_debut_tri": 2014,
+      "annee_debut": 2014,
+      "annee_fin": 2016,
+      "libelle": "Ministre de la Culture, présidence du CNRA (2014–2016)"
+    },
+    {
+      "id": "SYN-HIST08-4ed0af0883d31f521f00",
+      "person_id": "PER-001641",
+      "institution_id": "ORG-0771",
+      "nature": "synthese_direction",
+      "fonction_code": "CNRA-PRES",
+      "annee_debut_tri": 2016,
+      "annee_debut": 2016,
+      "annee_fin": 2017,
+      "libelle": "Ministre de la Culture, présidence du CNRA (2016–2017)"
+    },
+    {
+      "id": "SYN-HIST08-0c9dec649d1828f5213e",
+      "person_id": "PER-001642",
+      "institution_id": "ORG-0771",
+      "nature": "synthese_direction",
+      "fonction_code": "CNRA-PRES",
+      "annee_debut_tri": 2017,
+      "annee_debut": 2017,
+      "annee_fin": 2018,
+      "libelle": "Ministre de la Culture, présidence du CNRA (2017–2018)"
+    },
+    {
+      "id": "SYN-HIST08-acb1b3c362b1642928a0",
+      "person_id": "PER-001643",
+      "institution_id": "ORG-0771",
+      "nature": "synthese_direction",
+      "fonction_code": "CNRA-PRES",
+      "annee_debut_tri": 2018,
+      "annee_debut": 2018,
+      "annee_fin": 2020,
+      "libelle": "Ministre de la Culture, présidence du CNRA (2018–2020)"
+    },
+    {
+      "id": "SYN-HIST08-107f0bae039ca7f424d0",
+      "person_id": "PER-001644",
+      "institution_id": "ORG-0771",
+      "nature": "synthese_direction",
+      "fonction_code": "CNRA-PRES",
+      "annee_debut_tri": 2020,
+      "annee_debut": 2020,
+      "annee_fin": 2022,
+      "libelle": "Ministre de la Culture, présidence du CNRA (2020–2022)"
+    },
+    {
+      "id": "SYN-HIST08-493729f20eb13d7b795a",
+      "person_id": "PER-001645",
+      "institution_id": "ORG-0771",
+      "nature": "synthese_direction",
+      "fonction_code": "CNRA-PRES",
+      "annee_debut_tri": 2022,
+      "annee_debut": 2022,
+      "annee_fin": 2024,
+      "libelle": "Ministre de la Culture, présidence du CNRA (2022–2024)"
+    },
+    {
+      "id": "SYN-HIST08-da527ffd51ec2191ea62",
+      "person_id": "PER-001646",
+      "institution_id": "ORG-0771",
+      "nature": "synthese_direction",
+      "fonction_code": "CNRA-PRES",
+      "annee_debut_tri": 2024,
+      "annee_debut": 2024,
+      "annee_fin": 2026,
+      "libelle": "Ministre de la Culture, présidence du CNRA (2024–2026)"
+    },
+    {
+      "id": "SYN-HIST08-c1219ee6d4fea147e5f7",
+      "person_id": "PER-001647",
+      "institution_id": "ORG-0771",
+      "nature": "synthese_direction",
+      "fonction_code": "CNRA-PRES",
+      "annee_debut_tri": 2026,
+      "annee_debut": 2026,
+      "annee_fin": null,
+      "libelle": "Ministre de la Culture, présidence du CNRA (depuis 2026)"
     }
   ]
 }

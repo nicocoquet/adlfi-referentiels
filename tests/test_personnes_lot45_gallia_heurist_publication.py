@@ -62,7 +62,8 @@ class TestLot45GalliaHeuristPublication(unittest.TestCase):
         group = allp[1477:1522]
         self.assertEqual([p["id"] for p in group], [f"PER-{i:06d}" for i in range(1478, 1523)])
         self.assertTrue(all(valid_ppn(p["identifiers"]["idref"]) for p in group))
-        self.assertEqual(len({p["identifiers"]["idref"] for p in allp}), len(allp))
+        ppns = [p["identifiers"]["idref"] for p in allp if "idref" in p["identifiers"]]
+        self.assertEqual(len(set(ppns)), len(ppns))
         self.assertEqual(len({p["id"] for p in allp}), len(allp))
         self.assertEqual(sum(len(p["identifiers"]) - 1 for p in group), 91)
         ids = {}

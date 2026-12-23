@@ -115,7 +115,7 @@ const supplement=()=>({
     {article_id:'heurist:1519:73:718',person_id:'PER-000001',role:'collaborateur',position_in_role:1}
   ]
 });
-async function renderWith(optional, status=200, profile=base, functions=null, ed=emptyEditorial(), rel=emptyRelations(), org={authorities:[]}, portraits=null, hist08=null){
+async function renderWith(optional, status=200, profile=base, functions=null, ed=emptyEditorial(), rel=emptyRelations(), org={authorities:[]}, portraits=null, hist08=null, chronologie=null){
   const nodes=new Map();
   const document={
     querySelector(selector){
@@ -140,6 +140,7 @@ async function renderWith(optional, status=200, profile=base, functions=null, ed
       ok:status!==404,status,
       json:async()=>optional
     };
+    if(url.endsWith('/personnes-chronologie-adlfi.json'))return {ok:!!chronologie,status:chronologie?200:404,json:async()=>chronologie};
     if(url.endsWith('/personnes-fonctions-complementaires.json'))return {ok:!!hist08,status:hist08?200:404,json:async()=>hist08};
     if(url.endsWith('/personnes-fonctions.json'))return {ok:!!functions,status:functions?200:404,json:async()=>functions};
     if(url.endsWith('/personnes-fonctions-editoriales.json'))return {ok:true,status:200,json:async()=>ed};
@@ -158,8 +159,11 @@ async function renderWith(optional, status=200, profile=base, functions=null, ed
   const cards=valid.get('#per-cards');
   assert.equal(cards.children.length,1);
   assert.match(collectText(cards),/Article de test/);
-  assert.match(collectText(cards),/Gallia, 77.*2020.*1–8/);
-  assert.deepEqual(collectNodes(cards,'span').filter(x=>x.className==='per-doc-role').map(x=>x.textContent),['Auteur'],'Rôles AdlFI seuls affichés');
+  assert.match(collectText(cards),/Gallia\s*, 77.*2020.*1–8/);
+  assert.equal(collectNodes(cards,'span').filter(x=>x.className==='per-doc-role').length,0,'Rôles masqués même sans sous-titres');
+  const reference=collectNodes(cards,'span').find(x=>x.className==='per-doc-biblio');
+  assert.equal(reference.children.map(x=>x.textContent).join(''),'dans Gallia, 77, 2020, p. 1–8');
+  assert.equal(collectNodes(reference,'em')[0].textContent,'Gallia');
   assert.match(valid.get('#per-results').textContent,/3 contributions/);
   const links=collectNodes(cards,'a');
   assert.ok(links.some(link=>link.href==='https://www.persee.fr/doc/xyz'));
@@ -305,7 +309,7 @@ async function renderWith(optional, status=200, profile=base, functions=null, ed
   const live=await renderWith(realArticles,200,()=>realPeople,realFunctions,readData('personnes-fonctions-editoriales'),readData('personnes-relations-institutionnelles'),readData('organismes'),
     JSON.parse(fs.readFileSync(
       path.join(__dirname,
-        '../docs/assets/personnes/manifest.json'),'utf8')),readData('personnes-fonctions-complementaires'));
+        '../docs/assets/personnes/manifest.json'),'utf8')),readData('personnes-fonctions-complementaires'),readData('personnes-chronologie-adlfi'));
   const biblioIds=new Set([...realPeople.contributions,...realArticles.contributions].map(x=>x.person_id));
   assert.equal(live.get('#per-cards').children.length,biblioIds.size,'Filtrage bibliographique par défaut');
   live.get('#per-functions-only').events.change({target:{checked:true}});
@@ -314,13 +318,56 @@ async function renderWith(optional, status=200, profile=base, functions=null, ed
   // Les effectifs affichés doivent suivre les catalogues publiés et non rester
   // figés sur le troisième lot ; les jalons antérieurs restent contrôlés ci-dessous.
   assert.equal(liveCards.children.length,realPeople.totals.authorities);
-  assert.equal(realPeople.totals.authorities,1621);
+  const noticeMeta=new Map(readData('personnes-chronologie-adlfi').notices.map(r=>[r.url,r]));
+  let testedAdlfiLists=0;
+  for(const card of liveCards.children){
+    for(const section of collectNodes(card,'details')){
+      const isAdlfi=collectNodes(section,'summary').some(x=>collectNodes(x,'em').some(e=>e.textContent==='AdlFI'));
+      if(!isAdlfi)continue;
+      const years=collectNodes(section,'li').map(li=>{
+        const link=collectNodes(li,'a').find(a=>a.href?.startsWith('https://journals.openedition.org/adlfi/'));
+        assert.ok(link);
+        const meta=noticeMeta.get(link.href);
+        const spans=collectNodes(li,'span');
+        assert.equal(spans.find(x=>x.className==='per-doc-subtitle')?.textContent||'',meta.subtitle);
+        assert.ok(!spans.some(x=>['per-doc-year','per-doc-role'].includes(x.className)));
+        return meta.operation_year??0;
+      });
+      assert.deepEqual(years,[...years].sort((a,b)=>b-a),'Chronologie des notices AdlFI');
+      if(years.length>1)testedAdlfiLists++;
+    }
+  }
+  assert.ok(testedAdlfiLists>0,'Des listes AdlFI multiples ont été testées');
+  const monteilNoticeCard=liveCards.children.find(c=>collectNodes(c,'span').some(x=>x.className==='per-identifier'&&x.textContent==='PER-000055'));
+  const monteilAdlfi=collectNodes(monteilNoticeCard,'details').find(section=>collectNodes(section,'summary').some(x=>collectNodes(x,'em').some(e=>e.textContent==='AdlFI')));
+  assert.deepEqual(collectNodes(monteilAdlfi,'span').filter(x=>x.className==='per-doc-subtitle').map(x=>x.textContent),
+    ['Projet collectif de recherche (2020)','Projet collectif de recherche (2019)','Fouille programmée (2011)','Prospection thématique et sondage (2010)','Fouille programmée (2010)','Prospection thématique (2009)','Fouille programmée (2009)','Fouille programmée (2008)','Projet collectif de recherche (2008)']);
+
+  assert.equal(realPeople.totals.authorities,1647);
   const hist08Cards=liveCards.children.filter(x=>collectNodes(x,'span').some(n=>n.className==='per-identifier'&&/^PER-001(?:5(?:4[8-9]|[5-9][0-9])|6(?:[01][0-9]|2[01]))$/.test(n.textContent)));
   assert.equal(hist08Cards.length,74,'Inclusion des 74 nouvelles autorités');
   assert.ok(hist08Cards.every(c=>collectText(c).includes('Fonctions institutionnelles')));
+  const newHist08Cards=liveCards.children.filter(x=>collectNodes(x,'span').some(n=>n.className==='per-identifier'&&/^PER-0016(?:2[2-9]|3[0-9]|4[0-7])$/.test(n.textContent)));
+  assert.equal(newHist08Cards.length,26,'Inclusion des 26 autorités HIST08.18');
+  assert.ok(newHist08Cards.every(c=>collectText(c).includes('Fonctions institutionnelles')));
+  for(const [id,label] of [['PER-001624','Membre nommé de la Commission des opérations sous-marines du CNRA (2012)'],['PER-001647','Ministre de la Culture, présidence du CNRA (depuis 2026)']]){
+    const card=newHist08Cards.find(c=>collectNodes(c,'span').some(n=>n.className==='per-identifier'&&n.textContent===id));
+    assert.ok(card,id);
+    assert.ok(collectText(card).includes(label),label);
+  }
+
   const garcia=liveCards.children.find(x=>collectNodes(x,'span').some(n=>n.className==='per-identifier'&&n.textContent==='PER-000276'));
   const garciaSection=collectNodes(garcia,'details').find(x=>collectText(x).startsWith('Fonctions institutionnelles'));
-  assert.deepEqual(collectNodes(garciaSection,'span').filter(x=>x.className==='per-doc-title').map(x=>x.textContent),['Présidence de l’Inrap (depuis 2014)','Vice-présidence du CNRA (2012–2014)']);
+  assert.deepEqual(collectNodes(garciaSection,'span').filter(x=>x.className==='per-doc-title').map(x=>x.textContent),['Présidence de l’Inrap (depuis 2014)','Vice-présidence du CNRA (2012–2014)','Membre élu du CNRA · Sud-Est (2011)']);
+  const compact=list=>list.className.split(/\s+/).includes('per-doc-list--functions');
+  assert.equal(collectNodes(garciaSection,'ul').filter(compact).length,1,'Fonctions institutionnelles compactes');
+  const monteil=liveCards.children.find(x=>collectNodes(x,'span').some(n=>n.className==='per-identifier'&&n.textContent==='PER-000055'));
+  const editorialSection=collectNodes(monteil,'details').find(x=>collectText(x).startsWith('Fonctions éditoriales'));
+  assert.equal(collectNodes(editorialSection,'ul').filter(compact).length,1,'Fonctions éditoriales compactes');
+  const galliaSection=collectNodes(garcia,'details').find(x=>collectNodes(x,'summary').some(y=>collectNodes(y,'em').some(e=>e.textContent==='Gallia')));
+  assert.ok(galliaSection,'Rubrique bibliographique conservée');
+  assert.equal(collectNodes(galliaSection,'ul').filter(compact).length,0,'Bibliographie non compactée');
+
 
   // MEDIA01 : tous les portraits indexés et eux seuls.
   const portraitIndex=JSON.parse(fs.readFileSync(
@@ -376,7 +423,7 @@ async function renderWith(optional, status=200, profile=base, functions=null, ed
   // bibliographique de 1957 et non toutes les autres occurrences de ce titre.
   const unlinked1957=collectNodes(oldNoUrl,'li').find(x=>
     collectText(x).includes('XIIe Circonscription [préhistorique]') &&
-    collectText(x).includes('Gallia, 15-3') && collectText(x).includes('1957'));
+    /Gallia\s*, 15-3/.test(collectText(x)) && collectText(x).includes('1957'));
   assert.ok(unlinked1957,'La référence de 1957 sans URL doit être affichée');
   assert.equal(collectNodes(unlinked1957,'a').length,0,
                'La référence de 1957 sans URL ne doit pas recevoir de lien');
@@ -389,7 +436,7 @@ async function renderWith(optional, status=200, profile=base, functions=null, ed
   assert.ok(thirdNoUrl,'La dernière autorité du troisième pilote doit apparaître');
   const missingLinkRef=collectNodes(thirdNoUrl,'li').find(x=>
     collectText(x).includes('Recherches archéologiques en Gaule en 1954') &&
-    collectText(x).includes('Gallia, 15-3') && collectText(x).includes('1957'));
+    /Gallia\s*, 15-3/.test(collectText(x)) && collectText(x).includes('1957'));
   assert.ok(missingLinkRef,'L’article de 1957 sans URL doit être rendu avec sa référence');
   assert.equal(collectNodes(missingLinkRef,'a').length,0,
                'L’article sans URL ne doit pas recevoir un lien fabriqué');

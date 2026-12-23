@@ -18,7 +18,10 @@
   ],
   "properties": {
     "schema_version": {
-      "const": "0.6.0"
+      "enum": [
+        "0.6.0",
+        "0.7.0"
+      ]
     },
     "dataset": {
       "const": "adlfi-referentiels/personnes"
@@ -142,9 +145,6 @@
         "identifiers": {
           "type": "object",
           "additionalProperties": false,
-          "required": [
-            "idref"
-          ],
           "properties": {
             "idref": {
               "type": "string",
@@ -171,7 +171,8 @@
               "pattern": "^Q[1-9][0-9]*$"
             }
           },
-          "description": "Pour ce premier jalon d'extension, un PPN IdRef unique reste obligatoire. La prise en charge d'identités sans IdRef fera l'objet d'un schéma et d'un visa distincts."
+          "description": "Au moins un identifiant externe vérifié. En 0.6.0 IdRef reste obligatoire ; en 0.7.0, l’exception sans IdRef est réservée aux autorités institutionnelles HIST08 à zéro contribution AdlFI et sans relation bibliographique, contrôlées intercatalogues.",
+          "minProperties": 1
         },
         "contributions_count": {
           "type": "integer",
@@ -219,7 +220,29 @@
           "minLength": 1,
           "description": "Patronyme retenu dans Heurist, clé explicite de classement alphabétique."
         }
-      }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "identifiers": {
+                "not": {
+                  "required": [
+                    "idref"
+                  ]
+                }
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "contributions_count": {
+                "const": 0
+              }
+            }
+          }
+        }
+      ]
     },
     "contribution": {
       "type": "object",
@@ -352,5 +375,31 @@
         }
       }
     }
-  }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "schema_version": {
+            "const": "0.6.0"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "authorities": {
+            "items": {
+              "properties": {
+                "identifiers": {
+                  "required": [
+                    "idref"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
 }

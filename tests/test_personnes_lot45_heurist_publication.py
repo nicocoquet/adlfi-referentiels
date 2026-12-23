@@ -51,8 +51,8 @@ class TestLot45HeuristPublication(unittest.TestCase):
         group = p["authorities"][1432:1477]
         self.assertEqual([x["id"] for x in group],
                          [f"PER-{i:06d}" for i in range(1433, 1478)])
-        self.assertEqual(len({x["identifiers"]["idref"] for x in p["authorities"]}),
-                         len(p["authorities"]))
+        ppns = [x["identifiers"]["idref"] for x in p["authorities"] if "idref" in x["identifiers"]]
+        self.assertEqual(len(set(ppns)), len(ppns))
         self.assertEqual(len({x["id"] for x in p["authorities"]}),
                          len(p["authorities"]))
         self.assertEqual(sum(len(x["identifiers"]) for x in group), 90)

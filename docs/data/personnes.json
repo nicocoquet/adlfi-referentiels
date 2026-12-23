@@ -1,10 +1,10 @@
 {
-  "schema_version": "0.6.0",
+  "schema_version": "0.7.0",
   "dataset": "adlfi-referentiels/personnes",
   "publication_status": "PUBLIC_PILOT",
   "scope_note": "Catalogue pilote : autorités documentées par AdlFI, les articles de Gallia et Gallia Préhistoire, des attestations institutionnelles ou des fonctions éditoriales de Gallia ; couverture non exhaustive.",
   "totals": {
-    "authorities": 1621,
+    "authorities": 1647,
     "contributions": 1980,
     "notices": 1779
   },
@@ -23299,6 +23299,354 @@
       "identifiers": {
         "idref": "076919188",
         "persee": "148988"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001622",
+      "name": "Benoît Devillers",
+      "family_name": "Devillers",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "110816250",
+        "bnf": "cb16156749x",
+        "idhal": "benoit-devillers",
+        "orcid": "0000-0002-8405-0659",
+        "persee": "144906"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001623",
+      "name": "Sabrina Marlier",
+      "family_name": "Marlier",
+      "name_idref": "",
+      "identifiers": {
+        "bnf": "cb160290713",
+        "persee": "214741"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001624",
+      "name": "Giulia Boetto",
+      "family_name": "Boetto",
+      "name_idref": "",
+      "identifiers": {
+        "persee": "275102",
+        "orcid": "0000-0003-2543-4510",
+        "idhal": "giulia-boetto"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001625",
+      "name": "Christophe Cérino",
+      "family_name": "Cérino",
+      "name_idref": "",
+      "identifiers": {
+        "persee": "209619",
+        "idref": "052213137",
+        "bnf": "cb14516418d"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001626",
+      "name": "Michel Lenoble",
+      "family_name": "Lenoble",
+      "name_idref": "",
+      "identifiers": {
+        "persee": "222400"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001627",
+      "name": "Daniel Schaad",
+      "family_name": "Schaad",
+      "name_idref": "",
+      "identifiers": {
+        "persee": "262607"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001628",
+      "name": "Hansgerd Hellenkemper",
+      "family_name": "Hellenkemper",
+      "name_idref": "",
+      "identifiers": {
+        "bnf": "cb12024532t"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001629",
+      "name": "Danièle Heude",
+      "family_name": "Heude",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "302194703"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001630",
+      "name": "Jerzy Gawronski",
+      "family_name": "Gawronski",
+      "name_idref": "",
+      "identifiers": {
+        "bnf": "cb123635249"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001631",
+      "name": "Jacques Toubon",
+      "family_name": "Toubon",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "028267931",
+        "bnf": "cb120138922",
+        "wikidata": "Q1379752",
+        "persee": "402874"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001632",
+      "name": "Philippe Douste-Blazy",
+      "family_name": "Douste-Blazy",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "030872693",
+        "bnf": "cb12220127h",
+        "wikidata": "Q366016"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001633",
+      "name": "Catherine Trautmann",
+      "family_name": "Trautmann",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "02977313X",
+        "bnf": "cb12132528g",
+        "wikidata": "Q437405"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001634",
+      "name": "Catherine Tasca",
+      "family_name": "Tasca",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "059521651",
+        "bnf": "cb14654819c",
+        "wikidata": "Q2942078",
+        "persee": "1614453"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001635",
+      "name": "Jean-Jacques Aillagon",
+      "family_name": "Aillagon",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "026679450",
+        "bnf": "cb11888226h",
+        "wikidata": "Q439594",
+        "persee": "979671"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001636",
+      "name": "Renaud Donnedieu de Vabres",
+      "family_name": "Donnedieu de Vabres",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "075061090",
+        "bnf": "cb14540485q",
+        "wikidata": "Q707980"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001637",
+      "name": "Christine Albanel",
+      "family_name": "Albanel",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "02668019X",
+        "bnf": "cb11888286c",
+        "wikidata": "Q441626"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001638",
+      "name": "Frédéric Mitterrand",
+      "family_name": "Mitterrand",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "02940634X",
+        "bnf": "cb121040922",
+        "wikidata": "Q257752",
+        "persee": "1632708"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001639",
+      "name": "Aurélie Filippetti",
+      "family_name": "Filippetti",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "075541971",
+        "bnf": "cb14493910s",
+        "wikidata": "Q198005"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001640",
+      "name": "Fleur Pellerin",
+      "family_name": "Pellerin",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "172138752",
+        "bnf": "cb17019911n",
+        "wikidata": "Q268660"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001641",
+      "name": "Audrey Azoulay",
+      "family_name": "Azoulay",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "236789082",
+        "wikidata": "Q22683089"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001642",
+      "name": "Françoise Nyssen",
+      "family_name": "Nyssen",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "059198958",
+        "bnf": "cb16707466x",
+        "wikidata": "Q29962565",
+        "persee": "1589516"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001643",
+      "name": "Franck Riester",
+      "family_name": "Riester",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "136893228",
+        "bnf": "cb162702699",
+        "wikidata": "Q64463"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001644",
+      "name": "Roselyne Bachelot-Narquin",
+      "family_name": "Bachelot-Narquin",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "050408224",
+        "bnf": "cb13528462f",
+        "wikidata": "Q436173",
+        "persee": "227420"
+      },
+      "contributions_count": 0,
+      "name_variants": [
+        {
+          "value": "Roselyne Bachelot",
+          "kind": "nom_usage",
+          "source": "Notice BnF (alignement documenté HIST08.16f)",
+          "source_id": "cb13528462f"
+        }
+      ]
+    },
+    {
+      "id": "PER-001645",
+      "name": "Rima Abdul-Malak",
+      "family_name": "Abdul-Malak",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "265070600",
+        "bnf": "cb17686891m",
+        "wikidata": "Q112079659"
+      },
+      "contributions_count": 0,
+      "name_variants": [
+        {
+          "value": "Rima Abdul Malak",
+          "kind": "variante_graphique",
+          "source": "Chronologie ministérielle ; forme documentée HIST08.16f",
+          "source_id": "SRC-MC-CHRONO"
+        }
+      ]
+    },
+    {
+      "id": "PER-001646",
+      "name": "Rachida Dati",
+      "family_name": "Dati",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "12715356X",
+        "bnf": "cb155942917",
+        "wikidata": "Q27182"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001647",
+      "name": "Catherine Pégard",
+      "family_name": "Pégard",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "163546177",
+        "bnf": "cb17726281k",
+        "wikidata": "Q2942038"
       },
       "contributions_count": 0,
       "name_variants": []

@@ -91,7 +91,7 @@
     if(!lines.length)return;
     const section=make('details','per-doc-section');
     section.appendChild(make('summary','per-doc-summary',title));
-    const list=make('ul','per-doc-list');
+    const list=make('ul','per-doc-list per-doc-list--functions');
     for(const line of lines){
       const li=make('li','per-doc-item');
       const content=make('span','per-doc-title');

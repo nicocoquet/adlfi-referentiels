@@ -187,3 +187,16 @@
 .per-cardhead .per-variant-zone{margin:0;min-width:0;max-width:100%;overflow-wrap:anywhere}
 .per-relations-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:10px 20px;margin:8px 0 0 17px;align-items:start}
 .per-relations-groups .per-relations-group{margin:0;min-width:0;overflow-wrap:anywhere}
+
+/* HIST08.19 — espacement compact, limité aux listes de fonctions. */
+.per-doc-list--functions > .per-doc-item{margin-bottom:3px!important}
+.per-doc-list--functions > .per-doc-item:last-child{margin-bottom:0!important}
+
+/* HIST08.20 — bordure du disque Wikidata sur fond blanc. */
+.per-logo--wikidata.per-logo--image-loaded .per-logo-image{outline:1px solid #c5ced1;outline-offset:0}
+
+/* HIST08.21 — bibliographie et sous-titres alignés sur le titre, sans marge héritée. */
+.per-card .per-doc-list--publications > li > .per-doc-biblio,
+.per-card .per-doc-list--publications > li > .per-doc-subtitle{display:block;color:#71838b;font-size:11px;margin:3px 0 0;padding:0;text-indent:0}
+.per-card .per-doc-list--publications > li > .per-doc-title{margin-left:0}
+.per-doc-list--publications .per-doc-biblio em{font-style:italic}
