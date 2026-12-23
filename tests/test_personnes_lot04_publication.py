@@ -14,7 +14,10 @@ class TestPublicationPersonnesLot04(unittest.TestCase):
  def test_identifiants(self):
   d=self.data
   self.assertEqual([a['id'] for a in d['authorities']],[f'PER-{i:06d}' for i in range(1,len(d['authorities'])+1)])
-  self.assertEqual(len({a['identifiers']['idref'] for a in d['authorities']}),len(d['authorities']))
+  # HIST08 : les IdRef renseignés restent uniques ; les 102 PER historiques en ont tous un.
+  ppns=[a['identifiers']['idref'] for a in d['authorities'] if 'idref' in a['identifiers']]
+  self.assertEqual(len(set(ppns)),len(ppns))
+  self.assertTrue(all('idref' in a['identifiers'] for a in d['authorities'][:102]))
  def test_contributions(self):
   d=self.data;cs=d['contributions'];hist=cs[:1517]
   self.assertEqual(len({(x['person_id'],x['handle']) for x in hist}),1517)

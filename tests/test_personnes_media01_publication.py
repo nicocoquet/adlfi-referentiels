@@ -15,7 +15,8 @@ class TestPublicationMEDIA01(unittest.TestCase):
 
     def test_exact_delivery_and_inventory(self):
         self.assertEqual(v.verify_personnes(ref="e3cae02642d4c27578868b698684c502bb099f1e"),set(v.PERSONNES_HIST07_BLOBS))
-        self.assertEqual(v.verify_personnes(),set(v.PERSONNES_HIST08_BLOBS))
+        self.assertEqual(v.verify_personnes(ref="dde1873d7bca3c6ca91c2b98061877cb50bdf415"),set(v.PERSONNES_HIST08_BLOBS))
+        self.assertEqual(v.verify_personnes(),set(v.PERSONNES_HIST08_18_BLOBS))
         self.assertEqual(len(self.manifest['available']),54)
         self.assertEqual(v.PERSONNES_HIST07_BLOBS['docs/assets/personnes.css'],'89d1b3190159880eb286211a941cc2ee09b458c3')
         v.verify_media01_inventory(self.manifest,self.names,self.people)

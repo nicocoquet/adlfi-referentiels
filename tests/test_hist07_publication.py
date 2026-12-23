@@ -50,7 +50,8 @@ class PublicationHIST07(unittest.TestCase):
     def test_cross_catalogues(self):
         from recette.territoires import verifier_organismes_independant as v
         v.verify_organismes();self.assertEqual(v.verify_personnes(ref='e3cae02642d4c27578868b698684c502bb099f1e'),set(v.PERSONNES_HIST07_BLOBS))
-        self.assertEqual(v.verify_personnes(),set(v.PERSONNES_HIST08_BLOBS))
+        self.assertEqual(v.verify_personnes(ref="dde1873d7bca3c6ca91c2b98061877cb50bdf415"),set(v.PERSONNES_HIST08_BLOBS))
+        self.assertEqual(v.verify_personnes(),set(v.PERSONNES_HIST08_18_BLOBS))
         m=read('manifest.json');before=json.loads(old('manifest.json'))
         self.assertEqual({k:w for k,w in m['modules'].items() if k not in ('organismes','personnes')},{k:w for k,w in before['modules'].items() if k not in ('organismes','personnes')})
         self.assertEqual(m['modules']['organismes']['version_maitre'],'1.69')

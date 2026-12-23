@@ -54,7 +54,7 @@ def validate(people, bibliography, functions, *, institution_ids=None, territory
     Une cible renseignée exige la liste contrôlée du référentiel correspondant.
     Retourne les effectifs du catalogue fonctionnel après validation.
     """
-    require(people.get("schema_version") == "0.6.0", "Version Personnes attendue : 0.6.0")
+    require(people.get("schema_version") in {"0.6.0", "0.7.0"}, "Version Personnes attendue : 0.6.0/0.7.0")
     require(people.get("publication_status") == "PUBLIC_PILOT", "Statut Personnes")
     require(bibliography.get("publication_status") == "PUBLIC_PILOT", "Statut bibliographique")
     require(functions.get("schema_version") == "0.1.0", "Version fonctions")
@@ -67,12 +67,26 @@ def validate(people, bibliography, functions, *, institution_ids=None, territory
     complementary_ids = set(complementary_ids or ())
     require(complementary_ids <= set(authorities), "Autorité institutionnelle complémentaire orpheline")
     ppns = set()
+    sans_idref = set()
+    externes = set()
     for pid, row in authorities.items():
+        if people["schema_version"] == "0.7.0":
+            for referentiel, value in row.get("identifiers", {}).items():
+                require(nonblank(value), f"Identifiant externe vide : {pid}")
+                key = (referentiel, value.casefold())
+                require(key not in externes, f"Identifiant externe dupliqué : {referentiel} {value}")
+                externes.add(key)
         require(matches(r"PER-[0-9]{6}", pid), f"PER mal formé : {pid}")
         ppn = row.get("identifiers", {}).get("idref")
-        require(matches(r"[0-9]{8}[0-9X]", ppn), f"IdRef obligatoire : {pid}")
-        require(ppn not in ppns, f"IdRef dupliqué : {ppn}")
-        ppns.add(ppn)
+        if ppn is None:
+            require(people["schema_version"] == "0.7.0" and pid in complementary_ids
+                    and bool(row.get("identifiers")) and "idref" not in row["identifiers"],
+                    f"IdRef obligatoire hors admission HIST08 qualifiée : {pid}")
+            sans_idref.add(pid)
+        else:
+            require(matches(r"[0-9]{8}[0-9X]", ppn), f"IdRef invalide : {pid}")
+            require(ppn not in ppns, f"IdRef dupliqué : {ppn}")
+            ppns.add(ppn)
     adlfi = Counter()
     for row in people["contributions"]:
         pid = row["person_id"]
@@ -124,6 +138,8 @@ def validate(people, bibliography, functions, *, institution_ids=None, territory
     for pid, row in authorities.items():
         count = row.get("contributions_count")
         require(type(count) is int and count == adlfi[pid], f"Compteur AdlFI incohérent : {pid}")
+        if pid in sans_idref:
+            require(count == 0 and pid not in bibliographic, f"IdRef obligatoire pour les contributions et relations bibliographiques : {pid}")
         require(pid in adlfi or pid in bibliographic or pid in qualified or pid in editorial_ids or pid in complementary_ids, f"Autorité sans preuve admissible : {pid}")
     totals = {"sources": len(sources), "attestations": len(attestations), "authorities": len(functional)}
     require(functions.get("totals") == totals, "Effectifs fonctions incohérents")

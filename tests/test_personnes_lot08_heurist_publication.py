@@ -56,7 +56,7 @@ class TestPublicationHeuristLot08(unittest.TestCase):
                          ("Richard Boudet", "030005108"))
         self.assertTrue(all(not x["name_variants"] and x["contributions_count"] == 0 for x in persons))
         all_ids = [x["id"] for x in self.p["authorities"]]
-        all_ppns = [x["identifiers"]["idref"] for x in self.p["authorities"]]
+        all_ppns = [x["identifiers"]["idref"] for x in self.p["authorities"] if "idref" in x["identifiers"]]
         self.assertEqual(len(all_ids), len(set(all_ids)))
         self.assertEqual(len(all_ppns), len(set(all_ppns)))
         self.assertTrue(all(valid_ppn(x["identifiers"]["idref"]) for x in persons))

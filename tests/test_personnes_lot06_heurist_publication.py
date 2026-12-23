@@ -69,7 +69,7 @@ class TestPublicationHeuristLot06(unittest.TestCase):
         self.assertEqual(sum(bool(x["name_variants"]) for x in lot), 25)
         self.assertTrue(all(v["kind"] == "autre_forme_attestee"
                             for x in lot for v in x["name_variants"]))
-        all_ppn = [x["identifiers"]["idref"] for x in p["authorities"]]
+        all_ppn = [x["identifiers"]["idref"] for x in p["authorities"] if "idref" in x["identifiers"]]
         self.assertEqual(len(all_ppn), len(set(all_ppn)))
         self.assertTrue(all(valid_ppn(ppn) for ppn in all_ppn[802:1002]))
         self.assertEqual(p["totals"]["contributions"], 1980)

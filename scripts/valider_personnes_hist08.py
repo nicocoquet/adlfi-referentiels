@@ -5,7 +5,8 @@ import json
 from jsonschema import Draft202012Validator, FormatChecker
 
 ROLES={'membre_elu':'Membre élu du CNRA','membre_nomme':'Membre nommé du CNRA','membre_de_droit':'Membre de droit du CNRA'}
-DIRECTIONS={'CNRA-VP':('ORG-0771','Vice-présidence du CNRA'),'INRAP-PRES':('ORG-0008','Présidence de l’Inrap')}
+DIRECTIONS={'CNRA-VP':('ORG-0771','Vice-présidence du CNRA'),'INRAP-PRES':('ORG-0008','Présidence de l’Inrap'),'CNRA-PRES':('ORG-0771','Ministre de la Culture, présidence du CNRA')}
+INSTANCES={'pleniere':None,'commission_operations_sous_marines':'Commission des opérations sous-marines','delegation_permanente':'Délégation permanente','commission_fouilles_sous_marines':'Commission des fouilles sous-marines','commission_archeologie_outre_mer':'Commission pour l’archéologie d’outre-mer'}
 
 def require(c,m):
     if not c: raise ValueError(m)
@@ -14,7 +15,7 @@ def validate_hist08(payload,people,org,schema):
     """Retourne les PER admissibles, après validation structurelle et sémantique."""
     Draft202012Validator.check_schema(schema)
     Draft202012Validator(schema,format_checker=FormatChecker()).validate(payload)
-    require(payload['publication_status']=='PUBLIC_PILOT' and payload['schema_version']=='0.1.0','HIST08 : statut ou version')
+    require(payload['publication_status']=='PUBLIC_PILOT' and payload['schema_version'] in {'0.1.0','0.2.0'},'HIST08 : statut ou version')
     pids={p['id'] for p in people['authorities']}; oids={o['id'] for o in org['authorities']}
     ids=set(); keys=set(); persons=set(); counts=Counter()
     for r in payload['lignes']:
@@ -33,7 +34,10 @@ def validate_hist08(payload,people,org,schema):
             require(r['ressort'] is None or bool(r['ressort'].strip()),'HIST08 : ressort vide')
             periods=sorted([(y,str(y)) for y in ys]+[(2025,'mandature '+t.replace('-','–')) for t in ts],key=lambda t:t[0])
             require(r['annee_debut_tri']==periods[0][0],'HIST08 : clé temporelle')
-            label=' · '.join(x for x in (ROLES[r['fonction_code']],'Commission des opérations sous-marines' if r['instance']=='commission_operations_sous_marines' else None,r['ressort']) if x)
+            if payload['schema_version']=='0.2.0' and r['instance']=='commission_operations_sous_marines' and r['fonction_code']=='membre_nomme':
+                label=' · '.join(x for x in ('Membre nommé de la Commission des opérations sous-marines du CNRA',r['ressort']) if x)
+            else:
+                label=' · '.join(x for x in (ROLES[r['fonction_code']],INSTANCES[r['instance']],r['ressort']) if x)
             expected=label+' ('+', '.join(p[1] for p in periods)+')';counts['compositions']+=1
         require(r['libelle']==expected,'HIST08 : libellé divergent '+r['id'])
     require(payload['totals']=={'lignes':len(ids),'autorites':len(persons),'directions':counts['directions'],'compositions':counts['compositions']},'HIST08 : effectifs divergents')

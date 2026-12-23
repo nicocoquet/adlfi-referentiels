@@ -798,8 +798,8 @@
     "personnes": {
       "status": "pilote",
       "data": "data/personnes.json",
-      "data_schema": "0.6.0",
-      "autorites_validees": 1621,
+      "data_schema": "0.7.0",
+      "autorites_validees": 1647,
       "contributions_adlfi": 1980,
       "notices_adlfi": 1779,
       "page": "personnes/",
@@ -850,12 +850,24 @@
       "fonctions_complementaires": {
         "status": "pilote",
         "data": "data/personnes-fonctions-complementaires.json",
-        "data_schema": "0.1.0",
-        "lignes": 155,
-        "autorites_reliees": 146,
-        "directions": 9,
-        "compositions": 146,
+        "data_schema": "0.2.0",
+        "lignes": 237,
+        "autorites_reliees": 178,
+        "directions": 26,
+        "compositions": 211,
         "perimetre": "Synthèses de consultation CNRA et Inrap ; années attestées et mandatures collectives, non dates individuelles de mandat"
+      },
+      "chronologie_notices": {
+        "status": "pilote",
+        "data": "data/personnes-chronologie-adlfi.json",
+        "data_schema": "0.2.0",
+        "source": "OpenEdition, extraction OAI-PMH/MODS — titres_soustitres_oai.csv",
+        "source_sha256": "8c138c9ce446f89ba8c5e3b93968615045bccaddf2df32d032736b9a4f7b5dd3",
+        "publication_source_sha256": "098a5300793fb0c1b2a5f57f0d11025efc19e5e057135571a188fe8484525280",
+        "notices": 1779,
+        "operation_dated": 1778,
+        "operation_undated": 1,
+        "perimetre": "Sous-titres OAI et années de terrain (tri par dernière année attestée) ; années de publication conservées séparément"
       }
     },
     "organismes": {

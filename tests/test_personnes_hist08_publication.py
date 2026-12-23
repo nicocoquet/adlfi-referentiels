@@ -4,12 +4,14 @@ from pathlib import Path
 from jsonschema import ValidationError
 ROOT=Path(__file__).resolve().parents[1]
 BASE='e3cae02642d4c27578868b698684c502bb099f1e'
+HIST08_15B='76ecd2d6b17345b6eb81781cf49a07f8a02b3675'
 sys.path.insert(0,str(ROOT/'scripts'))
 from valider_personnes_hist08 import validate_hist08
 from valider_catalogues_personnes import check
 from recette.territoires import verifier_organismes_independant as v
 
-def read(p):return json.loads((ROOT/p).read_bytes())
+def historical(p):return subprocess.check_output(['git','show',HIST08_15B+':'+p],cwd=ROOT)
+def read(p):return json.loads(historical(p))
 def old(p):return subprocess.check_output(['git','show',BASE+':'+p],cwd=ROOT)
 class PublicationHIST08(unittest.TestCase):
  @classmethod
@@ -23,20 +25,20 @@ class PublicationHIST08(unittest.TestCase):
   self.assertEqual(self.people['totals'],{'authorities':1621,'contributions':1980,'notices':1779})
   self.assertEqual({k:v for k,v in self.people.items() if k not in ('authorities','totals')},{k:v for k,v in p.items() if k not in ('authorities','totals')})
  def test_exact_syntheses(self):
-  self.assertEqual(hashlib.sha256((ROOT/'docs/data/personnes-fonctions-complementaires.json').read_bytes()).hexdigest(),'2004acdb4ad779e4334ce2027dea6332b8cb406426f6a42cf34926ef60e523bb')
+  self.assertEqual(hashlib.sha256(historical('docs/data/personnes-fonctions-complementaires.json')).hexdigest(),'2004acdb4ad779e4334ce2027dea6332b8cb406426f6a42cf34926ef60e523bb')
   self.assertEqual(self.hist['totals'],{'lignes':155,'autorites':146,'directions':9,'compositions':146})
   pids=validate_hist08(self.hist,self.people,self.org,self.schema);self.assertTrue({x['id'] for x in self.people['authorities'][1547:]}<=pids)
  def test_conservation(self):
   for p in ('docs/data/personnes-articles.json','docs/data/personnes-fonctions.json','docs/data/personnes-fonctions-editoriales.json','docs/data/personnes-relations-institutionnelles.json','docs/data/organismes.json','docs/assets/personnes/manifest.json','docs/schemas/personnes.schema.json','docs/schemas/personnes-fonctions.schema.json','docs/assets/personnes-editoriales.js','scripts/synchroniser_portraits_publies.py'):
-   with self.subTest(path=p):self.assertEqual((ROOT/p).read_bytes(),old(p))
+   with self.subTest(path=p):self.assertEqual(historical(p),old(p))
   before=json.loads(old('docs/data/manifest.json'));after=read('docs/data/manifest.json');expected=copy.deepcopy(before);expected['modules']['personnes']['autorites_validees']=1621;expected['modules']['personnes']['fonctions_complementaires']=v.PERSONNES_HIST08_MANIFEST['fonctions_complementaires'];self.assertEqual(after,expected)
  def test_media(self):
   lines=subprocess.check_output(['git','ls-tree','-r',BASE,'--','docs/assets/personnes','docs/assets/organismes/ORG-0534.jpg','docs/assets/organismes/SER-0118.jpg'],cwd=ROOT,text=True).splitlines()
   self.assertEqual(sum(x.endswith('.jpg') for x in lines),56)
   for line in lines:
-   meta,p=line.split('\t',1);self.assertEqual(hashlib.sha1(b'blob '+str((ROOT/p).stat().st_size).encode()+b'\0'+(ROOT/p).read_bytes()).hexdigest(),meta.split()[2],p)
+   meta,p=line.split('\t',1);self.assertEqual(hashlib.sha1(b'blob '+str(len(historical(p))).encode()+b'\0'+historical(p)).hexdigest(),meta.split()[2],p)
  def test_contract(self):
-  self.assertEqual(check()['mode'],'PUBLIC_STRICT');self.assertEqual(v.verify_personnes(),set(v.PERSONNES_HIST08_BLOBS));self.assertEqual(v.verify_personnes(BASE),set(v.PERSONNES_HIST07_BLOBS))
+  self.assertEqual(check()['mode'],'PUBLIC_STRICT');self.assertEqual(v.verify_personnes(HIST08_15B),set(v.PERSONNES_HIST08_BLOBS));self.assertEqual(v.verify_personnes(BASE),set(v.PERSONNES_HIST07_BLOBS))
  def test_refus(self):
   for field,value in [('publication_status','CANDIDAT_NON_PUBLIABLE'),('notes','privées')]:
    h=copy.deepcopy(self.hist);h[field]=value

@@ -52,7 +52,8 @@ class PublicationPersonnesTest(unittest.TestCase):
         authorities = self.pub["authorities"]
         ids = [a["id"] for a in authorities]
         self.assertEqual(ids, [f"PER-{n:06d}" for n in range(1, len(ids) + 1)])
-        self.assertEqual(len({a["identifiers"]["idref"] for a in authorities}), len(ids))
+        ppns = [a["identifiers"]["idref"] for a in authorities if "idref" in a["identifiers"]]
+        self.assertEqual(len(set(ppns)), len(ppns))
         for n, (name, idref, count) in enumerate(FIRST_12, start=1):
             a = authorities[n - 1]
             self.assertEqual((a["id"], a["name"], a["identifiers"]["idref"], a["contributions_count"]),

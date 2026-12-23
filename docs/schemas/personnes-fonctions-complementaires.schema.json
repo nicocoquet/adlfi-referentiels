@@ -13,7 +13,10 @@
   ],
   "properties": {
     "schema_version": {
-      "const": "0.1.0"
+      "enum": [
+        "0.1.0",
+        "0.2.0"
+      ]
     },
     "dataset": {
       "const": "adlfi-referentiels/personnes-fonctions-complementaires"
@@ -101,7 +104,8 @@
               "fonction_code": {
                 "enum": [
                   "CNRA-VP",
-                  "INRAP-PRES"
+                  "INRAP-PRES",
+                  "CNRA-PRES"
                 ]
               },
               "annee_debut": {
@@ -173,7 +177,10 @@
               "instance": {
                 "enum": [
                   "pleniere",
-                  "commission_operations_sous_marines"
+                  "commission_operations_sous_marines",
+                  "delegation_permanente",
+                  "commission_fouilles_sous_marines",
+                  "commission_archeologie_outre_mer"
                 ]
               },
               "ressort": {
@@ -204,5 +211,64 @@
       }
     }
   },
-  "$id": "https://nicocoquet.github.io/adlfi-referentiels/schemas/personnes-fonctions-complementaires.schema.json"
+  "$id": "https://nicocoquet.github.io/adlfi-referentiels/schemas/personnes-fonctions-complementaires.schema.json",
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "schema_version": {
+            "const": "0.1.0"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "lignes": {
+            "items": {
+              "allOf": [
+                {
+                  "if": {
+                    "properties": {
+                      "nature": {
+                        "const": "synthese_direction"
+                      }
+                    }
+                  },
+                  "then": {
+                    "properties": {
+                      "fonction_code": {
+                        "enum": [
+                          "CNRA-VP",
+                          "INRAP-PRES"
+                        ]
+                      }
+                    }
+                  }
+                },
+                {
+                  "if": {
+                    "properties": {
+                      "nature": {
+                        "const": "mentions_composition"
+                      }
+                    }
+                  },
+                  "then": {
+                    "properties": {
+                      "instance": {
+                        "enum": [
+                          "pleniere",
+                          "commission_operations_sous_marines"
+                        ]
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
 }

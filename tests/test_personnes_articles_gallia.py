@@ -1,3 +1,4 @@
+import subprocess
 """Garde-fous pour le futur catalogue Gallia / Gallia Préhistoire (sans données candidates)."""
 import importlib.util
 import json
@@ -135,10 +136,10 @@ class TestProjectionArticleHeurist(unittest.TestCase):
 
 class TestCatalogueArticlesPublic(unittest.TestCase):
     def test_schema_personnes_v05_zero_adlfi(self):
-        persons_schema = json.loads((ROOT / "docs/schemas/personnes.schema.json").read_text())
+        persons_schema = json.loads(subprocess.check_output(["git", "show", "dde1873d7bca3c6ca91c2b98061877cb50bdf415:docs/schemas/personnes.schema.json"], cwd=ROOT))
         data = json.loads(PERSONS.read_text(encoding="utf-8"))
         self.assertEqual(persons_schema["properties"]["schema_version"]["const"], "0.6.0")
-        self.assertEqual(data["schema_version"], "0.6.0")
+        self.assertEqual(data["schema_version"], "0.7.0")
         authority = persons_schema["$defs"]["authority"]
         self.assertEqual(authority["properties"]["contributions_count"]["minimum"], 0)
         self.assertIn("idref", authority["properties"]["identifiers"]["required"])
@@ -261,7 +262,7 @@ class TestPiloteGalliaV02Publication(unittest.TestCase):
         all_people = {a["id"] for a in self.persons["authorities"]}
         self.assertTrue(institutional <= all_people)
         self.assertEqual(len(all_people), len(self.persons["authorities"]))
-        self.assertEqual(self.persons["schema_version"], "0.6.0")
+        self.assertEqual(self.persons["schema_version"], "0.7.0")
         for authority in self.persons["authorities"]:
             per = authority["id"]
             count = published_adlfi.get(per, 0)

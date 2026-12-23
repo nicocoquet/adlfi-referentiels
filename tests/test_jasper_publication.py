@@ -12,7 +12,8 @@ class TestJasperPublication(unittest.TestCase):
         self.assertEqual(v.verify_jasper(), v.JASPER_UI_BLOBS)
         self.assertEqual(v.PERSONNES_HIST08_BLOBS['docs/personnes/index.html'],
                          '08c770a221f7b6f1cd350659af72cfa0468149e3')
-        self.assertEqual(v.verify_personnes(), set(v.PERSONNES_HIST08_BLOBS))
+        self.assertEqual(v.verify_personnes(ref="dde1873d7bca3c6ca91c2b98061877cb50bdf415"), set(v.PERSONNES_HIST08_BLOBS))
+        self.assertEqual(v.verify_personnes(), set(v.PERSONNES_HIST08_18_BLOBS))
 
     def test_tampered_interface_refused(self):
         original = Path.read_bytes

@@ -53,8 +53,11 @@ class TestPublicationPersonnesLot07(unittest.TestCase):
     def test_identites_et_ppn(self):
         self.assertEqual(len(self.identites), 30)
         self.assertTrue(PER_LOT07.issubset(self.auth))
-        self.assertEqual(len({a['identifiers']['idref'] for a in self.pub['authorities']}),
-                         len(self.pub['authorities']))
+        # HIST08 : unicité globale des IdRef renseignés ; IdRef obligatoire sur le socle historique.
+        ppns = [a['identifiers']['idref'] for a in self.pub['authorities']
+                if 'idref' in a['identifiers']]
+        self.assertEqual(len(set(ppns)), len(ppns))
+        self.assertTrue(all('idref' in a['identifiers'] for a in self.pub['authorities'][:192]))
         for p in self.identites:
             with self.subTest(p=p['per_propose']):
                 self.assertIn(p['per_propose'], PER_LOT07)

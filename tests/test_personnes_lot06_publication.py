@@ -33,7 +33,8 @@ class TestPersonnesLot06(unittest.TestCase):
         per = [x["id"] for x in self.a]
         self.assertEqual(len(per), len(set(per)))
         self.assertTrue(LOT06.issubset(per))
-        self.assertEqual(len({x["identifiers"]["idref"] for x in self.a}), len(self.a))
+        ppns = [x["identifiers"]["idref"] for x in self.a if "idref" in x["identifiers"]]
+        self.assertEqual(len(set(ppns)), len(ppns))
         self.assertEqual(len({(x["person_id"], x["handle"]) for x in self.c}), len(self.c))
 
     def test_lot06_contributions_roles(self):
