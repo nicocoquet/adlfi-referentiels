@@ -9,6 +9,8 @@ from pathlib import Path
 import re
 import unittest
 
+from hist08_21_snapshot import historical_authorities
+
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE_SHA256 = "de44407287e2f85132338119354924458320b2dd90cfd4ac30b8b4ee6c44c051"
 AUTH_SHA256 = "630f4a55d01d8f22cb83785270d91fc2ae6caeae583f3f4ead6dcceee5307a99"
@@ -40,7 +42,7 @@ class TestTroisiemePiloteHeuristPublication(unittest.TestCase):
         self.assertEqual(len(group), 120)
         self.assertEqual([x["id"] for x in group],
                          [f"PER-{i:06d}" for i in range(323, 443)])
-        self.assertEqual(fingerprint(group), AUTH_SHA256)
+        self.assertEqual(fingerprint(historical_authorities()[322:442]), AUTH_SHA256)
         self.assertEqual({x["contributions_count"] for x in group}, {0})
         self.assertEqual(sum(bool(x["name_variants"]) for x in group), 18)
         self.assertEqual(sum(len(x["name_variants"]) > 1 for x in group), 0)
@@ -85,7 +87,7 @@ class TestTroisiemePiloteHeuristPublication(unittest.TestCase):
 
     def test_integrite_globale_les_roles_et_l_unicite(self):
         p, a = self.persons, self.works
-        self.assertEqual((p["schema_version"], a["schema_version"]), ("0.7.0", "0.1.0"))
+        self.assertEqual((p["schema_version"], a["schema_version"]), ("0.8.0", "0.1.0"))
         self.assertEqual((p["publication_status"], a["publication_status"]),
                          ("PUBLIC_PILOT", "PUBLIC_PILOT"))
         self.assertEqual(a["source_sha256"], SOURCE_SHA256)

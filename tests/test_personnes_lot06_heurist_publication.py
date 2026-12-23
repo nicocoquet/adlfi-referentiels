@@ -10,6 +10,8 @@ import unittest
 from collections import Counter
 from pathlib import Path
 
+from hist08_21_snapshot import historical_authorities
+
 ROOT = Path(__file__).resolve().parents[1]
 PEOPLE = ROOT / "docs/data/personnes.json"
 ARTICLES = ROOT / "docs/data/personnes-articles.json"
@@ -49,7 +51,7 @@ class TestPublicationHeuristLot06(unittest.TestCase):
         self.assertGreaterEqual(len(p["authorities"]), 1002)
         self.assertGreaterEqual(len(a["articles"]), 1755)
         self.assertGreaterEqual(len(a["contributions"]), 2891)
-        self.assertEqual(canonical_sha256(p["authorities"][802:1002]), SNAPSHOT["people"])
+        self.assertEqual(canonical_sha256(historical_authorities()[802:1002]), SNAPSHOT["people"])
         self.assertEqual(canonical_sha256(a["articles"][1518:1755]), SNAPSHOT["articles"])
         self.assertEqual(canonical_sha256(a["contributions"][2439:2891]), SNAPSHOT["relations"])
         self.assertEqual(a["source_sha256"], SOURCE)

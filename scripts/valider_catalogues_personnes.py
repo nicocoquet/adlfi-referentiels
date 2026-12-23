@@ -126,7 +126,7 @@ def check(root=ROOT, transitional=False):
         validate(people, bibliography, functions)
         return {"mode": "RECETTE_TRANSITOIRE_NON_PUBLIEE", "bnf": len(bnf), "doi": len(doi),
                 "personnes": people["totals"], "bibliographie": bibliography["totals"]}
-    require(people.get("schema_version") in {"0.6.0", "0.7.0"}, "Version Personnes publique non qualifiée")
+    require(people.get("schema_version") in {"0.6.0", "0.7.0", "0.8.0"}, "Version Personnes publique non qualifiée")
     functions = read(data / "personnes-fonctions.json")
     errors = schema_errors(people, schemas / "personnes.schema.json")
     errors += schema_errors(bibliography, schemas / "personnes-articles.schema.json")

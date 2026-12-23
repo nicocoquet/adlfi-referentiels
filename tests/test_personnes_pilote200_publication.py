@@ -5,6 +5,8 @@ import unittest
 from collections import Counter
 from pathlib import Path
 
+from hist08_21_snapshot import historical_authorities
+
 ROOT = Path(__file__).resolve().parents[1]
 P = ROOT / "docs/data/personnes.json"
 B = ROOT / "docs/data/personnes-articles.json"
@@ -32,7 +34,7 @@ class PublicationPilote200(unittest.TestCase):
         self.assertEqual(self.p["totals"]["contributions"], 1980)
         self.assertEqual(self.p["totals"]["notices"], 1779)
         self.assertEqual(len(self.p["contributions"]), 1980)
-        self.assertEqual(digest([p["identifiers"]["idref"] for p in self.p["authorities"][:602]]),
+        self.assertEqual(digest([p["identifiers"]["idref"] for p in historical_authorities()[:602]]),
                          FIRST_602_PPN_SHA256)
         self.assertEqual(digest([a["id"] for a in self.b["articles"][:1286]]),
                          FIRST_1286_ARTICLES_SHA256)

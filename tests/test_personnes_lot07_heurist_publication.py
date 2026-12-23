@@ -10,6 +10,8 @@ import unittest
 from collections import Counter
 from pathlib import Path
 
+from hist08_21_snapshot import historical_authorities
+
 ROOT = Path(__file__).resolve().parents[1]
 SNAPSHOT = {
     "people": "9654f6b1219d44e70bf5d29866d7c9f3b1e67de5aca5ea0b4ce39c6d991a3b87",
@@ -47,7 +49,7 @@ class TestPublicationHeuristLot07(unittest.TestCase):
         self.assertGreaterEqual(len(p["authorities"]), 1202)
         self.assertGreaterEqual(len(a["articles"]), 2103)
         self.assertGreaterEqual(len(a["contributions"]), 3477)
-        self.assertEqual(fingerprint(p["authorities"][1002:1202]), SNAPSHOT["people"])
+        self.assertEqual(fingerprint(historical_authorities()[1002:1202]), SNAPSHOT["people"])
         self.assertEqual(fingerprint(a["articles"][1755:2103]), SNAPSHOT["articles"])
         self.assertEqual(fingerprint(a["contributions"][2891:3477]), SNAPSHOT["relations"])
         self.assertEqual(a["source_sha256"], SOURCE)

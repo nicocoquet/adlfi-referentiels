@@ -100,7 +100,8 @@ class PublicationPersonnesTest(unittest.TestCase):
                     yield from keys(v)
         self.assertFalse(set(keys(self.pub)) & forbidden)
         by_per = {a["id"]: a for a in self.pub["authorities"]}
-        self.assertNotIn("persee", by_per["PER-000035"]["identifiers"])
+        self.assertEqual(by_per["PER-000035"]["identifiers"]["persee"], "309034")
+        self.assertNotEqual(by_per["PER-000035"]["identifiers"]["persee"], "1582839")
         self.assertEqual(by_per["PER-000029"]["identifiers"]["persee"], "254845")
 
 

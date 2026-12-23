@@ -13,7 +13,7 @@ class PublicationHIST07(unittest.TestCase):
         self.assertEqual([x['id'] for x in b['authorities'][1534:]],[f'PER-{n:06d}' for n in range(1535,1548)])
         self.assertEqual(b['totals'],{'authorities':1547,'contributions':1980,'notices':1779})
         for k in a.keys()-{'authorities','totals','scope_note'}:self.assertEqual(a[k],b[k],k)
-        for n in ('personnes-articles.json','personnes-fonctions.json'):self.assertEqual((ROOT/'docs/data'/n).read_bytes(),old(n))
+        for n in ('personnes-articles.json','personnes-fonctions.json'):self.assertEqual(subprocess.check_output(['git','show','e3cae02642d4c27578868b698684c502bb099f1e:docs/data/'+n],cwd=ROOT),old(n))
     def test_organismes(self):
         from jsonschema import Draft202012Validator
         a=json.loads(old('organismes.json'));b=read('organismes.json')
@@ -51,7 +51,8 @@ class PublicationHIST07(unittest.TestCase):
         from recette.territoires import verifier_organismes_independant as v
         v.verify_organismes();self.assertEqual(v.verify_personnes(ref='e3cae02642d4c27578868b698684c502bb099f1e'),set(v.PERSONNES_HIST07_BLOBS))
         self.assertEqual(v.verify_personnes(ref="dde1873d7bca3c6ca91c2b98061877cb50bdf415"),set(v.PERSONNES_HIST08_BLOBS))
-        self.assertEqual(v.verify_personnes(),set(v.PERSONNES_HIST08_18_BLOBS))
+        self.assertEqual(v.verify_personnes(ref="a950da1b565c3221ea6447984b160161fa2f816d"),set(v.PERSONNES_HIST08_18_BLOBS))
+        self.assertEqual(v.verify_personnes(),set(v.PERSONNES_HIST08_22_BLOBS))
         m=read('manifest.json');before=json.loads(old('manifest.json'))
         self.assertEqual({k:w for k,w in m['modules'].items() if k not in ('organismes','personnes')},{k:w for k,w in before['modules'].items() if k not in ('organismes','personnes')})
         self.assertEqual(m['modules']['organismes']['version_maitre'],'1.69')

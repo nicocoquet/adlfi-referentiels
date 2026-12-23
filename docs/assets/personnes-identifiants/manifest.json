@@ -1,12 +1,13 @@
 {
-  "version": "2.6",
+  "version": "2.7",
   "available": {
     "idref": "idref.png",
     "bnf": "bnf.png",
     "orcid": "orcid.png",
     "idhal": "idhal.png",
     "persee": "persee.png",
-    "wikidata": "wikidata.png"
+    "openedition": "openedition.webp",
+    "wikidata": "wikidata.webp"
   },
-  "note": "Iconographies fournies pour la recette locale, sans attribution automatique de nouveaux identifiants."
+  "note": "Pictogrammes OpenEdition et Wikidata fournis par Nicolas ; autres iconographies conservées."
 }
