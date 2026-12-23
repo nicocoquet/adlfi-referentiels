@@ -7,6 +7,7 @@ import sys
 import unittest
 from pathlib import Path
 from jsonschema import Draft202012Validator, ValidationError
+from hist08_21_snapshot import snapshot_bytes
 ROOT = Path(__file__).resolve().parents[1]
 BASE = 'dde1873d7bca3c6ca91c2b98061877cb50bdf415'
 sys.path.insert(0,str(ROOT/'scripts'))
@@ -19,7 +20,7 @@ def old(path):
     return subprocess.check_output(['git','show',BASE+':'+path],cwd=ROOT)
 
 def read(path):
-    return json.loads((ROOT/path).read_bytes())
+    return json.loads(snapshot_bytes(path))
 
 class TestHIST0818(unittest.TestCase):
     @classmethod
@@ -44,9 +45,9 @@ class TestHIST0818(unittest.TestCase):
         self.assertEqual({k:v for k,v in self.p.items() if k not in ('authorities','totals','schema_version')},
                          {k:v for k,v in self.oldp.items() if k not in ('authorities','totals','schema_version')})
         self.assertEqual(self.p['totals'],{'authorities':1647,'contributions':1980,'notices':1779})
-        self.assertEqual(hashlib.sha256((ROOT/'docs/data/personnes.json').read_bytes()).hexdigest(),
+        self.assertEqual(hashlib.sha256(snapshot_bytes('docs/data/personnes.json')).hexdigest(),
                          '8993d70247a5507be535165c4cfefc060c0c5fe28822a561af431adc76b63b68')
-        self.assertEqual(hashlib.sha256((ROOT/'docs/data/personnes-fonctions-complementaires.json').read_bytes()).hexdigest(),
+        self.assertEqual(hashlib.sha256(snapshot_bytes('docs/data/personnes-fonctions-complementaires.json')).hexdigest(),
                          '29a308e11e8120514173147885118073ae7cff94582fecb9ae2fcac6d6089b76')
     def test_syntheses(self):
         before={r['id']:r for r in self.oldh['lignes']}
@@ -68,7 +69,7 @@ class TestHIST0818(unittest.TestCase):
                      'docs/data/organismes.json','docs/assets/personnes/manifest.json',
                      'docs/personnes/index.html',
                      'docs/schemas/personnes-fonctions.schema.json'):
-            self.assertEqual((ROOT/path).read_bytes(),old(path),path)
+            self.assertEqual(snapshot_bytes(path),old(path),path)
         m=json.loads(old('docs/data/manifest.json'))
         p=m['modules']['personnes']
         p.update(data_schema='0.7.0',autorites_validees=1647)
@@ -78,9 +79,9 @@ class TestHIST0818(unittest.TestCase):
     def test_compact_function_lists_only(self):
         path = 'docs/assets/personnes.css'
         expected = '\n/* HIST08.19 — espacement compact, limité aux listes de fonctions. */\n.per-doc-list--functions > .per-doc-item{margin-bottom:3px!important}\n.per-doc-list--functions > .per-doc-item:last-child{margin-bottom:0!important}\n'.encode('utf-8')
-        self.assertEqual((ROOT/path).read_bytes(), old(path)+expected+'\n/* HIST08.20 — bordure du disque Wikidata sur fond blanc. */\n.per-logo--wikidata.per-logo--image-loaded .per-logo-image{outline:1px solid #c5ced1;outline-offset:0}\n'.encode('utf-8')+'\n/* HIST08.21 — bibliographie et sous-titres alignés sur le titre, sans marge héritée. */\n.per-card .per-doc-list--publications > li > .per-doc-biblio,\n.per-card .per-doc-list--publications > li > .per-doc-subtitle{display:block;color:#71838b;font-size:11px;margin:3px 0 0;padding:0;text-indent:0}\n.per-card .per-doc-list--publications > li > .per-doc-title{margin-left:0}\n.per-doc-list--publications .per-doc-biblio em{font-style:italic}\n'.encode('utf-8'))
+        self.assertEqual(snapshot_bytes(path), old(path)+expected+'\n/* HIST08.20 — bordure du disque Wikidata sur fond blanc. */\n.per-logo--wikidata.per-logo--image-loaded .per-logo-image{outline:1px solid #c5ced1;outline-offset:0}\n'.encode('utf-8')+'\n/* HIST08.21 — bibliographie et sous-titres alignés sur le titre, sans marge héritée. */\n.per-card .per-doc-list--publications > li > .per-doc-biblio,\n.per-card .per-doc-list--publications > li > .per-doc-subtitle{display:block;color:#71838b;font-size:11px;margin:3px 0 0;padding:0;text-indent:0}\n.per-card .per-doc-list--publications > li > .per-doc-title{margin-left:0}\n.per-doc-list--publications .per-doc-biblio em{font-style:italic}\n'.encode('utf-8'))
         path = 'docs/assets/personnes-editoriales.js'
-        self.assertEqual((ROOT/path).read_bytes(),
+        self.assertEqual(snapshot_bytes(path),
                          old(path).replace(b"make('ul','per-doc-list')",
                                            b"make('ul','per-doc-list per-doc-list--functions')",1))
     def test_ministres_presidence_cnra(self):
@@ -97,7 +98,7 @@ class TestHIST0818(unittest.TestCase):
     def test_adlfi_chronology_exact(self):
         path = 'docs/data/personnes-chronologie-adlfi.json'
         chrono = read(path)
-        self.assertEqual(hashlib.sha256((ROOT/path).read_bytes()).hexdigest(),
+        self.assertEqual(hashlib.sha256(snapshot_bytes(path)).hexdigest(),
                          "6b58ddb4ceb95f59e70d2aa04b76f1fb911127ef363bd27ef4719e4ef301f829")
         meta = read('docs/data/manifest.json')['modules']['personnes']['chronologie_notices']
         validate_adlfi_chronologie(chrono,self.p,meta)

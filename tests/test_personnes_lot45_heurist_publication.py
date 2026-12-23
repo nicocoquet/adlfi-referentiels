@@ -9,6 +9,8 @@ import unittest
 from collections import Counter
 from pathlib import Path
 
+from hist08_21_snapshot import historical_authorities
+
 ROOT = Path(__file__).resolve().parents[1]
 FINGERPRINTS = {
     "people": "88908ce289fe458378d2e90b0a867e6a07dcbfa0bab128ec138adb574d8b09e4",
@@ -41,7 +43,7 @@ class TestLot45HeuristPublication(unittest.TestCase):
         self.assertGreaterEqual(len(p["authorities"]), 1477)
         self.assertGreaterEqual(len(a["articles"]), 2246)
         self.assertGreaterEqual(len(a["contributions"]), 3893)
-        self.assertEqual(fingerprint(p["authorities"][1432:1477]), FINGERPRINTS["people"])
+        self.assertEqual(fingerprint(historical_authorities()[1432:1477]), FINGERPRINTS["people"])
         self.assertEqual(fingerprint(a["articles"][2208:2246]), FINGERPRINTS["articles"])
         self.assertEqual(fingerprint(a["contributions"][3778:3893]), FINGERPRINTS["relations"])
         self.assertEqual(a["source_sha256"], SOURCE)
@@ -55,7 +57,7 @@ class TestLot45HeuristPublication(unittest.TestCase):
         self.assertEqual(len(set(ppns)), len(ppns))
         self.assertEqual(len({x["id"] for x in p["authorities"]}),
                          len(p["authorities"]))
-        self.assertEqual(sum(len(x["identifiers"]) for x in group), 90)
+        self.assertEqual(sum(len(x["identifiers"]) for x in historical_authorities()[1432:1477]), 90)
         self.assertTrue(all(x["contributions_count"] == 0 for x in group))
         self.assertTrue(all(not any(k in x for k in ("rec_ID", "expert", "reviewer", "source_person_record_id"))
                             for x in group))

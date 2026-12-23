@@ -54,7 +54,7 @@ def validate(people, bibliography, functions, *, institution_ids=None, territory
     Une cible renseignée exige la liste contrôlée du référentiel correspondant.
     Retourne les effectifs du catalogue fonctionnel après validation.
     """
-    require(people.get("schema_version") in {"0.6.0", "0.7.0"}, "Version Personnes attendue : 0.6.0/0.7.0")
+    require(people.get("schema_version") in {"0.6.0", "0.7.0", "0.8.0"}, "Version Personnes attendue : 0.6.0/0.7.0/0.8.0")
     require(people.get("publication_status") == "PUBLIC_PILOT", "Statut Personnes")
     require(bibliography.get("publication_status") == "PUBLIC_PILOT", "Statut bibliographique")
     require(functions.get("schema_version") == "0.1.0", "Version fonctions")
@@ -70,7 +70,7 @@ def validate(people, bibliography, functions, *, institution_ids=None, territory
     sans_idref = set()
     externes = set()
     for pid, row in authorities.items():
-        if people["schema_version"] == "0.7.0":
+        if people["schema_version"] in {"0.7.0", "0.8.0"}:
             for referentiel, value in row.get("identifiers", {}).items():
                 require(nonblank(value), f"Identifiant externe vide : {pid}")
                 key = (referentiel, value.casefold())

@@ -20,7 +20,8 @@
     "schema_version": {
       "enum": [
         "0.6.0",
-        "0.7.0"
+        "0.7.0",
+        "0.8.0"
       ]
     },
     "dataset": {
@@ -169,9 +170,13 @@
             "wikidata": {
               "type": "string",
               "pattern": "^Q[1-9][0-9]*$"
+            },
+            "openedition": {
+              "type": "string",
+              "pattern": "^[1-9][0-9]*$"
             }
           },
-          "description": "Au moins un identifiant externe vérifié. En 0.6.0 IdRef reste obligatoire ; en 0.7.0, l’exception sans IdRef est réservée aux autorités institutionnelles HIST08 à zéro contribution AdlFI et sans relation bibliographique, contrôlées intercatalogues.",
+          "description": "Identifiants externes. IdRef obligatoire en 0.6.0 et 0.8.0 ; exception institutionnelle strictement contrôlée en 0.7.0. OpenEdition disponible à partir de 0.8.0.",
           "minProperties": 1
         },
         "contributions_count": {
@@ -381,7 +386,10 @@
       "if": {
         "properties": {
           "schema_version": {
-            "const": "0.6.0"
+            "enum": [
+              "0.6.0",
+              "0.8.0"
+            ]
           }
         }
       },
@@ -394,6 +402,35 @@
                   "required": [
                     "idref"
                   ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "schema_version": {
+            "enum": [
+              "0.6.0",
+              "0.7.0"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "authorities": {
+            "items": {
+              "properties": {
+                "identifiers": {
+                  "not": {
+                    "required": [
+                      "openedition"
+                    ]
+                  }
                 }
               }
             }

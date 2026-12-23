@@ -44,6 +44,8 @@ jobs:
           node --check docs/assets/personnes-hist08.js
           node tests/test_personnes_hist08_public.js
           node tests/test_personnes_cartouches_hist08.js docs/assets/personnes.js docs/assets/personnes-relations.js
+      - name: Vérifier les identifiants pérennes HIST08.22
+        run: node tests/test_personnes_hist08_22_identifiants.js .
       - name: Vérifier la recherche et les sélections géographiques
         run: node tests/test_lieux_search.js
       - name: Vérifier les classements de tutelles

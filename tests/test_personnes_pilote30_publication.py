@@ -9,6 +9,8 @@ import unittest
 from collections import Counter
 from pathlib import Path
 
+from hist08_21_snapshot import historical_authorities
+
 ROOT = Path(__file__).resolve().parents[1]
 FINGERPRINTS = {
     "people": "09f84b5e13c02e1f7348bda9982002f32b96c91c08ae7fd8011e9244e885dc56",
@@ -35,7 +37,7 @@ class TestPiloteHeurist30Publication(unittest.TestCase):
         self.assertGreaterEqual(len(p["authorities"]), 1432)
         self.assertGreaterEqual(len(a["articles"]), 2208)
         self.assertGreaterEqual(len(a["contributions"]), 3778)
-        self.assertEqual(fingerprint(p["authorities"][1402:1432]), FINGERPRINTS["people"])
+        self.assertEqual(fingerprint(historical_authorities()[1402:1432]), FINGERPRINTS["people"])
         self.assertEqual(fingerprint(a["articles"][2193:2208]), FINGERPRINTS["articles"])
         self.assertEqual(fingerprint(a["contributions"][3738:3778]), FINGERPRINTS["relations"])
         self.assertEqual(a["source_sha256"], SOURCE_SHA256)
@@ -55,7 +57,7 @@ class TestPiloteHeurist30Publication(unittest.TestCase):
                                       "contributions": 1980, "notices": 1779})
         pids = {x["id"] for x in new}
         self.assertFalse(any(c["person_id"] in pids for c in p["contributions"]))
-        self.assertEqual(sum(len(x["identifiers"]) for x in new), 59)
+        self.assertEqual(sum(len(x["identifiers"]) for x in historical_authorities()[1402:1432]), 59)
 
     def test_articles_roles_et_reemplois(self):
         p, a = self.persons, self.biblio

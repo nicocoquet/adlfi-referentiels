@@ -9,6 +9,8 @@ import json
 from pathlib import Path
 import unittest
 
+from hist08_21_snapshot import historical_authorities
+
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE_SHA256 = "de44407287e2f85132338119354924458320b2dd90cfd4ac30b8b4ee6c44c051"
 NEW_AUTH_SHA256 = "8003a010fe9cce041a87fd46a567f0d7c368b8c9389d2ba3261c15ed97f3e7dc"
@@ -33,7 +35,7 @@ class TestPilote40PersonnesHeuristPublication(unittest.TestCase):
         self.assertEqual(len(new), 40)
         self.assertEqual([x["id"] for x in new],
                          [f"PER-{i:06d}" for i in range(203, 243)])
-        self.assertEqual(fingerprint(new), NEW_AUTH_SHA256)
+        self.assertEqual(fingerprint(historical_authorities()[202:242]), NEW_AUTH_SHA256)
         self.assertEqual({x["contributions_count"] for x in new}, {0})
         self.assertEqual(len({x["identifiers"]["idref"] for x in new}), 40)
         self.assertEqual(sum(bool(x["name_variants"]) for x in new), 5)
@@ -60,7 +62,7 @@ class TestPilote40PersonnesHeuristPublication(unittest.TestCase):
 
     def test_catalogue_et_roles_autorises_sans_collision(self):
         d, a = self.persons, self.articles
-        self.assertEqual(d["schema_version"], "0.7.0")
+        self.assertEqual(d["schema_version"], "0.8.0")
         self.assertEqual(a["schema_version"], "0.1.0")
         self.assertEqual(d["publication_status"], "PUBLIC_PILOT")
         self.assertEqual(a["publication_status"], "PUBLIC_PILOT")

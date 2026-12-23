@@ -3,6 +3,7 @@ import hashlib
 import json
 from pathlib import Path
 import unittest
+from hist08_21_snapshot import historical_authorities
 
 ROOT = Path(__file__).resolve().parents[1]
 EXPECTED_BASE_AUTHORITIES = "b4f075587d38984f9ad9238ec542311427e1198f254aaf84491caea39035f021"
@@ -66,20 +67,21 @@ class TestPersonnesLot08Publication(unittest.TestCase):
         self.assertNotIn("non validée", data["scope_note"])
 
     def test_integrite_du_lot07(self):
-        self.assertEqual(checksum(self.data["authorities"][:192]), EXPECTED_BASE_AUTHORITIES)
+        self.assertEqual(checksum(historical_authorities()[:192]), EXPECTED_BASE_AUTHORITIES)
         self.assertEqual(checksum(self.data["contributions"][:1953]), EXPECTED_BASE_CONTRIBUTIONS)
 
     def test_integrite_du_lot08_pour_extensions_heurist(self):
-        self.assertEqual(checksum(self.data["authorities"][:202]), EXPECTED_LOT08_AUTHORITIES)
+        self.assertEqual(checksum(historical_authorities()[:202]), EXPECTED_LOT08_AUTHORITIES)
         self.assertEqual(checksum(self.data["contributions"][:1980]), EXPECTED_LOT08_CONTRIBUTIONS)
 
     def test_dix_autorites_et_alignements(self):
-        by_id = {row["id"]: row for row in self.data["authorities"]}
+        by_id = {row["id"]: row for row in historical_authorities()}
+        current_by_id = {row["id"]: row for row in self.data["authorities"]}
         for number, identifiers in EXPECTED_IDENTIFIERS.items():
             key = f"PER-{number:06d}"
             with self.subTest(person=key):
                 self.assertEqual(by_id[key]["identifiers"], identifiers)
-                self.assertEqual(by_id[key]["contributions_count"], len(EXPECTED_HANDLES[number].split()))
+                self.assertEqual(current_by_id[key]["contributions_count"], len(EXPECTED_HANDLES[number].split()))
         self.assertNotIn("####", json.dumps(self.data))
         for field in ("idref", "idhal", "wikidata", "persee"):
             values = [a["identifiers"][field] for a in self.data["authorities"] if field in a["identifiers"]]

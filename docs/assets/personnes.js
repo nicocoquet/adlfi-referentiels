@@ -41,7 +41,7 @@
   };
   const nonblank=x=>typeof x==='string' && !!x.trim();
   const attachPublishedFunctions=payload=>{
-    if(!['0.6.0','0.7.0'].includes(data.schema_version) || !payload || payload.publication_status!=='PUBLIC_PILOT' ||
+    if(!['0.6.0','0.7.0','0.8.0'].includes(data.schema_version) || !payload || payload.publication_status!=='PUBLIC_PILOT' ||
        payload.dataset!=='adlfi-referentiels/personnes-fonctions' || payload.schema_version!=='0.1.0' ||
        !Array.isArray(payload.sources) || !Array.isArray(payload.attestations))throw Error('Catalogue fonctionnel non publiable');
     const sources=new Map(), people=new Set(data.authorities.map(p=>p.id)), keys=new Set(), linked=new Set(), works=[];
@@ -184,6 +184,7 @@
     {key:'orcid',name:'ORCID',glyph:'ORC',origin:'orcid.org',pattern:/^[0-9]{4}-[0-9]{4}-[0-9]{4}-[0-9X]{4}$/,url:v=>'https://orcid.org/'+v},
     {key:'idhal',name:'HAL',glyph:'HAL',origin:'cv.hal.science',pattern:/^[A-Za-z0-9_-]+$/,url:v=>'https://cv.hal.science/'+encodeURIComponent(v)},
     {key:'persee',name:'Persée',glyph:'P',origin:'www.persee.fr',pattern:/^[0-9]+$/,url:v=>'https://www.persee.fr/authority/'+v},
+    {key:'openedition',name:'OpenEdition',glyph:'OE',origin:'authors.openedition.org',pattern:/^[1-9][0-9]*$/,url:v=>'https://authors.openedition.org/'+v},
     {key:'wikidata',name:'Wikidata',glyph:'W',origin:'www.wikidata.org',pattern:/^Q[1-9][0-9]*$/,url:v=>'https://www.wikidata.org/wiki/'+v}
   ];
   // La forme IdRef inversée fournit une clef de tri patronymique explicite.
@@ -306,7 +307,7 @@
     const label=create('span','per-logo-fallback',identifier.glyph);
     a.appendChild(label);
     const imgPath=iconManifest[identifier.key];
-    if(typeof imgPath==='string' && /^[a-z0-9-]+\.png$/.test(imgPath)){
+    if(typeof imgPath==='string' && /^[a-z0-9-]+\.(?:png|webp)$/.test(imgPath)){
       const img=create('img','per-logo-image');
       img.src='../assets/personnes-identifiants/'+imgPath;img.alt='';img.width=32;img.height=32;img.decoding='async';
       img.addEventListener('load',()=>a.classList.add('per-logo--image-loaded'));
