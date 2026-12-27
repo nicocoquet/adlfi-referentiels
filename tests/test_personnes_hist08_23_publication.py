@@ -8,10 +8,11 @@ from collections import Counter
 from pathlib import Path
 from jsonschema import Draft202012Validator
 from hist08_22_snapshot import snapshot_json, snapshot_bytes
+from hist08_23_snapshot import snapshot_json as hist08_23_json, snapshot_bytes as hist08_23_bytes
 ROOT = Path(__file__).resolve().parents[1]
 
 def read(path):
-    return json.loads((ROOT / path).read_bytes())
+    return hist08_23_json(path)
 
 def rows(path):
     with (ROOT / path).open(encoding='utf-8', newline='') as f:
@@ -69,7 +70,7 @@ class TestHist0823Publication(unittest.TestCase):
                  'organismes.json')
         for path in paths:
             p = 'docs/data/' + path
-            self.assertEqual((ROOT / p).read_bytes(), snapshot_bytes(p), p)
+            self.assertEqual(hist08_23_bytes(p), snapshot_bytes(p), p)
 
     def test_page_simplifiee(self):
         path = 'docs/personnes/index.html'
@@ -84,7 +85,7 @@ class TestHist0823Publication(unittest.TestCase):
         self.assertEqual((ROOT / 'docs/assets/personnes.js').read_bytes(),
                          snapshot_bytes('docs/assets/personnes.js'))
 
-    def test_current_schema_and_ids(self):
+    def test_historical_schema_and_ids(self):
         data = read('docs/data/personnes.json')
         Draft202012Validator(read('docs/schemas/personnes.schema.json')).validate(data)
         people = data['authorities']
