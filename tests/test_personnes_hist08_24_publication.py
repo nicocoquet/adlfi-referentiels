@@ -7,8 +7,9 @@ from collections import Counter
 from pathlib import Path
 from jsonschema import Draft202012Validator
 from hist08_23_snapshot import snapshot_bytes, snapshot_json
+from hist08_24_snapshot import snapshot_bytes as hist08_24_bytes, snapshot_json as hist08_24_json
 ROOT=Path(__file__).resolve().parents[1]
-def read(path):return json.loads((ROOT/path).read_bytes())
+def read(path):return hist08_24_json(path)
 
 class TestHist0824Publication(unittest.TestCase):
     def test_exact_delta(self):
@@ -49,9 +50,9 @@ class TestHist0824Publication(unittest.TestCase):
                      'docs/data/personnes-fonctions-editoriales.json','docs/data/personnes-fonctions-complementaires.json',
                      'docs/data/personnes-relations-institutionnelles.json','docs/data/organismes.json',
                      'docs/personnes/index.html','docs/assets/personnes.js','docs/assets/personnes.css'):
-            self.assertEqual((ROOT/path).read_bytes(),snapshot_bytes(path),path)
+            self.assertEqual(hist08_24_bytes(path),snapshot_bytes(path),path)
 
-    def test_current_schema_and_ids(self):
+    def test_historical_schema_and_ids(self):
         p=read('docs/data/personnes.json')
         Draft202012Validator(read('docs/schemas/personnes.schema.json')).validate(p)
         people=p['authorities']
