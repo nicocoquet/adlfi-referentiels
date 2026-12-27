@@ -52,7 +52,7 @@ def verify_jasper():
         # Les recettes historiques conservent leurs propres témoins d'accueil.
         return {}
     module = json.loads((ROOT / "docs/data/manifest.json").read_bytes())["modules"]["personnes"]
-    qualified = JASPER_HIST08_23_UI_BLOBS if module == PERSONNES_HIST08_23_MANIFEST else JASPER_UI_BLOBS
+    qualified = JASPER_HIST08_23_UI_BLOBS if module in (PERSONNES_HIST08_23_MANIFEST, PERSONNES_HIST08_24_MANIFEST) else JASPER_UI_BLOBS
     for path, expected in qualified.items():
         if digest(path) != expected:
             raise ValueError("Ressource JASPER non qualifiée : " + path)
@@ -261,7 +261,36 @@ PERSONNES_HIST08_23_MANIFEST = json.loads('{"status": "pilote", "data": "data/pe
 JASPER_HIST08_23_UI_BLOBS = dict(JASPER_UI_BLOBS)
 JASPER_HIST08_23_UI_BLOBS["docs/personnes/index.html"] = PERSONNES_HIST08_23_BLOBS["docs/personnes/index.html"]
 
+PERSONNES_HIST08_24_BLOBS = {'docs/assets/personnes-editoriales.js': '95f4c39134f421d0d8c20ed68ad3a06f3e584975',
+ 'docs/assets/personnes-hist08.js': '79dceb6a4273e5b68104c716a4b7186ab8f9eded',
+ 'docs/assets/personnes-identifiants/manifest.json': '0de817f302e0c2a0f08b67096937752ef931f4ac',
+ 'docs/assets/personnes-identifiants/openedition.webp': 'a50959bc67534ddf425dc2ab452f11c4858901a1',
+ 'docs/assets/personnes-identifiants/wikidata.webp': '61274397996269f541e7e3072e5c8ed52212cb6d',
+ 'docs/assets/personnes-relations.js': 'ae5eb506b3380d955f21ee1bd633c3358038403f',
+ 'docs/assets/personnes.css': '99c40dea08bde70f3bb4a26c4b49441625d8cbd9',
+ 'docs/assets/personnes.js': '5ac9049b04cf17db26113555728113e4a4bef68a',
+ 'docs/data/personnes-articles.json': 'be6b934250b780dc76bc171b001a2c69fbb5605e',
+ 'docs/data/personnes-chronologie-adlfi.json': '79516d2e7224a255d0de24c4be73beb96d875cd1',
+ 'docs/data/personnes-fonctions-complementaires.json': 'fbd33e72b2862d0952a6635c584804c261343f13',
+ 'docs/data/personnes-fonctions-editoriales.json': '9395008ef9542def43df6c53c5e50291132e88b7',
+ 'docs/data/personnes-fonctions.json': '8ee775f3eea74f6f3b397222670af7584d646344',
+ 'docs/data/personnes-relations-institutionnelles.json': 'd58360684504d08e42b046386fe448edff2009ed',
+ 'docs/data/personnes.json': '20017beeb6deb6eb7f7647bd386bc09688612332',
+ 'docs/personnes/index.html': 'bea9bc00375b8e7bb4caf7d6ea377356b8bfee5b',
+ 'docs/schemas/personnes-chronologie-adlfi.schema.json': '835c86f466ce3d6b7a2751d7353568ecad9480ec',
+ 'docs/schemas/personnes-fonctions-complementaires.schema.json': '2b91c99218a6c285b8b1c1723550ccb0cfcfbe09',
+ 'docs/schemas/personnes-fonctions.schema.json': 'e73b1566865e8b5ab56721393eaabec25ee489bf',
+ 'docs/schemas/personnes.schema.json': '31f577e07decb6793a08efc21fd4482a2098b45b',
+ 'recette/personnes/HIST08_23_ALIGNEMENTS.tsv': '4dba78841c2070458bd5fade82b7c52db5dfb3a6',
+ 'recette/personnes/HIST08_23_NOMS.tsv': '6672cc7a99980c50a49fc259fb7c8a69b3c31d9b',
+ 'recette/personnes/HIST08_23_notes.md': '9c54fb47e30266703bb259632730ec080a5d3d70',
+ 'recette/personnes/HIST08_24_SCISSION.tsv': '94c3498413f84f5e5c7c4cfea56367cbf4e123c9',
+ 'recette/personnes/HIST08_24_notes.md': '30384ba0d3eb86b1023a70a6d26aabdbaeb9b69c'}
+PERSONNES_HIST08_24_MANIFEST = json.loads('{"status": "pilote", "data": "data/personnes.json", "data_schema": "0.8.0", "autorites_validees": 1649, "contributions_adlfi": 1980, "notices_adlfi": 1779, "page": "personnes/", "articles_lies": {"status": "pilote", "data": "data/personnes-articles.json", "data_schema": "0.1.0", "source": "Heurist, export du 27 novembre 2026", "autorites_reliees": 1518, "articles": 2334, "contributions": 4041, "auteurs": 3602, "collaborateurs": 439, "par_revue": {"gallia": 1600, "gallia_prehistoire": 734}, "perimetre": "Contributions bibliographiques des auteurs et collaborateurs aux articles ; couverture non exhaustive"}, "fonctions_liees": {"status": "pilote", "data": "data/personnes-fonctions.json", "data_schema": "0.1.0", "sources": 20, "attestations": 473, "autorites_reliees": 110, "perimetre": "Attestations institutionnelles validées, non mandats"}, "fonctions_editoriales": {"status": "pilote", "data": "data/personnes-fonctions-editoriales.json", "data_schema": "0.1.0", "attestations": 552, "mandats": 9, "autorites_reliees": 70, "perimetre": "Gallia, mentions annuelles jusqu’en 2026 et mandats de direction"}, "relations_institutionnelles": {"status": "pilote", "data": "data/personnes-relations-institutionnelles.json", "data_schema": "0.1.0", "relations": 116, "emplois": 66, "affiliations": 50, "autorites_reliees": 59, "organismes_relies": 54}, "fonctions_complementaires": {"status": "pilote", "data": "data/personnes-fonctions-complementaires.json", "data_schema": "0.2.0", "lignes": 237, "autorites_reliees": 178, "directions": 26, "compositions": 211, "perimetre": "Synthèses de consultation CNRA et Inrap ; années attestées et mandatures collectives, non dates individuelles de mandat"}, "chronologie_notices": {"status": "pilote", "data": "data/personnes-chronologie-adlfi.json", "data_schema": "0.2.0", "source": "OpenEdition, extraction OAI-PMH/MODS — titres_soustitres_oai.csv", "source_sha256": "8c138c9ce446f89ba8c5e3b93968615045bccaddf2df32d032736b9a4f7b5dd3", "publication_source_sha256": "098a5300793fb0c1b2a5f57f0d11025efc19e5e057135571a188fe8484525280", "notices": 1779, "operation_dated": 1778, "operation_undated": 1, "perimetre": "Sous-titres OAI et années de terrain (tri par dernière année attestée) ; années de publication conservées séparément"}, "revision_alignements": "HIST08.24"}')
+
 def qualified_personnes_blobs(module):
+    if module == PERSONNES_HIST08_24_MANIFEST:
+        return PERSONNES_HIST08_24_BLOBS
     if module == PERSONNES_HIST08_23_MANIFEST:
         return PERSONNES_HIST08_23_BLOBS
     if module == PERSONNES_HIST08_22_MANIFEST:
@@ -312,9 +341,10 @@ def verify_personnes(ref=None):
     hist08_18 = actual == PERSONNES_HIST08_18_MANIFEST
     hist08_22 = actual == PERSONNES_HIST08_22_MANIFEST
     hist08_23 = actual == PERSONNES_HIST08_23_MANIFEST
-    media01 = hist08 or hist08_18 or hist08_22 or hist08_23 or (actual == PERSONNES_HIST07_MANIFEST and any(
+    hist08_24 = actual == PERSONNES_HIST08_24_MANIFEST
+    media01 = hist08 or hist08_18 or hist08_22 or hist08_23 or hist08_24 or (actual == PERSONNES_HIST07_MANIFEST and any(
         exists(p) for p in PERSONNES_MEDIA01_AUX_BLOBS))
-    if media01 and not (hist08 or hist08_18 or hist08_22 or hist08_23):
+    if media01 and not (hist08 or hist08_18 or hist08_22 or hist08_23 or hist08_24):
         qualified = PERSONNES_MEDIA01_BLOBS
     checked = dict(qualified)
     if media01:

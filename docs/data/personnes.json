@@ -4,7 +4,7 @@
   "publication_status": "PUBLIC_PILOT",
   "scope_note": "Catalogue pilote : autorités documentées par AdlFI, les articles de Gallia et Gallia Préhistoire, des attestations institutionnelles ou des fonctions éditoriales de Gallia ; couverture non exhaustive.",
   "totals": {
-    "authorities": 1648,
+    "authorities": 1649,
     "contributions": 1980,
     "notices": 1779
   },
@@ -25373,6 +25373,17 @@
         "idref": "279763840",
         "wikidata": "Q115921983",
         "bnf": "cb13480937r"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001649",
+      "name": "Jean Lassus",
+      "family_name": "Lassus",
+      "name_idref": "",
+      "identifiers": {
+        "idref": "284799130"
       },
       "contributions_count": 0,
       "name_variants": []

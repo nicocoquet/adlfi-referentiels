@@ -348,7 +348,7 @@ async function renderWith(optional, status=200, profile=base, functions=null, ed
   assert.deepEqual(collectNodes(monteilAdlfi,'span').filter(x=>x.className==='per-doc-subtitle').map(x=>x.textContent),
     ['Projet collectif de recherche (2020)','Projet collectif de recherche (2019)','Fouille programmée (2011)','Prospection thématique et sondage (2010)','Fouille programmée (2010)','Prospection thématique (2009)','Fouille programmée (2009)','Fouille programmée (2008)','Projet collectif de recherche (2008)']);
 
-  assert.equal(realPeople.totals.authorities,1648);
+  assert.equal(realPeople.totals.authorities,1649);
   // HIST08.22c : aucune fusion par le nom, chaque homonyme conserve sa contribution.
   const levequeCard=id=>liveCards.children.find(c=>collectNodes(c,'span').some(n=>n.className==='per-identifier'&&n.textContent===id));
   const geophysicien=levequeCard('PER-000468'),prehistorien=levequeCard('PER-001648');
@@ -364,6 +364,18 @@ async function renderWith(optional, status=200, profile=base, functions=null, ed
   assert.ok(collectNodes(prehistorien,'a').some(x=>x.href==='https://www.wikidata.org/wiki/Q115921983'));
   assert.ok(collectNodes(geophysicien,'a').some(x=>x.href==='https://www.persee.fr/authority/288214'));
   assert.ok(!collectNodes(prehistorien,'a').some(x=>x.href==='https://www.persee.fr/authority/288214'));
+  // HIST08.24 : séparation des deux Jean Lassus, respect des contributions historiques.
+  const lassusHistorique=levequeCard('PER-000488'),lassusContemporain=levequeCard('PER-001649');
+  assert.ok(lassusHistorique&&lassusContemporain);
+  assert.match(collectText(lassusHistorique),/Jean Lassus/);
+  assert.match(collectText(lassusContemporain),/Jean Lassus/);
+  assert.match(collectText(lassusHistorique),/Les fouilles de Gergovie/);
+  assert.doesNotMatch(collectText(lassusHistorique),/La station de Bergusium/);
+  assert.match(collectText(lassusContemporain),/La station de Bergusium/);
+  assert.doesNotMatch(collectText(lassusContemporain),/Les fouilles de Gergovie/);
+  assert.ok(collectNodes(lassusHistorique,'a').some(x=>x.href==='https://www.idref.fr/026967855'));
+  assert.ok(collectNodes(lassusContemporain,'a').some(x=>x.href==='https://www.idref.fr/284799130'));
+  assert.ok(!collectNodes(lassusContemporain,'a').some(x=>x.href==='https://www.persee.fr/authority/211421'));
   const hist08Cards=liveCards.children.filter(x=>collectNodes(x,'span').some(n=>n.className==='per-identifier'&&/^PER-001(?:5(?:4[8-9]|[5-9][0-9])|6(?:[01][0-9]|2[01]))$/.test(n.textContent)));
   assert.equal(hist08Cards.length,74,'Inclusion des 74 nouvelles autorités');
   assert.ok(hist08Cards.every(c=>collectText(c).includes('Fonctions institutionnelles')));
@@ -471,8 +483,9 @@ async function renderWith(optional, status=200, profile=base, functions=null, ed
     const num=Number(x.person_id.replace('PER-',''));
     return num>=443 && num<=602;
   });
-  // 551 relations au jalon historique ; HIST08.22c réaffecte exactement celle de 1972.
-  assert.equal(fourthRelations.length,550);
+  // 551 relations au jalon historique ; HIST08.22c et HIST08.24 réaffectent exactement deux relations.
+  assert.equal(fourthRelations.length,549);
+  assert.ok(realArticles.contributions.some(r=>r.article_id==='heurist:1519:73:236'&&r.person_id==='PER-001649'&&r.role==='collaborateur'&&r.position_in_role===1));
   assert.ok(realArticles.contributions.some(r=>r.article_id==='heurist:1519:73:42229'&&r.person_id==='PER-001648'));
   const fourthFirst=liveCards.children.find(x=>collectText(x).includes('PER-000443'));
   assert.ok(fourthFirst,'La première autorité du quatrième lot doit être affichée');
