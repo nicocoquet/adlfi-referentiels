@@ -117,8 +117,12 @@ const supplement=()=>({
 });
 async function renderWith(optional, status=200, profile=base, functions=null, ed=emptyEditorial(), rel=emptyRelations(), org={authorities:[]}, portraits=null, hist08=null, chronologie=null){
   const nodes=new Map();
+  const page=fs.readFileSync(path.join(__dirname,'../docs/personnes/index.html'),'utf8');
+  assert.doesNotMatch(page,/id="per-intro-counts"|id="statut-recette"|Classement initial :/);
   const document={
     querySelector(selector){
+      // Simule fidèlement la suppression du bloc introductif.
+      if(selector==='#per-intro-counts')return null;
       if(!nodes.has(selector))nodes.set(selector,new Element(selector));
       return nodes.get(selector);
     },
@@ -234,7 +238,8 @@ async function renderWith(optional, status=200, profile=base, functions=null, ed
   const functional=await renderWith(supplement(),200,functionalPeople,functionalData());
   assert.equal(functional.get('#per-cards').children.length,1,'Fonctions seules exclues par défaut');
   assert.equal(functional.get('#per-function-field').hidden,false);
-  assert.match(functional.get('#per-intro-counts').textContent,/2 autorités documentées/);
+  assert.equal(functional.has('#per-intro-counts'),false);
+  assert.match(functional.get('#per-results').textContent,/1 autorité/);
   const toggle=functional.get('#per-functions-only');
   toggle.events.change({target:{checked:true}});
   assert.equal(functional.get('#per-cards').children.length,2,'Inclusion additive');

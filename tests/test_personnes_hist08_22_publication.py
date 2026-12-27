@@ -8,11 +8,12 @@ from pathlib import Path
 from collections import Counter
 from jsonschema import Draft202012Validator
 from hist08_21_snapshot import snapshot_json
+from hist08_22_snapshot import snapshot_json as hist08_22_json
 
 ROOT = Path(__file__).resolve().parents[1]
 
 def read(path):
-    return json.loads((ROOT / path).read_bytes())
+    return hist08_22_json(path)
 
 class TestHist0822Publication(unittest.TestCase):
     def test_exact_authority_delta(self):

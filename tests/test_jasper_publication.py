@@ -9,12 +9,17 @@ from recette.territoires import verifier_organismes_independant as v
 class TestJasperPublication(unittest.TestCase):
     def test_exact_delivery(self):
         self.assertEqual(len(v.JASPER_UI_BLOBS), 13)
-        self.assertEqual(v.verify_jasper(), v.JASPER_UI_BLOBS)
+        self.assertEqual(v.verify_jasper(), v.JASPER_HIST08_23_UI_BLOBS)
+        self.assertEqual(set(v.JASPER_HIST08_23_UI_BLOBS), set(v.JASPER_UI_BLOBS))
+        self.assertEqual({k for k in v.JASPER_UI_BLOBS
+                          if v.JASPER_UI_BLOBS[k] != v.JASPER_HIST08_23_UI_BLOBS[k]},
+                         {'docs/personnes/index.html'})
         self.assertEqual(v.PERSONNES_HIST08_BLOBS['docs/personnes/index.html'],
                          '08c770a221f7b6f1cd350659af72cfa0468149e3')
         self.assertEqual(v.verify_personnes(ref="dde1873d7bca3c6ca91c2b98061877cb50bdf415"), set(v.PERSONNES_HIST08_BLOBS))
         self.assertEqual(v.verify_personnes(ref="a950da1b565c3221ea6447984b160161fa2f816d"), set(v.PERSONNES_HIST08_18_BLOBS))
-        self.assertEqual(v.verify_personnes(), set(v.PERSONNES_HIST08_22_BLOBS))
+        self.assertEqual(v.verify_personnes(ref="ead9389716b5451597cffc3de301519a3cdc4014"), set(v.PERSONNES_HIST08_22_BLOBS))
+        self.assertEqual(v.verify_personnes(), set(v.PERSONNES_HIST08_23_BLOBS))
 
     def test_tampered_interface_refused(self):
         original = Path.read_bytes

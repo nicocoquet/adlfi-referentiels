@@ -47,8 +47,8 @@ class TestPiloteHeurist30Publication(unittest.TestCase):
         new = p["authorities"][1402:1432]
         self.assertEqual([x["id"] for x in new],
                          [f"PER-{i:06d}" for i in range(1403, 1433)])
-        self.assertTrue(all(x["contributions_count"] == 0 and not x["name_variants"]
-                            for x in new))
+        self.assertTrue(all(x["contributions_count"] == 0 for x in new))
+        self.assertTrue(all(not x["name_variants"] for x in historical_authorities()[1402:1432]))
         ppns = [x["identifiers"]["idref"] for x in p["authorities"] if "idref" in x["identifiers"]]
         self.assertEqual(len(set(ppns)), len(ppns))
         self.assertEqual(len({x["id"] for x in p["authorities"]}), len(p["authorities"]))
