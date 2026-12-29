@@ -11,6 +11,7 @@ from collections import Counter
 from pathlib import Path
 
 from hist08_21_snapshot import historical_authorities
+from hist08_29_snapshot import snapshot_json as hist08_29_json
 
 ROOT = Path(__file__).resolve().parents[1]
 PEOPLE = ROOT / "docs/data/personnes.json"
@@ -53,7 +54,18 @@ class TestPublicationHeuristLot06(unittest.TestCase):
         self.assertGreaterEqual(len(a["contributions"]), 2891)
         self.assertEqual(canonical_sha256(historical_authorities()[802:1002]), SNAPSHOT["people"])
         self.assertEqual(canonical_sha256(a["articles"][1518:1755]), SNAPSHOT["articles"])
-        self.assertEqual(canonical_sha256(a["contributions"][2439:2891]), SNAPSHOT["relations"])
+        # HIST08.30 : l'empreinte du lot 06 reste celle de la publication.
+        # La comparaison du catalogue courant autorise exactement la correction
+        # du rang de Paul Goldberg pour le Pech de l'Azé IV.
+        historical = hist08_29_json("docs/data/personnes-articles.json")["contributions"][2439:2891]
+        self.assertEqual(canonical_sha256(historical), SNAPSHOT["relations"])
+        self.assertEqual(historical[395], {
+            "article_id": "heurist:1519:73:42062", "person_id": "PER-000974",
+            "role": "auteur", "position_in_role": 9,
+        })
+        expected = [dict(c) for c in historical]
+        expected[395]["position_in_role"] = 3
+        self.assertEqual(a["contributions"][2439:2891], expected)
         self.assertEqual(a["source_sha256"], SOURCE)
 
     def test_identites_et_adlfi(self):
