@@ -4,8 +4,9 @@ from collections import Counter
 from pathlib import Path
 from jsonschema import Draft202012Validator
 from hist08_28_snapshot import snapshot_bytes,snapshot_json
+from hist08_29_snapshot import snapshot_bytes as hist08_29_bytes,snapshot_json as hist08_29_json
 ROOT=Path(__file__).resolve().parents[1]
-def read(path):return json.loads((ROOT/path).read_bytes())
+def read(path):return hist08_29_json(path)
 def fingerprint(v):return hashlib.sha256(json.dumps(v,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()
 class TestHist0829Publication(unittest.TestCase):
     def test_append_only_people(self):
@@ -56,7 +57,7 @@ class TestHist0829Publication(unittest.TestCase):
         m["articles_lies"].update(articles=2380,contributions=4120,autorites_reliees=1597,auteurs=3677,collaborateurs=443,par_revue={'gallia': 1639, 'gallia_prehistoire': 741})
         self.assertEqual(read("docs/data/manifest.json"),expected)
         for path in ("docs/data/personnes-chronologie-adlfi.json","docs/data/personnes-fonctions.json","docs/data/personnes-fonctions-editoriales.json","docs/data/personnes-fonctions-complementaires.json","docs/data/personnes-relations-institutionnelles.json","docs/data/organismes.json","docs/personnes/index.html","docs/assets/personnes.js","docs/assets/personnes.css","recette/personnes/HIST08_28_LOT40.tsv","recette/personnes/HIST08_28_notes.md"):
-            self.assertEqual((ROOT/path).read_bytes(),snapshot_bytes(path),path)
+            self.assertEqual(hist08_29_bytes(path),snapshot_bytes(path),path)
     def test_journal(self):
         with (ROOT/"recette/personnes/HIST08_29_LOT39.tsv").open(encoding="utf-8",newline="") as f:
             rows=list(csv.DictReader(f,delimiter="\t"))

@@ -6,6 +6,7 @@ from pathlib import Path
 import hashlib
 import unittest
 from urllib.parse import urlparse
+from hist08_29_snapshot import snapshot_json as hist08_29_json
 
 ROOT = Path(__file__).resolve().parents[1]
 # Instantanés canoniques des données v0.2 (conservés lors des extensions futures).
@@ -213,7 +214,17 @@ class TestPiloteGalliaV02Publication(unittest.TestCase):
         self.assertGreaterEqual(obj["totals"]["contributions"], 473)
         self.assertGreaterEqual(obj["totals"]["authorities"], 193)
         self.assertEqual(fingerprint(obj["articles"][:337]), ORIGINAL_GALLIA_ARTICLES_SHA256)
-        self.assertEqual(fingerprint(obj["contributions"][:473]), ORIGINAL_GALLIA_RELATIONS_SHA256)
+        # HIST08.30 : le témoin publié reste immuable. Seul le rang
+        # d'Alain Turq pour le Pech de l'Azé IV peut différer ici (visa éditorial).
+        historical = hist08_29_json("docs/data/personnes-articles.json")["contributions"][:473]
+        self.assertEqual(fingerprint(historical), ORIGINAL_GALLIA_RELATIONS_SHA256)
+        self.assertEqual(historical[360], {
+            "article_id": "heurist:1519:73:42062", "person_id": "PER-000150",
+            "role": "auteur", "position_in_role": 7,
+        })
+        expected = [dict(c) for c in historical]
+        expected[360]["position_in_role"] = 1
+        self.assertEqual(obj["contributions"][:473], expected)
 
     def test_article_section_documentee(self):
         by_id = {a["id"]: a for a in self.articles["articles"]}
