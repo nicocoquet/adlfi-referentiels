@@ -348,9 +348,9 @@ async function renderWith(optional, status=200, profile=base, functions=null, ed
   assert.deepEqual(collectNodes(monteilAdlfi,'span').filter(x=>x.className==='per-doc-subtitle').map(x=>x.textContent),
     ['Projet collectif de recherche (2020)','Projet collectif de recherche (2019)','Fouille programmée (2011)','Prospection thématique et sondage (2010)','Fouille programmée (2010)','Prospection thématique (2009)','Fouille programmée (2009)','Fouille programmée (2008)','Projet collectif de recherche (2008)']);
 
-  assert.equal(realPeople.totals.authorities,1689);
-  assert.equal(realArticles.totals.articles,2361);
-  assert.equal(realArticles.totals.contributions,4081);
+  assert.equal(realPeople.totals.authorities,1728);
+  assert.equal(realArticles.totals.articles,2380);
+  assert.equal(realArticles.totals.contributions,4120);
   // HIST08.22c : aucune fusion par le nom, chaque homonyme conserve sa contribution.
   const levequeCard=id=>liveCards.children.find(c=>collectNodes(c,'span').some(n=>n.className==='per-identifier'&&n.textContent===id));
   const geophysicien=levequeCard('PER-000468'),prehistorien=levequeCard('PER-001648');
@@ -589,7 +589,7 @@ async function renderWith(optional, status=200, profile=base, functions=null, ed
   assert.ok(eighthNoUrlArticle,'L’article sans URL doit être rendu avec sa référence');
   assert.equal(collectNodes(eighthNoUrlArticle,'a').length,0,'Aucun lien artificiel sur cet article');
   // HIST08.28 : chaque nouvelle autorité possède son cartouche et sa relation.
-  const lot28=realPeople.authorities.slice(1649);
+  const lot28=realPeople.authorities.slice(1649,1689);
   assert.equal(lot28.length,40);
   for(const person of lot28){
     const card=levequeCard(person.id);
@@ -603,7 +603,19 @@ async function renderWith(optional, status=200, profile=base, functions=null, ed
   assert.ok(collectNodes(levequeCard('PER-001684'),'a').some(x=>x.href==='https://www.persee.fr/authority/363918'));
   assert.ok(collectNodes(levequeCard('PER-001666'),'a').some(x=>x.href==='https://www.persee.fr/doc/galip_0016-4127_1997_num_39_1_2152'));
   assert.ok(collectNodes(levequeCard('PER-001680'),'a').some(x=>x.href==='https://orcid.org/0000-0003-0644-4019'));
-  console.log('OK : interface réelle '+realPeople.totals.authorities+' PER / '+displayContributions+
-              ' contributions, lots Heurist conservés, HIST08.28 et références sans URL');
+  const lot29=realPeople.authorities.slice(1689);
+  assert.equal(lot29.length,39);
+  for(const person of lot29){
+    const card=levequeCard(person.id);
+    assert.ok(card,'Nouveau cartouche absent : '+person.id);
+    assert.ok(collectNodes(card,'a').some(x=>x.href==='https://www.idref.fr/'+person.identifiers.idref));
+    assert.equal(realArticles.contributions.filter(x=>x.person_id===person.id).length,1);
+    assert.doesNotMatch(collectText(card),/Consulter les notices AdlFI/);
+  }
+  assert.ok(lot29.some(x=>x.name==='Romain Boisseau' && !x.identifiers.orcid && !x.identifiers.wikidata));
+  assert.ok(lot29.some(x=>x.name==='Dominique Lefèbvre' && x.identifiers.persee==='76790'));
+  assert.ok(!lot29.some(x=>x.name==='Henri Verdier'));
+  console.log('OK : interface réelle ' +realPeople.totals.authorities+' PER / '+displayContributions+
+              ' contributions, lots Heurist conservés, HIST08.28/29 et références sans URL');
 
 })().catch(err=>{console.error(err);process.exitCode=1;});
