@@ -4,8 +4,9 @@ from collections import Counter
 from pathlib import Path
 from jsonschema import Draft202012Validator
 from hist08_26_snapshot import snapshot_bytes,snapshot_json
+from hist08_27_snapshot import snapshot_bytes as hist08_27_bytes, snapshot_json as hist08_27_json
 ROOT=Path(__file__).resolve().parents[1]
-def read(path):return json.loads((ROOT/path).read_bytes())
+def read(path):return hist08_27_json(path)
 def orcid_ok(v):
     if not re.fullmatch(r"\d{4}-\d{4}-\d{4}-\d{3}[\dX]",v):return False
     s=v.replace("-","");total=0
@@ -75,8 +76,8 @@ class TestHist0827Publication(unittest.TestCase):
                      "docs/data/organismes.json","docs/personnes/index.html","docs/assets/personnes.js","docs/assets/personnes.css",
                      "recette/personnes/HIST08_26_ALIGNEMENTS.tsv","recette/personnes/HIST08_26_notes.md",
                      "recette/personnes/HIST08_25_ALIGNEMENTS.tsv","recette/personnes/HIST08_25_notes.md"):
-            self.assertEqual((ROOT/path).read_bytes(),snapshot_bytes(path),path)
-    def test_current_schema_and_ids(self):
+            self.assertEqual(hist08_27_bytes(path),snapshot_bytes(path),path)
+    def test_historical_schema_and_ids(self):
         p=read("docs/data/personnes.json")
         Draft202012Validator(read("docs/schemas/personnes.schema.json")).validate(p)
         people=p["authorities"]
