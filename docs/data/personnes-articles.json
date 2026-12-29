@@ -5,9 +5,9 @@
   "scope_note": "Corpus bibliographique pilote non exhaustif de Gallia et Gallia Préhistoire, export Heurist du 27 novembre 2026.",
   "source_sha256": "de44407287e2f85132338119354924458320b2dd90cfd4ac30b8b4ee6c44c051",
   "totals": {
-    "articles": 2334,
-    "contributions": 4041,
-    "authorities": 1518
+    "articles": 2361,
+    "contributions": 4081,
+    "authorities": 1558
   },
   "articles": [
     {
@@ -25683,6 +25683,303 @@
       "last_page": "231",
       "url": "https://www.persee.fr/doc/galip_0016-4127_1986_num_29_2_2251",
       "doi": null
+    },
+    {
+      "id": "heurist:1519:73:1081",
+      "journal": "gallia",
+      "title": "Épitaphe découverte à Montazels, près Couiza (Aude)",
+      "year": 1961,
+      "volume": "Gallia, 19-2",
+      "first_page": "267",
+      "last_page": "268",
+      "url": "https://www.persee.fr/doc/galia_0016-4119_1961_num_19_2_2331",
+      "doi": "10.3406/galia.1961.2331"
+    },
+    {
+      "id": "heurist:1519:73:1245",
+      "journal": "gallia",
+      "title": "Esquisse d'une typologie des villas gallo-romaines du Berry d'après les prospections aériennes",
+      "year": 1981,
+      "volume": "Gallia, 39-1",
+      "first_page": "103",
+      "last_page": "122",
+      "url": "https://www.persee.fr/doc/galia_0016-4119_1981_num_39_1_1823",
+      "doi": "10.3406/galia.1981.1823"
+    },
+    {
+      "id": "heurist:1519:73:1338",
+      "journal": "gallia",
+      "title": "La Mosaïque de Bellérophon à Nîmes",
+      "year": 1953,
+      "volume": "Gallia, 11-2",
+      "first_page": "249",
+      "last_page": "271",
+      "url": "https://www.persee.fr/doc/galia_0016-4119_1953_num_11_2_1340",
+      "doi": "10.3406/galia.1953.1340"
+    },
+    {
+      "id": "heurist:1519:73:1461",
+      "journal": "gallia",
+      "title": "Les agglomérations de Germanie Seconde aux IVe et Ve s. apr. J.-C.",
+      "year": 2017,
+      "volume": "Gallia, 74-1",
+      "first_page": "119",
+      "last_page": "146",
+      "url": "https://journals.openedition.org/gallia/2503",
+      "doi": "10.4000/gallia.2503"
+    },
+    {
+      "id": "heurist:1519:73:1462",
+      "journal": "gallia",
+      "title": "Deae Fortunae ob salutem imperi : nouvelles inscriptions de Dallheim (Luxembourg) et la vie religieuse d'un vicus du nord-est de la Gaule à la veille de la tourmente du IIIe siècle",
+      "year": 2011,
+      "volume": "Gallia, 68-2",
+      "first_page": "313",
+      "last_page": "340",
+      "url": "https://journals.openedition.org/gallia/2736",
+      "doi": "10.4000/gallia.2736"
+    },
+    {
+      "id": "heurist:1519:73:1482",
+      "journal": "gallia",
+      "title": "Les milliaires ardéchois d'Antonin le Pieux",
+      "year": 1992,
+      "volume": "Gallia, 49",
+      "first_page": "51",
+      "last_page": "79",
+      "url": "https://www.persee.fr/doc/galia_0016-4119_1992_num_49_1_2929",
+      "doi": "10.3406/galia.1992.2929"
+    },
+    {
+      "id": "heurist:1519:73:263",
+      "journal": "gallia",
+      "title": "Un type particulier de monuments funéraires : les « pyramidions » des nécropoles gallo-romaines de Dijon",
+      "year": 1989,
+      "volume": "Gallia, 46",
+      "first_page": "213",
+      "last_page": "244",
+      "url": "https://www.persee.fr/doc/galia_0016-4119_1989_num_46_1_2896",
+      "doi": "10.3406/galia.1989.2896"
+    },
+    {
+      "id": "heurist:1519:73:3204",
+      "journal": "gallia",
+      "title": "Circonscription [historique] de Bourgogne",
+      "year": 1972,
+      "volume": "Gallia, 30-2",
+      "first_page": "443",
+      "last_page": "467",
+      "url": "https://www.persee.fr/doc/galia_0016-4119_1972_num_30_2_2618",
+      "doi": null
+    },
+    {
+      "id": "heurist:1519:73:337",
+      "journal": "gallia",
+      "title": "Patères à manche orné",
+      "year": 1970,
+      "volume": "Gallia, 28-1",
+      "first_page": "127",
+      "last_page": "163",
+      "url": "https://www.persee.fr/doc/galia_0016-4119_1970_num_28_1_2547",
+      "doi": "10.3406/galia.1970.2547"
+    },
+    {
+      "id": "heurist:1519:73:351",
+      "journal": "gallia",
+      "title": "Tombes et architecture",
+      "year": 1990,
+      "volume": "Gallia, 47",
+      "first_page": "148",
+      "last_page": "185",
+      "url": "https://www.persee.fr/doc/galia_0016-4119_1990_num_47_1_3159",
+      "doi": "10.3406/galia.1990.3159"
+    },
+    {
+      "id": "heurist:1519:73:387",
+      "journal": "gallia",
+      "title": "Bibliographie des travaux du Chanoine P.-M. Favret",
+      "year": 1952,
+      "volume": "Gallia, 10",
+      "first_page": "76",
+      "last_page": "78",
+      "url": "https://www.persee.fr/doc/galia_0016-4119_1952_num_10_1_3392",
+      "doi": null
+    },
+    {
+      "id": "heurist:1519:73:41949",
+      "journal": "gallia_prehistoire",
+      "title": "Les figurations humaines pariétales de la grotte des Combarelles",
+      "year": 1991,
+      "volume": "Gallia Préhistoire, 33",
+      "first_page": "53",
+      "last_page": "81",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1991_num_33_1_2285",
+      "doi": "10.3406/galip.1991.2285"
+    },
+    {
+      "id": "heurist:1519:73:41957",
+      "journal": "gallia_prehistoire",
+      "title": "Un nouveau faciès du Néolithique final provençal : le groupe du Fraischamp. L'habitat de La Clairère à La Roque-sur-Pernes (Vaucluse)",
+      "year": 1990,
+      "volume": "Gallia Préhistoire, 32",
+      "first_page": "151",
+      "last_page": "178",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1990_num_32_1_2279",
+      "doi": "10.3406/galip.1990.2279"
+    },
+    {
+      "id": "heurist:1519:73:41964",
+      "journal": "gallia_prehistoire",
+      "title": "Contribution à l'étude du Néolithique de Saint-Aubin (Jura)",
+      "year": 1962,
+      "volume": "Gallia Préhistoire, 5-1",
+      "first_page": "135",
+      "last_page": "143",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1962_num_5_1_1204",
+      "doi": "10.3406/galip.1962.1204"
+    },
+    {
+      "id": "heurist:1519:73:42040",
+      "journal": "gallia_prehistoire",
+      "title": "Magdalénien et périgordien post-glaciaires : la grotte de La Borie del Rey (Lot-et-Garonne)",
+      "year": 1963,
+      "volume": "Gallia Préhistoire, 6",
+      "first_page": "1",
+      "last_page": "29",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1963_num_6_1_1220",
+      "doi": "10.3406/galip.1963.1220"
+    },
+    {
+      "id": "heurist:1519:73:42268",
+      "journal": "gallia_prehistoire",
+      "title": "I. Étude archéologique",
+      "year": 1992,
+      "volume": "Gallia Préhistoire, 34",
+      "first_page": "261",
+      "last_page": "278",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1992_num_34_1_2305",
+      "doi": "10.3406/galip.1992.2305"
+    },
+    {
+      "id": "heurist:1519:73:42375",
+      "journal": "gallia_prehistoire",
+      "title": "II. Étude typologique",
+      "year": 1971,
+      "volume": "Gallia Préhistoire, 14-1",
+      "first_page": "85",
+      "last_page": "120",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1971_num_14_1_1379",
+      "doi": "10.3406/galip.1971.1379"
+    },
+    {
+      "id": "heurist:1519:73:42439",
+      "journal": "gallia_prehistoire",
+      "title": "I. Étude préliminaire du Magdalénien final du Fond de l'Abri",
+      "year": 1979,
+      "volume": "Gallia Préhistoire, 22-1",
+      "first_page": "87",
+      "last_page": "111",
+      "url": "https://www.persee.fr/doc/galip_0016-4127_1979_num_22_1_1616",
+      "doi": "10.3406/galip.1979.1616"
+    },
+    {
+      "id": "heurist:1519:73:43046",
+      "journal": "gallia",
+      "title": "Églises et villes multipolaires en Italie du Nord durant l’Antiquité tardive",
+      "year": 2025,
+      "volume": "Gallia, 82",
+      "first_page": "423",
+      "last_page": "433",
+      "url": "https://journals.openedition.org/gallia/9799",
+      "doi": "10.4000/15h4n"
+    },
+    {
+      "id": "heurist:1519:73:557",
+      "journal": "gallia",
+      "title": "Un document du XVIIIe siècle sur les antiquités de Lyon",
+      "year": 1964,
+      "volume": "Gallia, 22-2",
+      "first_page": "261",
+      "last_page": "264",
+      "url": "https://www.persee.fr/doc/galia_0016-4119_1964_num_22_2_2201",
+      "doi": "10.3406/galia.1964.2201"
+    },
+    {
+      "id": "heurist:1519:73:566",
+      "journal": "gallia",
+      "title": "Agrafes à double crochet gallo-romaines trouvées en Normandie",
+      "year": 1984,
+      "volume": "Gallia, 42-2",
+      "first_page": "243",
+      "last_page": "246",
+      "url": "https://www.persee.fr/doc/galia_0016-4119_1984_num_42_2_1921",
+      "doi": "10.3406/galia.1984.1921"
+    },
+    {
+      "id": "heurist:1519:73:594",
+      "journal": "gallia",
+      "title": "Gutuater : nom propre ou nom commun ?",
+      "year": 2001,
+      "volume": "Gallia, 58",
+      "first_page": "363",
+      "last_page": "367",
+      "url": "https://www.persee.fr/doc/galia_0016-4119_2001_num_58_1_3029",
+      "doi": "10.3406/galia.2001.3029"
+    },
+    {
+      "id": "heurist:1519:73:684",
+      "journal": "gallia",
+      "title": "Diffusion des gobelets bruns d'Argonne entre la fin du ier siècle et la fin du iie siècle en Normandie",
+      "year": 1989,
+      "volume": "Gallia, 46",
+      "first_page": "253",
+      "last_page": "259",
+      "url": "https://www.persee.fr/doc/galia_0016-4119_1989_num_46_1_2898",
+      "doi": "10.3406/galia.1989.2898"
+    },
+    {
+      "id": "heurist:1519:73:734",
+      "journal": "gallia",
+      "title": "Les inscriptions",
+      "year": 1990,
+      "volume": "Gallia, 47",
+      "first_page": "194",
+      "last_page": "201",
+      "url": "https://www.persee.fr/doc/galia_0016-4119_1990_num_47_1_3161",
+      "doi": "10.3406/galia.1990.3161"
+    },
+    {
+      "id": "heurist:1519:73:874",
+      "journal": "gallia",
+      "title": "Les carrières de La Lie à La Roche-Vineuse (Saône-et-Loire)",
+      "year": 2002,
+      "volume": "Gallia, 59",
+      "first_page": "121",
+      "last_page": "131",
+      "url": "https://www.persee.fr/doc/galia_0016-4119_2002_num_59_1_3100",
+      "doi": "10.3406/galia.2002.3100"
+    },
+    {
+      "id": "heurist:1519:73:932",
+      "journal": "gallia",
+      "title": "À propos des origines d'Alba Helviorum",
+      "year": 1975,
+      "volume": "Gallia, 33-1",
+      "first_page": "49",
+      "last_page": "60",
+      "url": "https://www.persee.fr/doc/galia_0016-4119_1975_num_33_1_1513",
+      "doi": "10.3406/galia.1975.1513"
+    },
+    {
+      "id": "heurist:1519:73:971",
+      "journal": "gallia",
+      "title": "Utilisation archéologique de la couverture photographique aérienne de la France : l'aqueduc du Vieil-Évreux ; « Camps de César » et mottes féodales",
+      "year": 1954,
+      "volume": "Gallia, 12-2",
+      "first_page": "345",
+      "last_page": "357",
+      "url": "https://www.persee.fr/doc/galia_0016-4119_1954_num_12_2_1394",
+      "doi": "10.3406/galia.1954.1394"
     }
   ],
   "contributions": [
@@ -49929,6 +50226,246 @@
     {
       "article_id": "heurist:1519:73:622",
       "person_id": "PER-001524",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:41949",
+      "person_id": "PER-001650",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:41964",
+      "person_id": "PER-001651",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:41949",
+      "person_id": "PER-001652",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:42268",
+      "person_id": "PER-001653",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:42040",
+      "person_id": "PER-001654",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:42375",
+      "person_id": "PER-001655",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:41957",
+      "person_id": "PER-001656",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:42439",
+      "person_id": "PER-001657",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:42229",
+      "person_id": "PER-001658",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:42317",
+      "person_id": "PER-001659",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:41996",
+      "person_id": "PER-001660",
+      "role": "auteur",
+      "position_in_role": 5
+    },
+    {
+      "article_id": "heurist:1519:73:42106",
+      "person_id": "PER-001661",
+      "role": "auteur",
+      "position_in_role": 3
+    },
+    {
+      "article_id": "heurist:1519:73:42072",
+      "person_id": "PER-001662",
+      "role": "auteur",
+      "position_in_role": 4
+    },
+    {
+      "article_id": "heurist:1519:73:41954",
+      "person_id": "PER-001663",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:41917",
+      "person_id": "PER-001664",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:42056",
+      "person_id": "PER-001665",
+      "role": "auteur",
+      "position_in_role": 8
+    },
+    {
+      "article_id": "heurist:1519:73:41923",
+      "person_id": "PER-001666",
+      "role": "auteur",
+      "position_in_role": 3
+    },
+    {
+      "article_id": "heurist:1519:73:42072",
+      "person_id": "PER-001667",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:43207",
+      "person_id": "PER-001668",
+      "role": "auteur",
+      "position_in_role": 4
+    },
+    {
+      "article_id": "heurist:1519:73:43223",
+      "person_id": "PER-001669",
+      "role": "auteur",
+      "position_in_role": 4
+    },
+    {
+      "article_id": "heurist:1519:73:734",
+      "person_id": "PER-001670",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:351",
+      "person_id": "PER-001671",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:932",
+      "person_id": "PER-001672",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:594",
+      "person_id": "PER-001673",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:971",
+      "person_id": "PER-001674",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:1482",
+      "person_id": "PER-001675",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:3204",
+      "person_id": "PER-001676",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:337",
+      "person_id": "PER-001677",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:263",
+      "person_id": "PER-001678",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:1462",
+      "person_id": "PER-001679",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:1461",
+      "person_id": "PER-001680",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:684",
+      "person_id": "PER-001681",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:43046",
+      "person_id": "PER-001682",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:566",
+      "person_id": "PER-001683",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:387",
+      "person_id": "PER-001684",
+      "role": "collaborateur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:1245",
+      "person_id": "PER-001685",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:1338",
+      "person_id": "PER-001686",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:557",
+      "person_id": "PER-001687",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:874",
+      "person_id": "PER-001688",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:1081",
+      "person_id": "PER-001689",
       "role": "auteur",
       "position_in_role": 1
     }
