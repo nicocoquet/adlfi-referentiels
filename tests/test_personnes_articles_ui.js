@@ -348,9 +348,9 @@ async function renderWith(optional, status=200, profile=base, functions=null, ed
   assert.deepEqual(collectNodes(monteilAdlfi,'span').filter(x=>x.className==='per-doc-subtitle').map(x=>x.textContent),
     ['Projet collectif de recherche (2020)','Projet collectif de recherche (2019)','Fouille programmée (2011)','Prospection thématique et sondage (2010)','Fouille programmée (2010)','Prospection thématique (2009)','Fouille programmée (2009)','Fouille programmée (2008)','Projet collectif de recherche (2008)']);
 
-  assert.equal(realPeople.totals.authorities,1767);
-  assert.equal(realArticles.totals.articles,2398);
-  assert.equal(realArticles.totals.contributions,4159);
+  assert.equal(realPeople.totals.authorities,1805);
+  assert.equal(realArticles.totals.articles,2418);
+  assert.equal(realArticles.totals.contributions,4197);
   // HIST08.22c : aucune fusion par le nom, chaque homonyme conserve sa contribution.
   const levequeCard=id=>liveCards.children.find(c=>collectNodes(c,'span').some(n=>n.className==='per-identifier'&&n.textContent===id));
   const geophysicien=levequeCard('PER-000468'),prehistorien=levequeCard('PER-001648');
@@ -615,7 +615,7 @@ async function renderWith(optional, status=200, profile=base, functions=null, ed
   assert.ok(lot29.some(x=>x.name==='Romain Boisseau' && !x.identifiers.orcid && !x.identifiers.wikidata));
   assert.ok(lot29.some(x=>x.name==='Dominique Lefèbvre' && x.identifiers.persee==='76790'));
   assert.ok(!lot29.some(x=>x.name==='Henri Verdier'));
-  const lot30=realPeople.authorities.slice(1728);
+  const lot30=realPeople.authorities.slice(1728,1767);
   assert.equal(lot30.length,39);
   for(const person of lot30){
     const card=levequeCard(person.id);
@@ -632,7 +632,24 @@ async function renderWith(optional, status=200, profile=base, functions=null, ed
   assert.ok(!lot30.some(x=>x.name==='Marie Millet'));
   assert.ok(lot30.some(x=>x.name==='Julien Vial' && !x.identifiers.wikidata));
   assert.deepEqual(realArticles.contributions.filter(x=>x.article_id==='heurist:1519:73:42062').map(x=>x.position_in_role).sort((a,b)=>a-b),[1,2,3,4,7,8,10]);
-  console.log('OK : interface réelle '  +realPeople.totals.authorities+' PER / '+displayContributions+
-              ' contributions, lots Heurist conservés, HIST08.28/29/30 et références sans URL');
+  const lot31=realPeople.authorities.slice(1767);
+  assert.equal(lot31.length,38);
+  for(const person of lot31){
+    const card=levequeCard(person.id);
+    assert.ok(card,'Nouveau cartouche absent : '+person.id);
+    assert.ok(collectNodes(card,'a').some(x=>x.href==='https://www.idref.fr/'+person.identifiers.idref));
+    assert.equal(realArticles.contributions.filter(x=>x.person_id===person.id).length,1);
+    assert.doesNotMatch(collectText(card),/Consulter les notices AdlFI/);
+  }
+  for(const [name,url] of [['Franck Ducreux','https://www.persee.fr/authority/172098'],['Jimmy Linton','https://www.persee.fr/authority/386862'],['Jacques Planchon','https://data.bnf.fr/ark:/12148/cb16559395d'],['Jennifer Morscheiser-Niebergall','https://data.bnf.fr/ark:/12148/cb165147615']]){
+    const person=lot31.find(x=>x.name===name);
+    assert.ok(person,name);
+    assert.ok(collectNodes(levequeCard(person.id),'a').some(x=>x.href===url),name);
+  }
+  assert.ok(!lot31.some(x=>['Pierre Larderet','Robert Soulignac'].includes(x.name)));
+  const veyssiere=lot31.find(x=>x.name==='Frédéric Veyssière');
+  assert.deepEqual(realArticles.contributions.find(x=>x.person_id===veyssiere.id),{article_id:"heurist:1519:73:851",person_id:veyssiere.id,role:"auteur",position_in_role:2});
+  console.log('OK : interface réelle '   +realPeople.totals.authorities+' PER / '+displayContributions+
+              ' contributions, lots Heurist conservés, HIST08.28/29/30/31 et références sans URL');
 
 })().catch(err=>{console.error(err);process.exitCode=1;});
