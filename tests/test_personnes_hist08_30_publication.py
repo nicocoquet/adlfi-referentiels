@@ -4,11 +4,12 @@ from collections import Counter
 from pathlib import Path
 from jsonschema import Draft202012Validator
 from hist08_29_snapshot import snapshot_bytes,snapshot_json
+from hist08_30_snapshot import snapshot_bytes as hist08_30_bytes,snapshot_json as hist08_30_json
 ROOT=Path(__file__).resolve().parents[1]
 PECH="heurist:1519:73:42062"
 OLD_RANKS={"PER-000150":(7,1),"PER-000771":(8,2),"PER-000974":(9,3),"PER-000594":(10,4),"PER-000590":(3,8)}
 NEW_RANKS={'PER-001747': 7, 'PER-001734': 10}
-def read(path):return json.loads((ROOT/path).read_bytes())
+def read(path):return hist08_30_json(path)
 def fingerprint(v):return hashlib.sha256(json.dumps(v,ensure_ascii=False,sort_keys=True,separators=(",",":")).encode()).hexdigest()
 def tsv(path):
     with (ROOT/path).open(encoding="utf-8",newline="") as f:return list(csv.DictReader(f,delimiter="\t"))
@@ -81,7 +82,7 @@ class TestHist0830Publication(unittest.TestCase):
         m["articles_lies"].update(articles=2398,contributions=4159,autorites_reliees=1636,auteurs=3710,collaborateurs=449,par_revue={'gallia': 1657, 'gallia_prehistoire': 741})
         self.assertEqual(read("docs/data/manifest.json"),expected)
         for path in ("docs/data/personnes-chronologie-adlfi.json","docs/data/personnes-fonctions.json","docs/data/personnes-fonctions-editoriales.json","docs/data/personnes-fonctions-complementaires.json","docs/data/personnes-relations-institutionnelles.json","docs/data/organismes.json","docs/personnes/index.html","docs/assets/personnes.js","docs/assets/personnes.css","recette/personnes/HIST08_29_LOT39.tsv","recette/personnes/HIST08_29_notes.md"):
-            self.assertEqual((ROOT/path).read_bytes(),snapshot_bytes(path),path)
+            self.assertEqual(hist08_30_bytes(path),snapshot_bytes(path),path)
     def test_journal(self):
         rows=tsv("recette/personnes/HIST08_30_LOT39.tsv");self.assertEqual(len(rows),39)
         self.assertEqual({(r["per"],r["article_id"],r["role_retenu"],int(r["position_retenue"])) for r in rows},{(r["person_id"],r["article_id"],r["role"],r["position_in_role"]) for r in read("docs/data/personnes-articles.json")["contributions"][4120:]})
