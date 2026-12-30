@@ -5,9 +5,9 @@
   "scope_note": "Corpus bibliographique pilote non exhaustif de Gallia et Gallia Préhistoire, export Heurist du 27 novembre 2026.",
   "source_sha256": "de44407287e2f85132338119354924458320b2dd90cfd4ac30b8b4ee6c44c051",
   "totals": {
-    "articles": 2418,
-    "contributions": 4197,
-    "authorities": 1674
+    "articles": 2434,
+    "contributions": 4235,
+    "authorities": 1713
   },
   "articles": [
     {
@@ -26607,6 +26607,182 @@
       "last_page": "239",
       "url": "https://www.persee.fr/doc/galia_0016-4119_1963_num_21_1_2387",
       "doi": "10.3406/galia.1963.2387"
+    },
+    {
+      "id": "heurist:1519:73:1031",
+      "journal": "gallia",
+      "title": "Tituli ante cocturam sur deux tegulae de Montenach (Moselle) et Thorame-Haute (Alpes-de-Haute-Provence) : nouvelle édition et apports à la question de l’organisation du travail dans les tuileries gallo-romaines",
+      "year": 2018,
+      "volume": "Gallia, 75",
+      "first_page": "189",
+      "last_page": "203",
+      "url": "https://journals.openedition.org/gallia/3848",
+      "doi": "10.4000/gallia.3848"
+    },
+    {
+      "id": "heurist:1519:73:1297",
+      "journal": "gallia",
+      "title": "Beutin (Pas-de-Calais) : une installation thermale domestique en pays morin",
+      "year": 2019,
+      "volume": "Gallia, 76-2",
+      "first_page": "191",
+      "last_page": "212",
+      "url": "https://journals.openedition.org/gallia/5077",
+      "doi": "10.4000/gallia.5077"
+    },
+    {
+      "id": "heurist:1519:73:1324",
+      "journal": "gallia",
+      "title": "Activités rituelles autour d'une source entre la France et l'Espagne (VIe s. av. J.-C.-VIe s. apr. J.-C.) : la Fajouse à Argelès-sur-Mer (Pyrénées-Orientales)",
+      "year": 2016,
+      "volume": "Gallia, 73-2",
+      "first_page": "1",
+      "last_page": "23",
+      "url": "https://journals.openedition.org/gallia/2718",
+      "doi": "10.4000/gallia.2718"
+    },
+    {
+      "id": "heurist:1519:73:1352",
+      "journal": "gallia",
+      "title": "Comment les Gaulois prélevaient-ils la tête de leurs ennemies ? Analyse des vertèbres cervicales découvertes sur le site de Ribemont-sur-Ancre (Somme)",
+      "year": 2012,
+      "volume": "Gallia, 69-2",
+      "first_page": "55",
+      "last_page": "78",
+      "url": "https://journals.openedition.org/gallia/2315",
+      "doi": "10.4000/gallia.2315"
+    },
+    {
+      "id": "heurist:1519:73:42848",
+      "journal": "gallia",
+      "title": "Les aqueducs de Lyon dans la Carte archéologique nationale : une démarche au service de la recherche",
+      "year": 2023,
+      "volume": "Gallia, 80-1",
+      "first_page": "51",
+      "last_page": "57",
+      "url": "https://journals.openedition.org/gallia/8365",
+      "doi": "10.4000/11ucp"
+    },
+    {
+      "id": "heurist:1519:73:42849",
+      "journal": "gallia",
+      "title": "L’aqueduc du Gier à Lyon : la complexité de la protection au titre des monuments historiques",
+      "year": 2023,
+      "volume": "Gallia, 80-1",
+      "first_page": "59",
+      "last_page": "64",
+      "url": "https://journals.openedition.org/gallia/8375",
+      "doi": "10.4000/11ucq"
+    },
+    {
+      "id": "heurist:1519:73:42855",
+      "journal": "gallia",
+      "title": "L’aqueduc de Fontanières : un cinquième aqueduc romain à Lyon ?",
+      "year": 2023,
+      "volume": "Gallia, 80-1",
+      "first_page": "111",
+      "last_page": "123",
+      "url": "https://journals.openedition.org/gallia/8435",
+      "doi": "10.4000/11ucw"
+    },
+    {
+      "id": "heurist:1519:73:42876",
+      "journal": "gallia",
+      "title": "Découverte d’une canalisation antique sur la colline de Fourvière à Lyon",
+      "year": 2023,
+      "volume": "Gallia, 80-1",
+      "first_page": "401",
+      "last_page": "406",
+      "url": "https://journals.openedition.org/gallia/8650",
+      "doi": "10.4000/11udk"
+    },
+    {
+      "id": "heurist:1519:73:43043",
+      "journal": "gallia",
+      "title": "La périphérie du Castrum Rauracense (Kaiseraugst) durant l’Antiquité tardive : synthèse préliminaire",
+      "year": 2025,
+      "volume": "Gallia, 82",
+      "first_page": "363",
+      "last_page": "378",
+      "url": "https://journals.openedition.org/gallia/9736",
+      "doi": "10.4000/15h4j"
+    },
+    {
+      "id": "heurist:1519:73:43350",
+      "journal": "gallia",
+      "title": "La tour méridionale de la fortification hellénistique de Saint-Blaise à Saint-Mitre-les-Remparts (Bouches-du-Rhône)",
+      "year": 2026,
+      "volume": "Gallia, 83",
+      "first_page": "127",
+      "last_page": "163",
+      "url": "https://journals.openedition.org/gallia/10024",
+      "doi": "10.4000/16rey"
+    },
+    {
+      "id": "heurist:1519:73:43366",
+      "journal": "gallia",
+      "title": "Les montants de lanterne en bronze des épaves d’époque impériale Plage de la Corniche 2 et Rieu 1 (Hérault)",
+      "year": 2026,
+      "volume": "Gallia, 83",
+      "first_page": "193",
+      "last_page": "201",
+      "url": "https://journals.openedition.org/gallia/10038",
+      "doi": "10.4000/16z0p"
+    },
+    {
+      "id": "heurist:1519:73:593",
+      "journal": "gallia",
+      "title": "Les mines d'argent antiques et médiévales du district minier de Kaymar (nord-ouest de l'Aveyron)",
+      "year": 2000,
+      "volume": "Gallia, 57",
+      "first_page": "123",
+      "last_page": "127",
+      "url": "https://www.persee.fr/doc/galia_0016-4119_2000_num_57_1_3213",
+      "doi": "10.3406/galia.2000.3213"
+    },
+    {
+      "id": "heurist:1519:73:668",
+      "journal": "gallia",
+      "title": "Les aménagements de berge romains de l'agglomération de Vieux-Poitiers à Naintré (Vienne)",
+      "year": 2020,
+      "volume": "Gallia, 77-1",
+      "first_page": "411",
+      "last_page": "417",
+      "url": "https://journals.openedition.org/gallia/5437",
+      "doi": "10.4000/gallia.5437"
+    },
+    {
+      "id": "heurist:1519:73:672",
+      "journal": "gallia",
+      "title": "Arriver à bon port : les canaux en contexte portuaire à l'époque romaine",
+      "year": 2020,
+      "volume": "Gallia, 77-1",
+      "first_page": "45",
+      "last_page": "51",
+      "url": "https://journals.openedition.org/gallia/5669",
+      "doi": "10.4000/gallia.5669"
+    },
+    {
+      "id": "heurist:1519:73:822",
+      "journal": "gallia",
+      "title": "Les potins « à la tête diabolique »",
+      "year": 1995,
+      "volume": "Gallia, 52",
+      "first_page": "27",
+      "last_page": "36",
+      "url": "https://www.persee.fr/doc/galia_0016-4119_1995_num_52_1_3118",
+      "doi": "10.3406/galia.1995.3118"
+    },
+    {
+      "id": "heurist:1519:73:843",
+      "journal": "gallia",
+      "title": "La mine de cuivre gallo-romaine du Goutil, à La Bastide-de-Sérou (Ariège)",
+      "year": 1981,
+      "volume": "Gallia, 39-1",
+      "first_page": "171",
+      "last_page": "180",
+      "url": "https://www.persee.fr/doc/galia_0016-4119_1981_num_39_1_1826",
+      "doi": "10.3406/galia.1981.1826"
     }
   ],
   "contributions": [
@@ -27094,7 +27270,7 @@
       "article_id": "heurist:1519:73:423",
       "person_id": "PER-000143",
       "role": "auteur",
-      "position_in_role": 2
+      "position_in_role": 1
     },
     {
       "article_id": "heurist:1519:73:444",
@@ -33881,12 +34057,6 @@
       "person_id": "PER-000325",
       "role": "auteur",
       "position_in_role": 7
-    },
-    {
-      "article_id": "heurist:1519:73:3159",
-      "person_id": "PER-000333",
-      "role": "auteur",
-      "position_in_role": 1
     },
     {
       "article_id": "heurist:1519:73:41577",
@@ -51791,6 +51961,240 @@
       "person_id": "PER-001805",
       "role": "auteur",
       "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:1297",
+      "person_id": "PER-001806",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:1352",
+      "person_id": "PER-001807",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:843",
+      "person_id": "PER-001808",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:43350",
+      "person_id": "PER-001809",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:593",
+      "person_id": "PER-001810",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:822",
+      "person_id": "PER-001811",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:42876",
+      "person_id": "PER-001812",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:43366",
+      "person_id": "PER-001813",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:43043",
+      "person_id": "PER-001814",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:1352",
+      "person_id": "PER-001815",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:1324",
+      "person_id": "PER-001816",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:1031",
+      "person_id": "PER-001817",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:43043",
+      "person_id": "PER-001818",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:42848",
+      "person_id": "PER-001819",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:672",
+      "person_id": "PER-001820",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:668",
+      "person_id": "PER-001821",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:42849",
+      "person_id": "PER-001822",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:42855",
+      "person_id": "PER-001823",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:668",
+      "person_id": "PER-001824",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:449",
+      "person_id": "PER-001825",
+      "role": "auteur",
+      "position_in_role": 5
+    },
+    {
+      "article_id": "heurist:1519:73:1223",
+      "person_id": "PER-001826",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:436",
+      "person_id": "PER-001827",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:886",
+      "person_id": "PER-001828",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:231",
+      "person_id": "PER-001829",
+      "role": "auteur",
+      "position_in_role": 5
+    },
+    {
+      "article_id": "heurist:1519:73:490",
+      "person_id": "PER-001830",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:494",
+      "person_id": "PER-001831",
+      "role": "auteur",
+      "position_in_role": 7
+    },
+    {
+      "article_id": "heurist:1519:73:245",
+      "person_id": "PER-001832",
+      "role": "auteur",
+      "position_in_role": 9
+    },
+    {
+      "article_id": "heurist:1519:73:353",
+      "person_id": "PER-001833",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:3159",
+      "person_id": "PER-001834",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:423",
+      "person_id": "PER-001835",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:1126",
+      "person_id": "PER-001836",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:844",
+      "person_id": "PER-001837",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:1128",
+      "person_id": "PER-001838",
+      "role": "auteur",
+      "position_in_role": 4
+    },
+    {
+      "article_id": "heurist:1519:73:373",
+      "person_id": "PER-001839",
+      "role": "auteur",
+      "position_in_role": 5
+    },
+    {
+      "article_id": "heurist:1519:73:872",
+      "person_id": "PER-001840",
+      "role": "auteur",
+      "position_in_role": 5
+    },
+    {
+      "article_id": "heurist:1519:73:43034",
+      "person_id": "PER-001841",
+      "role": "auteur",
+      "position_in_role": 4
+    },
+    {
+      "article_id": "heurist:1519:73:1493",
+      "person_id": "PER-001842",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:878",
+      "person_id": "PER-001843",
+      "role": "auteur",
+      "position_in_role": 3
+    },
+    {
+      "article_id": "heurist:1519:73:419",
+      "person_id": "PER-001844",
+      "role": "auteur",
+      "position_in_role": 5
     }
   ]
 }

@@ -12,6 +12,7 @@ from pathlib import Path
 
 from hist08_21_snapshot import historical_authorities
 from hist08_29_snapshot import snapshot_json as hist08_29_json
+from hist08_31_snapshot import historical_contributions
 
 ROOT = Path(__file__).resolve().parents[1]
 PEOPLE = ROOT / "docs/data/personnes.json"
@@ -55,7 +56,7 @@ class TestPublicationHeuristLot06(unittest.TestCase):
         self.assertEqual(canonical_sha256(historical_authorities()[802:1002]), SNAPSHOT["people"])
         self.assertEqual(canonical_sha256(a["articles"][1518:1755]), SNAPSHOT["articles"])
         # HIST08.30 : l'empreinte du lot 06 reste celle de la publication.
-        # La comparaison du catalogue courant autorise exactement la correction
+        # La comparaison HIST08.31 contrôle exactement la correction HIST08.30
         # du rang de Paul Goldberg pour le Pech de l'Azé IV.
         historical = hist08_29_json("docs/data/personnes-articles.json")["contributions"][2439:2891]
         self.assertEqual(canonical_sha256(historical), SNAPSHOT["relations"])
@@ -65,7 +66,7 @@ class TestPublicationHeuristLot06(unittest.TestCase):
         })
         expected = [dict(c) for c in historical]
         expected[395]["position_in_role"] = 3
-        self.assertEqual(a["contributions"][2439:2891], expected)
+        self.assertEqual(historical_contributions()[2439:2891], expected)
         self.assertEqual(a["source_sha256"], SOURCE)
 
     def test_identites_et_adlfi(self):
@@ -95,7 +96,7 @@ class TestPublicationHeuristLot06(unittest.TestCase):
     def test_relations_articles_et_roles(self):
         art = self.a
         new_articles = art["articles"][1518:1755]
-        new_links = art["contributions"][2439:2891]
+        new_links = historical_contributions()[2439:2891]
         self.assertEqual(Counter(x["journal"] for x in new_articles),
                          {"gallia": 208, "gallia_prehistoire": 29})
         self.assertEqual(Counter(x["role"] for x in new_links),

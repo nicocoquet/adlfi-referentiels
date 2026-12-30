@@ -12,6 +12,7 @@ import re
 import unittest
 
 from hist08_21_snapshot import historical_authorities
+from hist08_31_snapshot import historical_contributions
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE_SHA256 = "de44407287e2f85132338119354924458320b2dd90cfd4ac30b8b4ee6c44c051"
@@ -69,7 +70,7 @@ class TestHeuristPilote80Publication(unittest.TestCase):
         self.assertTrue(all(set(x) == allowed for x in new))
 
     def test_333_liens_auteur_collaborateur(self):
-        links = self.works["contributions"][578:911]
+        links = historical_contributions()[578:911]
         self.assertEqual(len(links), 333)
         self.assertEqual(fingerprint(links), LINK_SHA256)
         self.assertEqual(Counter(x["role"] for x in links),

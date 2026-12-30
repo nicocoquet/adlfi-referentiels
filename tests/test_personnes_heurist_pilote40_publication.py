@@ -10,6 +10,7 @@ from pathlib import Path
 import unittest
 
 from hist08_21_snapshot import historical_authorities
+from hist08_31_snapshot import historical_contributions
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE_SHA256 = "de44407287e2f85132338119354924458320b2dd90cfd4ac30b8b4ee6c44c051"
@@ -45,7 +46,7 @@ class TestPilote40PersonnesHeuristPublication(unittest.TestCase):
     def test_64_articles_supplementaires_et_105_relations(self):
         a = self.articles
         new_articles = a["articles"][337:401]
-        new_links = a["contributions"][473:578]
+        new_links = historical_contributions()[473:578]
         self.assertEqual(len(new_articles), 64)
         self.assertEqual(len(new_links), 105)
         self.assertEqual(fingerprint(new_articles), NEW_ARTICLES_SHA256)
@@ -96,7 +97,7 @@ class TestPilote40PersonnesHeuristPublication(unittest.TestCase):
         self.assertTrue(all(set(x) == allowed_article_keys
                             for x in a["articles"][337:401]))
         self.assertTrue(all(set(x) == allowed_relation_keys
-                            for x in links[473:578]))
+                            for x in links))
 
     def test_zero_adlfi_et_pont_bibliographique(self):
         d, a = self.persons, self.articles

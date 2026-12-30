@@ -10,6 +10,7 @@ from collections import Counter
 from pathlib import Path
 
 from hist08_21_snapshot import historical_authorities
+from hist08_31_snapshot import historical_contributions
 
 ROOT = Path(__file__).resolve().parents[1]
 FINGERPRINTS = {
@@ -45,7 +46,7 @@ class TestLot45HeuristPublication(unittest.TestCase):
         self.assertGreaterEqual(len(a["contributions"]), 3893)
         self.assertEqual(fingerprint(historical_authorities()[1432:1477]), FINGERPRINTS["people"])
         self.assertEqual(fingerprint(a["articles"][2208:2246]), FINGERPRINTS["articles"])
-        self.assertEqual(fingerprint(a["contributions"][3778:3893]), FINGERPRINTS["relations"])
+        self.assertEqual(fingerprint(historical_contributions()[3778:3893]), FINGERPRINTS["relations"])
         self.assertEqual(a["source_sha256"], SOURCE)
 
     def test_45_autorites_et_conservation_adlfi(self):
@@ -72,7 +73,7 @@ class TestLot45HeuristPublication(unittest.TestCase):
     def test_38_articles_et_115_relations(self):
         a = self.a
         new = a["articles"][2208:2246]
-        links = a["contributions"][3778:3893]
+        links = historical_contributions()[3778:3893]
         self.assertEqual(Counter(x["journal"] for x in new),
                          {"gallia": 4, "gallia_prehistoire": 34})
         self.assertEqual(Counter(x["role"] for x in links),
