@@ -10,6 +10,7 @@ from collections import Counter
 from pathlib import Path
 
 from hist08_21_snapshot import historical_authorities
+from hist08_31_snapshot import historical_contributions
 
 ROOT = Path(__file__).resolve().parents[1]
 SNAPSHOT = {
@@ -46,7 +47,7 @@ class TestPublicationHeuristLot08(unittest.TestCase):
         self.assertGreaterEqual(len(a["contributions"]), 3738)
         self.assertEqual(fingerprint(historical_authorities()[1202:1402]), SNAPSHOT["people"])
         self.assertEqual(fingerprint(a["articles"][2103:2193]), SNAPSHOT["articles"])
-        self.assertEqual(fingerprint(a["contributions"][3477:3738]), SNAPSHOT["relations"])
+        self.assertEqual(fingerprint(historical_contributions()[3477:3738]), SNAPSHOT["relations"])
         self.assertEqual(a["source_sha256"], SOURCE)
 
     def test_autorites_et_conservation_adlfi(self):
@@ -71,7 +72,7 @@ class TestPublicationHeuristLot08(unittest.TestCase):
     def test_relations_articles_roles_et_lacunes(self):
         a = self.a
         articles = a["articles"][2103:2193]
-        links = a["contributions"][3477:3738]
+        links = historical_contributions()[3477:3738]
         self.assertEqual(Counter(x["journal"] for x in articles),
                          {"gallia": 83, "gallia_prehistoire": 7})
         self.assertEqual(Counter(x["role"] for x in links),
@@ -112,7 +113,7 @@ class TestPublicationHeuristLot08(unittest.TestCase):
                      "visa_identite", "visa_alignements", "visa_relation", "visa_bibliographie",
                      "expert", "reviewer", "private_source_field"}
         public_rows = (p["authorities"][1202:1402] + a["articles"][2103:2193]
-                       + a["contributions"][3477:3738])
+                       + a["contributions"])
         self.assertTrue(all(not forbidden.intersection(x) for x in public_rows))
         self.assertEqual(p["publication_status"], "PUBLIC_PILOT")
         self.assertEqual(a["publication_status"], "PUBLIC_PILOT")

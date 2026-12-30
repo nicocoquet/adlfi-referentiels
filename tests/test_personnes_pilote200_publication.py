@@ -6,6 +6,7 @@ from collections import Counter
 from pathlib import Path
 
 from hist08_21_snapshot import historical_authorities
+from hist08_31_snapshot import historical_contributions
 
 ROOT = Path(__file__).resolve().parents[1]
 P = ROOT / "docs/data/personnes.json"
@@ -57,7 +58,7 @@ class PublicationPilote200(unittest.TestCase):
 
     def test_roles_et_integrite_des_relations(self):
         newids = {f"PER-{i:06d}" for i in range(603,803)}
-        links = self.b["contributions"][1960:2439]
+        links = historical_contributions()[1960:2439]
         self.assertEqual(len(links), 479)
         self.assertEqual(Counter(c["role"] for c in links),
                          {"auteur": 419, "collaborateur": 60})

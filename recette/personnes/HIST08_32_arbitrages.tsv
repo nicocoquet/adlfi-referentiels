@@ -1,0 +1,5 @@
+article_id	nom	per	role_heurist	rang_heurist	role_retenu	rang_retenu	traitement	source	observation
+heurist:1519:73:423	Matthieu Poux	PER-000143	auteur	2	auteur	1	CORRIGER_RELATION_PUBLIEE	https://www.persee.fr/doc/galia_0016-4119_2000_num_57_1_3019	Imprimé p. 181 ; visa NC 2026-12-29.
+heurist:1519:73:423	Sylvie Robin	PER-001835	auteur	1	auteur	2	NOUVELLE_RELATION_QUALIFIEE	https://www.persee.fr/doc/galia_0016-4119_2000_num_57_1_3019	Imprimé p. 181 ; visa NC 2026-12-29.
+heurist:1519:73:3159	Guy Verron	PER-000333	auteur	1			RETIRER_RELATION_AUTEUR_CONSERVER_MENTION_DIRECTION_ET_PROVENANCE	https://www.persee.fr/doc/galia_0016-4119_1986_num_44_2_2871	Imprimé p. 335 : directeur de la circonscription, non cosignataire. Conserver la mention documentaire distincte ; pas de mandat chronologique automatique. Visa NC 2026-12-29.
+heurist:1519:73:3159	Christian Pilet	PER-001834	auteur	2	auteur	1	NOUVELLE_RELATION_QUALIFIEE	https://www.persee.fr/doc/galia_0016-4119_1986_num_44_2_2871	Imprimé p. 335 : auteur du texte, conservateur ; visa NC 2026-12-29.

@@ -10,6 +10,7 @@ from collections import Counter
 from pathlib import Path
 
 from hist08_21_snapshot import historical_authorities
+from hist08_31_snapshot import historical_contributions
 
 ROOT = Path(__file__).resolve().parents[1]
 FINGERPRINTS = {
@@ -56,7 +57,7 @@ class TestLot45GalliaHeuristPublication(unittest.TestCase):
         self.assertGreaterEqual(len(a["contributions"]), 4024)
         self.assertEqual(fingerprint(historical_authorities()[1477:1522]), FINGERPRINTS["people"])
         self.assertEqual(fingerprint(a["articles"][2246:2318]), FINGERPRINTS["articles"])
-        self.assertEqual(fingerprint(a["contributions"][3893:4024]), FINGERPRINTS["relations"])
+        self.assertEqual(fingerprint(historical_contributions()[3893:4024]), FINGERPRINTS["relations"])
         self.assertEqual(a["source_sha256"], SOURCE_SHA256)
 
     def test_45_autorites_et_alignements(self):
@@ -84,7 +85,7 @@ class TestLot45GalliaHeuristPublication(unittest.TestCase):
     def test_72_articles_et_131_relations(self):
         a = self.biblio
         new_articles = a["articles"][2246:2318]
-        new_links = a["contributions"][3893:4024]
+        new_links = historical_contributions()[3893:4024]
         self.assertTrue(all(x["journal"] == "gallia" for x in new_articles))
         self.assertTrue(all(x["journal"] != "gallia_informations" for x in new_articles))
         self.assertEqual(sum(not x["doi"] for x in new_articles), 31)
@@ -126,7 +127,7 @@ class TestLot45GalliaHeuristPublication(unittest.TestCase):
                          (len(a["articles"]), len(a["contributions"]), a["totals"]["authorities"]))
         # Conservation du jalon historique.
         self.assertEqual(
-            Counter(r["role"] for r in a["contributions"][:4024]),
+            Counter(r["role"] for r in historical_contributions()[:4024]),
             {"auteur": 3585, "collaborateur": 439}
         )
         self.assertEqual(
