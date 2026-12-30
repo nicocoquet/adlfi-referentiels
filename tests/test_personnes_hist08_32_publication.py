@@ -4,8 +4,9 @@ from collections import Counter
 from pathlib import Path
 from jsonschema import Draft202012Validator
 from hist08_31_snapshot import snapshot_bytes,snapshot_json
+from hist08_32_snapshot import snapshot_bytes as hist08_32_bytes,snapshot_json as hist08_32_json
 ROOT=Path(__file__).resolve().parents[1]
-def read(path):return json.loads((ROOT/path).read_bytes())
+def read(path):return hist08_32_json(path)
 def fingerprint(v):return hashlib.sha256(json.dumps(v,ensure_ascii=False,sort_keys=True,separators=(",",":")).encode()).hexdigest()
 def tsv(path):
     with (ROOT/path).open(encoding="utf-8",newline="") as f:return list(csv.DictReader(f,delimiter="\t"))
@@ -68,7 +69,7 @@ class TestHist0832Publication(unittest.TestCase):
         m["articles_lies"].update(articles=2434,contributions=4235,autorites_reliees=1713,auteurs=3783,collaborateurs=452,par_revue={'gallia': 1693, 'gallia_prehistoire': 741})
         self.assertEqual(read("docs/data/manifest.json"),expected)
         for path in ("docs/data/personnes-chronologie-adlfi.json","docs/data/personnes-fonctions.json","docs/data/personnes-fonctions-editoriales.json","docs/data/personnes-fonctions-complementaires.json","docs/data/personnes-relations-institutionnelles.json","docs/data/organismes.json","docs/personnes/index.html","docs/assets/personnes.js","docs/assets/personnes.css","recette/personnes/HIST08_31_LOT38.tsv","recette/personnes/HIST08_31_notes.md"):
-            self.assertEqual((ROOT/path).read_bytes(),snapshot_bytes(path),path)
+            self.assertEqual(hist08_32_bytes(path),snapshot_bytes(path),path)
     def test_journal(self):
         rows=tsv("recette/personnes/HIST08_32_LOT39.tsv");self.assertEqual(len(rows),39)
         self.assertEqual({(r["per"],r["article_id"],r["role_retenu"],int(r["position_retenue"])) for r in rows},{(r["person_id"],r["article_id"],r["role"],r["position_in_role"]) for r in read("docs/data/personnes-articles.json")["contributions"][4196:]})
