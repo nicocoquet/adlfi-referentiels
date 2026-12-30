@@ -4,7 +4,7 @@
   "publication_status": "PUBLIC_PILOT",
   "scope_note": "Catalogue pilote : autorités documentées par AdlFI, les articles de Gallia et Gallia Préhistoire, des attestations institutionnelles ou des fonctions éditoriales de Gallia ; couverture non exhaustive.",
   "totals": {
-    "authorities": 1844,
+    "authorities": 1884,
     "contributions": 1980,
     "notices": 1779
   },
@@ -28019,6 +28019,585 @@
         "persee": "277083",
         "bnf": "cb12171305v",
         "orcid": "0000-0002-3008-1468"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001845",
+      "name": "Marie-Jeanne Roulière-Lambert",
+      "family_name": "Roulière-Lambert",
+      "name_idref": "Roulière-Lambert, Marie-Jeanne (19..-....)",
+      "identifiers": {
+        "idref": "030463017",
+        "wikidata": "Q138572622",
+        "persee": "173643",
+        "bnf": "cb12187251d"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001846",
+      "name": "Pierre Sillières",
+      "family_name": "Sillières",
+      "name_idref": "Sillières, Pierre (1941-....)",
+      "identifiers": {
+        "idref": "030881226",
+        "wikidata": "Q55624742",
+        "persee": "363772",
+        "bnf": "cb12220837r"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001847",
+      "name": "Stefanie Jacomet",
+      "family_name": "Jacomet",
+      "name_idref": "Jacomet, Stefanie (1952-....)",
+      "identifiers": {
+        "idref": "031775004",
+        "wikidata": "Q56290228",
+        "persee": "173954",
+        "bnf": "cb12292786m",
+        "orcid": "0000-0002-3270-8973"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001848",
+      "name": "Jacques Boussard",
+      "family_name": "Boussard",
+      "name_idref": "Boussard, Jacques (1910-1980)",
+      "identifiers": {
+        "idref": "032194579",
+        "wikidata": "Q28855008",
+        "persee": "219318",
+        "bnf": "cb12327248m"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001849",
+      "name": "Jean Cogné",
+      "family_name": "Cogné",
+      "name_idref": "Cogné, Jean (1924-....)",
+      "identifiers": {
+        "idref": "032255519",
+        "wikidata": "Q95286398",
+        "persee": "170495",
+        "bnf": "cb123321381"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001850",
+      "name": "Louis Chauris",
+      "family_name": "Chauris",
+      "name_idref": "Chauris, Louis (1930-.... ; géologue)",
+      "identifiers": {
+        "idref": "032597819",
+        "wikidata": "Q29937291",
+        "persee": "236334",
+        "bnf": "cb12359716g"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001851",
+      "name": "Wilhelm Unverzagt",
+      "family_name": "Unverzagt",
+      "name_idref": "Unverzagt, Wilhelm (1892-1971)",
+      "identifiers": {
+        "idref": "033016984",
+        "wikidata": "Q2575470",
+        "persee": "170983",
+        "bnf": "cb123926766"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001852",
+      "name": "Roland Niaux",
+      "family_name": "Niaux",
+      "name_idref": "Niaux, Roland",
+      "identifiers": {
+        "idref": "033137447",
+        "wikidata": "Q139488368",
+        "persee": "175808",
+        "bnf": "cb124034348"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001853",
+      "name": "Jean Lauffray",
+      "family_name": "Lauffray",
+      "name_idref": "Lauffray, Jean (1909-2000 ; architecte)",
+      "identifiers": {
+        "idref": "033205256",
+        "wikidata": "Q28811790",
+        "persee": "277485",
+        "bnf": "cb12409514c"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001854",
+      "name": "Gaétan Congès",
+      "family_name": "Congès",
+      "name_idref": "Congès, Gaétan (1946-....)",
+      "identifiers": {
+        "idref": "033273804",
+        "persee": "173632",
+        "bnf": "cb12415634h"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001855",
+      "name": "Walter Berry",
+      "family_name": "Berry",
+      "name_idref": "Berry, Walter (1947-....)",
+      "identifiers": {
+        "idref": "033891281",
+        "idhal": "walter-berry",
+        "persee": "175791",
+        "bnf": "cb124702333"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001856",
+      "name": "Joëlle Napoli",
+      "family_name": "Napoli",
+      "name_idref": "Napoli, Joëlle (1951-....)",
+      "identifiers": {
+        "idref": "034061665",
+        "wikidata": "Q113778676",
+        "persee": "266883",
+        "bnf": "cb124856119"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001857",
+      "name": "Frédéric Rossi",
+      "family_name": "Rossi",
+      "name_idref": "Rossi, Frédéric (1962-.... ; archéologue)",
+      "identifiers": {
+        "idref": "034425500",
+        "wikidata": "Q3090169",
+        "persee": "174368",
+        "bnf": "cb12518242x"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001858",
+      "name": "Jean-Claude Passeron",
+      "family_name": "Passeron",
+      "name_idref": "Passeron, Jean-Claude (1930-2026 ; sociologue)",
+      "identifiers": {
+        "idref": "034517995",
+        "wikidata": "Q3165157",
+        "persee": "65347",
+        "bnf": "cb11918729n"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001859",
+      "name": "Abel Liéger",
+      "family_name": "Liéger",
+      "name_idref": "Liéger, Abel (1914-2005)",
+      "identifiers": {
+        "idref": "034917322",
+        "wikidata": "Q138572456",
+        "persee": "170499",
+        "bnf": "cb12561853k"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001860",
+      "name": "Yves Gasco",
+      "family_name": "Gasco",
+      "name_idref": "Gasco, Yves",
+      "identifiers": {
+        "idref": "034932607",
+        "wikidata": "Q78472377",
+        "persee": "172791",
+        "bnf": "cb12563284p"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001861",
+      "name": "Joël-Claude Meffre",
+      "family_name": "Meffre",
+      "name_idref": "Meffre, Joël-Claude (1951-.... ; archéologue)",
+      "identifiers": {
+        "idref": "035145323",
+        "wikidata": "Q3187346",
+        "persee": "294691",
+        "bnf": "cb131702520"
+      },
+      "contributions_count": 0,
+      "name_variants": [
+        {
+          "value": "Joèu Meffre",
+          "kind": "autre_forme_attestee",
+          "source": "https://www.idref.fr/035145323"
+        }
+      ]
+    },
+    {
+      "id": "PER-001862",
+      "name": "Géraldine Bérard",
+      "family_name": "Bérard",
+      "name_idref": "Bérard, Géraldine (1972-....)",
+      "identifiers": {
+        "idref": "035428252",
+        "persee": "321476",
+        "bnf": "cb131889166"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001863",
+      "name": "Cécile Dubosse",
+      "family_name": "Dubosse",
+      "name_idref": "Dubosse, Cécile (19..-....)",
+      "identifiers": {
+        "idref": "050222694",
+        "wikidata": "Q138572242",
+        "persee": "252230",
+        "bnf": "cb13519998v"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001864",
+      "name": "Daniel Brentchaloff",
+      "family_name": "Brentchaloff",
+      "name_idref": "Brentchaloff, Daniel",
+      "identifiers": {
+        "idref": "050430661",
+        "wikidata": "Q138572123",
+        "persee": "222592",
+        "bnf": "cb13529455d"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001865",
+      "name": "Michel Pernot",
+      "family_name": "Pernot",
+      "name_idref": "Pernot, Michel (1949-.... ; directeur de recherche au CNRS)",
+      "identifiers": {
+        "idref": "050433466",
+        "persee": "12749",
+        "bnf": "cb13529611b"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001866",
+      "name": "Marc Borréani",
+      "family_name": "Borréani",
+      "name_idref": "Borréani, Marc (19..-....)",
+      "identifiers": {
+        "idref": "050655264",
+        "wikidata": "Q125291613",
+        "persee": "294599",
+        "bnf": "cb13547128m"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001867",
+      "name": "Christiane Delplace",
+      "family_name": "Delplace",
+      "name_idref": "Delplace, Christiane",
+      "identifiers": {
+        "idref": "055778399",
+        "wikidata": "Q114050655",
+        "persee": "247068",
+        "bnf": "cb12814389d"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001868",
+      "name": "Francis Tassaux",
+      "family_name": "Tassaux",
+      "name_idref": "Tassaux, Francis (1948-....)",
+      "identifiers": {
+        "idref": "055778410",
+        "wikidata": "Q133617094",
+        "persee": "34659",
+        "bnf": "cb130000446"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001869",
+      "name": "Jean-Claude Meuret",
+      "family_name": "Meuret",
+      "name_idref": "Meuret, Jean-Claude (1945-....)",
+      "identifiers": {
+        "idref": "05713975X",
+        "wikidata": "Q116949619",
+        "persee": "235878",
+        "bnf": "cb12987089x"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001870",
+      "name": "Philippe Borgard",
+      "family_name": "Borgard",
+      "name_idref": "Borgard, Philippe (1955-....)",
+      "identifiers": {
+        "idref": "059093315",
+        "wikidata": "Q110503276",
+        "persee": "266982",
+        "bnf": "cb150827525"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001871",
+      "name": "Raymond Monturet",
+      "family_name": "Monturet",
+      "name_idref": "Monturet, Raymond (1935-2026)",
+      "identifiers": {
+        "idref": "059408170",
+        "wikidata": "Q138572525",
+        "persee": "172228",
+        "bnf": "cb126267128"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001872",
+      "name": "Isabel Figueiral",
+      "family_name": "Figueiral",
+      "name_idref": "Figueiral, Isabel",
+      "identifiers": {
+        "idref": "060798653",
+        "wikidata": "Q138572264",
+        "persee": "586917",
+        "bnf": "cb146103730"
+      },
+      "contributions_count": 0,
+      "name_variants": [
+        {
+          "value": "Isabelle Figueiral",
+          "kind": "autre_forme_attestee",
+          "source": "https://www.persee.fr/authority/586917"
+        }
+      ]
+    },
+    {
+      "id": "PER-001873",
+      "name": "Antoinette Rast-Eicher",
+      "family_name": "Rast-Eicher",
+      "name_idref": "Rast-Eicher, Antoinette (1962-....)",
+      "identifiers": {
+        "idref": "06108140X",
+        "wikidata": "Q133004255",
+        "persee": "272624",
+        "bnf": "cb16677369z"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001874",
+      "name": "Jean-Yves Marc",
+      "family_name": "Marc",
+      "name_idref": "Marc, Jean-Yves (1962-....)",
+      "identifiers": {
+        "idref": "061388610",
+        "wikidata": "Q55626348",
+        "persee": "281286",
+        "bnf": "cb144352103"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001875",
+      "name": "Lucie Steiner",
+      "family_name": "Steiner",
+      "name_idref": "Steiner, Lucie",
+      "identifiers": {
+        "idref": "061433454",
+        "wikidata": "Q59345013",
+        "persee": "174369",
+        "bnf": "cb178342746"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001876",
+      "name": "Diane Laneluc",
+      "family_name": "Laneluc",
+      "name_idref": "Laneluc, Diane",
+      "identifiers": {
+        "idref": "066955122",
+        "wikidata": "Q138572403",
+        "persee": "236925",
+        "bnf": "cb13757412m"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001877",
+      "name": "Peter-Andrew Schwarz",
+      "family_name": "Schwarz",
+      "name_idref": "Schwarz, Peter-Andrew (1960-....)",
+      "identifiers": {
+        "idref": "067826938",
+        "wikidata": "Q2073377",
+        "persee": "287309",
+        "bnf": "cb14429432q"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001878",
+      "name": "Gérard Fercoq du Leslay",
+      "family_name": "Fercoq du Leslay",
+      "name_idref": "Fercoq du Leslay, Gérard (archéologue)",
+      "identifiers": {
+        "idref": "069000239",
+        "wikidata": "Q138572261",
+        "persee": "162317",
+        "bnf": "cb13532219h"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001879",
+      "name": "Richard Tenu",
+      "family_name": "Tenu",
+      "name_idref": "Tenu, Richard (19..-....)",
+      "identifiers": {
+        "idref": "069863768",
+        "wikidata": "Q55625336",
+        "persee": "172245",
+        "bnf": "cb16738097z"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001880",
+      "name": "Florence Saragoza",
+      "family_name": "Saragoza",
+      "name_idref": "Saragoza, Florence",
+      "identifiers": {
+        "idref": "070675414",
+        "wikidata": "Q113791925",
+        "persee": "223687",
+        "bnf": "cb144711607"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001881",
+      "name": "Alexandra Chavarría Arnau",
+      "family_name": "Chavarría Arnau",
+      "name_idref": "Chavarría Arnau, Alexandra (1972-....)",
+      "identifiers": {
+        "idref": "073763217",
+        "wikidata": "Q63371963",
+        "persee": "1693022",
+        "bnf": "cb15089411f"
+      },
+      "contributions_count": 0,
+      "name_variants": [
+        {
+          "value": "Alexandra Chavarría",
+          "kind": "autre_forme_attestee",
+          "source": "https://www.idref.fr/073763217"
+        },
+        {
+          "value": "Alejandra Chavarría Arnau",
+          "kind": "autre_forme_attestee",
+          "source": "https://www.idref.fr/073763217"
+        }
+      ]
+    },
+    {
+      "id": "PER-001882",
+      "name": "Yves Jeannin",
+      "family_name": "Jeannin",
+      "name_idref": "Jeannin, Yves (1935-2020 ; conservateur de musée)",
+      "identifiers": {
+        "idref": "074656899",
+        "bnf": "cb12614865f"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001883",
+      "name": "François Widemann",
+      "family_name": "Widemann",
+      "name_idref": "Widemann, François (19..-....)",
+      "identifiers": {
+        "idref": "074760114",
+        "wikidata": "Q123397712",
+        "persee": "294588",
+        "bnf": "cb127939779"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001884",
+      "name": "Jacques Meissonnier",
+      "family_name": "Meissonnier",
+      "name_idref": "Meissonnier, Jacques",
+      "identifiers": {
+        "idref": "075448319",
+        "wikidata": "Q105093723",
+        "persee": "197526",
+        "bnf": "cb12912141j"
       },
       "contributions_count": 0,
       "name_variants": []

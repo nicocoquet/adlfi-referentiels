@@ -348,9 +348,9 @@ async function renderWith(optional, status=200, profile=base, functions=null, ed
   assert.deepEqual(collectNodes(monteilAdlfi,'span').filter(x=>x.className==='per-doc-subtitle').map(x=>x.textContent),
     ['Projet collectif de recherche (2020)','Projet collectif de recherche (2019)','Fouille programmée (2011)','Prospection thématique et sondage (2010)','Fouille programmée (2010)','Prospection thématique (2009)','Fouille programmée (2009)','Fouille programmée (2008)','Projet collectif de recherche (2008)']);
 
-  assert.equal(realPeople.totals.authorities,1844);
+  assert.equal(realPeople.totals.authorities,1884);
   assert.equal(realArticles.totals.articles,2434);
-  assert.equal(realArticles.totals.contributions,4235);
+  assert.equal(realArticles.totals.contributions,4275);
   // HIST08.22c : aucune fusion par le nom, chaque homonyme conserve sa contribution.
   const levequeCard=id=>liveCards.children.find(c=>collectNodes(c,'span').some(n=>n.className==='per-identifier'&&n.textContent===id));
   const geophysicien=levequeCard('PER-000468'),prehistorien=levequeCard('PER-001648');
@@ -649,7 +649,7 @@ async function renderWith(optional, status=200, profile=base, functions=null, ed
   assert.ok(!lot31.some(x=>['Pierre Larderet','Robert Soulignac'].includes(x.name)));
   const veyssiere=lot31.find(x=>x.name==='Frédéric Veyssière');
   assert.deepEqual(realArticles.contributions.find(x=>x.person_id===veyssiere.id),{article_id:"heurist:1519:73:851",person_id:veyssiere.id,role:"auteur",position_in_role:2});
-  const lot32=realPeople.authorities.slice(1805);
+  const lot32=realPeople.authorities.slice(1805,1844);
   assert.equal(lot32.length,39);
   for(const person of lot32){
     const card=levequeCard(person.id);
@@ -670,7 +670,31 @@ async function renderWith(optional, status=200, profile=base, functions=null, ed
   const pilet=lot32.find(x=>x.name==='Christian Pilet');
   assert.deepEqual(realArticles.contributions.filter(x=>x.article_id==='heurist:1519:73:423'),[{article_id:'heurist:1519:73:423',person_id:'PER-000143',role:'auteur',position_in_role:1},{article_id:'heurist:1519:73:423',person_id:robin.id,role:'auteur',position_in_role:2}]);
   assert.deepEqual(realArticles.contributions.filter(x=>x.article_id==='heurist:1519:73:3159'),[{article_id:'heurist:1519:73:3159',person_id:pilet.id,role:'auteur',position_in_role:1}]);
-  console.log('OK : interface réelle '    +realPeople.totals.authorities+' PER / '+displayContributions+
-              ' contributions, lots Heurist conservés, HIST08.28/29/30/31/32 et références sans URL');
+  const lot33=realPeople.authorities.slice(1844);
+  assert.equal(lot33.length,40);
+  for(const person of lot33){
+    const card=levequeCard(person.id);
+    assert.ok(card,'Nouveau cartouche absent : '+person.id);
+    assert.ok(collectNodes(card,'a').some(x=>x.href==='https://www.idref.fr/'+person.identifiers.idref));
+    assert.equal(realArticles.contributions.filter(x=>x.person_id===person.id).length,1);
+    assert.doesNotMatch(collectText(card),/Consulter les notices AdlFI/);
+  }
+  for(const [name,url] of [['Stefanie Jacomet','https://orcid.org/0000-0002-3270-8973'],['Géraldine Bérard','https://data.bnf.fr/ark:/12148/cb131889166'],['Yves Jeannin','https://data.bnf.fr/ark:/12148/cb12614865f']]){
+    const person=lot33.find(x=>x.name===name);
+    assert.ok(person,name);
+    assert.ok(collectNodes(levequeCard(person.id),'a').some(x=>x.href===url),name);
+  }
+  const berard=lot33.find(x=>x.name==='Géraldine Bérard'),jeannin=lot33.find(x=>x.name==='Yves Jeannin');
+  assert.ok(!berard.identifiers.wikidata);
+  assert.ok(!jeannin.identifiers.wikidata&&!jeannin.identifiers.persee);
+  const conges=lot33.find(x=>x.name==='Gaétan Congès'),rossi=lot33.find(x=>x.name==='Frédéric Rossi'),steiner=lot33.find(x=>x.name==='Lucie Steiner');
+  assert.ok(!conges.identifiers.wikidata);
+  assert.ok(!lot33.find(x=>x.name==='Michel Pernot').identifiers.wikidata);
+  for(const [aid,expected] of [
+    ['heurist:1519:73:437',[['PER-000543',2],[conges.id,3]]],
+    ['heurist:1519:73:919',[['PER-000566',1],['PER-000848',2],['PER-001389',3],[rossi.id,4],[steiner.id,5]]]
+  ])assert.deepEqual(realArticles.contributions.filter(x=>x.article_id===aid).sort((a,b)=>a.position_in_role-b.position_in_role).map(x=>[x.person_id,x.position_in_role]),expected);
+  console.log('OK : interface réelle '     +realPeople.totals.authorities+' PER / '+displayContributions+
+              ' contributions, lots Heurist conservés, HIST08.28/29/30/31/32/33 et références sans URL');
 
 })().catch(err=>{console.error(err);process.exitCode=1;});
