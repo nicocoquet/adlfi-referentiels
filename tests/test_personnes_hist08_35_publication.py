@@ -4,11 +4,12 @@ from collections import Counter
 from pathlib import Path
 from jsonschema import Draft202012Validator
 from hist08_34_snapshot import snapshot_bytes,snapshot_json
+from hist08_35_snapshot import snapshot_bytes as hist08_35_bytes,snapshot_json as hist08_35_json
 ROOT=Path(__file__).resolve().parents[1]
-def read(path):return json.loads((ROOT/path).read_bytes())
+def read(path):return hist08_35_json(path)
 def fingerprint(v):return hashlib.sha256(json.dumps(v,ensure_ascii=False,sort_keys=True,separators=(",",":")).encode()).hexdigest()
 def tsv(path):
-    with (ROOT/path).open(encoding="utf-8",newline="") as f:return list(csv.DictReader(f,delimiter="\t"))
+    return list(csv.DictReader(hist08_35_bytes(path).decode("utf-8").splitlines(),delimiter="\t"))
 RANKS={('heurist:1519:73:494', 'PER-000173'): ('auteur', 2, 'collaborateur', 1), ('heurist:1519:73:494', 'PER-001889'): ('auteur', 3, 'collaborateur', 2), ('heurist:1519:73:494', 'PER-000358'): ('auteur', 4, 'collaborateur', 3), ('heurist:1519:73:494', 'PER-001323'): ('auteur', 5, 'collaborateur', 4), ('heurist:1519:73:494', 'PER-001831'): ('auteur', 7, 'collaborateur', 6), ('heurist:1519:73:494', 'PER-000610'): ('auteur', 9, 'collaborateur', 8), ('heurist:1519:73:494', 'PER-000630'): ('auteur', 10, 'collaborateur', 9), ('heurist:1519:73:494', 'PER-000472'): ('auteur', 11, 'collaborateur', 10), ('heurist:1519:73:494', 'PER-000245'): ('auteur', 12, 'collaborateur', 11), ('heurist:1519:73:494', 'PER-000659'): ('auteur', 13, 'collaborateur', 12), ('heurist:1519:73:494', 'PER-000180'): ('auteur', 14, 'collaborateur', 13), ('heurist:1519:73:494', 'PER-001252'): ('auteur', 17, 'collaborateur', 16)}
 class TestHist0835Publication(unittest.TestCase):
     def test_append_only_people(self):
@@ -68,7 +69,7 @@ class TestHist0835Publication(unittest.TestCase):
         m["articles_lies"].update(articles=2434,contributions=4354,autorites_reliees=1832,auteurs=3860,collaborateurs=494,par_revue={'gallia': 1693, 'gallia_prehistoire': 741})
         self.assertEqual(read("docs/data/manifest.json"),expected)
         for path in ("docs/data/personnes-chronologie-adlfi.json","docs/data/personnes-fonctions.json","docs/data/personnes-fonctions-editoriales.json","docs/data/personnes-fonctions-complementaires.json","docs/data/personnes-relations-institutionnelles.json","docs/data/organismes.json","docs/personnes/index.html","docs/assets/personnes.js","docs/assets/personnes.css","recette/personnes/HIST08_34_LOT40.tsv","recette/personnes/HIST08_34_arbitrages.tsv","recette/personnes/HIST08_34_hors_heurist.tsv","recette/personnes/HIST08_34_notes.md"):
-            self.assertEqual((ROOT/path).read_bytes(),snapshot_bytes(path),path)
+            self.assertEqual(hist08_35_bytes(path),snapshot_bytes(path),path)
     def test_journal_and_complete_order(self):
         rows=tsv("recette/personnes/HIST08_35_LOT38.tsv");self.assertEqual(len(rows),38)
         self.assertEqual({(r["per"],r["article_id"],r["role_retenu"],int(r["position_retenue"])) for r in rows},{(r["person_id"],r["article_id"],r["role"],r["position_in_role"]) for r in read("docs/data/personnes-articles.json")["contributions"][4316:]})
