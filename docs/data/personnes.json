@@ -4,7 +4,7 @@
   "publication_status": "PUBLIC_PILOT",
   "scope_note": "Catalogue pilote : autorités documentées par AdlFI, les articles de Gallia et Gallia Préhistoire, des attestations institutionnelles ou des fonctions éditoriales de Gallia ; couverture non exhaustive.",
   "totals": {
-    "authorities": 2002,
+    "authorities": 2041,
     "contributions": 1980,
     "notices": 1779
   },
@@ -30285,6 +30285,522 @@
         "idref": "204290872",
         "persee": "170437",
         "wikidata": "Q78471860"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002003",
+      "name": "Florian Jedrusiak",
+      "family_name": "Jedrusiak",
+      "name_idref": "Jedrusiak, Florian (carpologue)",
+      "identifiers": {
+        "idref": "22013507X",
+        "persee": "686293",
+        "wikidata": "Q138572372"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002004",
+      "name": "David Asensio",
+      "family_name": "Asensio",
+      "name_idref": "Asensio, David (19..-....)",
+      "identifiers": {
+        "idref": "223728632",
+        "persee": "222039",
+        "wikidata": "Q138572042"
+      },
+      "contributions_count": 0,
+      "name_variants": [
+        {
+          "value": "David Asensio i Vilaró",
+          "kind": "autre_forme_attestee",
+          "source": "https://www.ub.edu/gracpe/david-asensio-i-vilaro/"
+        }
+      ]
+    },
+    {
+      "id": "PER-002005",
+      "name": "François Lambach",
+      "family_name": "Lambach",
+      "name_idref": "Lambach, François (19..-.... ; médecin)",
+      "identifiers": {
+        "idref": "223799270",
+        "persee": "176254",
+        "wikidata": "Q138572397"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002006",
+      "name": "Jacques Dupoux",
+      "family_name": "Dupoux",
+      "name_idref": "Dupoux, Jacques (1916-1987)",
+      "identifiers": {
+        "idref": "227219414",
+        "persee": "173017",
+        "wikidata": "Q138572249"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002007",
+      "name": "Éric Leblois",
+      "family_name": "Leblois",
+      "name_idref": "Leblois, Eric",
+      "identifiers": {
+        "idref": "227236866",
+        "persee": "287357",
+        "wikidata": "Q138572424"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002008",
+      "name": "Serge Février",
+      "family_name": "Février",
+      "name_idref": "Février, Serge",
+      "identifiers": {
+        "idref": "227938593",
+        "persee": "275775",
+        "wikidata": "Q138572263"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002009",
+      "name": "Henri Leredde",
+      "family_name": "Leredde",
+      "name_idref": "Leredde, Henri",
+      "identifiers": {
+        "idref": "228279941",
+        "persee": "172247",
+        "wikidata": "Q138572446"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002010",
+      "name": "Patrick Blaszkiewicz",
+      "family_name": "Blaszkiewicz",
+      "name_idref": "Blaszkiewicz, Patrick (1952-2015)",
+      "identifiers": {
+        "idref": "228463807",
+        "persee": "240715",
+        "wikidata": "Q138572098"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002011",
+      "name": "Hitomi Fujii",
+      "family_name": "Fujii",
+      "name_idref": "Fujii, Hitomi (1979-....)",
+      "identifiers": {
+        "idref": "232097178",
+        "wikidata": "Q138572287"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002012",
+      "name": "Fabien Fohrer",
+      "family_name": "Fohrer",
+      "name_idref": "Fohrer, Fabien",
+      "identifiers": {
+        "idref": "232854904",
+        "persee": "654587",
+        "wikidata": "Q138572270"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002013",
+      "name": "Alice Hanotte",
+      "family_name": "Hanotte",
+      "name_idref": "Hanotte, Alice (19..-....)",
+      "identifiers": {
+        "idref": "233111093",
+        "wikidata": "Q138572348",
+        "idhal": "alice-hanotte"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002014",
+      "name": "Daniel Frugier",
+      "family_name": "Frugier",
+      "name_idref": "Frugier, Daniel",
+      "identifiers": {
+        "idref": "235044830",
+        "persee": "172877",
+        "wikidata": "Q138572286"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002015",
+      "name": "Benjamin Jagou",
+      "family_name": "Jagou",
+      "name_idref": "Jagou, Benjamin (1985-....)",
+      "identifiers": {
+        "idref": "236536354",
+        "orcid": "0000-0002-4895-284X",
+        "idhal": "benjamin-jagou",
+        "persee": "168459"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002016",
+      "name": "Roland Dreesen",
+      "family_name": "Dreesen",
+      "name_idref": "Dreesen, Roland (19..-....)",
+      "identifiers": {
+        "idref": "236801945",
+        "persee": "1585280",
+        "wikidata": "Q138572236"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002017",
+      "name": "Marianne Béraud",
+      "family_name": "Béraud",
+      "name_idref": "Béraud, Marianne (1988-.... ; auteure en histoire)",
+      "identifiers": {
+        "idref": "23777934X",
+        "persee": "387911",
+        "wikidata": "Q138572073"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002018",
+      "name": "Joachim Le Bomin",
+      "family_name": "Le Bomin",
+      "name_idref": "Le Bomin, Joachim (1985-....)",
+      "identifiers": {
+        "idref": "242646395",
+        "wikidata": "Q138572425",
+        "idhal": "joachim-le-bomin",
+        "orcid": "0000-0001-5445-8963"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002019",
+      "name": "Dragan Božič",
+      "family_name": "Božič",
+      "name_idref": "Božič, Dragan",
+      "identifiers": {
+        "idref": "243426240",
+        "persee": "173813",
+        "wikidata": "Q48213440"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002020",
+      "name": "Solange Farbos-Texier",
+      "family_name": "Farbos-Texier",
+      "name_idref": "Farbos-Texier, Solange",
+      "identifiers": {
+        "idref": "243433220",
+        "persee": "173792",
+        "wikidata": "Q138793403"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002021",
+      "name": "Jean-Luc Genévrier",
+      "family_name": "Genévrier",
+      "name_idref": "Genévrier, Jean-Luc",
+      "identifiers": {
+        "idref": "243434960",
+        "persee": "172819",
+        "wikidata": "Q138572312"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002022",
+      "name": "Noël Oulès",
+      "family_name": "Oulès",
+      "name_idref": "Oulès, Noël",
+      "identifiers": {
+        "idref": "243448090",
+        "persee": "173641",
+        "wikidata": "Q138572549"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002023",
+      "name": "Béatrice Rogéré",
+      "family_name": "Rogéré",
+      "name_idref": "Rogéré, Béatrice",
+      "identifiers": {
+        "idref": "243451962",
+        "persee": "175580",
+        "wikidata": "Q138572612"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002024",
+      "name": "Jean-Pierre Séguret",
+      "family_name": "Séguret",
+      "name_idref": "Séguret, Jean-Pierre",
+      "identifiers": {
+        "idref": "24345371X",
+        "persee": "172322",
+        "wikidata": "Q138572649"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002025",
+      "name": "Anne Vérot-Bourrély",
+      "family_name": "Vérot-Bourrély",
+      "name_idref": "Vérot-Bourrély, Anne",
+      "identifiers": {
+        "idref": "243458541",
+        "persee": "174365",
+        "wikidata": "Q138572709"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002026",
+      "name": "Véronique Zwald",
+      "family_name": "Zwald",
+      "name_idref": "Zwald, Véronique",
+      "identifiers": {
+        "idref": "243499833",
+        "persee": "175810",
+        "wikidata": "Q139488548"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002027",
+      "name": "Michèle Vichy",
+      "family_name": "Vichy",
+      "name_idref": "Vichy, Michèle",
+      "identifiers": {
+        "idref": "243503466",
+        "persee": "251516",
+        "wikidata": "Q138572711"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002028",
+      "name": "Annick Thuet",
+      "family_name": "Thuet",
+      "name_idref": "Thuet, Annick",
+      "identifiers": {
+        "idref": "243506937",
+        "persee": "146184",
+        "wikidata": "Q138572680"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002029",
+      "name": "Michel Sireix",
+      "family_name": "Sireix",
+      "name_idref": "Sireix, Michel (19..-....)",
+      "identifiers": {
+        "idref": "243511167",
+        "persee": "197595",
+        "wikidata": "Q138572660"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002030",
+      "name": "Zinedine Sekhari",
+      "family_name": "Sekhari",
+      "name_idref": "Sekhari, Zinedine",
+      "identifiers": {
+        "idref": "243512228",
+        "persee": "173945",
+        "wikidata": "Q138572652"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002031",
+      "name": "Elvyre Royet",
+      "family_name": "Royet",
+      "name_idref": "Royet, Elvyre",
+      "identifiers": {
+        "idref": "243514980",
+        "persee": "198005",
+        "wikidata": "Q138572632"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002032",
+      "name": "René Liabeuf",
+      "family_name": "Liabeuf",
+      "name_idref": "Liabeuf, René",
+      "identifiers": {
+        "idref": "243534744",
+        "persee": "203674",
+        "wikidata": "Q138572455"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002033",
+      "name": "David Labadie",
+      "family_name": "Labadie",
+      "name_idref": "Labadie, David",
+      "identifiers": {
+        "idref": "243537948",
+        "persee": "172957",
+        "wikidata": "Q138572390"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002034",
+      "name": "Paul Garczynski",
+      "family_name": "Garczynski",
+      "name_idref": "Garczynski, Paul",
+      "identifiers": {
+        "idref": "243550243",
+        "persee": "225224",
+        "wikidata": "Q138572300"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002035",
+      "name": "Jean Foucras",
+      "family_name": "Foucras",
+      "name_idref": "Foucras, Jean",
+      "identifiers": {
+        "idref": "243551762",
+        "persee": "228483",
+        "wikidata": "Q138572275"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002036",
+      "name": "Eline Deweirdt",
+      "family_name": "Deweirdt",
+      "name_idref": "Deweirdt, Eline",
+      "identifiers": {
+        "idref": "243557353",
+        "persee": "197998",
+        "wikidata": "Q138572229"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002037",
+      "name": "Pierre-Michel Decombeix",
+      "family_name": "Decombeix",
+      "name_idref": "Decombeix, Pierre-Michel",
+      "identifiers": {
+        "idref": "243559437",
+        "persee": "160335",
+        "wikidata": "Q138572209"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002038",
+      "name": "Yolande Davreu",
+      "family_name": "Davreu",
+      "name_idref": "Davreu, Yolande",
+      "identifiers": {
+        "idref": "243559844",
+        "persee": "172267",
+        "wikidata": "Q138572205"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002039",
+      "name": "Christine Canat",
+      "family_name": "Canat",
+      "name_idref": "Canat, Christine",
+      "identifiers": {
+        "idref": "243566700",
+        "persee": "690048",
+        "wikidata": "Q139487850"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002040",
+      "name": "Frédéric Broes",
+      "family_name": "Broes",
+      "name_idref": "Broes, Frédéric (géoarchéologue)",
+      "identifiers": {
+        "idref": "243568304",
+        "persee": "287056",
+        "wikidata": "Q138572126",
+        "idhal": "frederic-broes",
+        "orcid": "0000-0002-1588-6030"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002041",
+      "name": "Frédéric Kliesch",
+      "family_name": "Kliesch",
+      "name_idref": "Kliesch, Frédéric",
+      "identifiers": {
+        "idref": "243730284",
+        "wikidata": "Q138572387",
+        "idhal": "frederic-kliesch"
       },
       "contributions_count": 0,
       "name_variants": []
