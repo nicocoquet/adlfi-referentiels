@@ -35,7 +35,8 @@ class TestPersonnesIndependant(unittest.TestCase):
         self.assertEqual(verifier.verify_personnes(ref="61f167c569573afd3e2e4d5c25bab8ff249f0cbe"), set(verifier.PERSONNES_HIST08_35_BLOBS))
         self.assertEqual(verifier.verify_personnes(ref="fed985cbd86d69f16984fd2a9ec9fb02ba271198"), set(verifier.PERSONNES_HIST08_36_BLOBS))
         self.assertEqual(verifier.verify_personnes(ref="ef0264d51adc1ae61c05efe956ae7324f781001f"), set(verifier.PERSONNES_HIST08_37_BLOBS))
-        self.assertEqual(verifier.verify_personnes(), set(verifier.PERSONNES_HIST08_38_BLOBS))
+        self.assertEqual(verifier.verify_personnes(ref="ad263d755e957dcc06ac27896759a3a52bd62903"), set(verifier.PERSONNES_HIST08_38_BLOBS))
+        self.assertEqual(verifier.verify_personnes(), set(verifier.PERSONNES_HIST08_39_BLOBS))
         self.assertEqual(len(verifier.PERSONNES_CA09_BLOBS), 8)
         with patch.object(verifier, "verify_organismes"):
             self.assertTrue(verifier.manifest_territoires_equal(self.manifest, self.historical))
