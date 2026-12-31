@@ -348,9 +348,9 @@ async function renderWith(optional, status=200, profile=base, functions=null, ed
   assert.deepEqual(collectNodes(monteilAdlfi,'span').filter(x=>x.className==='per-doc-subtitle').map(x=>x.textContent),
     ['Projet collectif de recherche (2020)','Projet collectif de recherche (2019)','Fouille programmée (2011)','Prospection thématique et sondage (2010)','Fouille programmée (2010)','Prospection thématique (2009)','Fouille programmée (2009)','Fouille programmée (2008)','Projet collectif de recherche (2008)']);
 
-  assert.equal(realPeople.totals.authorities,1925);
+  assert.equal(realPeople.totals.authorities,1963);
   assert.equal(realArticles.totals.articles,2434);
-  assert.equal(realArticles.totals.contributions,4316);
+  assert.equal(realArticles.totals.contributions,4354);
   // HIST08.22c : aucune fusion par le nom, chaque homonyme conserve sa contribution.
   const levequeCard=id=>liveCards.children.find(c=>collectNodes(c,'span').some(n=>n.className==='per-identifier'&&n.textContent===id));
   const geophysicien=levequeCard('PER-000468'),prehistorien=levequeCard('PER-001648');
@@ -574,8 +574,8 @@ async function renderWith(optional, status=200, profile=base, functions=null, ed
     return num>=1203 && num<=1402;
   });
   assert.equal(eighthRelations.length,261);
-  assert.equal(eighthRelations.filter(x=>x.role==='auteur').length,239);
-  assert.equal(eighthRelations.filter(x=>x.role==='collaborateur').length,22);
+  assert.equal(eighthRelations.filter(x=>x.role==='auteur').length,237);
+  assert.equal(eighthRelations.filter(x=>x.role==='collaborateur').length,24);
   const eighthFirst=liveCards.children.find(x=>collectText(x).includes('PER-001203'));
   const eighthLast=liveCards.children.find(x=>collectText(x).includes('PER-001402'));
   assert.ok(eighthFirst && eighthLast,'Les autorités extrêmes du huitième lot doivent apparaître');
@@ -694,7 +694,7 @@ async function renderWith(optional, status=200, profile=base, functions=null, ed
     ['heurist:1519:73:437',[['PER-000543',2],[conges.id,3]]],
     ['heurist:1519:73:919',[['PER-000566',1],['PER-000848',2],['PER-001389',3],[rossi.id,4],[steiner.id,5]]]
   ])assert.deepEqual(realArticles.contributions.filter(x=>x.article_id===aid).sort((a,b)=>a.position_in_role-b.position_in_role).map(x=>[x.person_id,x.position_in_role]),expected);
-  const lot34=realPeople.authorities.slice(1884);
+  const lot34=realPeople.authorities.slice(1884,1925);
   assert.equal(lot34.length,41);
   for(const person of lot34){
     const card=levequeCard(person.id);
@@ -710,14 +710,32 @@ async function renderWith(optional, status=200, profile=base, functions=null, ed
   }
   const kohn=lot34.find(x=>x.name==='Alison Kohn');
   assert.deepEqual(kohn.identifiers,{idref:'243538898',persee:'223673'});
-  const order34={"heurist:1519:73:505": [["PER-000359", "auteur", 1], ["PER-001187", "auteur", 2], ["PER-001351", "collaborateur", 1], ["PER-000663", "collaborateur", 3], ["PER-001184", "collaborateur", 4], ["PER-000835", "collaborateur", 6], ["PER-000713", "collaborateur", 7], ["PER-000724", "collaborateur", 8], ["PER-001901", "collaborateur", 9], ["PER-001198", "collaborateur", 10], ["PER-001073", "collaborateur", 11], ["PER-000542", "collaborateur", 12]], "heurist:1519:73:37565": [["PER-000471", "auteur", 2], ["PER-000832", "collaborateur", 1], ["PER-000418", "collaborateur", 2], ["PER-000106", "collaborateur", 4], ["PER-000107", "collaborateur", 5], ["PER-001518", "collaborateur", 6], ["PER-001895", "collaborateur", 8], ["PER-001925", "collaborateur", 9], ["PER-001380", "collaborateur", 10], ["PER-000819", "collaborateur", 12], ["PER-001908", "collaborateur", 13], ["PER-000075", "collaborateur", 14], ["PER-001012", "collaborateur", 15], ["PER-000671", "collaborateur", 16]]};
+  const order34={"heurist:1519:73:505": [["PER-000359", "auteur", 1], ["PER-001187", "auteur", 2], ["PER-001351", "collaborateur", 1], ["PER-000663", "collaborateur", 3], ["PER-001184", "collaborateur", 4], ["PER-000835", "collaborateur", 6], ["PER-000713", "collaborateur", 7], ["PER-000724", "collaborateur", 8], ["PER-001901", "collaborateur", 9], ["PER-001198", "collaborateur", 10], ["PER-001073", "collaborateur", 11], ["PER-000542", "collaborateur", 12], ["PER-001951", "collaborateur", 5]], "heurist:1519:73:37565": [["PER-000471", "auteur", 2], ["PER-000832", "collaborateur", 1], ["PER-000418", "collaborateur", 2], ["PER-000106", "collaborateur", 4], ["PER-000107", "collaborateur", 5], ["PER-001518", "collaborateur", 6], ["PER-001895", "collaborateur", 8], ["PER-001925", "collaborateur", 9], ["PER-001380", "collaborateur", 10], ["PER-000819", "collaborateur", 12], ["PER-001908", "collaborateur", 13], ["PER-000075", "collaborateur", 14], ["PER-001012", "collaborateur", 15], ["PER-000671", "collaborateur", 16], ["PER-001938", "collaborateur", 17]]};
   for(const [aid,expected] of Object.entries(order34)){
     const norm=xs=>xs.map(x=>JSON.stringify(x)).sort();
     assert.deepEqual(norm(realArticles.contributions.filter(x=>x.article_id===aid).map(x=>[x.person_id,x.role,x.position_in_role])),norm(expected));
   }
   assert.equal(lot34.find(x=>x.name==='Jean-François Guéguen').identifiers.idref,'302241930');
   assert.ok(realArticles.contributions.some(x=>x.person_id==='PER-001925'&&x.article_id==='heurist:1519:73:37565'&&x.role==='collaborateur'&&x.position_in_role===9));
-  console.log('OK : interface réelle '      +realPeople.totals.authorities+' PER / '+displayContributions+
-              ' contributions, lots Heurist conservés, HIST08.28/29/30/31/32/33/34 et références sans URL');
+  const lot35=realPeople.authorities.slice(1925);
+  assert.equal(lot35.length,38);
+  for(const person of lot35){
+    const card=levequeCard(person.id);
+    assert.ok(card,'Nouveau cartouche absent : '+person.id);
+    assert.ok(collectNodes(card,'a').some(x=>x.href==='https://www.idref.fr/'+person.identifiers.idref));
+    assert.equal(realArticles.contributions.filter(x=>x.person_id===person.id).length,1);
+    assert.doesNotMatch(collectText(card),/Consulter les notices AdlFI/);
+  }
+  for(const [name,url] of [["Benjamin Saint-Jean-Vitus", "https://cv.hal.science/benjamin-saint-jean-vitus"], ["Laurent Chrzanovski", "https://orcid.org/0000-0002-1554-6538"], ["Sabine Panzram", "https://orcid.org/0000-0002-5722-7869"], ["Sophie Martin", "https://www.persee.fr/authority/224705"], ["Tomoo Mukai", "https://orcid.org/0000-0002-5918-6992"]]){
+    const person=lot35.find(x=>x.name===name);
+    assert.ok(person,name);
+    assert.ok(collectNodes(levequeCard(person.id),'a').some(x=>x.href===url),name);
+  }
+  assert.ok(!realPeople.authorities.some(x=>['Louis Clanché','Stéphane Gaillot'].includes(x.name)));
+  const gergovie=[["PER-000153", "auteur", 1], ["PER-000173", "collaborateur", 1], ["PER-001889", "collaborateur", 2], ["PER-000358", "collaborateur", 3], ["PER-001323", "collaborateur", 4], ["PER-001960", "collaborateur", 5], ["PER-001831", "collaborateur", 6], ["PER-000610", "collaborateur", 8], ["PER-000630", "collaborateur", 9], ["PER-000472", "collaborateur", 10], ["PER-000245", "collaborateur", 11], ["PER-000659", "collaborateur", 12], ["PER-000180", "collaborateur", 13], ["PER-001962", "collaborateur", 14], ["PER-001252", "collaborateur", 16]];
+  const norm35=xs=>xs.map(x=>JSON.stringify(x)).sort();
+  assert.deepEqual(norm35(realArticles.contributions.filter(x=>x.article_id==='heurist:1519:73:494').map(x=>[x.person_id,x.role,x.position_in_role])),norm35(gergovie));
+  console.log('OK : interface réelle '       +realPeople.totals.authorities+' PER / '+displayContributions+
+              ' contributions, lots Heurist conservés, HIST08.28/29/30/31/32/33/34/35 et références sans URL');
 
 })().catch(err=>{console.error(err);process.exitCode=1;});
