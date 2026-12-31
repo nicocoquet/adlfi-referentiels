@@ -2,12 +2,12 @@
   "schema_version": "0.1.0",
   "dataset": "adlfi-referentiels/personnes-articles",
   "publication_status": "PUBLIC_PILOT",
-  "scope_note": "Corpus bibliographique pilote non exhaustif de Gallia et Gallia Préhistoire, export Heurist du 27 novembre 2026.",
+  "scope_note": "Corpus bibliographique pilote non exhaustif de Gallia et Gallia Préhistoire, export Heurist du 27 novembre 2026 ; complément éditorial documenté hors Heurist (HIST08.34).",
   "source_sha256": "de44407287e2f85132338119354924458320b2dd90cfd4ac30b8b4ee6c44c051",
   "totals": {
     "articles": 2434,
-    "contributions": 4275,
-    "authorities": 1753
+    "contributions": 4316,
+    "authorities": 1794
   },
   "articles": [
     {
@@ -27713,20 +27713,20 @@
     {
       "article_id": "heurist:1519:73:37565",
       "person_id": "PER-000106",
-      "role": "auteur",
-      "position_in_role": 7
+      "role": "collaborateur",
+      "position_in_role": 4
     },
     {
       "article_id": "heurist:1519:73:37565",
       "person_id": "PER-000107",
-      "role": "auteur",
-      "position_in_role": 8
+      "role": "collaborateur",
+      "position_in_role": 5
     },
     {
       "article_id": "heurist:1519:73:37565",
       "person_id": "PER-000075",
-      "role": "auteur",
-      "position_in_role": 16
+      "role": "collaborateur",
+      "position_in_role": 14
     },
     {
       "article_id": "heurist:1519:73:1562",
@@ -32939,8 +32939,8 @@
     {
       "article_id": "heurist:1519:73:37565",
       "person_id": "PER-000418",
-      "role": "auteur",
-      "position_in_role": 5
+      "role": "collaborateur",
+      "position_in_role": 2
     },
     {
       "article_id": "heurist:1519:73:395",
@@ -34158,7 +34158,7 @@
       "article_id": "heurist:1519:73:505",
       "person_id": "PER-000359",
       "role": "auteur",
-      "position_in_role": 6
+      "position_in_role": 1
     },
     {
       "article_id": "heurist:1519:73:639",
@@ -36233,8 +36233,8 @@
     {
       "article_id": "heurist:1519:73:505",
       "person_id": "PER-000542",
-      "role": "auteur",
-      "position_in_role": 5
+      "role": "collaborateur",
+      "position_in_role": 12
     },
     {
       "article_id": "heurist:1519:73:269",
@@ -38214,7 +38214,7 @@
       "article_id": "heurist:1519:73:37565",
       "person_id": "PER-000471",
       "role": "auteur",
-      "position_in_role": 3
+      "position_in_role": 2
     },
     {
       "article_id": "heurist:1519:73:42125",
@@ -39239,20 +39239,20 @@
     {
       "article_id": "heurist:1519:73:505",
       "person_id": "PER-000724",
-      "role": "auteur",
-      "position_in_role": 1
+      "role": "collaborateur",
+      "position_in_role": 8
     },
     {
       "article_id": "heurist:1519:73:505",
       "person_id": "PER-000663",
-      "role": "auteur",
-      "position_in_role": 10
+      "role": "collaborateur",
+      "position_in_role": 3
     },
     {
       "article_id": "heurist:1519:73:505",
       "person_id": "PER-000713",
-      "role": "auteur",
-      "position_in_role": 14
+      "role": "collaborateur",
+      "position_in_role": 7
     },
     {
       "article_id": "heurist:1519:73:924",
@@ -39377,8 +39377,8 @@
     {
       "article_id": "heurist:1519:73:37565",
       "person_id": "PER-000671",
-      "role": "auteur",
-      "position_in_role": 18
+      "role": "collaborateur",
+      "position_in_role": 16
     },
     {
       "article_id": "heurist:1519:73:359",
@@ -42845,8 +42845,8 @@
     {
       "article_id": "heurist:1519:73:505",
       "person_id": "PER-000835",
-      "role": "auteur",
-      "position_in_role": 13
+      "role": "collaborateur",
+      "position_in_role": 6
     },
     {
       "article_id": "heurist:1519:73:924",
@@ -43049,14 +43049,14 @@
     {
       "article_id": "heurist:1519:73:37565",
       "person_id": "PER-000832",
-      "role": "auteur",
-      "position_in_role": 4
+      "role": "collaborateur",
+      "position_in_role": 1
     },
     {
       "article_id": "heurist:1519:73:37565",
       "person_id": "PER-000819",
-      "role": "auteur",
-      "position_in_role": 14
+      "role": "collaborateur",
+      "position_in_role": 12
     },
     {
       "article_id": "heurist:1519:73:4030",
@@ -46289,26 +46289,26 @@
     {
       "article_id": "heurist:1519:73:505",
       "person_id": "PER-001198",
-      "role": "auteur",
-      "position_in_role": 3
+      "role": "collaborateur",
+      "position_in_role": 10
     },
     {
       "article_id": "heurist:1519:73:505",
       "person_id": "PER-001073",
-      "role": "auteur",
-      "position_in_role": 4
+      "role": "collaborateur",
+      "position_in_role": 11
     },
     {
       "article_id": "heurist:1519:73:505",
       "person_id": "PER-001187",
       "role": "auteur",
-      "position_in_role": 7
+      "position_in_role": 2
     },
     {
       "article_id": "heurist:1519:73:505",
       "person_id": "PER-001184",
-      "role": "auteur",
-      "position_in_role": 11
+      "role": "collaborateur",
+      "position_in_role": 4
     },
     {
       "article_id": "heurist:1519:73:1417",
@@ -46565,8 +46565,8 @@
     {
       "article_id": "heurist:1519:73:37565",
       "person_id": "PER-001012",
-      "role": "auteur",
-      "position_in_role": 17
+      "role": "collaborateur",
+      "position_in_role": 15
     },
     {
       "article_id": "heurist:1519:73:3188",
@@ -48503,8 +48503,8 @@
     {
       "article_id": "heurist:1519:73:505",
       "person_id": "PER-001351",
-      "role": "auteur",
-      "position_in_role": 8
+      "role": "collaborateur",
+      "position_in_role": 1
     },
     {
       "article_id": "heurist:1519:73:875",
@@ -48623,8 +48623,8 @@
     {
       "article_id": "heurist:1519:73:37565",
       "person_id": "PER-001380",
-      "role": "auteur",
-      "position_in_role": 12
+      "role": "collaborateur",
+      "position_in_role": 10
     },
     {
       "article_id": "heurist:1519:73:1325",
@@ -50807,8 +50807,8 @@
     {
       "article_id": "heurist:1519:73:37565",
       "person_id": "PER-001518",
-      "role": "auteur",
-      "position_in_role": 9
+      "role": "collaborateur",
+      "position_in_role": 6
     },
     {
       "article_id": "heurist:1519:73:42719",
@@ -52435,6 +52435,252 @@
       "person_id": "PER-001884",
       "role": "auteur",
       "position_in_role": 3
+    },
+    {
+      "article_id": "heurist:1519:73:373",
+      "person_id": "PER-001885",
+      "role": "auteur",
+      "position_in_role": 4
+    },
+    {
+      "article_id": "heurist:1519:73:37847",
+      "person_id": "PER-001886",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:43304",
+      "person_id": "PER-001887",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:43041",
+      "person_id": "PER-001888",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:494",
+      "person_id": "PER-001889",
+      "role": "auteur",
+      "position_in_role": 3
+    },
+    {
+      "article_id": "heurist:1519:73:1193",
+      "person_id": "PER-001890",
+      "role": "auteur",
+      "position_in_role": 4
+    },
+    {
+      "article_id": "heurist:1519:73:807",
+      "person_id": "PER-001891",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:566",
+      "person_id": "PER-001892",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:1273",
+      "person_id": "PER-001893",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:946",
+      "person_id": "PER-001894",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:37565",
+      "person_id": "PER-001895",
+      "role": "collaborateur",
+      "position_in_role": 8
+    },
+    {
+      "article_id": "heurist:1519:73:475",
+      "person_id": "PER-001896",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:245",
+      "person_id": "PER-001897",
+      "role": "auteur",
+      "position_in_role": 14
+    },
+    {
+      "article_id": "heurist:1519:73:1230",
+      "person_id": "PER-001898",
+      "role": "auteur",
+      "position_in_role": 6
+    },
+    {
+      "article_id": "heurist:1519:73:396",
+      "person_id": "PER-001899",
+      "role": "auteur",
+      "position_in_role": 3
+    },
+    {
+      "article_id": "heurist:1519:73:347",
+      "person_id": "PER-001900",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:505",
+      "person_id": "PER-001901",
+      "role": "collaborateur",
+      "position_in_role": 9
+    },
+    {
+      "article_id": "heurist:1519:73:1376",
+      "person_id": "PER-001902",
+      "role": "auteur",
+      "position_in_role": 5
+    },
+    {
+      "article_id": "heurist:1519:73:42762",
+      "person_id": "PER-001903",
+      "role": "auteur",
+      "position_in_role": 3
+    },
+    {
+      "article_id": "heurist:1519:73:42521",
+      "person_id": "PER-001904",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:1319",
+      "person_id": "PER-001905",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:1083",
+      "person_id": "PER-001906",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:610",
+      "person_id": "PER-001907",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:37565",
+      "person_id": "PER-001908",
+      "role": "collaborateur",
+      "position_in_role": 13
+    },
+    {
+      "article_id": "heurist:1519:73:1135",
+      "person_id": "PER-001909",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:37577",
+      "person_id": "PER-001910",
+      "role": "auteur",
+      "position_in_role": 5
+    },
+    {
+      "article_id": "heurist:1519:73:1259",
+      "person_id": "PER-001911",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:1087",
+      "person_id": "PER-001912",
+      "role": "auteur",
+      "position_in_role": 4
+    },
+    {
+      "article_id": "heurist:1519:73:927",
+      "person_id": "PER-001913",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:42900",
+      "person_id": "PER-001914",
+      "role": "auteur",
+      "position_in_role": 4
+    },
+    {
+      "article_id": "heurist:1519:73:1477",
+      "person_id": "PER-001915",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:995",
+      "person_id": "PER-001916",
+      "role": "auteur",
+      "position_in_role": 3
+    },
+    {
+      "article_id": "heurist:1519:73:42721",
+      "person_id": "PER-001917",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:42900",
+      "person_id": "PER-001918",
+      "role": "auteur",
+      "position_in_role": 3
+    },
+    {
+      "article_id": "heurist:1519:73:1465",
+      "person_id": "PER-001919",
+      "role": "auteur",
+      "position_in_role": 1
+    },
+    {
+      "article_id": "heurist:1519:73:1378",
+      "person_id": "PER-001920",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:245",
+      "person_id": "PER-001921",
+      "role": "auteur",
+      "position_in_role": 11
+    },
+    {
+      "article_id": "heurist:1519:73:1124",
+      "person_id": "PER-001922",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:419",
+      "person_id": "PER-001923",
+      "role": "auteur",
+      "position_in_role": 4
+    },
+    {
+      "article_id": "heurist:1519:73:1377",
+      "person_id": "PER-001924",
+      "role": "auteur",
+      "position_in_role": 4
+    },
+    {
+      "article_id": "heurist:1519:73:37565",
+      "person_id": "PER-001925",
+      "role": "collaborateur",
+      "position_in_role": 9
     }
   ]
 }
