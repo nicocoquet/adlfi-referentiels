@@ -34,7 +34,8 @@ class TestJasperPublication(unittest.TestCase):
         self.assertEqual(v.verify_personnes(ref="61f167c569573afd3e2e4d5c25bab8ff249f0cbe"), set(v.PERSONNES_HIST08_35_BLOBS))
         self.assertEqual(v.verify_personnes(ref="fed985cbd86d69f16984fd2a9ec9fb02ba271198"), set(v.PERSONNES_HIST08_36_BLOBS))
         self.assertEqual(v.verify_personnes(ref="ef0264d51adc1ae61c05efe956ae7324f781001f"), set(v.PERSONNES_HIST08_37_BLOBS))
-        self.assertEqual(v.verify_personnes(), set(v.PERSONNES_HIST08_38_BLOBS))
+        self.assertEqual(v.verify_personnes(ref="ad263d755e957dcc06ac27896759a3a52bd62903"), set(v.PERSONNES_HIST08_38_BLOBS))
+        self.assertEqual(v.verify_personnes(), set(v.PERSONNES_HIST08_39_BLOBS))
 
     def test_tampered_interface_refused(self):
         original = Path.read_bytes

@@ -214,7 +214,11 @@ class TestPiloteGalliaV02Publication(unittest.TestCase):
         self.assertGreaterEqual(obj["totals"]["articles"], 337)
         self.assertGreaterEqual(obj["totals"]["contributions"], 473)
         self.assertGreaterEqual(obj["totals"]["authorities"], 193)
-        self.assertEqual(fingerprint(obj["articles"][:337]), ORIGINAL_GALLIA_ARTICLES_SHA256)
+        historique = [dict(a) for a in obj["articles"][:337]]
+        merbes = next(a for a in historique if a["id"] == 'heurist:1519:73:419')
+        self.assertEqual(merbes["title"], "Une cachette d'objets de valeur des années 260 apr. J.-C. dans une villa de la cité des Nerviens (Merbes-le-Château, Belgique)")
+        merbes["title"] = "Une cachette d'objets de valeur des années 60 apr. J.-C. dans une villa de la cité des Nerviens (Merbes-le-Château, Belgique)"
+        self.assertEqual(fingerprint(historique), ORIGINAL_GALLIA_ARTICLES_SHA256)
         # Jalons historiques : HIST08.29 et le correctif HIST08.30 (Alain Turq)
         # sont confrontés au dernier état publié HIST08.31, pas au catalogue courant.
         historical = hist08_29_json("docs/data/personnes-articles.json")["contributions"][:473]

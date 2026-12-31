@@ -4,7 +4,7 @@
   "publication_status": "PUBLIC_PILOT",
   "scope_note": "Catalogue pilote : autorités documentées par AdlFI, les articles de Gallia et Gallia Préhistoire, des attestations institutionnelles ou des fonctions éditoriales de Gallia ; couverture non exhaustive.",
   "totals": {
-    "authorities": 2081,
+    "authorities": 2121,
     "contributions": 1980,
     "notices": 1779
   },
@@ -31329,6 +31329,527 @@
       },
       "contributions_count": 0,
       "name_variants": []
+    },
+    {
+      "id": "PER-002082",
+      "name": "Aline Mathonnière-Plicque",
+      "family_name": "Mathonnière-Plicque",
+      "name_idref": "Mathonnière-Plicque, Aline (1897-1961)",
+      "identifiers": {
+        "idref": "281433232",
+        "wikidata": "Q138572500",
+        "persee": "170976"
+      },
+      "contributions_count": 0,
+      "name_variants": [
+        {
+          "value": "Aline Plicque",
+          "kind": "autre_forme_attestee",
+          "source": "IdRef",
+          "source_id": "https://www.idref.fr/281433232"
+        }
+      ]
+    },
+    {
+      "id": "PER-002083",
+      "name": "Christine Thollon-Pommerol",
+      "family_name": "Thollon-Pommerol",
+      "name_idref": "Thollon-Pommerol, Christine (19..-....)",
+      "identifiers": {
+        "idref": "281434131",
+        "wikidata": "Q138572679",
+        "persee": "174052"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002084",
+      "name": "Koen Deforce",
+      "family_name": "Deforce",
+      "name_idref": "Deforce, Koen (19..-....)",
+      "identifiers": {
+        "idref": "283111437",
+        "orcid": "0000-0003-3075-2564",
+        "wikidata": "Q60093792"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002085",
+      "name": "Karine Roger",
+      "family_name": "Roger",
+      "name_idref": "Roger, Karine (19..-....)",
+      "identifiers": {
+        "idref": "293076820",
+        "wikidata": "Q138784426",
+        "persee": "269547"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002086",
+      "name": "Daniel Rouquette",
+      "family_name": "Rouquette",
+      "name_idref": "Rouquette, Daniel (1928-2008)",
+      "identifiers": {
+        "idref": "293721181",
+        "wikidata": "Q138572625",
+        "persee": "221192"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002087",
+      "name": "Jan Bastiaens",
+      "family_name": "Bastiaens",
+      "name_idref": "Bastiaens, Jan (19..-....)",
+      "identifiers": {
+        "idref": "294113061",
+        "orcid": "0000-0001-5467-4850",
+        "wikidata": "Q138359018"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002088",
+      "name": "André Loppin",
+      "family_name": "Loppin",
+      "name_idref": "Loppin, André (1914-1992 ; archéologue)",
+      "identifiers": {
+        "idref": "294119965",
+        "wikidata": "Q138388453",
+        "persee": "170153"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002089",
+      "name": "Brendan Keely",
+      "family_name": "Keely",
+      "name_idref": "Keely, Brendan (19..-....)",
+      "identifiers": {
+        "idref": "294454942",
+        "orcid": "0000-0002-8560-1862",
+        "wikidata": "Q45348609"
+      },
+      "contributions_count": 0,
+      "name_variants": [
+        {
+          "value": "Brendan John Keely",
+          "kind": "autre_forme_attestee",
+          "source": "ORCID",
+          "source_id": "https://orcid.org/0000-0002-8560-1862"
+        }
+      ]
+    },
+    {
+      "id": "PER-002090",
+      "name": "Jean-Louis Tainturier",
+      "family_name": "Tainturier",
+      "name_idref": "Tainturier, Jean-Louis (19..-....)",
+      "identifiers": {
+        "idref": "295017651",
+        "wikidata": "Q138572665",
+        "persee": "172405"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002091",
+      "name": "Jean-Paul Noldin",
+      "family_name": "Noldin",
+      "name_idref": "Noldin, Jean-Paul (19..-....)",
+      "identifiers": {
+        "idref": "295017686",
+        "wikidata": "Q111302640",
+        "persee": "218510"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002092",
+      "name": "Hans De Klijn",
+      "family_name": "De Klijn",
+      "name_idref": "Klijn, Hans De (19..-....)",
+      "identifiers": {
+        "idref": "295017724",
+        "wikidata": "Q138572211",
+        "persee": "275788"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002093",
+      "name": "Jean-Jacques Girardot",
+      "family_name": "Girardot",
+      "name_idref": "Girardot, Jean-Jacques (1948-.... ; économiste)",
+      "identifiers": {
+        "idref": "295017740",
+        "wikidata": "Q138572318",
+        "persee": "335566"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002094",
+      "name": "Odette Lapeyre",
+      "family_name": "Lapeyre",
+      "name_idref": "Lapeyre, Odette (19..-....)",
+      "identifiers": {
+        "idref": "295017767",
+        "wikidata": "Q138572405",
+        "persee": "171837"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002095",
+      "name": "Franck Gama",
+      "family_name": "Gama",
+      "name_idref": "Gama, Franck (19..-.... ; archéologue)",
+      "identifiers": {
+        "idref": "035259930",
+        "idhal": "franck-gama"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002096",
+      "name": "Romuald Ferrette",
+      "family_name": "Ferrette",
+      "name_idref": "Ferrette, Romuald (1972-.... ; archéologue)",
+      "identifiers": {
+        "idref": "073754625",
+        "idhal": "romuald-ferrette"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002097",
+      "name": "François Berthelot",
+      "family_name": "Berthelot",
+      "name_idref": "Berthelot, Francois (1957-2017)",
+      "identifiers": {
+        "idref": "079606725",
+        "wikidata": "Q138572081"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002098",
+      "name": "Sonja Willems",
+      "family_name": "Willems",
+      "name_idref": "Willems, Sonja (19..-....)",
+      "identifiers": {
+        "idref": "086808036",
+        "persee": "1663201"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002099",
+      "name": "Elly N.A. Heirbaut",
+      "family_name": "Heirbaut",
+      "name_idref": "Heirbaut, Elly (19..-....)",
+      "identifiers": {
+        "idref": "087766450",
+        "wikidata": "Q138572350"
+      },
+      "contributions_count": 0,
+      "name_variants": [
+        {
+          "value": "Elly Heirbaut",
+          "kind": "autre_forme_attestee",
+          "source": "IdRef",
+          "source_id": "https://www.idref.fr/087766450"
+        }
+      ]
+    },
+    {
+      "id": "PER-002100",
+      "name": "Nathalie Bloch",
+      "family_name": "Bloch",
+      "name_idref": "Bloch, Nathalie (19..-....)",
+      "identifiers": {
+        "idref": "110438183",
+        "persee": "252805"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002101",
+      "name": "Stéphanie Wicha",
+      "family_name": "Wicha",
+      "name_idref": "Wicha, Stéphanie (1968-.... ; xylologue)",
+      "identifiers": {
+        "idref": "111546397",
+        "wikidata": "Q138572719"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002102",
+      "name": "Sonia Antonelli",
+      "family_name": "Antonelli",
+      "name_idref": "Antonelli, Sonia (1976-....)",
+      "identifiers": {
+        "idref": "144298325",
+        "wikidata": "Q111532966"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002103",
+      "name": "Sophie Coadic",
+      "family_name": "Coadic",
+      "name_idref": "Coadic, Sophie (1980-....)",
+      "identifiers": {
+        "idref": "155279173",
+        "wikidata": "Q138572175"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002104",
+      "name": "Bernard-Noël Chagny",
+      "family_name": "Chagny",
+      "name_idref": "Chagny, Bernard Noël",
+      "identifiers": {
+        "idref": "155607561",
+        "persee": "269317"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002105",
+      "name": "Sébastien Chevrier",
+      "family_name": "Chevrier",
+      "name_idref": "Chevrier, Sébastien (19..-....)",
+      "identifiers": {
+        "idref": "160554780",
+        "idhal": "sebastien-chevrier"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002106",
+      "name": "Christophe Henny",
+      "family_name": "Henny",
+      "name_idref": "Henny, Christophe (19..-....)",
+      "identifiers": {
+        "idref": "17062255X",
+        "wikidata": "Q138572352"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002107",
+      "name": "Marine Laforge",
+      "family_name": "Laforge",
+      "name_idref": "Laforge, Marine (1983-....)",
+      "identifiers": {
+        "idref": "17226877X",
+        "orcid": "0000-0002-1815-7394"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002108",
+      "name": "Stephan Naji",
+      "family_name": "Naji",
+      "name_idref": "Naji, Stephan (19..-....)",
+      "identifiers": {
+        "idref": "17683849X",
+        "orcid": "0000-0003-1396-3204"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002109",
+      "name": "Delphine Champeaux",
+      "family_name": "Champeaux",
+      "name_idref": "Champeaux, Delphine (19..-....)",
+      "identifiers": {
+        "idref": "177108320",
+        "idhal": "delphine-champeaux"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002110",
+      "name": "Nicolas Authom",
+      "family_name": "Authom",
+      "name_idref": "Authom, Nicolas",
+      "identifiers": {
+        "idref": "182665283",
+        "wikidata": "Q138572048"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002111",
+      "name": "Thomas Le Dreff",
+      "family_name": "Le Dreff",
+      "name_idref": "Le Dreff, Thomas (1987-....)",
+      "identifiers": {
+        "idref": "193304023",
+        "idhal": "thomas-le-dreff"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002112",
+      "name": "Mathias Higelin",
+      "family_name": "Higelin",
+      "name_idref": "Higelin, Mathias (1980-....)",
+      "identifiers": {
+        "idref": "203999339",
+        "wikidata": "Q133689578"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002113",
+      "name": "Damien Tourgon",
+      "family_name": "Tourgon",
+      "name_idref": "Tourgon, Damien",
+      "identifiers": {
+        "idref": "225635704",
+        "wikidata": "Q138572685"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002114",
+      "name": "Marlène Aubin",
+      "family_name": "Aubin",
+      "name_idref": "Aubin, Marlène (19..-....)",
+      "identifiers": {
+        "idref": "23135102X",
+        "wikidata": "Q138572046"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002115",
+      "name": "Ambroise Lassalle",
+      "family_name": "Lassalle",
+      "name_idref": "Lassalle, Ambroise (19..-....)",
+      "identifiers": {
+        "idref": "240861000",
+        "wikidata": "Q138572413"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002116",
+      "name": "Carole Fondeville",
+      "family_name": "Fondeville",
+      "name_idref": "Fondeville, Carole (19..-....)",
+      "identifiers": {
+        "idref": "243552025",
+        "persee": "386662"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002117",
+      "name": "Sabine Baccega",
+      "family_name": "Baccega",
+      "name_idref": "Baccega, Sabine",
+      "identifiers": {
+        "idref": "243575238",
+        "persee": "691735"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002118",
+      "name": "Natasja De Winter",
+      "family_name": "De Winter",
+      "name_idref": "De Winter, Natasja (19..-....)",
+      "identifiers": {
+        "idref": "249880229",
+        "wikidata": "Q138572230"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002119",
+      "name": "Jacques Monnier",
+      "family_name": "Monnier",
+      "name_idref": "Monnier, Jacques (1969-....)",
+      "identifiers": {
+        "idref": "255429207",
+        "wikidata": "Q138572523"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002120",
+      "name": "Jean-Yves Lelièvre",
+      "family_name": "Lelièvre",
+      "name_idref": "Lelièvre, Jean-Yves (19..-....)",
+      "identifiers": {
+        "idref": "259316776",
+        "wikidata": "Q138572437"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002121",
+      "name": "Ariadna Nieto Espinet",
+      "family_name": "Nieto Espinet",
+      "name_idref": "Nieto-Espinet, Ariadna (19..-....)",
+      "identifiers": {
+        "idref": "26367990X",
+        "wikidata": "Q138772789"
+      },
+      "contributions_count": 0,
+      "name_variants": [
+        {
+          "value": "Ariadna Nieto-Espinet",
+          "kind": "variante_graphique",
+          "source": "IdRef",
+          "source_id": "https://www.idref.fr/26367990X"
+        }
+      ]
     }
   ],
   "contributions": [
