@@ -4,7 +4,7 @@
   "publication_status": "PUBLIC_PILOT",
   "scope_note": "Catalogue pilote : autorités documentées par AdlFI, les articles de Gallia et Gallia Préhistoire, des attestations institutionnelles ou des fonctions éditoriales de Gallia ; couverture non exhaustive.",
   "totals": {
-    "authorities": 1925,
+    "authorities": 1963,
     "contributions": 1980,
     "notices": 1779
   },
@@ -29225,6 +29225,535 @@
       "name_idref": "",
       "identifiers": {
         "idref": "302241930"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001926",
+      "name": "Benjamin Saint-Jean-Vitus",
+      "family_name": "Saint-Jean-Vitus",
+      "name_idref": "Saint Jean Vitus, Benjamin (19..-.... ; archéologue)",
+      "identifiers": {
+        "idref": "055665993",
+        "persee": "449379",
+        "orcid": "0000-0001-9885-7181",
+        "idhal": "benjamin-saint-jean-vitus"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001927",
+      "name": "Ariane Bourgeois",
+      "family_name": "Bourgeois",
+      "name_idref": "Bourgeois, Ariane (1942-....)",
+      "identifiers": {
+        "idref": "056839758",
+        "persee": "253483",
+        "wikidata": "Q55622213"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001928",
+      "name": "Philippe Gandel",
+      "family_name": "Gandel",
+      "name_idref": "Gandel, Philippe (archéologue)",
+      "identifiers": {
+        "idref": "05757278X",
+        "wikidata": "Q138572296",
+        "idhal": "philippe-gandel"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001929",
+      "name": "Brigitte De Luca",
+      "family_name": "De Luca",
+      "name_idref": "Luca, Brigitte de",
+      "identifiers": {
+        "idref": "057770298",
+        "persee": "172849",
+        "wikidata": "Q138572217"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001930",
+      "name": "François Boyer",
+      "family_name": "Boyer",
+      "name_idref": "Boyer, François (19..-.... ; professeur de géologie)",
+      "identifiers": {
+        "idref": "059436646",
+        "persee": "175815",
+        "wikidata": "Q139488050"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001931",
+      "name": "Gabriel Vial",
+      "family_name": "Vial",
+      "name_idref": "Vial, Gabriel (1917-2005)",
+      "identifiers": {
+        "idref": "060358440",
+        "persee": "173448",
+        "wikidata": "Q55773028"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001932",
+      "name": "Laurent Chrzanovski",
+      "family_name": "Chrzanovski",
+      "name_idref": "Chrzanovski, Laurent (1973-....)",
+      "identifiers": {
+        "idref": "060616709",
+        "bnf": "cb14480311j",
+        "wikidata": "Q133639953",
+        "orcid": "0000-0002-1554-6538"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001933",
+      "name": "Jean-Philippe Bouvet",
+      "family_name": "Bouvet",
+      "name_idref": "Bouvet, Jean-Philippe (19..-.... ; conservateur du patrimoine)",
+      "identifiers": {
+        "idref": "061088862",
+        "persee": "159192",
+        "wikidata": "Q138572121"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001934",
+      "name": "Patrice Wahlen",
+      "family_name": "Wahlen",
+      "name_idref": "Wahlen, Patrice (1955-.... ; enseignant)",
+      "identifiers": {
+        "idref": "06701383X",
+        "persee": "198002",
+        "wikidata": "Q138572717"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001935",
+      "name": "Richard Prudhomme",
+      "family_name": "Prudhomme",
+      "name_idref": "Prudhomme, Richard (illustrateur)",
+      "identifiers": {
+        "idref": "067117031",
+        "persee": "222604",
+        "wikidata": "Q138572588"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001936",
+      "name": "Sabine Panzram",
+      "family_name": "Panzram",
+      "name_idref": "Panzram, Sabine (1970-....)",
+      "identifiers": {
+        "idref": "06875776X",
+        "bnf": "cb14577262t",
+        "wikidata": "Q27666668",
+        "orcid": "0000-0002-5722-7869"
+      },
+      "contributions_count": 0,
+      "name_variants": [
+        {
+          "value": "Sabina Panzram",
+          "kind": "autre_forme_attestee",
+          "source": "https://www.idref.fr/06875776X"
+        }
+      ]
+    },
+    {
+      "id": "PER-001937",
+      "name": "Hélène Bruneton",
+      "family_name": "Bruneton",
+      "name_idref": "Bruneton, Hélène (1972-... ; géographe)",
+      "identifiers": {
+        "idref": "068868103",
+        "persee": "224371",
+        "wikidata": "Q138572130"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001938",
+      "name": "Carole Vissac",
+      "family_name": "Vissac",
+      "name_idref": "Vissac, Carole (géoarchéologue)",
+      "identifiers": {
+        "idref": "070319669",
+        "persee": "223405",
+        "wikidata": "Q125330644"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001939",
+      "name": "Jeanne Gautier",
+      "family_name": "Gautier",
+      "name_idref": "Gautier, Jeanne",
+      "identifiers": {
+        "idref": "070351686",
+        "persee": "397308",
+        "wikidata": "Q138572309"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001940",
+      "name": "Monique Le Nézet-Célestin",
+      "family_name": "Le Nézet-Célestin",
+      "name_idref": "Le Nézet-Célestin, Monique",
+      "identifiers": {
+        "idref": "071589589",
+        "persee": "236051",
+        "wikidata": "Q138572442"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001941",
+      "name": "Michel Thinon",
+      "family_name": "Thinon",
+      "name_idref": "Thinon, Michel",
+      "identifiers": {
+        "idref": "072297905",
+        "persee": "162488",
+        "wikidata": "Q138572676"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001942",
+      "name": "Gilbert Hallier",
+      "family_name": "Hallier",
+      "name_idref": "Hallier, Gilbert (1923-2010)",
+      "identifiers": {
+        "idref": "074215604",
+        "persee": "229667",
+        "wikidata": "Q55620813"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001943",
+      "name": "Sophie Galland",
+      "family_name": "Galland",
+      "name_idref": "Galland, Sophie (19..-....)",
+      "identifiers": {
+        "idref": "074333550",
+        "wikidata": "Q138572295",
+        "idhal": "sophie-galland-crety"
+      },
+      "contributions_count": 0,
+      "name_variants": [
+        {
+          "value": "Sophie Galland-Crety",
+          "kind": "autre_forme_attestee",
+          "source": "https://cv.hal.science/sophie-galland-crety"
+        }
+      ]
+    },
+    {
+      "id": "PER-001944",
+      "name": "Alain Leday",
+      "family_name": "Leday",
+      "name_idref": "Leday, Alain",
+      "identifiers": {
+        "idref": "074572156",
+        "persee": "397137",
+        "wikidata": "Q138572429"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001945",
+      "name": "Jules Boudou",
+      "family_name": "Boudou",
+      "name_idref": "Boudou, Jules",
+      "identifiers": {
+        "idref": "074726129",
+        "persee": "170984",
+        "wikidata": "Q138572115"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001946",
+      "name": "Sophie Martin",
+      "family_name": "Martin",
+      "name_idref": "Martin, Sophie (1973-.... ; malacologue)",
+      "identifiers": {
+        "idref": "081883412",
+        "orcid": "0009-0004-6650-0523",
+        "idhal": "sophie-martin",
+        "persee": "224705"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001947",
+      "name": "Pierre-Christian Blin",
+      "family_name": "Blin",
+      "name_idref": "Blin, Pierre-Christian (1925-1990)",
+      "identifiers": {
+        "idref": "083869069",
+        "persee": "170854",
+        "wikidata": "Q139488659"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001948",
+      "name": "Jason Wood",
+      "family_name": "Wood",
+      "name_idref": "Wood, Jason (1959-.... ; archéologue)",
+      "identifiers": {
+        "idref": "085492361",
+        "persee": "197827",
+        "wikidata": "Q47543334"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001949",
+      "name": "Enrique Vega",
+      "family_name": "Vega",
+      "name_idref": "Vega, Enrique (1975-.... ; Ingénieur en archéométrie)",
+      "identifiers": {
+        "idref": "085497541",
+        "persee": "254847",
+        "wikidata": "Q138572701"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001950",
+      "name": "Patrick Reynaud",
+      "family_name": "Reynaud",
+      "name_idref": "Reynaud, Patrick (19..-....)",
+      "identifiers": {
+        "idref": "086970143",
+        "persee": "618905",
+        "wikidata": "Q88064482"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001951",
+      "name": "Tomoo Mukai",
+      "family_name": "Mukai",
+      "name_idref": "Mukai, Tomoo (1970-....)",
+      "identifiers": {
+        "idref": "086970348",
+        "persee": "398483",
+        "wikidata": "Q133653070",
+        "orcid": "0000-0002-5918-6992"
+      },
+      "contributions_count": 0,
+      "name_variants": [
+        {
+          "value": "Tomoo Mukaï",
+          "kind": "autre_forme_attestee",
+          "source": "https://www.idref.fr/services/biblio/086970348.xml"
+        }
+      ]
+    },
+    {
+      "id": "PER-001952",
+      "name": "Marie-Geneviève Colin",
+      "family_name": "Colin",
+      "name_idref": "Colin, Marie-Geneviève (1959-....)",
+      "identifiers": {
+        "idref": "087542323",
+        "persee": "274122",
+        "wikidata": "Q55621714"
+      },
+      "contributions_count": 0,
+      "name_variants": [
+        {
+          "value": "Marie-Geneviève Fau",
+          "kind": "autre_forme_attestee",
+          "source": "https://www.idref.fr/087542323"
+        }
+      ]
+    },
+    {
+      "id": "PER-001953",
+      "name": "Éric Marmet",
+      "family_name": "Marmet",
+      "name_idref": "Marmet, Éric (19..-....)",
+      "identifiers": {
+        "idref": "089428366",
+        "persee": "254790",
+        "wikidata": "Q138572487"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001954",
+      "name": "Séverine Braguier",
+      "family_name": "Braguier",
+      "name_idref": "Braguier, Séverine (1974?-.... ; préhistorienne)",
+      "identifiers": {
+        "idref": "091934028",
+        "persee": "67733",
+        "wikidata": "Q55627606"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001955",
+      "name": "Françoise Formenti",
+      "family_name": "Formenti",
+      "name_idref": "Formenti, Françoise (19..-....)",
+      "identifiers": {
+        "idref": "09230074X",
+        "persee": "263479",
+        "wikidata": "Q139488451"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001956",
+      "name": "Amaia Legaz",
+      "family_name": "Legaz",
+      "name_idref": "Legaz, Amaia (1976-....)",
+      "identifiers": {
+        "idref": "097170739",
+        "persee": "1599527",
+        "wikidata": "Q138572435"
+      },
+      "contributions_count": 0,
+      "name_variants": [
+        {
+          "value": "Amaya Legaz",
+          "kind": "autre_forme_attestee",
+          "source": "https://www.idref.fr/097170739"
+        }
+      ]
+    },
+    {
+      "id": "PER-001957",
+      "name": "Denise Bretz-Mahler",
+      "family_name": "Bretz-Mahler",
+      "name_idref": "Bretz-Mahler, Denise",
+      "identifiers": {
+        "idref": "097861294",
+        "persee": "254936",
+        "wikidata": "Q138572124"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001958",
+      "name": "Marjolaine de Muylder",
+      "family_name": "de Muylder",
+      "name_idref": "Muylder, Marjolaine de (19..-....)",
+      "identifiers": {
+        "idref": "099266377",
+        "persee": "764449",
+        "wikidata": "Q138572219"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001959",
+      "name": "Paola Lombardi",
+      "family_name": "Lombardi",
+      "name_idref": "Lombardi, Paola (19..-....)",
+      "identifiers": {
+        "idref": "110128613",
+        "persee": "174077",
+        "wikidata": "Q138572461"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001960",
+      "name": "Agathe Fourmont",
+      "family_name": "Fourmont",
+      "name_idref": "Fourmont, Agathe (1977-....)",
+      "identifiers": {
+        "idref": "110557166",
+        "persee": "203671",
+        "wikidata": "Q138572276"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001961",
+      "name": "Stefan Ansermet",
+      "family_name": "Ansermet",
+      "name_idref": "Ansermet, Stefan",
+      "identifiers": {
+        "idref": "110792416",
+        "bnf": "cb144140744",
+        "wikidata": "Q16025585"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001962",
+      "name": "Béatrice Prat",
+      "family_name": "Prat",
+      "name_idref": "Prat, Béatrice (1975-....)",
+      "identifiers": {
+        "idref": "112985297",
+        "persee": "1629205",
+        "wikidata": "Q138572585"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-001963",
+      "name": "Yann Deberge",
+      "family_name": "Deberge",
+      "name_idref": "Deberge, Yann (19..-....)",
+      "identifiers": {
+        "idref": "114992665",
+        "persee": "198921",
+        "wikidata": "Q138572207"
       },
       "contributions_count": 0,
       "name_variants": []
