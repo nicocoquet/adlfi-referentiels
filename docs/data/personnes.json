@@ -4,7 +4,7 @@
   "publication_status": "PUBLIC_PILOT",
   "scope_note": "Catalogue pilote : autorités documentées par AdlFI, les articles de Gallia et Gallia Préhistoire, des attestations institutionnelles ou des fonctions éditoriales de Gallia ; couverture non exhaustive.",
   "totals": {
-    "authorities": 2041,
+    "authorities": 2081,
     "contributions": 1980,
     "notices": 1779
   },
@@ -30801,6 +30801,531 @@
         "idref": "243730284",
         "wikidata": "Q138572387",
         "idhal": "frederic-kliesch"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002042",
+      "name": "Maurice Jorda",
+      "family_name": "Jorda",
+      "name_idref": "Jorda, Maurice (1938-2015)",
+      "identifiers": {
+        "idref": "244861382",
+        "wikidata": "Q138572378",
+        "persee": "233421"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002043",
+      "name": "Caroline Font",
+      "family_name": "Font",
+      "name_idref": "Font, Caroline",
+      "identifiers": {
+        "idref": "249975653",
+        "wikidata": "Q138572271",
+        "persee": "1634195"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002044",
+      "name": "Boris Robin",
+      "family_name": "Robin",
+      "name_idref": "Robin, Boris",
+      "identifiers": {
+        "idref": "249976315",
+        "wikidata": "Q138572608",
+        "persee": "1662674"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002045",
+      "name": "Christine Marchand",
+      "family_name": "Marchand",
+      "name_idref": "Marchand, Christine",
+      "identifiers": {
+        "idref": "252667646",
+        "wikidata": "Q138572482",
+        "persee": "175582"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002046",
+      "name": "Fanny Larre",
+      "family_name": "Larre",
+      "name_idref": "Larre, Fanny",
+      "identifiers": {
+        "idref": "254123198",
+        "wikidata": "Q138572410",
+        "persee": "1599516"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002047",
+      "name": "David Carbon",
+      "family_name": "Carbon",
+      "name_idref": "Carbon, David (19..-....)",
+      "identifiers": {
+        "idref": "260434345",
+        "wikidata": "Q138572146",
+        "persee": "173932"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002048",
+      "name": "Laurent Fournier",
+      "family_name": "Fournier",
+      "name_idref": "Fournier, Laurent (19..-.... ; archéologue)",
+      "identifiers": {
+        "idref": "261556835",
+        "wikidata": "Q138572277",
+        "persee": "1719281"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002049",
+      "name": "Audrey Pranyies",
+      "family_name": "Pranyies",
+      "name_idref": "Pranyies, Audrey (19..-....)",
+      "identifiers": {
+        "idref": "261860496",
+        "wikidata": "Q138572583",
+        "persee": "1593372"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002050",
+      "name": "Elven Le Goff",
+      "family_name": "Le Goff",
+      "name_idref": "Le Goff, Elven (1969-.... ; chercheur)",
+      "identifiers": {
+        "idref": "263876373",
+        "wikidata": "Q101552525",
+        "persee": "1711272"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002051",
+      "name": "Sophie Bujard",
+      "family_name": "Bujard",
+      "name_idref": "Bujard, Sophie (19..-....)",
+      "identifiers": {
+        "idref": "264847628",
+        "wikidata": "Q138572132",
+        "persee": "42158"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002052",
+      "name": "Marina Marcelli",
+      "family_name": "Marcelli",
+      "name_idref": "Marcelli, Marina (19..-....)",
+      "identifiers": {
+        "idref": "26734340X",
+        "wikidata": "Q138572481",
+        "persee": "44124"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002053",
+      "name": "Aurélien Piolot",
+      "family_name": "Piolot",
+      "name_idref": "Piolot, Aurélien (19..-....)",
+      "identifiers": {
+        "idref": "267460171",
+        "wikidata": "Q138572574",
+        "persee": "1134845"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002054",
+      "name": "Magalie Kielb Zaaraoui",
+      "family_name": "Kielb Zaaraoui",
+      "name_idref": "Kielb Zaaraoui, Magalie",
+      "identifiers": {
+        "idref": "269120602",
+        "wikidata": "Q138572386",
+        "persee": "1592787"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002055",
+      "name": "Serge Vigier",
+      "family_name": "Vigier",
+      "name_idref": "Vigier, Serge (19..-....)",
+      "identifiers": {
+        "idref": "269621113",
+        "wikidata": "Q138572714",
+        "persee": "1585207"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002056",
+      "name": "Yann Dufay-Garel",
+      "family_name": "Dufay-Garel",
+      "name_idref": "Dufay-Garel, Yann",
+      "identifiers": {
+        "idref": "269890076",
+        "wikidata": "Q138572244",
+        "persee": "1134852"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002057",
+      "name": "Franck Mallet",
+      "family_name": "Mallet",
+      "name_idref": "Mallet, Franck (19..-.... ; archéologue)",
+      "identifiers": {
+        "idref": "270773711",
+        "wikidata": "Q138572475"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002058",
+      "name": "Andreu Moya i Garra",
+      "family_name": "Moya i Garra",
+      "name_idref": "Moya i Garra, Andreu (19..-....)",
+      "identifiers": {
+        "idref": "270947019",
+        "wikidata": "Q138572535",
+        "persee": "223674"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002059",
+      "name": "Thomas Jubeau",
+      "family_name": "Jubeau",
+      "name_idref": "Jubeau, Thomas",
+      "identifiers": {
+        "idref": "271708204",
+        "wikidata": "Q138572383",
+        "persee": "1712000"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002060",
+      "name": "Anne-Sophie Bride",
+      "family_name": "Bride",
+      "name_idref": "Bride, Anne-Sophie (19..-....)",
+      "identifiers": {
+        "idref": "271729147",
+        "wikidata": "Q138572125",
+        "persee": "203689"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002061",
+      "name": "Serge Martin",
+      "family_name": "Martin",
+      "name_idref": "Martin, Serge (19..-.... ; archéologue)",
+      "identifiers": {
+        "idref": "271843640",
+        "wikidata": "Q138784450",
+        "persee": "173811"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002062",
+      "name": "Thomas Le Saint Quinio",
+      "family_name": "Le Saint Quinio",
+      "name_idref": "Le Saint Quinio, Thomas (19..-....)",
+      "identifiers": {
+        "idref": "272430757",
+        "idhal": "thomas-le-saint-quinio",
+        "wikidata": "Q138572450"
+      },
+      "contributions_count": 0,
+      "name_variants": [
+        {
+          "value": "Thomas Le Saint-Quinio",
+          "kind": "variante_graphique",
+          "source": "HAL",
+          "source_id": "https://cv.hal.science/thomas-le-saint-quinio"
+        }
+      ]
+    },
+    {
+      "id": "PER-002063",
+      "name": "Jérôme Hénique",
+      "family_name": "Hénique",
+      "name_idref": "Hénique, Jérôme (19..-....)",
+      "identifiers": {
+        "idref": "272464023",
+        "wikidata": "Q138572351",
+        "persee": "865602"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002064",
+      "name": "Aurore Noël",
+      "family_name": "Noël",
+      "name_idref": "Noël, Aurore (19..-....)",
+      "identifiers": {
+        "idref": "272464104",
+        "idhal": "aurore-noel",
+        "wikidata": "Q138572541"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002065",
+      "name": "Cécile Ramponi",
+      "family_name": "Ramponi",
+      "name_idref": "Ramponi, Cécile (19..-....)",
+      "identifiers": {
+        "idref": "272601977",
+        "wikidata": "Q138572594",
+        "persee": "227231"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002066",
+      "name": "Éric Bayen",
+      "family_name": "Bayen",
+      "name_idref": "Bayen, Éric (19..-....)",
+      "identifiers": {
+        "idref": "272727504",
+        "wikidata": "Q138572065",
+        "persee": "398885"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002067",
+      "name": "David Gucker",
+      "family_name": "Gucker",
+      "name_idref": "Gucker, David (19..-....)",
+      "identifiers": {
+        "idref": "272728853",
+        "idhal": "david-gucker",
+        "wikidata": "Q138572338"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002068",
+      "name": "Stéphane Bien",
+      "family_name": "Bien",
+      "name_idref": "Bien, Stéphane (19..-....)",
+      "identifiers": {
+        "idref": "27290810X",
+        "wikidata": "Q138572089",
+        "persee": "227225"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002069",
+      "name": "Mostefa Boukezzoula",
+      "family_name": "Boukezzoula",
+      "name_idref": "Boukezzoula, Mostefa (19..-....)",
+      "identifiers": {
+        "idref": "272908177",
+        "wikidata": "Q138572117",
+        "persee": "173920"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002070",
+      "name": "Lucie Carpentier",
+      "family_name": "Carpentier",
+      "name_idref": "Carpentier, Lucie (19..-.... ; archéologue)",
+      "identifiers": {
+        "idref": "27290824X",
+        "wikidata": "Q138572148",
+        "persee": "856252"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002071",
+      "name": "Gabriel Caraire",
+      "family_name": "Caraire",
+      "name_idref": "Caraire, Gabriel (19..-....)",
+      "identifiers": {
+        "idref": "272908266",
+        "wikidata": "Q138572145",
+        "persee": "1711999"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002072",
+      "name": "Audrey Coiquaud",
+      "family_name": "Coiquaud",
+      "name_idref": "Coiquaud, Audrey (19..-....)",
+      "identifiers": {
+        "idref": "27290869X",
+        "wikidata": "Q138572180",
+        "persee": "1585225"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002073",
+      "name": "Aurélie Courtot",
+      "family_name": "Courtot",
+      "name_idref": "Courtot, Aurélie (19..-....)",
+      "identifiers": {
+        "idref": "272908754",
+        "idhal": "aurelie-courtot",
+        "orcid": "0009-0000-8384-2278"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002074",
+      "name": "Anaïs Denysiak",
+      "family_name": "Denysiak",
+      "name_idref": "Denysiak, Anaïs (19..-....)",
+      "identifiers": {
+        "idref": "27293898X",
+        "wikidata": "Q138572221",
+        "persee": "1585226"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002075",
+      "name": "Monika Oberhänsli",
+      "family_name": "Oberhänsli",
+      "name_idref": "Oberhänsli, Monika",
+      "identifiers": {
+        "idref": "274569795",
+        "orcid": "0000-0003-1958-0765",
+        "bnf": "cb17802318w"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002076",
+      "name": "Bertrand Maillet",
+      "family_name": "Maillet",
+      "name_idref": "Maillet, Bertrand",
+      "identifiers": {
+        "idref": "275081273",
+        "wikidata": "Q139488519",
+        "persee": "175578"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002077",
+      "name": "Claude Bassier",
+      "family_name": "Bassier",
+      "name_idref": "Bassier, Claude",
+      "identifiers": {
+        "idref": "276240472",
+        "persee": "171338"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002078",
+      "name": "Morgan Grall",
+      "family_name": "Grall",
+      "name_idref": "Grall, Morgan (19..-....)",
+      "identifiers": {
+        "idref": "278431607",
+        "wikidata": "Q138572331",
+        "persee": "1801101"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002079",
+      "name": "Antoine Valois",
+      "family_name": "Valois",
+      "name_idref": "Valois, Antoine",
+      "identifiers": {
+        "idref": "279152515",
+        "idhal": "antoine-valois",
+        "wikidata": "Q138572699"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002080",
+      "name": "Elio Polo",
+      "family_name": "Polo",
+      "name_idref": "Polo, Elio (19..-....)",
+      "identifiers": {
+        "idref": "281334005",
+        "idhal": "elio-polo",
+        "orcid": "0009-0008-6955-4761"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002081",
+      "name": "Jean-Claude Leyraud",
+      "family_name": "Leyraud",
+      "name_idref": "Leyraud, Jean-Claude (19..-....)",
+      "identifiers": {
+        "idref": "281432708",
+        "wikidata": "Q138572453",
+        "persee": "396517"
       },
       "contributions_count": 0,
       "name_variants": []
