@@ -6,8 +6,8 @@
   "source_sha256": "de44407287e2f85132338119354924458320b2dd90cfd4ac30b8b4ee6c44c051",
   "totals": {
     "articles": 2434,
-    "contributions": 4517,
-    "authorities": 1990
+    "contributions": 4545,
+    "authorities": 2018
   },
   "articles": [
     {
@@ -1586,7 +1586,7 @@
     {
       "id": "heurist:1519:73:42903",
       "journal": "gallia",
-      "title": "L’enclos quadrangulaire du Bois des Olivettes à Roncourt (Moselle) : une catégorie de ferme romaine largement diffusée dans la vallée de la Moselle",
+      "title": "La ferme à enclos quadrangulaire du Bois des Olivettes à Roncourt (Moselle) : une catégorie d’établissement romain largement diffusée dans la vallée mosellane",
       "year": 2023,
       "volume": "Gallia, 80-2",
       "first_page": "87",
@@ -34625,8 +34625,8 @@
     {
       "article_id": "heurist:1519:73:530",
       "person_id": "PER-000343",
-      "role": "collaborateur",
-      "position_in_role": 7
+      "role": "auteur",
+      "position_in_role": 8
     },
     {
       "article_id": "heurist:1519:73:888",
@@ -36179,8 +36179,8 @@
     {
       "article_id": "heurist:1519:73:530",
       "person_id": "PER-000519",
-      "role": "collaborateur",
-      "position_in_role": 8
+      "role": "auteur",
+      "position_in_role": 9
     },
     {
       "article_id": "heurist:1519:73:325",
@@ -39509,8 +39509,8 @@
     {
       "article_id": "heurist:1519:73:530",
       "person_id": "PER-000640",
-      "role": "collaborateur",
-      "position_in_role": 9
+      "role": "auteur",
+      "position_in_role": 10
     },
     {
       "article_id": "heurist:1519:73:274",
@@ -43325,20 +43325,20 @@
     {
       "article_id": "heurist:1519:73:530",
       "person_id": "PER-000810",
-      "role": "collaborateur",
-      "position_in_role": 4
-    },
-    {
-      "article_id": "heurist:1519:73:530",
-      "person_id": "PER-000819",
-      "role": "collaborateur",
+      "role": "auteur",
       "position_in_role": 5
     },
     {
       "article_id": "heurist:1519:73:530",
+      "person_id": "PER-000819",
+      "role": "auteur",
+      "position_in_role": 6
+    },
+    {
+      "article_id": "heurist:1519:73:530",
       "person_id": "PER-000827",
-      "role": "collaborateur",
-      "position_in_role": 10
+      "role": "auteur",
+      "position_in_role": 11
     },
     {
       "article_id": "heurist:1519:73:855",
@@ -53887,6 +53887,174 @@
       "person_id": "PER-002121",
       "role": "auteur",
       "position_in_role": 6
+    },
+    {
+      "article_id": "heurist:1519:73:801",
+      "person_id": "PER-002122",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:475",
+      "person_id": "PER-002123",
+      "role": "collaborateur",
+      "position_in_role": 17
+    },
+    {
+      "article_id": "heurist:1519:73:42981",
+      "person_id": "PER-002124",
+      "role": "auteur",
+      "position_in_role": 15
+    },
+    {
+      "article_id": "heurist:1519:73:42722",
+      "person_id": "PER-002125",
+      "role": "auteur",
+      "position_in_role": 4
+    },
+    {
+      "article_id": "heurist:1519:73:236",
+      "person_id": "PER-002126",
+      "role": "collaborateur",
+      "position_in_role": 4
+    },
+    {
+      "article_id": "heurist:1519:73:236",
+      "person_id": "PER-002127",
+      "role": "collaborateur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:1177",
+      "person_id": "PER-002128",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:898",
+      "person_id": "PER-002129",
+      "role": "auteur",
+      "position_in_role": 3
+    },
+    {
+      "article_id": "heurist:1519:73:1174",
+      "person_id": "PER-002130",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:274",
+      "person_id": "PER-002131",
+      "role": "collaborateur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:1448",
+      "person_id": "PER-002132",
+      "role": "collaborateur",
+      "position_in_role": 3
+    },
+    {
+      "article_id": "heurist:1519:73:236",
+      "person_id": "PER-002133",
+      "role": "collaborateur",
+      "position_in_role": 9
+    },
+    {
+      "article_id": "heurist:1519:73:1494",
+      "person_id": "PER-002134",
+      "role": "auteur",
+      "position_in_role": 3
+    },
+    {
+      "article_id": "heurist:1519:73:1460",
+      "person_id": "PER-002135",
+      "role": "auteur",
+      "position_in_role": 3
+    },
+    {
+      "article_id": "heurist:1519:73:1213",
+      "person_id": "PER-002136",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:470",
+      "person_id": "PER-002137",
+      "role": "auteur",
+      "position_in_role": 7
+    },
+    {
+      "article_id": "heurist:1519:73:257",
+      "person_id": "PER-002138",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:1087",
+      "person_id": "PER-002139",
+      "role": "collaborateur",
+      "position_in_role": 4
+    },
+    {
+      "article_id": "heurist:1519:73:533",
+      "person_id": "PER-002140",
+      "role": "auteur",
+      "position_in_role": 8
+    },
+    {
+      "article_id": "heurist:1519:73:42863",
+      "person_id": "PER-002141",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:42870",
+      "person_id": "PER-002142",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:43364",
+      "person_id": "PER-002143",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:43041",
+      "person_id": "PER-002144",
+      "role": "collaborateur",
+      "position_in_role": 10
+    },
+    {
+      "article_id": "heurist:1519:73:530",
+      "person_id": "PER-002145",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:42903",
+      "person_id": "PER-002146",
+      "role": "collaborateur",
+      "position_in_role": 5
+    },
+    {
+      "article_id": "heurist:1519:73:42981",
+      "person_id": "PER-002147",
+      "role": "auteur",
+      "position_in_role": 7
+    },
+    {
+      "article_id": "heurist:1519:73:42767",
+      "person_id": "PER-002148",
+      "role": "auteur",
+      "position_in_role": 2
+    },
+    {
+      "article_id": "heurist:1519:73:42760",
+      "person_id": "PER-002149",
+      "role": "auteur",
+      "position_in_role": 1
     }
   ]
 }
