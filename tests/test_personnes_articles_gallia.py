@@ -218,6 +218,9 @@ class TestPiloteGalliaV02Publication(unittest.TestCase):
         merbes = next(a for a in historique if a["id"] == 'heurist:1519:73:419')
         self.assertEqual(merbes["title"], "Une cachette d'objets de valeur des années 260 apr. J.-C. dans une villa de la cité des Nerviens (Merbes-le-Château, Belgique)")
         merbes["title"] = "Une cachette d'objets de valeur des années 60 apr. J.-C. dans une villa de la cité des Nerviens (Merbes-le-Château, Belgique)"
+        roncourt = next(a for a in historique if a["id"] == 'heurist:1519:73:42903')
+        self.assertEqual(roncourt["title"], 'La ferme à enclos quadrangulaire du Bois des Olivettes à Roncourt (Moselle) : une catégorie d’établissement romain largement diffusée dans la vallée mosellane')
+        roncourt["title"] = 'L’enclos quadrangulaire du Bois des Olivettes à Roncourt (Moselle) : une catégorie de ferme romaine largement diffusée dans la vallée de la Moselle'
         self.assertEqual(fingerprint(historique), ORIGINAL_GALLIA_ARTICLES_SHA256)
         # Jalons historiques : HIST08.29 et le correctif HIST08.30 (Alain Turq)
         # sont confrontés au dernier état publié HIST08.31, pas au catalogue courant.

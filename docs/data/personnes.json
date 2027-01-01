@@ -4,7 +4,7 @@
   "publication_status": "PUBLIC_PILOT",
   "scope_note": "Catalogue pilote : autorités documentées par AdlFI, les articles de Gallia et Gallia Préhistoire, des attestations institutionnelles ou des fonctions éditoriales de Gallia ; couverture non exhaustive.",
   "totals": {
-    "authorities": 2121,
+    "authorities": 2149,
     "contributions": 1980,
     "notices": 1779
   },
@@ -31850,6 +31850,342 @@
           "source_id": "https://www.idref.fr/26367990X"
         }
       ]
+    },
+    {
+      "id": "PER-002122",
+      "name": "Sandy Gualandi",
+      "family_name": "Gualandi",
+      "name_idref": "Gualandi, Sandy (19..-....)",
+      "identifiers": {
+        "idref": "268300135",
+        "wikidata": "Q138572337"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002123",
+      "name": "Marie-Hélène Pemonge",
+      "family_name": "Pemonge",
+      "name_idref": "Pemonge, Marie-Hélène (19..-....)",
+      "identifiers": {
+        "idref": "272055387",
+        "wikidata": "Q125226838"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002124",
+      "name": "Fabrice Leroy",
+      "family_name": "Leroy",
+      "name_idref": "Leroy, Fabrice (19..-.... ; archéologue)",
+      "identifiers": {
+        "idref": "272464031",
+        "wikidata": "Q138572447"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002125",
+      "name": "Yahya Zaaraoui",
+      "family_name": "Zaaraoui",
+      "name_idref": "Zaaraoui, Yahya (19..-....)",
+      "identifiers": {
+        "idref": "272464058",
+        "wikidata": "Q138572723"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002126",
+      "name": "Antony Carbone",
+      "family_name": "Carbone",
+      "name_idref": "Carbone, Antony (19..-....)",
+      "identifiers": {
+        "idref": "272464511",
+        "idhal": "antony-carbone"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002127",
+      "name": "Gaëlle Morillon",
+      "family_name": "Morillon",
+      "name_idref": "Morillon, Gaëlle (19..-....)",
+      "identifiers": {
+        "idref": "272553352",
+        "idhal": "gaelle-morillon"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002128",
+      "name": "Guillaume Aubazac",
+      "family_name": "Aubazac",
+      "name_idref": "Aubazac, Guillaume (19..-....)",
+      "identifiers": {
+        "idref": "272701408",
+        "wikidata": "Q138572044"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002129",
+      "name": "Julie Donnadieu",
+      "family_name": "Donnadieu",
+      "name_idref": "Donnadieu, Julie (19..-....)",
+      "identifiers": {
+        "idref": "272701734",
+        "wikidata": "Q138572233"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002130",
+      "name": "André Desmarais",
+      "family_name": "Desmarais",
+      "name_idref": "Desmarais, André (19..-.... ; criminaliste)",
+      "identifiers": {
+        "idref": "272702714",
+        "wikidata": "Q138572225"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002131",
+      "name": "Pierre-Emmanuel Beau",
+      "family_name": "Beau",
+      "name_idref": "Beau, Pierre-Emmanuel (19..-....)",
+      "identifiers": {
+        "idref": "272727539",
+        "persee": "1630440"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002132",
+      "name": "Isabelle Bourger",
+      "family_name": "Bourger",
+      "name_idref": "Bourger, Isabelle (19..-....)",
+      "identifiers": {
+        "idref": "272908185",
+        "persee": "143906"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002133",
+      "name": "Clément Chavot",
+      "family_name": "Chavot",
+      "name_idref": "Chavot, Clément (19..-....)",
+      "identifiers": {
+        "idref": "272908371",
+        "idhal": "clement-chavot"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002134",
+      "name": "Frédéric Conche",
+      "family_name": "Conche",
+      "name_idref": "Conche, Frédéric (19..-....)",
+      "identifiers": {
+        "idref": "272908770",
+        "wikidata": "Q138572183"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002135",
+      "name": "Pauline Denat",
+      "family_name": "Denat",
+      "name_idref": "Denat, Pauline (19..-....)",
+      "identifiers": {
+        "idref": "272938084",
+        "wikidata": "Q138572220"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002136",
+      "name": "Jean-Michel Fabre",
+      "family_name": "Fabre",
+      "name_idref": "Fabre, Jean-Michel (19..-....)",
+      "identifiers": {
+        "idref": "272957356",
+        "wikidata": "Q138572259"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002137",
+      "name": "Laurent Forelle",
+      "family_name": "Forelle",
+      "name_idref": "Forelle, Laurent (19..-....)",
+      "identifiers": {
+        "idref": "272969311",
+        "wikidata": "Q138572273"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002138",
+      "name": "Ariane Vacheret",
+      "family_name": "Vacheret",
+      "name_idref": "Vacheret, Ariane",
+      "identifiers": {
+        "idref": "278417914",
+        "wikidata": "Q138572694"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002139",
+      "name": "Laurence Rousseau",
+      "family_name": "Rousseau",
+      "name_idref": "Rousseau, Laurence",
+      "identifiers": {
+        "idref": "278712371",
+        "wikidata": "Q138793460"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002140",
+      "name": "Antoine Mamie",
+      "family_name": "Mamie",
+      "name_idref": "Mamie, Antoine (19..-....)",
+      "identifiers": {
+        "idref": "278822959",
+        "wikidata": "Q138572476"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002141",
+      "name": "Laurie Danielou",
+      "family_name": "Danielou",
+      "name_idref": "Danielou, Laurie",
+      "identifiers": {
+        "idref": "279471769",
+        "wikidata": "Q138572202"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002142",
+      "name": "Jean-Claude Lefèvre",
+      "family_name": "Lefèvre",
+      "name_idref": "Lefèvre, Jean-Claude",
+      "identifiers": {
+        "idref": "279508557",
+        "wikidata": "Q138572433"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002143",
+      "name": "Tristan Allegro",
+      "family_name": "Allegro",
+      "name_idref": "Allegro, Tristan  (19..-....)",
+      "identifiers": {
+        "idref": "281160058",
+        "orcid": "0009-0005-9580-8831"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002144",
+      "name": "Frédéric Vinolas",
+      "family_name": "Vinolas",
+      "name_idref": "Vinolas, Frédéric",
+      "identifiers": {
+        "idref": "281760985",
+        "persee": "1599512"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002145",
+      "name": "Emmanuel Bouilly",
+      "family_name": "Bouilly",
+      "name_idref": "Bouilly, Emmanuel (19..-20..)",
+      "identifiers": {
+        "idref": "292723547",
+        "persee": "1719407"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002146",
+      "name": "Agnès De Lil",
+      "family_name": "De Lil",
+      "name_idref": "De Lil, Agnès (19..-....)",
+      "identifiers": {
+        "idref": "293140243",
+        "persee": "220573"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002147",
+      "name": "Katleen Couchez",
+      "family_name": "Couchez",
+      "name_idref": "Couchez, Katleen (19..-....)",
+      "identifiers": {
+        "idref": "293140383",
+        "wikidata": "Q138572193"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002148",
+      "name": "Pascal Stocker",
+      "family_name": "Stocker",
+      "name_idref": "Stocker, Pascal (19..-.... ; archéologue)",
+      "identifiers": {
+        "idref": "295017643",
+        "wikidata": "Q138572663"
+      },
+      "contributions_count": 0,
+      "name_variants": []
+    },
+    {
+      "id": "PER-002149",
+      "name": "Sébastien Péchart",
+      "family_name": "Péchart",
+      "name_idref": "Péchart, Sébastien (19..-....)",
+      "identifiers": {
+        "idref": "295017694",
+        "wikidata": "Q138572557"
+      },
+      "contributions_count": 0,
+      "name_variants": []
     }
   ],
   "contributions": [
