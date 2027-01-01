@@ -1,0 +1,60 @@
+name: CA07.7 — transitions documentaires et géométriques 1942–1945
+on:
+  pull_request:
+    paths:
+      - 'recette/territoires/ca/recette_ca07_transitions_1942_1945.py'
+      - 'recette/territoires/ca/projeter_ca07_national1942*.py'
+      - 'recette/territoires/ca/ca07-*.json'
+      - '.github/workflows/territoires-ca07-transitions.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  transitions:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Dépendances épinglées
+        run: python3 -m pip install 'py7zr==1.0.0' 'pyshp==2.3.1' 'shapely==2.1.2' 'pyproj==3.7.2'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47486001898
+          name: CA07-6-National1942P-NON-PUBLIABLE
+          path: ${{ runner.temp }}/p1942
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47482585224
+          name: CA07-3-National1942H-NON-PUBLIABLE
+          path: ${{ runner.temp }}/h1942
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47431580226
+          name: CA06-8C-corrections-mutualisees-NON-PUBLIABLE
+          path: ${{ runner.temp }}/states1945
+      - name: Calculer les matrices et vérifier leur reproductibilité
+        run: |
+          set -euo pipefail
+          for n in 1 2; do
+            python3 recette/territoires/ca/recette_ca07_transitions_1942_1945.py \
+              --p1942 "$RUNNER_TEMP/p1942" --h1942 "$RUNNER_TEMP/h1942" \
+              --states1945 "$RUNNER_TEMP/states1945" --output "$RUNNER_TEMP/ca07-transitions-$n"
+          done
+          diff -r "$RUNNER_TEMP/ca07-transitions-1" "$RUNNER_TEMP/ca07-transitions-2"
+          git diff --exit-code -- docs/
+          test -z "$(git status --porcelain -- docs/)"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CA07-7-Transitions1942-1945-NON-PUBLIABLE
+          path: ${{ runner.temp }}/ca07-transitions-1/
+          if-no-files-found: error
+          retention-days: 30

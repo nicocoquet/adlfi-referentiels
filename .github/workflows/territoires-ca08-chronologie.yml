@@ -1,0 +1,37 @@
+name: CA08.1 — registre chronologique fondateur
+on:
+  pull_request:
+    paths:
+      - 'recette/territoires/ca/ca08-chronologie-fondatrice-CANDIDAT.json'
+      - 'recette/territoires/ca/recette_ca08_chronologie.py'
+      - 'recette/territoires/ca/corpus-v0.3/ressorts.json'
+      - 'recette/territoires/ca/corpus-v0.3/actes.json'
+      - 'recette/territoires/ca/ca07-compositions-1942-CANDIDAT.json'
+      - 'recette/territoires/ca/ca07-prehistoire-consolidation-CANDIDAT.json'
+      - '.github/workflows/territoires-ca08-chronologie.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  chronologie:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Contrôler et rejouer le registre
+        run: |
+          set -euo pipefail
+          python3 recette/territoires/ca/recette_ca08_chronologie.py --output "$RUNNER_TEMP/ca08/rapport_CA08_1.json"
+          python3 recette/territoires/ca/recette_ca08_chronologie.py --output "$RUNNER_TEMP/rapport_CA08_1_rejeu.json"
+          cmp "$RUNNER_TEMP/ca08/rapport_CA08_1.json" "$RUNNER_TEMP/rapport_CA08_1_rejeu.json"
+          git diff --exit-code -- docs/
+          test -z "$(git status --porcelain -- docs/)"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CA08-1-chronologie-NON-PUBLIABLE
+          path: ${{ runner.temp }}/ca08/
+          if-no-files-found: error
+          retention-days: 30

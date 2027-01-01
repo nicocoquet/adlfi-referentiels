@@ -1,0 +1,176 @@
+{
+  "schema": "adlfi.ca.ca09.institutions.organismes-lot1.v1",
+  "status": "CANDIDAT_NON_VALIDE_NON_APPLIQUE",
+  "publication_authorized": false,
+  "input_commit": "2ede9a5f21c1628f14852a988af2ab01b548846d",
+  "inputs": [
+    {
+      "path": "recette/territoires/ca/ca09-5D-matrice-nationale-CANDIDAT.json",
+      "blob": "441ba3d5c052e5fd1275cced7b9e1b70f7a2edfa"
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5H-audit-integrabilite-CANDIDAT.json",
+      "blob": "b96655bd797460f0f0c2ee89b96d3a8a0bb2021d"
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5E-rapprochement-organismes-CANDIDAT.json",
+      "blob": "9eeec51592bdcc4f9428d4d647434f6399be36a7"
+    }
+  ],
+  "master_audit": {
+    "method": "Lecture OOXML en mémoire des cellules des 18 feuilles de deux fichiers privés matérialisés ; recherche textuelle insensible à la casse et aux accents : conférence et directeur/antiquité dans une même ligne ; examen ciblé des lignes Services et du vocabulaire. Pas de modification des classeurs.",
+    "published_projection": {
+      "path": "docs/data/organismes.json",
+      "ref": "main",
+      "blob": "2e883971c37ab0e74cd627a76db3bba6081fe7d5",
+      "master_sha256": "64a2feea2d8f25b46e0139ab34e5d11070313385c2f8eceb485da1e5063c7177"
+    },
+    "inspected": [
+      {
+        "filename": "AdlFI_referentiel_1-67_hierarchie_historique_lotA_VALIDE_RECETTE.xlsx",
+        "sha256": "64a2feea2d8f25b46e0139ab34e5d11070313385c2f8eceb485da1e5063c7177",
+        "sheets": 18,
+        "org_rows": 751,
+        "ser_rows": 206,
+        "conference_text_matches": 0
+      },
+      {
+        "filename": "AdlFI_referentiel_1-67B1_services_specialises_VALIDE_RECETTE.xlsx",
+        "sha256": "cc8165f9cfafa0d4e9c6a53179cd471e0cf5c1dd05874648f892f2fea19df7b2",
+        "sheets": 18,
+        "org_rows": 751,
+        "ser_rows": 207,
+        "conference_text_matches": 0
+      }
+    ],
+    "conclusion": "1.67B1 est le plus récent des deux classeurs inspectés ; son statut de maître opérationnel courant n'est pas confirmé. Aucun identifiant attribué avant confirmation de la base. Recherche lexicale non exhaustive des synonymes."
+  },
+  "source_rechecks": [
+    {
+      "source_id": "CA09-5-D09",
+      "method": "PDF local relu et rendu inspecté visuellement",
+      "sha256": "c5eac30c6cf22aa431594264599be495d03888a37617c5db6dd5ea62c66514a1",
+      "locator": "JORF 26 mars 1978, p. 2576 NC, colonne droite, art. 1–4"
+    },
+    {
+      "source_id": "CA09-5-D53",
+      "method": "PDF ministériel, couverture et p.4 recollationnées visuellement",
+      "uri": "https://www.culture.gouv.fr/mc/content/download/169102/file/bsr%201997.pdf?inLanguage=fre-FR&version=1",
+      "reference_year": 1997,
+      "publication_year": 1999,
+      "locator": "p.4 (PDF page 4)",
+      "note": "1997 cinq ans après sa création ; la mention des locaux hérités concerne le bâtiment au Moule et ne démontre pas à elle seule une continuité organique."
+    }
+  ],
+  "operations": [
+    {
+      "id": "CA09-5H2-01",
+      "type": "PREPARER_CREATION_ORG",
+      "assertion_ids": [
+        "CA09-5-A05",
+        "CA09-5-A06",
+        "CA09-5-A07"
+      ],
+      "source_ids": [
+        "CA09-5-D09"
+      ],
+      "authority_id": null,
+      "proposed_fields": {
+        "nom_normalise": "Conférence des directeurs des Antiquités",
+        "type_organisme": "instance_consultative",
+        "secteur_institutionnel": "public",
+        "echelon_institutionnel": "national",
+        "perimetre_competence": null,
+        "actif": null,
+        "date_debut": "1978",
+        "date_fin": null,
+        "pays_iso2": "FR",
+        "statut_validation": "a_verifier",
+        "affichage_catalogue": "non",
+        "commentaire": "Arrêté du 6 mars 1978, JORF du 26 mars 1978, p. 2576 NC, art. 1–4. Instance des directeurs des Antiquités préhistoriques et historiques en exercice, placée auprès du chef du service des fouilles et antiquités. Peut coordonner sur demande les directives scientifiques à l’échelle régionale et interrégionale, proposer des programmes au ministre pour soumission au CSRA et mener des enquêtes sur demande. Propose des listes de membres/personnalités au ministre (sans pouvoir de nomination). Année d’institution 1978, date d’effet précise, activité actuelle et cessation non établies. Aucune succession du syndicat déduite."
+      },
+      "classification_basis": "Type instance_consultative défini dans Vocabulaire ligne 43 des deux classeurs ; catégorie proposée, absence de personnalité morale non présumée. Échelon national déduit de l'institution par le ministre, composition générale et intervention auprès d'un service central ; périmètre territorial non fixé explicitement.",
+      "relations_to_create": [],
+      "decision_gate": "Visa éditorial, confirmation du maître opérationnel, contrôle final des identifiants et des variantes, recherche de cessation. Ne pas relier au CSRA ou à la SDA par tutelle."
+    },
+    {
+      "id": "CA09-5H2-02",
+      "type": "APPEND_PROVENANCE_ONLY",
+      "authority_id": "SER-0033",
+      "assertion_ids": [
+        "CA09-5-A60"
+      ],
+      "source_ids": [
+        "CA09-5-D53"
+      ],
+      "sheet": "Services",
+      "row_in_both_inspected_workbooks": 141,
+      "expected_date_debut": "1992",
+      "patch": [
+        {
+          "field": "source_documentaire",
+          "cell": "Q141",
+          "before": "Arbitrage éditorial : conversation-affiliations.md, ligne 166 ; https://www.culture.gouv.fr/content/download/308828/pdf_file/CTRA-Rapports%20d%27activit%C3%A9%202019.pdf ; https://www.culture.gouv.fr/content/download/219270/file/Culture-et-Recherche-139_web.pdf",
+          "after": "Arbitrage éditorial : conversation-affiliations.md, ligne 166 ; https://www.culture.gouv.fr/content/download/308828/pdf_file/CTRA-Rapports%20d%27activit%C3%A9%202019.pdf ; https://www.culture.gouv.fr/content/download/219270/file/Culture-et-Recherche-139_web.pdf ; https://www.culture.gouv.fr/mc/content/download/169102/file/bsr%201997.pdf?inLanguage=fre-FR&version=1"
+        },
+        {
+          "field": "commentaire",
+          "cell": "T141",
+          "before": "Service régional de l’archéologie de Guadeloupe ; libellé court harmonisé avec les SRA existants. | Lot 29 : création du service régional de l’archéologie de Guadeloupe en 1992, explicitement rappelée par le bilan d’activité CTRA 2019 du ministère de la Culture. Année retenue pour l’autorité propre au territoire ; présence d’une activité archéologique antérieure distincte de la création du SRA.",
+          "after": "Service régional de l’archéologie de Guadeloupe ; libellé court harmonisé avec les SRA existants. | Lot 29 : création du service régional de l’archéologie de Guadeloupe en 1992, explicitement rappelée par le bilan d’activité CTRA 2019 du ministère de la Culture. Année retenue pour l’autorité propre au territoire ; présence d’une activité archéologique antérieure distincte de la création du SRA. | CA09.5H : le Bilan scientifique de la région Guadeloupe 1997 (publié en 1999), p. 4, situe l’activité de 1997 cinq ans après la création du service. Corrobore l’année 1992 sans préciser la date juridique d’effet. Le bilan mentionne également les locaux hérités de l’ancienne Direction des Antiquités au Moule, sans démontrer une continuité d’identité institutionnelle."
+        }
+      ],
+      "decision_gate": "Validation éditoriale ; vérification exacte du contenu avant modification ; jamais d'écrasement de la provenance."
+    },
+    {
+      "id": "CA09-5H2-03",
+      "type": "NO_CHANGE_SOURCE_ALREADY_PRESENT",
+      "authority_id": "SER-0074",
+      "assertion_ids": [
+        "CA09-5-A58"
+      ],
+      "source_ids": [
+        "CA09-5-D51"
+      ],
+      "sheet": "Services",
+      "row_in_both_inspected_workbooks": 142,
+      "existing_date_debut": "1992",
+      "existing_source_uri": "https://www.persee.fr/doc/jsa_0037-9174_1993_num_79_1_2711",
+      "reason": "Article déjà cité dans source_documentaire ; installation 1992 et contexte 1972/rattachement Martinique déjà consignés."
+    },
+    {
+      "id": "CA09-5H2-04",
+      "type": "NO_CHANGE_SOURCE_ALREADY_PRESENT",
+      "authority_id": "SER-0094",
+      "assertion_ids": [
+        "CA09-5-A62"
+      ],
+      "source_ids": [
+        "CA09-5-D55"
+      ],
+      "sheet": "Services",
+      "row_in_both_inspected_workbooks": 144,
+      "existing_date_debut": "2010",
+      "existing_source_uri": "https://www.culture.gouv.fr/regions/dac-de-la-reunion/la-direction-des-affaires-culturelles-de-la-reunion/patrimoine-architecture-environnement/archeologie",
+      "reason": "Notice DAC déjà citée dans source_documentaire et année 2010 déjà explicitée."
+    }
+  ],
+  "counts": {
+    "master_files_inspected": 2,
+    "candidate_org": 1,
+    "existing_authority_provenance_append": 1,
+    "existing_authorities_no_change": 2,
+    "proposed_cell_modifications": 2,
+    "allocated_ids": 0,
+    "proposed_relations": 0,
+    "modified_start_dates": 0,
+    "applied_changes": 0
+  },
+  "limits": [
+    "Le statut actif vide est autorisé par le vocabulaire ; ne pas déduire une cessation de l'abrogation du décret 45-2098 en 1991.",
+    "Aucune date d'effet précise ou période d'activité inventée.",
+    "Pas de version XLSX candidate produite : confirmer la base et obtenir le visa sur les champs avant application.",
+    "L'export 1.67 ne contient pas les commentaires ni les sources documentaires des services ; les deux no-op résultent de l'inspection des maîtres, non de l'export.",
+    "Aucun fichier privé déposé."
+  ]
+}

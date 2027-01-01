@@ -1,0 +1,849 @@
+{
+  "schema": "adlfi.ca.ca09.institutions.ambiguous-pilots.v1",
+  "status": "DOCUMENTATION_CANDIDATE_NON_PUBLIABLE",
+  "publication_authorized": false,
+  "input_commit": "2e168c3cd4aed86201ea33ebc4bf79227dbd7bf3",
+  "inputs": [
+    {
+      "path": "recette/territoires/ca/ca09-5D-matrice-nationale-CANDIDAT.json",
+      "blob": "441ba3d5c052e5fd1275cced7b9e1b70f7a2edfa"
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5E-rapprochement-organismes-CANDIDAT.json",
+      "blob": "9eeec51592bdcc4f9428d4d647434f6399be36a7"
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5F-pilotes-successions-CANDIDAT.json",
+      "blob": "79c21e0e0a70bac2cab69dec59da18e47e0de085"
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5F-extension-quatre-regions-CANDIDAT.json",
+      "blob": "7dade6940ee9a58a848f020d1251329f02d66c11"
+    }
+  ],
+  "source_review_policy": "Reprise des assertions déposées, sans nouvelle collation ni vérification bibliographique externe.",
+  "dossiers": [
+    {
+      "id": "CA09-5F-NPC",
+      "regions": [
+        "CA09-REG-01"
+      ],
+      "nodes": [
+        {
+          "id": "NPC-P",
+          "label": "Fonction ou spécialité P",
+          "region": "CA09-REG-01",
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "analytical_role": "FUNCTION_OR_SPECIALTY",
+          "authority_id": null,
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "NPC-H",
+          "label": "Fonction ou spécialité H",
+          "region": "CA09-REG-01",
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "analytical_role": "FUNCTION_OR_SPECIALTY",
+          "authority_id": null,
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "NPC-SRA",
+          "label": "Service régional de l’archéologie Nord-Pas-de-Calais",
+          "region": "CA09-REG-01",
+          "kind": "EXISTING_SER_REFERENCE",
+          "analytical_role": "EXISTING_AUTHORITY",
+          "authority_id": "SER-0025",
+          "authority_creation_authorized": false
+        }
+      ],
+      "events": [
+        {
+          "id": "NPC-E01",
+          "type": "INTERIM_P_EXPLICITE",
+          "assertion_ids": [
+            "CA09-5-A25"
+          ],
+          "legal_effective_date": null,
+          "participants": [
+            "NPC-P",
+            "NPC-H"
+          ],
+          "note": "Intérim P explicitement mentionné ; aucun intervalle continu déduit.",
+          "bibliographic_year": 1978,
+          "name_P": "Pierre Léman",
+          "name_H": "Pierre Léman",
+          "person_id": null
+        },
+        {
+          "id": "NPC-E02",
+          "type": "INTERIM_P_EXPLICITE",
+          "assertion_ids": [
+            "CA09-5-A26"
+          ],
+          "legal_effective_date": null,
+          "participants": [
+            "NPC-P",
+            "NPC-H"
+          ],
+          "note": "Nouvelle mention d'intérim, pas preuve de continuité depuis 1978.",
+          "bibliographic_year": 1980,
+          "name_P": "Pierre Léman",
+          "name_H": "Pierre Léman",
+          "person_id": null
+        },
+        {
+          "id": "NPC-E03",
+          "type": "MEME_NOM_MENTIONNE",
+          "assertion_ids": [
+            "CA09-5-A23"
+          ],
+          "legal_effective_date": null,
+          "participants": [
+            "NPC-P",
+            "NPC-H"
+          ],
+          "note": "Mention de Pierre Léman dans les deux séries ; absence d'intérim non établie.",
+          "bibliographic_year": 1986,
+          "name_P": "Pierre Léman",
+          "name_H": "Pierre Léman",
+          "person_id": null
+        },
+        {
+          "id": "NPC-E90",
+          "type": "DENOMINATION_NATIONALE",
+          "assertion_ids": [
+            "CA09-5-A04"
+          ],
+          "legal_effective_date": null,
+          "act_date": "1991-10-07",
+          "participants": [
+            "NPC-SRA"
+          ],
+          "note": "Contexte national ; ni date locale ni continuité inférée."
+        }
+      ],
+      "hypotheses": [
+        {
+          "id": "NPC-H01",
+          "type": "MAINTIEN_INTERIM_OU_CUMUL",
+          "participants": [
+            "NPC-P",
+            "NPC-H",
+            "NPC-SRA"
+          ],
+          "assertion_ids": [
+            "CA09-5-A25",
+            "CA09-5-A26",
+            "CA09-5-A23"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "La mention de 1986 peut prolonger ou modifier la situation antérieure.",
+          "proposed_master_relation": null
+        },
+        {
+          "id": "NPC-H02",
+          "type": "REORGANISATION_ORGANIQUE_A_ETABLIR",
+          "participants": [
+            "NPC-P",
+            "NPC-H",
+            "NPC-SRA"
+          ],
+          "assertion_ids": [
+            "CA09-5-A23",
+            "CA09-5-A04"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "Une direction commune ne permet pas de dater une fusion.",
+          "proposed_master_relation": null
+        }
+      ],
+      "supplementary_observations": [],
+      "existing_relation_ids": [
+        "RSE-0025",
+        "RSE-0041"
+      ],
+      "decision": "Conserver SER-0025 ; aucune fusion de services ni continuité institutionnelle déduite."
+    },
+    {
+      "id": "CA09-5F-BNO",
+      "regions": [
+        "CA09-REG-06"
+      ],
+      "nodes": [
+        {
+          "id": "BNO-P",
+          "label": "Fonction ou spécialité P",
+          "region": "CA09-REG-06",
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "analytical_role": "FUNCTION_OR_SPECIALTY",
+          "authority_id": null,
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "BNO-H",
+          "label": "Fonction ou spécialité H",
+          "region": "CA09-REG-06",
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "analytical_role": "FUNCTION_OR_SPECIALTY",
+          "authority_id": null,
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "BNO-SRA",
+          "label": "Service régional de l’archéologie Basse-Normandie",
+          "region": "CA09-REG-06",
+          "kind": "EXISTING_SER_REFERENCE",
+          "analytical_role": "EXISTING_AUTHORITY",
+          "authority_id": "SER-0022",
+          "authority_creation_authorized": false
+        }
+      ],
+      "events": [
+        {
+          "id": "BNO-E01",
+          "type": "DIRECTION_COMMUNE_RAPPORTEE",
+          "assertion_ids": [
+            "CA09-5-A31"
+          ],
+          "legal_effective_date": null,
+          "participants": [
+            "BNO-P",
+            "BNO-H"
+          ],
+          "note": "Guy Verron : période fonctionnelle 1985–1989. Son mandat P antérieur concerne Haute et Basse-Normandie ; ne pas rétroprojeter le ressort de 1984.",
+          "reported_start_year": 1985,
+          "reported_end_year": 1989
+        },
+        {
+          "id": "BNO-E02",
+          "type": "MEME_NOM_MENTIONNE",
+          "assertion_ids": [
+            "CA09-5-A24"
+          ],
+          "legal_effective_date": null,
+          "participants": [
+            "BNO-P",
+            "BNO-H"
+          ],
+          "note": "Corroboration bibliographique, pas nouvelle date de mandat.",
+          "bibliographic_year": 1986,
+          "name_P": "Guy Verron",
+          "name_H": "Guy Verron",
+          "person_id": null
+        },
+        {
+          "id": "BNO-E90",
+          "type": "DENOMINATION_NATIONALE",
+          "assertion_ids": [
+            "CA09-5-A04"
+          ],
+          "legal_effective_date": null,
+          "act_date": "1991-10-07",
+          "participants": [
+            "BNO-SRA"
+          ],
+          "note": "Contexte national ; ni date locale ni continuité inférée."
+        }
+      ],
+      "hypotheses": [
+        {
+          "id": "BNO-H01",
+          "type": "CUMUL_FONCTIONS_OU_DIRECTION_ORGANIQUEMENT_UNIQUE",
+          "participants": [
+            "BNO-P",
+            "BNO-H",
+            "BNO-SRA"
+          ],
+          "assertion_ids": [
+            "CA09-5-A31",
+            "CA09-5-A24"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "Ne pas décider de l'identité des deux services sur la seule base du mandat.",
+          "proposed_master_relation": null
+        },
+        {
+          "id": "BNO-H02",
+          "type": "TRANSITION_VERS_SRA_A_ETABLIR",
+          "participants": [
+            "BNO-P",
+            "BNO-H",
+            "BNO-SRA"
+          ],
+          "assertion_ids": [
+            "CA09-5-A31",
+            "CA09-5-A04"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "La nature et la date locale de la transition restent ouvertes.",
+          "proposed_master_relation": null
+        }
+      ],
+      "supplementary_observations": [],
+      "existing_relation_ids": [
+        "RSE-0022",
+        "RSE-0038"
+      ],
+      "decision": "Conserver SER-0022 ; aucune fusion de services ni continuité institutionnelle déduite."
+    },
+    {
+      "id": "CA09-5F-POI",
+      "regions": [
+        "CA09-REG-09"
+      ],
+      "nodes": [
+        {
+          "id": "POI-L-COM",
+          "label": "Mention de service — forme commune",
+          "region": "CA09-REG-09",
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "analytical_role": "MENTION_DENOMINATION",
+          "authority_id": null,
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "POI-L-H",
+          "label": "Mention de service — forme spécialisée H",
+          "region": "CA09-REG-09",
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "analytical_role": "MENTION_DENOMINATION",
+          "authority_id": null,
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "POI-L-SR",
+          "label": "Mention de l'équipe du service régional (bilan 1991)",
+          "region": "CA09-REG-09",
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "analytical_role": "MENTION_DENOMINATION",
+          "authority_id": null,
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "POI-SRA",
+          "label": "Service régional de l’archéologie Poitou-Charentes",
+          "region": "CA09-REG-09",
+          "kind": "EXISTING_SER_REFERENCE",
+          "analytical_role": "EXISTING_AUTHORITY",
+          "authority_id": "SER-0018",
+          "authority_creation_authorized": false
+        }
+      ],
+      "events": [
+        {
+          "id": "POI-E01",
+          "type": "DENOMINATION_COMMUNE_ATTESTEE",
+          "assertion_ids": [
+            "CA09-5-A46"
+          ],
+          "legal_effective_date": null,
+          "participants": [
+            "POI-L-COM"
+          ],
+          "note": "Forme commune dans le bulletin de 1989, p.2.",
+          "reported_year": 1989,
+          "literal_label": "Direction des Antiquités préhistoriques et historiques de Poitou-Charentes"
+        },
+        {
+          "id": "POI-E02",
+          "type": "DENOMINATION_SPECIALISEE_ET_FONCTION_ATTESTEES",
+          "assertion_ids": [
+            "CA09-5-A47"
+          ],
+          "legal_effective_date": null,
+          "participants": [
+            "POI-L-H"
+          ],
+          "note": "Forme H dans le même bulletin, p.7 ; ne pas ordonner les deux formes dans le temps.",
+          "reported_year": 1989,
+          "literal_label": "Direction des Antiquités historiques de Poitou-Charentes",
+          "person_name": "Jean-Claude Papinot",
+          "person_id": null
+        },
+        {
+          "id": "POI-E03",
+          "type": "ACTIVITE_SERVICE_REGIONAL_RAPPORTEE",
+          "assertion_ids": [
+            "CA09-5-A45"
+          ],
+          "legal_effective_date": null,
+          "participants": [
+            "POI-L-SR"
+          ],
+          "note": "Activité rapportée pour novembre 1991 ; dénomination rétrospective possible. Le participant désigne ici une mention de service non alignée, pas le SRA identifié.",
+          "reported_date": "1991-11",
+          "precision": "MONTH"
+        },
+        {
+          "id": "POI-E90",
+          "type": "DENOMINATION_NATIONALE",
+          "assertion_ids": [
+            "CA09-5-A04"
+          ],
+          "legal_effective_date": null,
+          "act_date": "1991-10-07",
+          "participants": [
+            "POI-SRA"
+          ],
+          "note": "Contexte national ; ni date locale ni continuité inférée."
+        }
+      ],
+      "hypotheses": [
+        {
+          "id": "POI-H01",
+          "type": "VARIATION_TERMINOLOGIQUE_MEME_ENTITE",
+          "participants": [
+            "POI-L-COM",
+            "POI-L-H",
+            "POI-SRA"
+          ],
+          "assertion_ids": [
+            "CA09-5-A46",
+            "CA09-5-A47"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "Les deux formes peuvent décrire un même service ; équivalence non établie.",
+          "proposed_master_relation": null
+        },
+        {
+          "id": "POI-H02",
+          "type": "COEXISTENCE_ORGANIQUE_POSSIBLE",
+          "participants": [
+            "POI-L-COM",
+            "POI-L-H",
+            "POI-SRA"
+          ],
+          "assertion_ids": [
+            "CA09-5-A46",
+            "CA09-5-A47"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "Les formes peuvent aussi renvoyer à des unités différentes ; aucune succession à créer.",
+          "proposed_master_relation": null
+        }
+      ],
+      "supplementary_observations": [],
+      "existing_relation_ids": [
+        "RSE-0018",
+        "RSE-0034"
+      ],
+      "decision": "Conserver SER-0018 ; aucune fusion de services ni continuité institutionnelle déduite."
+    },
+    {
+      "id": "CA09-5F-ALS",
+      "regions": [
+        "CA09-REG-15"
+      ],
+      "nodes": [
+        {
+          "id": "ALS-P",
+          "label": "Fonction ou spécialité P",
+          "region": "CA09-REG-15",
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "analytical_role": "FUNCTION_OR_SPECIALTY",
+          "authority_id": null,
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "ALS-H",
+          "label": "Fonction ou spécialité H",
+          "region": "CA09-REG-15",
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "analytical_role": "FUNCTION_OR_SPECIALTY",
+          "authority_id": null,
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "ALS-SRA",
+          "label": "Service régional de l’archéologie Alsace",
+          "region": "CA09-REG-15",
+          "kind": "EXISTING_SER_REFERENCE",
+          "analytical_role": "EXISTING_AUTHORITY",
+          "authority_id": "SER-0019",
+          "authority_creation_authorized": false
+        }
+      ],
+      "events": [
+        {
+          "id": "ALS-E01",
+          "type": "NOMS_DISTINCTS",
+          "assertion_ids": [
+            "CA09-5-A18"
+          ],
+          "legal_effective_date": null,
+          "participants": [
+            "ALS-P",
+            "ALS-H"
+          ],
+          "note": "Millésime bibliographique 1985, date de référence inconnue.",
+          "bibliographic_year": 1985,
+          "name_P": "André Thévenin",
+          "name_H": "François Pétry",
+          "person_id": null
+        },
+        {
+          "id": "ALS-E02",
+          "type": "FUSION_POSTES_RAPPORTEE",
+          "assertion_ids": [
+            "CA09-5-A30"
+          ],
+          "legal_effective_date": null,
+          "participants": [
+            "ALS-P",
+            "ALS-H"
+          ],
+          "note": "Fusion des postes au départ d'André Thévenin ; portée organique non démontrée.",
+          "reported_year": 1985
+        },
+        {
+          "id": "ALS-E03",
+          "type": "MEME_NOM_MENTIONNE",
+          "assertion_ids": [
+            "CA09-5-A19"
+          ],
+          "legal_effective_date": null,
+          "participants": [
+            "ALS-P",
+            "ALS-H"
+          ],
+          "note": "François Pétry dans les deux séries en 1986 ; corroboration, non fusion des services.",
+          "bibliographic_year": 1986,
+          "name_P": "François Pétry",
+          "name_H": "François Pétry",
+          "person_id": null
+        },
+        {
+          "id": "ALS-E90",
+          "type": "DENOMINATION_NATIONALE",
+          "assertion_ids": [
+            "CA09-5-A04"
+          ],
+          "legal_effective_date": null,
+          "act_date": "1991-10-07",
+          "participants": [
+            "ALS-SRA"
+          ],
+          "note": "Contexte national ; ni date locale ni continuité inférée."
+        }
+      ],
+      "hypotheses": [
+        {
+          "id": "ALS-H01",
+          "type": "FUSION_LIMITEE_AUX_POSTES",
+          "participants": [
+            "ALS-P",
+            "ALS-H",
+            "ALS-SRA"
+          ],
+          "assertion_ids": [
+            "CA09-5-A30",
+            "CA09-5-A19"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "Deux unités peuvent subsister sous un même titulaire.",
+          "proposed_master_relation": null
+        },
+        {
+          "id": "ALS-H02",
+          "type": "REUNION_ORGANIQUE_A_ETABLIR",
+          "participants": [
+            "ALS-P",
+            "ALS-H",
+            "ALS-SRA"
+          ],
+          "assertion_ids": [
+            "CA09-5-A30",
+            "CA09-5-A04"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "Une fusion des services reste à démontrer indépendamment de la fusion des postes.",
+          "proposed_master_relation": null
+        }
+      ],
+      "supplementary_observations": [],
+      "existing_relation_ids": [
+        "RSE-0019",
+        "RSE-0035"
+      ],
+      "decision": "Conserver SER-0019 ; aucune fusion de services ni continuité institutionnelle déduite."
+    },
+    {
+      "id": "CA09-5F-FCO",
+      "regions": [
+        "CA09-REG-16"
+      ],
+      "nodes": [
+        {
+          "id": "FCO-P",
+          "label": "Fonction ou spécialité P",
+          "region": "CA09-REG-16",
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "analytical_role": "FUNCTION_OR_SPECIALTY",
+          "authority_id": null,
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "FCO-H",
+          "label": "Fonction ou spécialité H",
+          "region": "CA09-REG-16",
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "analytical_role": "FUNCTION_OR_SPECIALTY",
+          "authority_id": null,
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "FCO-SRA",
+          "label": "Service régional de l’archéologie Franche-Comté",
+          "region": "CA09-REG-16",
+          "kind": "EXISTING_SER_REFERENCE",
+          "analytical_role": "EXISTING_AUTHORITY",
+          "authority_id": "SER-0027",
+          "authority_creation_authorized": false
+        }
+      ],
+      "events": [
+        {
+          "id": "FCO-E01",
+          "type": "PRISE_FONCTION_H_RAPPORTEE",
+          "assertion_ids": [
+            "CA09-5-A32"
+          ],
+          "legal_effective_date": null,
+          "participants": [
+            "FCO-H"
+          ],
+          "note": "Prise de fonction H en 1981.",
+          "reported_year": 1981,
+          "person_name": "Jean-Paul Jacob",
+          "person_id": null
+        },
+        {
+          "id": "FCO-E02",
+          "type": "MEME_NOM_MENTIONNE",
+          "assertion_ids": [
+            "CA09-5-A20"
+          ],
+          "legal_effective_date": null,
+          "participants": [
+            "FCO-P",
+            "FCO-H"
+          ],
+          "note": "Jean-Paul Jacob dans les deux séries en 1986.",
+          "bibliographic_year": 1986,
+          "name_P": "Jean-Paul Jacob",
+          "name_H": "Jean-Paul Jacob",
+          "person_id": null
+        },
+        {
+          "id": "FCO-E03",
+          "type": "DENOMINATION_COMMUNE_RETROSPECTIVE",
+          "assertion_ids": [
+            "CA09-5-A33"
+          ],
+          "legal_effective_date": null,
+          "participants": [
+            "FCO-P",
+            "FCO-H"
+          ],
+          "note": "Récit de 1999 au sujet de 1986 ; pas d'attestation contemporaine du libellé.",
+          "reported_year": 1986
+        },
+        {
+          "id": "FCO-E90",
+          "type": "DENOMINATION_NATIONALE",
+          "assertion_ids": [
+            "CA09-5-A04"
+          ],
+          "legal_effective_date": null,
+          "act_date": "1991-10-07",
+          "participants": [
+            "FCO-SRA"
+          ],
+          "note": "Contexte national ; ni date locale ni continuité inférée."
+        }
+      ],
+      "hypotheses": [
+        {
+          "id": "FCO-H01",
+          "type": "CUMUL_FONCTIONS_OU_DIRECTION_ORGANIQUEMENT_UNIQUE",
+          "participants": [
+            "FCO-P",
+            "FCO-H",
+            "FCO-SRA"
+          ],
+          "assertion_ids": [
+            "CA09-5-A20",
+            "CA09-5-A33"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "Une dénomination rétrospective ne tranche pas l'identité institutionnelle.",
+          "proposed_master_relation": null
+        },
+        {
+          "id": "FCO-H02",
+          "type": "TRANSITION_VERS_SRA_A_ETABLIR",
+          "participants": [
+            "FCO-P",
+            "FCO-H",
+            "FCO-SRA"
+          ],
+          "assertion_ids": [
+            "CA09-5-A20",
+            "CA09-5-A04"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "Ne pas rétroagir le SRA à 1986.",
+          "proposed_master_relation": null
+        }
+      ],
+      "supplementary_observations": [],
+      "existing_relation_ids": [
+        "RSE-0027",
+        "RSE-0043"
+      ],
+      "decision": "Conserver SER-0027 ; aucune fusion de services ni continuité institutionnelle déduite."
+    },
+    {
+      "id": "CA09-5F-LRO",
+      "regions": [
+        "CA09-REG-20"
+      ],
+      "nodes": [
+        {
+          "id": "LRO-P",
+          "label": "Fonction ou spécialité P",
+          "region": "CA09-REG-20",
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "analytical_role": "FUNCTION_OR_SPECIALTY",
+          "authority_id": null,
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "LRO-H",
+          "label": "Fonction ou spécialité H",
+          "region": "CA09-REG-20",
+          "kind": "ANALYTICAL_PLACEHOLDER",
+          "analytical_role": "FUNCTION_OR_SPECIALTY",
+          "authority_id": null,
+          "authority_creation_authorized": false
+        },
+        {
+          "id": "LRO-SRA",
+          "label": "Service régional de l’archéologie Languedoc-Roussillon",
+          "region": "CA09-REG-20",
+          "kind": "EXISTING_SER_REFERENCE",
+          "analytical_role": "EXISTING_AUTHORITY",
+          "authority_id": "SER-0014",
+          "authority_creation_authorized": false
+        }
+      ],
+      "events": [
+        {
+          "id": "LRO-E01",
+          "type": "MEME_NOM_MENTIONNE_ADJOINT_A_COLLATIONNER",
+          "assertion_ids": [
+            "CA09-5-A21"
+          ],
+          "legal_effective_date": null,
+          "participants": [
+            "LRO-P",
+            "LRO-H"
+          ],
+          "note": "André Nickels dans les deux séries ; qualité et rattachement de l'adjoint à vérifier.",
+          "bibliographic_year": 1986,
+          "name_P": "André Nickels",
+          "name_H": "André Nickels",
+          "adjoint_name_candidate": "Xavier Gutherz",
+          "person_id": null
+        },
+        {
+          "id": "LRO-E02",
+          "type": "DIRECTION_COMMUNE_ATTESTEE",
+          "assertion_ids": [
+            "CA09-5-A34"
+          ],
+          "legal_effective_date": null,
+          "participants": [
+            "LRO-P",
+            "LRO-H"
+          ],
+          "note": "Titre attribué dans l'annonce du décès le 20 mars 1990 ; date d'observation, non début du mandat.",
+          "observation_date": "1990-03-20",
+          "person_name": "André Nickels",
+          "person_id": null
+        },
+        {
+          "id": "LRO-E90",
+          "type": "DENOMINATION_NATIONALE",
+          "assertion_ids": [
+            "CA09-5-A04"
+          ],
+          "legal_effective_date": null,
+          "act_date": "1991-10-07",
+          "participants": [
+            "LRO-SRA"
+          ],
+          "note": "Contexte national ; ni date locale ni continuité inférée."
+        }
+      ],
+      "hypotheses": [
+        {
+          "id": "LRO-H01",
+          "type": "CUMUL_FONCTIONS_OU_DIRECTION_ORGANIQUEMENT_UNIQUE",
+          "participants": [
+            "LRO-P",
+            "LRO-H",
+            "LRO-SRA"
+          ],
+          "assertion_ids": [
+            "CA09-5-A21",
+            "CA09-5-A34"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "La direction des deux spécialités est corroborée, pas la fusion des unités.",
+          "proposed_master_relation": null
+        },
+        {
+          "id": "LRO-H02",
+          "type": "TRANSITION_VERS_SRA_A_ETABLIR",
+          "participants": [
+            "LRO-P",
+            "LRO-H",
+            "LRO-SRA"
+          ],
+          "assertion_ids": [
+            "CA09-5-A34",
+            "CA09-5-A04"
+          ],
+          "status": "HYPOTHESIS_UNRESOLVED",
+          "note": "Aucune relation de succession antérieure à 1991 établie.",
+          "proposed_master_relation": null
+        }
+      ],
+      "supplementary_observations": [],
+      "existing_relation_ids": [
+        "RSE-0014",
+        "RSE-0030"
+      ],
+      "decision": "Conserver SER-0014 ; aucune fusion de services ni continuité institutionnelle déduite."
+    }
+  ],
+  "counts": {
+    "dossiers": 6,
+    "regions": 6,
+    "events": 22,
+    "hypotheses": 12,
+    "supplementary_observations": 0,
+    "existing_ser_references": 6,
+    "analytical_placeholders": 13,
+    "authorized_master_changes": 0
+  },
+  "limits": [
+    "Les participants P/H sont des fonctions ou spécialités analytiques, non des services dont l'identité serait établie.",
+    "Les mentions de dénomination en Poitou-Charentes ne constituent pas deux autorités ni une succession.",
+    "Les dates de millésime ne sont pas des dates de mandat.",
+    "Aucune date de fusion ni autorité nouvelle ni relation Organismes proposée.",
+    "Lacunes antérieures conservées."
+  ]
+}

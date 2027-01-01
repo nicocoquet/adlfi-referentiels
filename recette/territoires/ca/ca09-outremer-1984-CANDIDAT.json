@@ -1,0 +1,200 @@
+{
+  "schema": "adlfi.ca.ca09.outremer.v1",
+  "status": "DOCUMENTATION_CANDIDATE_NON_PUBLIABLE",
+  "historical_boundary_certified": false,
+  "source_commit": "cd0889e9df03960456c52790d105c6d5b813e601",
+  "source_registers": [
+    "recette/territoires/ca/ca09-regionalisation-1984-CANDIDAT.json",
+    "recette/territoires/ca/ca09-jalons-budgetaires-1972-1983-CANDIDAT.json"
+  ],
+  "date_acte": "1984-11-20",
+  "date_publication": "1984-11-24",
+  "date_effet": null,
+  "regions": [
+    {
+      "id": "CA09-REG-22",
+      "label": "Guadeloupe",
+      "department_code": "971",
+      "regionalisation": {
+        "number": "73-232",
+        "date_acte": "1973-03-02",
+        "uri": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000306079",
+        "qualification": "NOTICE_LEGIFRANCE_ET_CORROBORATION_ANNEXE_I; FACSIMILE_NON_COLLATIONNE",
+        "date_effet": null
+      },
+      "archaeological_direction": {
+        "attested_by": "1972-11-21",
+        "year_creation_reported": null,
+        "series": [
+          "P",
+          "H"
+        ],
+        "source": "CA09-3-D01",
+        "date_creation": null,
+        "institutional_authority_id": null
+      },
+      "geometry": null,
+      "geometry_components_candidates": [
+        "971",
+        "977",
+        "978"
+      ]
+    },
+    {
+      "id": "CA09-REG-23",
+      "label": "Martinique",
+      "department_code": "972",
+      "regionalisation": {
+        "number": "73-233",
+        "date_acte": "1973-03-02",
+        "uri": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000306080/",
+        "qualification": "NOTICE_LEGIFRANCE_ET_CORROBORATION_ANNEXE_I; FACSIMILE_NON_COLLATIONNE",
+        "date_effet": null
+      },
+      "archaeological_direction": {
+        "attested_by": "1972-11-21",
+        "year_creation_reported": null,
+        "series": [
+          "P",
+          "H"
+        ],
+        "source": "CA09-3-D01",
+        "date_creation": null,
+        "institutional_authority_id": null
+      },
+      "geometry": null,
+      "geometry_components_candidates": [
+        "972"
+      ]
+    },
+    {
+      "id": "CA09-REG-24",
+      "label": "Réunion",
+      "department_code": "974",
+      "regionalisation": {
+        "number": "73-234",
+        "date_acte": "1973-03-02",
+        "uri": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000676725/",
+        "qualification": "NOTICE_LEGIFRANCE_ET_CORROBORATION_ANNEXE_I; FACSIMILE_NON_COLLATIONNE",
+        "date_effet": null
+      },
+      "archaeological_direction": {
+        "attested_by": null,
+        "year_creation_reported": 1973,
+        "series": null,
+        "source": "CA09-3-D02",
+        "date_creation": null,
+        "institutional_authority_id": null
+      },
+      "geometry": null,
+      "geometry_components_candidates": [
+        "974"
+      ]
+    },
+    {
+      "id": "CA09-REG-25",
+      "label": "Guyane",
+      "department_code": "973",
+      "regionalisation": {
+        "number": "73-918",
+        "date_acte": "1973-09-25",
+        "uri": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000497470",
+        "qualification": "NOTICE_LEGIFRANCE_ET_CORROBORATION_ANNEXE_I; FACSIMILE_NON_COLLATIONNE",
+        "date_effet": null
+      },
+      "archaeological_direction": {
+        "attested_by": "1972-11-21",
+        "year_creation_reported": null,
+        "series": [
+          "P",
+          "H"
+        ],
+        "source": "CA09-3-D01",
+        "date_creation": null,
+        "institutional_authority_id": null
+      },
+      "geometry": null,
+      "geometry_components_candidates": [
+        "973"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "CA09-4-D01",
+      "uri": "https://www.legifrance.gouv.fr/loda/id/LEGISCTA000006086187/2000-08-04",
+      "qualification": "Annexe I consolidée, version strictement 1984 non collationnée."
+    },
+    {
+      "id": "CA09-4-D02",
+      "uri": "https://www.legifrance.gouv.fr/loda/id/LEGIARTI000006634338/1982-01-30",
+      "qualification": "Visas contemporains corroborant les trois créations régionales du 2 mars 1973."
+    },
+    {
+      "id": "CA09-4-D03",
+      "uri": "https://www.legifrance.gouv.fr/loda/id/LEGIARTI000006634337/1982-01-30",
+      "qualification": "Visa contemporain attribuant le décret 73-918 à la région Guyane."
+    },
+    {
+      "id": "CA09-4-D04",
+      "uri": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000465963",
+      "qualification": "Loi organique 2007-223; substitution des collectivités à leurs anciennes communes, département et région de la Guadeloupe."
+    },
+    {
+      "id": "CA09-4-D05",
+      "uri": "https://www.insee.fr/fr/information/7929495",
+      "qualification": "Historique de codification; date COG distincte de l'installation des institutions."
+    }
+  ],
+  "corrections_candidates": [
+    {
+      "territory": "Saint-Barthélemy",
+      "old_commune": "97123",
+      "current_territory": "977",
+      "current_five_position_code": "97701",
+      "cog_change_date": "2007-02-23",
+      "destination": "CA09-REG-22",
+      "geometry": null
+    },
+    {
+      "territory": "Saint-Martin",
+      "old_commune": "97127",
+      "current_territory": "978",
+      "current_five_position_code": "97801",
+      "cog_change_date": "2007-02-23",
+      "destination": "CA09-REG-22",
+      "geometry": null
+    }
+  ],
+  "coverage_exceptions": [
+    {
+      "territory": "Saint-Pierre-et-Miquelon",
+      "code": "975",
+      "status": "LACUNE_COMPETENCE_A_INSTRUIRE",
+      "note": "DOM de 1976 à 1985 selon INSEE; absent des 26 lignes de l'annexe consolidée mobilisée. Ne pas déduire une absence de compétence archéologique."
+    },
+    {
+      "territory": "Mayotte",
+      "code": "976",
+      "status": "NON_INCLUSE_DANS_MODELE_REGIONAL_CANDIDAT",
+      "note": "Ne pas rétroprojeter le statut départemental actuel."
+    }
+  ],
+  "geometry_protocol": {
+    "status": "A_INSTRUIRE",
+    "reference_preference": "IGN 2020 natif par territoire si disponible; sinon fond homogène identifié et justifié",
+    "checks": [
+      "Inventorier les six composantes territoriales sans supposer la disponibilité IGN 2020 pour les COM",
+      "Vérifier correspondance des codes et emprises terrestres; Saint-Martin limité à la partie française",
+      "Contrôler validité et conservation des surfaces avant/après union en projection métrique locale adéquate",
+      "Documenter les écarts de fond, littoral et échanges parcellaires; aucune réparation implicite",
+      "Ne produire que quatre objets candidats hors docs/; aucun rattachement aux autorités SRA actuelles"
+    ]
+  },
+  "limits": [
+    "Les actes de régionalisation ne sont pas des actes de création de directions archéologiques.",
+    "Dates de création et d'effet exactes non établies.",
+    "Aucune géométrie produite ni certifiée.",
+    "Persée: listes et cartes à collationner lorsque accessibles."
+  ]
+}

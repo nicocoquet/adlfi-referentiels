@@ -1,0 +1,3250 @@
+{
+  "schema": "adlfi.ca.ca09.institutions.matrix.v1",
+  "status": "DOCUMENTATION_CANDIDATE_NON_PUBLIABLE",
+  "publication_authorized": false,
+  "input_commit": "d95f56e3544c347be0c43a716cb2877065d18a48",
+  "region_reference": {
+    "path": "recette/territoires/ca/ca09-regionalisation-1984-CANDIDAT.json",
+    "blob": "9b42442f17cd604210b02f262d7216f5863edc1e"
+  },
+  "inputs": [
+    {
+      "path": "recette/territoires/ca/ca09-5A-delestre-2023-CANDIDAT.json",
+      "blob": "1eb4f4598771286dd3014fee653d5182a66794e8"
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5A-jalons-institutionnels-CANDIDAT.json",
+      "blob": "176ad0293391c3555bb302434598fabe043127d1"
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5B-cadre-1978-1987-CANDIDAT.json",
+      "blob": "3cb04aceaf8dc581f7a8a7fba5d0a9207375a24d"
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5BC-statut-1990-lorraine-CANDIDAT.json",
+      "blob": "bf5f5bf8c279668f8565538492438aa943df13fe"
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5C-alsace-normandie-franchecomte-languedoc-CANDIDAT.json",
+      "blob": "15adacd35df23ce49f1aa468dbe5105b89197487"
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5C-auvergne-rhonealpes-midipyrenees-limousin-poitou-CANDIDAT.json",
+      "blob": "dace3173241cf8813e87779637de8e29f913ef44"
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5C-bretagne-1983-querrien-CANDIDAT.json",
+      "blob": "efcfa61c286f482f629b334d8ea6692e4412fa75"
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5C-dernieres-regions-outremer-CANDIDAT.json",
+      "blob": "7d4a5be38d6b6271a52996f0a21af727d386123d"
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5C-listes-directeurs-1985-1986-CANDIDAT.json",
+      "blob": "7d0fb146135adef2e679efbefebd78a2dc0172c9"
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5C-picardie-bourgogne-aquitaine-centre-paysloire-CANDIDAT.json",
+      "blob": "a75a3e21240518d99ec00f20b297b754e7a9678c"
+    }
+  ],
+  "counts": {
+    "regions": 26,
+    "source_ids": 60,
+    "source_records": 61,
+    "assertion_ids": 75,
+    "numbered_assertions": 67,
+    "delestre_observations": 8,
+    "regional_assertions": 52,
+    "other_assertions": 23,
+    "lacune_records": 25,
+    "profiles": {
+      "INTERIM_ET_DIRECTION_COMMUNE_MENTIONNEE": 1,
+      "REUNION_SERVICES_DATEE": 6,
+      "DENOMINATION_H_NOTICE": 1,
+      "TITULAIRES_DISTINCTS": 1,
+      "DIRECTION_COMMUNE_DATEE": 1,
+      "TITULAIRES_DISTINCTS_ET_FIN_FONCTION": 1,
+      "DENOMINATIONS_COEXISTANTES": 1,
+      "FONCTION_P_ATTESTEE": 1,
+      "SERVICE_UNIFIE_TERMINUS_ANTE_QUEM": 1,
+      "RAPPEL_REFORME_NATIONALE_SEULEMENT": 1,
+      "PRISE_FONCTION_P": 1,
+      "FUSION_POSTES_DATEE": 1,
+      "DIRECTION_COMMUNE_MENTIONNEE": 2,
+      "DENOMINATION_COMMUNE_CATALOGUE": 1,
+      "PISTE_NON_VALIDEE": 1,
+      "CREATION_SRA_RAPPORTEE": 1,
+      "DIRECTION_INTERREGIONALE_ET_SRA_ATTESTE": 1,
+      "CREATIONS_DISTINCTES_RAPPORTEES": 1,
+      "DIRECTION_INTERREGIONALE_ET_SERVICE_PROPRE": 1,
+      "MANDAT_P_RAPPORTE": 1
+    }
+  },
+  "source_variants": {
+    "CA09-5-D08": [
+      {
+        "path": "recette/territoires/ca/ca09-5A-delestre-2023-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D08",
+          "author": "Xavier Delestre",
+          "title": "Histoire de l’archéologie française : le syndicat des directeurs de circonscriptions (1955-1963)",
+          "publisher": "DRAC Provence-Alpes-Côte d’Azur",
+          "year": 2023,
+          "printed_pages": 144,
+          "pdf_pages": 146,
+          "hal": "hal-04081918",
+          "uri": "https://hal.science/hal-04081918v1",
+          "isbn": "978-2-11-172258-3",
+          "pdf_sha256": "c4329df372a0e9048e65fde36b8d16d97138a35f7362d386256f4e33d3c996e5",
+          "qualification": "PDF_TRANSMIS_PAR_EDITEUR; PASSAGES_CIBLES_CONSULTES; FIGURE_CARTE_ET_PAGE_140_COLLATIONNEES_VISUELLEMENT"
+        }
+      }
+    ],
+    "CA09-5-D01": [
+      {
+        "path": "recette/territoires/ca/ca09-5A-jalons-institutionnels-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D01",
+          "title": "Direction des Antiquités de la région Provence-Alpes-Côte d'Azur, Notes d'information et de liaison 3, 1986",
+          "uri": "https://www.culture.gouv.fr/content/download/123799/file/NIL_1986.pdf#page=4",
+          "printed_page": 3,
+          "pdf_page": 4,
+          "qualification": "FACSIMILE_COLLATIONNE",
+          "note": "Réunion des deux circonscriptions en janvier 1986, directeur unique et poste de directeur adjoint."
+        }
+      }
+    ],
+    "CA09-5-D02": [
+      {
+        "path": "recette/territoires/ca/ca09-5A-jalons-institutionnels-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D02",
+          "title": "Décret 91-786 du 14 août 1991",
+          "uri": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000538711",
+          "qualification": "VERSION_INITIALE_LEGIFRANCE_CONSULTEE",
+          "publication": "1991-08-20",
+          "articles": [
+            1,
+            2,
+            3
+          ],
+          "note": "Article 3 abroge décret 45-2098; article 2 maintien indemnitaire transitoire sous conditions durant un an à compter de publication."
+        }
+      }
+    ],
+    "CA09-5-D03": [
+      {
+        "path": "recette/territoires/ca/ca09-5A-jalons-institutionnels-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D03",
+          "title": "Circulaire du 7 octobre 1991 relative à l'organisation des services de l'archéologie des DRAC",
+          "uri": "https://archeodroit.net/Textes/Orgadmin/071091.html",
+          "qualification": "TRANSCRIPTION_CONSULTEE_ORIGINAL_ET_ANNEXE_A_ACQUERIR",
+          "note": "Dénomination SRA, direction par CRA sous autorité du DRAC; complète circulaire du 2 décembre 1987."
+        }
+      }
+    ],
+    "CA09-5-D04": [
+      {
+        "path": "recette/territoires/ca/ca09-5A-jalons-institutionnels-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D04",
+          "title": "JO Assemblée nationale, questions, 9 décembre 1991, p. 5963",
+          "uri": "https://archives.assemblee-nationale.fr/9/qst/9-qst-1991-12-09.pdf#page=85",
+          "qualification": "TEXTE_INDEXE_CONSULTE_FACSIMILE_NON_COLLATIONNE",
+          "note": "Réponse ministérielle contemporaine confirme circulaire et unicité du service. Accès image non abouti."
+        }
+      }
+    ],
+    "CA09-5-D05": [
+      {
+        "path": "recette/territoires/ca/ca09-5A-jalons-institutionnels-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D05",
+          "title": "Décret 86-538 du 14 mars 1986 relatif aux attributions et à l'organisation des DRAC",
+          "uri": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000332499",
+          "qualification": "REFERENCE_ATTESTEE_PAR_VISAS_1991_VERSION_INITIALE_A_COLLATIONNER"
+        }
+      }
+    ],
+    "CA09-5-D06": [
+      {
+        "path": "recette/territoires/ca/ca09-5A-jalons-institutionnels-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D06",
+          "title": "Décret 90-404 du 16 mai 1990 portant statut particulier du corps des conservateurs du patrimoine",
+          "uri": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000707994",
+          "qualification": "NOTICE_ET_EXTRAITS_REPERES_ANALYSE_COMPLETE_A_FAIRE"
+        }
+      },
+      {
+        "path": "recette/territoires/ca/ca09-5BC-statut-1990-lorraine-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D06",
+          "uri": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000707994",
+          "title": "Décret 90-404 du 16 mai 1990",
+          "nor": "MCCB9000273D",
+          "date_acte": "1990-05-16",
+          "date_publication": "1990-05-17",
+          "date_effet": "1990-01-01",
+          "qualification": "VERSION_INITIALE_LEGIFRANCE_CONSULTEE_ARTICLES_CIBLES_TABLEAUX_NON_COLLATIONNES",
+          "articles": [
+            1,
+            3,
+            5,
+            28,
+            30,
+            31,
+            33,
+            34,
+            35,
+            36,
+            42,
+            43
+          ]
+        }
+      }
+    ],
+    "CA09-5-D07": [
+      {
+        "path": "recette/territoires/ca/ca09-5A-jalons-institutionnels-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D07",
+          "title": "Les Services régionaux de l'archéologie 1991-2021, sous la direction de Xavier Delestre",
+          "uri": "https://www.culture.gouv.fr/regions/drac-provence-alpes-cote-d-azur/actualites/Les-Services-regionaux-de-l-archeologie-1991-2021-Trente-ans-d-une-histoire-en-mouvement",
+          "qualification": "NOTICE_EDITORIALE_REPEREE_OUVRAGE_NON_CONSULTE"
+        }
+      }
+    ],
+    "CA09-5-D09": [
+      {
+        "path": "recette/territoires/ca/ca09-5B-cadre-1978-1987-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D09",
+          "title": "Institution de la conférence des directeurs des antiquités",
+          "type": "arrete",
+          "date_acte": "1978-03-06",
+          "date_publication": "1978-03-26",
+          "date_effet": null,
+          "periodique": "JORF",
+          "pagination": "2576 NC",
+          "pdf_pages": 1,
+          "octets": 460955,
+          "sha256": "c5eac30c6cf22aa431594264599be495d03888a37617c5db6dd5ea62c66514a1",
+          "qualification": "FACSIMILE_JORF_COLLATIONNE",
+          "signataire": {
+            "nom": "Dominique Léger",
+            "qualite": "directeur du cabinet",
+            "modalite": "pour le ministre et par délégation"
+          },
+          "emetteur": "Ministre de la culture et de l’environnement",
+          "articles": [
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      }
+    ],
+    "CA09-5-D10": [
+      {
+        "path": "recette/territoires/ca/ca09-5B-cadre-1978-1987-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D10",
+          "title": "Circulaire du 2 décembre 1987 relative au fonctionnement et à l'organisation des directions régionales des affaires culturelles",
+          "type": "circulaire",
+          "nor": "MCCB8800015C",
+          "date_acte": "1987-12-02",
+          "date_publication": "1988-03-05",
+          "date_effet": null,
+          "periodique": "JORF",
+          "pagination": "3009-3012",
+          "pdf_pages": 4,
+          "octets": 1398933,
+          "sha256": "8abe06806d320456da3dc9ac339e8e4003f3d70b5ffceb2d7ffff92243de3f5b",
+          "qualification": "FACSIMILE_JORF_TEXTE_ET_ANNEXE_COLLATIONNES",
+          "signataires": [
+            "François Léotard",
+            "Charles Pasqua"
+          ],
+          "destinataires": "préfets de région et de département",
+          "annexe": {
+            "page_imprimee": 3012,
+            "page_pdf": 4,
+            "type": "organigramme type",
+            "archaeology_labels": [
+              "Circonscription(s) des antiquités préhistoriques et historiques",
+              "Directeur(s) de circonscription(s)",
+              "Conservateur des antiquités préhistoriques",
+              "Conservateur des antiquités historiques"
+            ],
+            "note": "Les parenthèses de pluralité sont imprimées; pas d'effectif régional déduit."
+          }
+        }
+      }
+    ],
+    "CA09-5-D11": [
+      {
+        "path": "recette/territoires/ca/ca09-5B-cadre-1978-1987-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D11",
+          "title": "Circulaire du ministre de la culture du 14 mars 1986 sur le même objet",
+          "date_acte": "1986-03-14",
+          "date_publication": null,
+          "qualification": "RENVOI_EXPLICITE_DANS_D10_TEXTE_NON_ACQUIS",
+          "note": "Distincte du décret 86-538 du même jour."
+        }
+      }
+    ],
+    "CA09-5-D12": [
+      {
+        "path": "recette/territoires/ca/ca09-5BC-statut-1990-lorraine-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D12",
+          "title": "Julien Trapp, L’archéologie à Metz : institutions, pratiques et résultats : des travaux de Johann Baptist Keune à l’archéologie préventive (1896-2008), thèse, Université de Lorraine, 2012, vol. 1",
+          "uri": "https://docnum.univ-lorraine.fr/public/DDOC_T_2012_0368_TRAPP_vol_1.pdf",
+          "hal": "tel-01749669",
+          "pages": [
+            189,
+            190,
+            194
+          ],
+          "pdf_pages": [
+            190,
+            191,
+            195
+          ],
+          "qualification": "ETUDE_RETROSPECTIVE_PASSAGES_COLLATIONNES_VISUELLEMENT"
+        }
+      }
+    ],
+    "CA09-5-D13": [
+      {
+        "path": "recette/territoires/ca/ca09-5BC-statut-1990-lorraine-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D13",
+          "title": "Jean-Luc Massy, Autopsie archéologique d’une région : la Lorraine, Les Nouvelles de l’archéologie 27, printemps 1987",
+          "page_cited": 26,
+          "qualification": "REFERENCE_CITEE_PAR_TRAPP_NON_COLLATIONNEE",
+          "uri": "https://www.persee.fr/issue/nda_0242-7702_1987_num_27_1"
+        }
+      }
+    ],
+    "CA09-5-D14": [
+      {
+        "path": "recette/territoires/ca/ca09-5BC-statut-1990-lorraine-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D14",
+          "title": "Marc Gauthier, Organisation et réglementation de la recherche archéologique en France, Archéologie de la France. 30 ans de découvertes, RMN, 1989",
+          "page_cited": 463,
+          "qualification": "REFERENCE_CITEE_PAR_TRAPP_NON_COLLATIONNEE"
+        }
+      }
+    ],
+    "CA09-5-D15": [
+      {
+        "path": "recette/territoires/ca/ca09-5BC-statut-1990-lorraine-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D15",
+          "title": "Décret 90-405 du 16 mai 1990 portant statut particulier des conservateurs généraux du patrimoine",
+          "uri": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000524911",
+          "nor": "MCCB9000274D",
+          "date_acte": "1990-05-16",
+          "date_publication": "1990-05-17",
+          "qualification": "VERSION_INITIALE_ARTICLES_CIBLES_CONSULTES",
+          "articles": [
+            1,
+            2,
+            3,
+            14
+          ]
+        }
+      }
+    ],
+    "CA09-5-D28": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-alsace-normandie-franchecomte-languedoc-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D28",
+          "title": "Pétry François",
+          "publisher": "Société pour la conservation des monuments historiques d’Alsace",
+          "uri": "https://scmha.alsace/acteurs_patrimoine/francois-petry/",
+          "date_publication": null,
+          "qualification": "TEMOIGNAGE_RETROSPECTIF_DIRECT_HTML_CONSULTE",
+          "locator": "paragraphe commençant En 1982"
+        }
+      }
+    ],
+    "CA09-5-D29": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-alsace-normandie-franchecomte-languedoc-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D29",
+          "author": "Dominique Cliquet",
+          "title": "Guy Verron (1940-2021)",
+          "journal": "Revue archéologique de l’Ouest",
+          "number": 38,
+          "year": 2022,
+          "locator": "§ 4",
+          "doi": "10.4000/rao.8845",
+          "uri": "https://journals.openedition.org/rao/8845",
+          "consulted_copy": "https://www.researchgate.net/publication/366344742_Guy_Verron_1940-2021",
+          "qualification": "TEXTE_EDITEUR_REPRODUIT_CONSULTE_SUR_RESEARCHGATE_ORIGINAL_WEB_BLOQUE"
+        }
+      }
+    ],
+    "CA09-5-D30": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-alsace-normandie-franchecomte-languedoc-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D30",
+          "title": "L’archéologie préventive. Entretien avec Jean-Paul Jacob",
+          "journal": "Culture et recherche",
+          "number": "122-123",
+          "year": 2010,
+          "locator": "p.37, chapeau et entretien",
+          "uri": "https://www.culture.gouv.fr/mc/content/download/100993/file/Culture-et-recherche122-123_printemps-ete2010_web.pdf",
+          "qualification": "PDF_MINISTERE_PAGE_37_COLLATIONNEE_VISUELLEMENT"
+        }
+      }
+    ],
+    "CA09-5-D31": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-alsace-normandie-franchecomte-languedoc-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D31",
+          "author": "Jean-Paul Jacob",
+          "title": "Un patrimoine fragile à protéger : les mines",
+          "journal": "Pallas",
+          "number": 50,
+          "year": 1999,
+          "pages": "437-445",
+          "locator": "p.438",
+          "doi": "10.3406/palla.1999.1568",
+          "uri": "https://www.persee.fr/doc/palla_0031-0387_1999_num_50_1_1568",
+          "qualification": "EXTRAIT_INDEXE_P438_FACSIMILE_NON_COLLATIONNE"
+        }
+      }
+    ],
+    "CA09-5-D32": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-alsace-normandie-franchecomte-languedoc-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D32",
+          "title": "Séance du 20 mars 1990",
+          "journal": "Mémoires de la Société archéologique du Midi de la France",
+          "volume": "L",
+          "year": 1990,
+          "locator": "p.183",
+          "uri": "https://societearcheologiquedumidi.fr/_samf/memoires/T_50/bull50_01.htm",
+          "qualification": "TRANSCRIPTION_EDITEUR_CONSULTEE"
+        }
+      }
+    ],
+    "CA09-5-D33": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-alsace-normandie-franchecomte-languedoc-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D33",
+          "author": "Christian Llinas",
+          "title": "André Nickels (1947-1990)",
+          "journal": "Revue archéologique de Narbonnaise",
+          "volume": 22,
+          "year": 1989,
+          "pages": "7-8",
+          "uri": "https://www.persee.fr/doc/ran_0557-7705_1989_num_22_1_1919",
+          "qualification": "PAGE_7_CONSULTEE_PAGE_8_NON_ACCESSIBLE"
+        }
+      }
+    ],
+    "CA09-5-D41": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-auvergne-rhonealpes-midipyrenees-limousin-poitou-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D41",
+          "title": "Bilan scientifique 1991, Poitou-Charentes",
+          "uri": "https://www.culture.gouv.fr/content/download/133804/file/BSR%20Poitou-Charentes%201991.pdf",
+          "reference_year": 1991,
+          "locator": "p.11 (PDF p.11)",
+          "qualification": "FACSIMILE_PAGE_11_COLLATIONNE",
+          "note": "Rédaction postérieure à fin 1992, mention explicite des journées de novembre 1991."
+        }
+      }
+    ],
+    "CA09-5-D42": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-auvergne-rhonealpes-midipyrenees-limousin-poitou-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D42",
+          "title": "Bulletin de liaison de l'Association française d'archéologie mérovingienne",
+          "number": 13,
+          "year": 1989,
+          "uri": "https://afamassociation.fr/wp-content/uploads/2021/08/BAFAM-1989-13.pdf",
+          "locator": "p.2 et 7 (PDF p.3 et 7)",
+          "qualification": "FACSIMILE_PAGES_2_ET_7_COLLATIONNE",
+          "note": "Programme des journées du 5 au 8 octobre 1989; préface de Patrick Périn."
+        }
+      }
+    ],
+    "CA09-5-D43": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-auvergne-rhonealpes-midipyrenees-limousin-poitou-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D43",
+          "title": "30 ans d'archéologie en Auvergne : exposition, Villeneuve-Lembron",
+          "year": 1990,
+          "extent": "32 p.",
+          "uri": "https://pmb.culture.fr/opac/index.php?lvl=notice_display&id=4691",
+          "qualification": "NOTICE_CATALOGUE_DRAC_SEULE",
+          "note": "Collectivité auteur et éditeur portent une dénomination commune P/H; document original non acquis."
+        }
+      }
+    ],
+    "CA09-5-D44": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-auvergne-rhonealpes-midipyrenees-limousin-poitou-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D44",
+          "title": "Jacques Lasfargues",
+          "publisher": "Wikipédia",
+          "uri": "https://fr.wikipedia.org/w/index.php?title=Jacques_Lasfargues&oldid=235179300",
+          "locator": "Carrière, note 9",
+          "qualification": "PISTE_SECONDAIRE_NON_VALIDEE",
+          "note": "Date 1989 attribuée à une source de presse non accessible."
+        }
+      }
+    ],
+    "CA09-5-D45": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-auvergne-rhonealpes-midipyrenees-limousin-poitou-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D45",
+          "author": "Étienne Combier",
+          "title": "Jacques Lasfargues, l’un des pères de l’archéologie préventive, est décédé",
+          "publisher": "Tribune de Lyon",
+          "date_publication": "2022-12-28",
+          "uri": "https://tribunedelyon.fr/societe/jacques-lasfargues-lun-des-peres-de-larcheologie-preventive-est-decede/",
+          "qualification": "REFERENCE_CITEE_D44_ACCES_ECHOUE"
+        }
+      }
+    ],
+    "CA09-5-D46": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-auvergne-rhonealpes-midipyrenees-limousin-poitou-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D46",
+          "title": "Bilan scientifique 2014, Midi-Pyrénées",
+          "author": "Michel Barrère (avant-propos)",
+          "reference_year": 2014,
+          "uri": "https://www.culture.gouv.fr/content/download/143773/file/BSR%20Midi-Pyr%C3%A9n%C3%A9es%202014%20BD.pdf",
+          "locator": "Avant-propos, p.10-11",
+          "qualification": "TEXTE_PDF_CONSULTE_CAPTURE_ECHOUEE",
+          "note": "Rédigé autour de la transition 2015-2016; rapprochement général de la fusion P/H avec le lancement des BSR, il y a environ 25 ans."
+        }
+      }
+    ],
+    "CA09-5-D47": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-auvergne-rhonealpes-midipyrenees-limousin-poitou-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D47",
+          "authors": [
+            "Oscar Hernandez",
+            "Patrick Léger",
+            "Dominique Vuaillat"
+          ],
+          "title": "Le Limousin à l'âge du Bronze - Recensement synthétique des découvertes et première approche métallogénique",
+          "journal": "Revue archéologique du Centre de la France",
+          "volume": "28-1",
+          "year": 1989,
+          "pages": "55-76",
+          "locator": "p.55, affiliation ***",
+          "doi": "10.3406/racf.1989.2579",
+          "uri": "https://www.persee.fr/doc/racf_0220-6617_1989_num_28_1_2579",
+          "qualification": "TEXTE_PAGE_55_CONSULTE_IMAGE_NON_COLLATIONNEE"
+        }
+      }
+    ],
+    "CA09-5-D48": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-auvergne-rhonealpes-midipyrenees-limousin-poitou-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D48",
+          "author": "Jean-Pierre Daugas",
+          "title": "La circonscription des antiquités de Lyon et l'émergence de l'archéologie préventive",
+          "journal": "Cahiers scientifiques du Muséum d'histoire naturelle de Lyon",
+          "volume": "hors-série 3",
+          "year": 2005,
+          "pages": "21-31",
+          "uri": "https://www.persee.fr/doc/mhnly_1762-8024_2005_act_3_1_1419",
+          "qualification": "PAGE_21_CONSULTEE_RESTE_NON_COLLATIONNE",
+          "note": "Ancien CRA Rhône-Alpes; article utile pour le contexte administratif."
+        }
+      }
+    ],
+    "CA09-5-D49": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-auvergne-rhonealpes-midipyrenees-limousin-poitou-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D49",
+          "title": "Bilan scientifique 1991, Midi-Pyrénées",
+          "uri": "https://www.culture.gouv.fr/Media/Regions/Drac-Occitanie/Files/Doc-Ressources-documentaires/Doc-Publications/Doc-BSR/BSR-Midi-Pyrenees-1991",
+          "qualification": "LIEN_CATALOGUE_OFFICIEL_ACCES_ECHOUE"
+        }
+      }
+    ],
+    "CA09-5-D23": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-bretagne-1983-querrien-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D23",
+          "author": "Stéphane Deschamps",
+          "title": "Le service régional de l’archéologie de la DRAC de Bretagne",
+          "journal": "Mémoires de la Société d'histoire et d'archéologie de Bretagne",
+          "year": 2011,
+          "pages": "417-433",
+          "locator": "p. 421, note 8",
+          "pdf_page": 5,
+          "uri": "https://m.shabretagne.com/scripts/files/5f462c8b037c23.57539073/2011_21.pdf",
+          "qualification": "PUBLICATION_RETROSPECTIVE_PDF_EDITEUR_NOTE_8_COLLATIONNEE_VISUELLEMENT"
+        }
+      }
+    ],
+    "CA09-5-D24": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-bretagne-1983-querrien-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D24",
+          "title": "Chronique bibliographique : les publications récentes (1985-1987) sur la préhistoire et l'archéologie historique de la Bretagne",
+          "journal": "Revue archéologique de l'Ouest",
+          "volume": 5,
+          "year": 1988,
+          "uri": "https://www.persee.fr/doc/rao_0767-709x_1988_num_5_1_927",
+          "qualification": "EXTRAIT_INDEXE_AFFILIATION_FACSIMILE_NON_COLLATIONNE"
+        }
+      }
+    ],
+    "CA09-5-D25": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-bretagne-1983-querrien-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D25",
+          "author": "Alain Ferdière",
+          "title": "Le Rapport Querrien : Pour une nouvelle politique du patrimoine",
+          "journal": "Les Nouvelles de l'archéologie",
+          "year": 1982,
+          "number": 10,
+          "pages": "52-55",
+          "locator": "p. 52, point 5",
+          "doi": "10.3406/nda.1982.2062",
+          "uri": "https://www.persee.fr/doc/nda_0242-7702_1982_num_10_1_2062",
+          "qualification": "COMPTE_RENDU_CONTEMPORAIN_TEXTE_INDEXE_P52_CONSULTE"
+        }
+      }
+    ],
+    "CA09-5-D26": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-bretagne-1983-querrien-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D26",
+          "author": "Max Querrien",
+          "title": "Pour une nouvelle politique du patrimoine",
+          "year": 1982,
+          "publisher": "La Documentation française",
+          "qualification": "OUVRAGE_CITE_NON_CONSULTE"
+        }
+      }
+    ],
+    "CA09-5-D27": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-bretagne-1983-querrien-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D27",
+          "authors": [
+            "A. Querrien",
+            "A. Schnapp"
+          ],
+          "title": "Second rapport sur la politique de la recherche archéologique en France (Extraits)",
+          "journal": "Les Nouvelles de l'archéologie",
+          "year": 1984,
+          "number": 16,
+          "pages": "7-48",
+          "doi": "10.3406/nda.1984.1306",
+          "uri": "https://www.persee.fr/doc/nda_0242-7702_1984_num_16_1_1306",
+          "qualification": "NOTICE_ET_PREMIERE_PAGE_CONSULTEES_EXTRAIT_INDEXE_SUR_FUSION_A_LOCALISER"
+        }
+      }
+    ],
+    "CA09-5-D50": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-dernieres-regions-outremer-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D50",
+          "title": "Martinique et Guyane, Bilan scientifique 1991",
+          "year": 1992,
+          "reference_year": 1991,
+          "uri": "https://www.culture.gouv.fr/content/download/119924/file/BSR_guyane_1991.pdf",
+          "locator": "page de titre et tableau Administration, PDF p.3-4",
+          "qualification": "FACSIMILE_EDITEUR_COLLATIONNE"
+        }
+      }
+    ],
+    "CA09-5-D51": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-dernieres-regions-outremer-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D51",
+          "authors": [
+            "Sylvie Jérémie",
+            "Philippe Nowacki-Breczewski",
+            "Olivier Puaux",
+            "Stéphane Vacher",
+            "Héléna Hostein"
+          ],
+          "title": "Archéologie de sauvetage en Guyane française : le chantier de Petit-Saut, bilan en juin 1993",
+          "journal": "Journal de la Société des américanistes",
+          "volume": 79,
+          "year": 1993,
+          "pages": "210-224",
+          "locator": "p.210, I. Cadre administratif",
+          "uri": "https://www.persee.fr/doc/jsa_0037-9174_1993_num_79_1_2711",
+          "doi": "10.3406/jsa.1993.2711",
+          "qualification": "TEXTE_PAGE_CONSULTE_FACSIMILE_NON_COLLATIONNE"
+        }
+      }
+    ],
+    "CA09-5-D52": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-dernieres-regions-outremer-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D52",
+          "author": "Jean-Paul Jacob",
+          "title": "Avant-propos : « Il faut rendre possible ce qui est nécessaire » : développement de l’archéologie réunionnaise et de l’océan Indien",
+          "journal": "Tsingy",
+          "uri": "https://tsingy.univ-reunion.fr/1314",
+          "doi": "10.61736/tsingy.1314",
+          "locator": "note 5, texte sur implantation ultramarine et note 58",
+          "qualification": "TEXTE_EDITEUR_CONSULTE"
+        }
+      }
+    ],
+    "CA09-5-D53": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-dernieres-regions-outremer-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D53",
+          "title": "Guadeloupe, Bilan scientifique 1997",
+          "reference_year": 1997,
+          "uri": "https://www.culture.gouv.fr/mc/content/download/169102/file/bsr%201997.pdf?inLanguage=fre-FR&version=1",
+          "locator": "p.4, Bilan et orientation",
+          "qualification": "FACSIMILE_EDITEUR_COLLATIONNE"
+        }
+      }
+    ],
+    "CA09-5-D54": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-dernieres-regions-outremer-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D54",
+          "title": "Rapport général du Sénat sur le projet de loi de finances pour 1974, tome III, annexe 1",
+          "year": 1973,
+          "uri": "https://www.senat.fr/rap/1973-1974/i1973_1974_0039_03_01.pdf",
+          "locator": "p.70 (PDF p.67)",
+          "qualification": "FACSIMILE_COLLATIONNE",
+          "note": "Source déjà exploitée dans ca09-jalons-budgetaires-1972-1983-CANDIDAT.json; rapprochement, non preuve indépendante supplémentaire."
+        }
+      }
+    ],
+    "CA09-5-D55": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-dernieres-regions-outremer-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D55",
+          "title": "Archéologie",
+          "publisher": "DAC de La Réunion, ministère de la Culture",
+          "uri": "https://www.culture.gouv.fr/regions/dac-de-la-reunion/la-direction-des-affaires-culturelles-de-la-reunion/patrimoine-architecture-environnement/archeologie",
+          "date_update": "2026-04-13",
+          "qualification": "NOTICE_INSTITUTIONNELLE_CONSULTEE"
+        }
+      }
+    ],
+    "CA09-5-D56": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-dernieres-regions-outremer-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D56",
+          "title": "Haute-Normandie, Bilan scientifique 2012",
+          "reference_year": 2012,
+          "uri": "https://www.culture.gouv.fr/fr/content/download/98934/file/BSR%20HN%202012%20couleur%20WEB.pdf",
+          "locator": "p.8, passage sur la Chartreuse",
+          "qualification": "TEXTE_PDF_CONSULTE_CAPTURE_ECHOUEE"
+        }
+      }
+    ],
+    "CA09-5-D57": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-dernieres-regions-outremer-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D57",
+          "title": "Courrier scientifique du Parc naturel régional de la Forêt d’Orient",
+          "number": 14,
+          "year": 1990,
+          "uri": "https://www.pnr-foret-orient.fr/wp-content/uploads/2023/04/Courrier-scientifique-PNRFO-14-1990.pdf",
+          "locator": "p.19, Remerciements (PDF p.20)",
+          "qualification": "FACSIMILE_COLLATIONNE"
+        }
+      }
+    ],
+    "CA09-5-D58": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-dernieres-regions-outremer-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D58",
+          "authors": [
+            "Bernard Vandermeersch",
+            "Jean-Philip Brugal"
+          ],
+          "title": "Hommage à Eugène Bonifay",
+          "journal": "Paleo",
+          "volume": "30-1",
+          "uri": "https://journals.openedition.org/paleo/pdf/4286",
+          "locator": "p.15",
+          "qualification": "TEXTE_PDF_CONSULTE_CAPTURE_ECHOUEE"
+        }
+      }
+    ],
+    "CA09-5-D59": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-dernieres-regions-outremer-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D59",
+          "title": "Archéologie historique en Ile-de-France : actes des Journées d’Enghien-les-Bains, 18-19 mai 1990",
+          "uri": "https://catalogue.bnf.fr/affiner.do?afficheRegroup=false&critereRecherche=&index=&listeAffinages=FacLocal_Lcl3FRichScCMag%3BGFRMConstr_12061148_&motRecherche=R%C3%A9gion+parisienne&nbResultParPage=10&numNotice=&triResultParPage=0&trouveDansFiltre=NoticePUB&typeNotice=",
+          "locator": "résultat indexé BnF",
+          "qualification": "NOTICE_INDEXEE_REOUVERTURE_NON_CONCLUANTE"
+        }
+      }
+    ],
+    "CA09-5-D60": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-dernieres-regions-outremer-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D60",
+          "title": "Dates clés",
+          "publisher": "DAC Martinique, ministère de la Culture",
+          "uri": "https://www.culture.gouv.fr/regions/dac-martinique/disciplines-et-secteurs/archeologie/l-archeologie-en-france/dates-cles",
+          "qualification": "NOTICE_INSTITUTIONNELLE_CONSULTEE"
+        }
+      }
+    ],
+    "CA09-5-D16": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-listes-directeurs-1985-1986-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D16",
+          "title": "Liste des Directeurs de circonscriptions des Antiquités préhistoriques et historiques",
+          "journal": "Gallia Préhistoire",
+          "year": 1985,
+          "volume": "28-2",
+          "pages": "423-425",
+          "uri": "https://www.persee.fr/doc/galip_0016-4127_1985_num_28_2_2238",
+          "consulted_pages": [
+            423
+          ],
+          "qualification": "TEXTE_INDEXE_PARTIEL_FACSIMILE_NON_COLLATIONNE"
+        }
+      }
+    ],
+    "CA09-5-D17": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-listes-directeurs-1985-1986-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D17",
+          "title": "Liste des directeurs de circonscriptions archéologiques",
+          "journal": "Gallia Préhistoire",
+          "year": 1986,
+          "volume": "29-2",
+          "pages": "497-499",
+          "uri": "https://www.persee.fr/doc/galip_0016-4127_1986_num_29_2_2390",
+          "consulted_pages": [
+            497,
+            498
+          ],
+          "qualification": "TEXTE_INDEXE_PARTIEL_FACSIMILE_NON_COLLATIONNE"
+        }
+      }
+    ],
+    "CA09-5-D18": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-listes-directeurs-1985-1986-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D18",
+          "journal": "Gallia",
+          "year": 1978,
+          "volume": "36-2",
+          "pages": "475-477",
+          "title": "Liste des directeurs de circonscriptions archéologiques",
+          "uri": "https://www.persee.fr/doc/galia_0016-4119_1978_num_36_2_1656",
+          "consulted_pages": [
+            475
+          ],
+          "qualification": "TEXTE_INDEXE_PARTIEL"
+        }
+      }
+    ],
+    "CA09-5-D19": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-listes-directeurs-1985-1986-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D19",
+          "journal": "Gallia",
+          "year": 1980,
+          "volume": "38-2",
+          "pages": "539-541",
+          "title": "Liste des Directeurs de circonscriptions archéologique",
+          "uri": "https://www.persee.fr/doc/galia_0016-4119_1980_num_38_2_1815",
+          "consulted_pages": [
+            539
+          ],
+          "qualification": "TEXTE_INDEXE_PARTIEL"
+        }
+      }
+    ],
+    "CA09-5-D20": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-listes-directeurs-1985-1986-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D20",
+          "journal": "Gallia Préhistoire",
+          "year": 1984,
+          "volume": "27-2",
+          "pages": "414-417",
+          "uri": "https://www.persee.fr/doc/galip_0016-4127_1984_num_27_2_2219",
+          "qualification": "NOTICE_SOMMAIRE_SEULE"
+        }
+      }
+    ],
+    "CA09-5-D21": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-listes-directeurs-1985-1986-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D21",
+          "journal": "Gallia",
+          "year": 1986,
+          "volume": "44-2",
+          "pages": "484-487",
+          "uri": "https://www.persee.fr/doc/galia_0016-4119_1986_num_44_2_2874",
+          "qualification": "NOTICE_ET_LEGENDE_CARTE_SEULE"
+        }
+      }
+    ],
+    "CA09-5-D22": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-listes-directeurs-1985-1986-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D22",
+          "title": "Archéologie de la France. 30 ans de découvertes",
+          "year": 1989,
+          "chapter": "Marc Gauthier, Organisation et réglementation de la recherche archéologique en France",
+          "pages": "462-463",
+          "uri": "https://bibliotheque.mucem.org/index.php?id=22652&lvl=notice_display",
+          "qualification": "SOMMAIRE_CATALOGUE_MUCEM_CHAPITRE_NON_CONSULTE"
+        }
+      }
+    ],
+    "CA09-5-D34": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-picardie-bourgogne-aquitaine-centre-paysloire-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D34",
+          "author": "Jean-Claude Blanchet",
+          "title": "Autopsie archéologique d'une région (2) : la Picardie",
+          "journal": "Les Nouvelles de l'archéologie",
+          "number": 30,
+          "year": 1988,
+          "pages": "31-48",
+          "locator": "p.31, I",
+          "doi": "10.3406/nda.1988.2197",
+          "uri": "https://www.persee.fr/doc/nda_0242-7702_1988_num_30_1_2197",
+          "qualification": "TEMOIGNAGE_CONTEMPORAIN_TEXTE_INDEXE_P31_CONSULTE_FACSIMILE_NON_COLLATIONNE",
+          "note": "Titre normalisé d'après texte de la page, notice Persée OCR fautive."
+        }
+      }
+    ],
+    "CA09-5-D35": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-picardie-bourgogne-aquitaine-centre-paysloire-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D35",
+          "title": "Bilan scientifique de la région Bourgogne : 1991",
+          "publisher": "DRAC Bourgogne, SRA",
+          "year": 1992,
+          "reference_year": 1991,
+          "locator": "p.7-16, transcription du bilan",
+          "isbn": "978-2-11-087041-4",
+          "catalogue": "https://pmb.culture.fr/opac/index.php?id=5316&lvl=notice_display",
+          "consulted_copy": "https://miroir.mrugala.net/Arisitum/sra/bourg91.htm",
+          "qualification": "TEXTE_ADMINISTRATIF_CONTEMPORAIN_TRANSCRIPTION_TIERS_FACSIMILE_NON_ACQUIS"
+        }
+      }
+    ],
+    "CA09-5-D36": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-picardie-bourgogne-aquitaine-centre-paysloire-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D36",
+          "title": "Interview de Jean-Paul Thevenot, premier directeur de l’unité",
+          "publication": "ARTEHIS, 30 ans d'histoireS",
+          "locator": "p.15",
+          "pdf_page": 15,
+          "uri": "https://artehis.u-bourgogne.fr/wp-content/uploads/2022/05/ARTEHIS-30ans-web.pdf",
+          "qualification": "TEMOIGNAGE_RETROSPECTIF_PDF_EDITEUR_PAGE_COLLATIONNEE",
+          "year": null
+        }
+      }
+    ],
+    "CA09-5-D37": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-picardie-bourgogne-aquitaine-centre-paysloire-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D37",
+          "title": "Bilan scientifique 1992, Aquitaine",
+          "publisher": "DRAC Aquitaine, SRA",
+          "reference_year": 1992,
+          "locator": "p.10, Bilan et orientation de la recherche archéologique",
+          "pdf_page": 12,
+          "uri": "https://www.culture.gouv.fr/content/download/179382/file/BSR_DRAC_AQ_1992.pdf?inLanguage=fre-FR",
+          "qualification": "TEXTE_PDF_OFFICIEL_CONSULTE_IMAGE_NON_ACCESSIBLE",
+          "note": "La fusion figure parmi les transformations évoquées dans le bilan 1992; ne date pas explicitement la décision."
+        }
+      }
+    ],
+    "CA09-5-D38": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-picardie-bourgogne-aquitaine-centre-paysloire-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D38",
+          "title": "Historique du LARA",
+          "publisher": "Nantes Université",
+          "uri": "https://lara.univ-nantes.fr/presentation/historique",
+          "qualification": "NOTICE_INSTITUTIONNELLE_RETROSPECTIVE_HTML_CONSULTEE"
+        }
+      }
+    ],
+    "CA09-5-D39": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-picardie-bourgogne-aquitaine-centre-paysloire-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D39",
+          "title": "Bilan scientifique de la région Centre : 1991",
+          "year": 1992,
+          "reference_year": 1991,
+          "isbn": "978-2-11-087043-8",
+          "uri": "https://pmb.culture.fr/opac/index.php?id=5303&lvl=notice_display",
+          "qualification": "NOTICE_CATALOGUE_SEULE"
+        }
+      }
+    ],
+    "CA09-5-D40": [
+      {
+        "path": "recette/territoires/ca/ca09-5C-picardie-bourgogne-aquitaine-centre-paysloire-CANDIDAT.json",
+        "record": {
+          "id": "CA09-5-D40",
+          "title": "Bilan scientifique de la région Pays de la Loire, série 1991-2011",
+          "issn": "1240-8581",
+          "uri": "https://catalogue.bnf.fr/ark:/12148/cb36595453t",
+          "qualification": "NOTICE_CATALOGUE_SERIE_SEULE"
+        }
+      }
+    ]
+  },
+  "bibliographic_links": [
+    {
+      "ids": [
+        "CA09-5-D14",
+        "CA09-5-D22"
+      ],
+      "type": "MEME_CHAPITRE_CITE_RAPPROCHEMENT_CANDIDAT",
+      "note": "Conserver les deux identifiants et les qualifications d'accès; original non consulté."
+    }
+  ],
+  "assertions": {
+    "DEL23-01": {
+      "path": "recette/territoires/ca/ca09-5A-delestre-2023-CANDIDAT.json",
+      "field": "observations",
+      "source_ids": [
+        "CA09-5-D08"
+      ],
+      "record": {
+        "id": "DEL23-01",
+        "pages": [
+          13
+        ],
+        "pdf_pages": [
+          15
+        ],
+        "type": "RECIT_RETROSPECTIF_ET_CORRESPONDANCE_CITEE",
+        "date": "1965",
+        "note": "Courrier de Marcel Le Glay à Fernand Benoit sur demande administrative de rapprochement Lyon/Grenoble; opposition des directeurs. Delestre situe la modification de certaines grandes circonscriptions à compter du renouvellement de 1969. Ne pas en déduire une date effective générale.",
+        "next": "Confronter aux arrêtés, nominations et chroniques 1965-1969."
+      }
+    },
+    "DEL23-02": {
+      "path": "recette/territoires/ca/ca09-5A-delestre-2023-CANDIDAT.json",
+      "field": "observations",
+      "source_ids": [
+        "CA09-5-D08"
+      ],
+      "record": {
+        "id": "DEL23-02",
+        "pages": [
+          14
+        ],
+        "pdf_pages": [
+          16
+        ],
+        "type": "REFERENCE_REGLEMENTAIRE_A_ACQUERIR",
+        "date_acte": "1978-03-06",
+        "date_publication": "1978-03-26",
+        "note": "Note 13: institution de la conférence des directeurs des antiquités. Texte original non consulté."
+      }
+    },
+    "DEL23-03": {
+      "path": "recette/territoires/ca/ca09-5A-delestre-2023-CANDIDAT.json",
+      "field": "observations",
+      "source_ids": [
+        "CA09-5-D08"
+      ],
+      "record": {
+        "id": "DEL23-03",
+        "pages": [
+          15
+        ],
+        "pdf_pages": [
+          17
+        ],
+        "type": "RECIT_RETROSPECTIF",
+        "date": "1946-01-08",
+        "note": "Confirmation de Fernand Benoit à la XIIe circonscription historique, cinq départements indiqués (Bouches-du-Rhône, Var, Alpes-Maritimes, Basses-Alpes, Corse). Confronter à la nomination originale et au passage p.8 sur Henri Rolland; aucune attribution automatique."
+      }
+    },
+    "DEL23-04": {
+      "path": "recette/territoires/ca/ca09-5A-delestre-2023-CANDIDAT.json",
+      "field": "observations",
+      "source_ids": [
+        "CA09-5-D08"
+      ],
+      "record": {
+        "id": "DEL23-04",
+        "pages": [
+          59,
+          60
+        ],
+        "pdf_pages": [
+          61,
+          62
+        ],
+        "type": "PROJET_NON_REALISATION_ATTESTEE",
+        "date": "1956-06-10",
+        "note": "Courrier d’Ernest Will: projet de 17 circonscriptions avec directeur et adjoint de compétence scientifique égale. Ne pas créer un état effectif."
+      }
+    },
+    "DEL23-05": {
+      "path": "recette/territoires/ca/ca09-5A-delestre-2023-CANDIDAT.json",
+      "field": "observations",
+      "source_ids": [
+        "CA09-5-D08"
+      ],
+      "record": {
+        "id": "DEL23-05",
+        "pages": [
+          63,
+          65
+        ],
+        "pdf_pages": [
+          65,
+          67
+        ],
+        "type": "CORRESPONDANCE_CONTEMPORAINE_EDITION",
+        "date": "1957-02-25",
+        "note": "Lucien Lerat accepte le ressort historique de l'académie de Besançon et mentionne la perte de la Côte-d'Or. Pas de date d'effet déduite."
+      }
+    },
+    "DEL23-06": {
+      "path": "recette/territoires/ca/ca09-5A-delestre-2023-CANDIDAT.json",
+      "field": "observations",
+      "source_ids": [
+        "CA09-5-D08"
+      ],
+      "record": {
+        "id": "DEL23-06",
+        "pages": [
+          64
+        ],
+        "pdf_pages": [
+          66
+        ],
+        "type": "CARTE_REPRODUITE_COLLATIONNEE",
+        "note": "Fig. 9, reproduction de Gallia 1957, p.350, carte des Antiquités nationales coïncidant avec les 16 académies. Fond commun ne prouve pas l'identité des mandats P/H. Source intermédiaire; original à collationner.",
+        "next": "Comparer les 16 ressorts cartographiques et leurs chefs-lieux aux compositions CA03 1957; consigner les écarts."
+      }
+    },
+    "DEL23-07": {
+      "path": "recette/territoires/ca/ca09-5A-delestre-2023-CANDIDAT.json",
+      "field": "observations",
+      "source_ids": [
+        "CA09-5-D08"
+      ],
+      "record": {
+        "id": "DEL23-07",
+        "pages": [
+          90,
+          91
+        ],
+        "pdf_pages": [
+          92,
+          93
+        ],
+        "type": "PROPOSITION",
+        "date": "1961-04-17",
+        "note": "Hatt propose de scinder Clermont-Ferrand et évoque des laboratoires interrégionaux; aucune application déduite."
+      }
+    },
+    "DEL23-08": {
+      "path": "recette/territoires/ca/ca09-5A-delestre-2023-CANDIDAT.json",
+      "field": "observations",
+      "source_ids": [
+        "CA09-5-D08"
+      ],
+      "record": {
+        "id": "DEL23-08",
+        "pages": [
+          120,
+          121,
+          123,
+          127,
+          140
+        ],
+        "pdf_pages": [
+          122,
+          123,
+          125,
+          129,
+          142
+        ],
+        "type": "DIAGNOSTIC_ET_PROJET_DISTINCTS",
+        "date_source": "1962",
+        "date_observation": "1961",
+        "counts": [
+          {
+            "count": 34,
+            "unit": "indemnités de directeur",
+            "page": 121,
+            "scope": "diagnostic état 1961"
+          },
+          {
+            "count": 35,
+            "unit": "circonscriptions",
+            "page": 123,
+            "scope": "diagnostic organisation existante"
+          },
+          {
+            "count": 17,
+            "unit": "directeurs à temps plein",
+            "page": 140,
+            "scope": "budget proposé"
+          },
+          {
+            "count": 18,
+            "unit": "directeurs cumulants",
+            "page": 140,
+            "scope": "budget proposé"
+          }
+        ],
+        "note": "Ne pas assimiler 34 indemnités à 34 circonscriptions; 35 circonscriptions ne vaut pas inventaire nominatif; 17+18 sont des effectifs proposés. Rapport favorable au maintien de la correspondance avec les académies p.127."
+      }
+    },
+    "CA09-5-A01": {
+      "path": "recette/territoires/ca/ca09-5A-jalons-institutionnels-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D01"
+      ],
+      "record": {
+        "id": "CA09-5-A01",
+        "type": "REUNION_EFFECTIVE_P_H",
+        "region": "CA09-REG-21",
+        "date": "1986-01",
+        "date_precision": "MONTH",
+        "exact_day": null,
+        "sources": [
+          "CA09-5-D01"
+        ],
+        "institutional_authority_id": null,
+        "scope": "REGIONAL",
+        "qualification": "ATTESTATION_CONTEMPORAINE",
+        "note": "Pas de date journalière ni d'acte constitutif identifié; ne pas assimiler à l'appellation SRA."
+      }
+    },
+    "CA09-5-A02": {
+      "path": "recette/territoires/ca/ca09-5A-jalons-institutionnels-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D02"
+      ],
+      "record": {
+        "id": "CA09-5-A02",
+        "type": "ABROGATION_CADRE_1945",
+        "scope": "NATIONAL",
+        "date_acte": "1991-08-14",
+        "date_publication": "1991-08-20",
+        "date_effet": null,
+        "sources": [
+          "CA09-5-D02"
+        ]
+      }
+    },
+    "CA09-5-A03": {
+      "path": "recette/territoires/ca/ca09-5A-jalons-institutionnels-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D02"
+      ],
+      "record": {
+        "id": "CA09-5-A03",
+        "type": "REGIME_INDEMNITAIRE_TRANSITOIRE",
+        "scope": "NATIONAL",
+        "duration_years": 1,
+        "anchor": "PUBLICATION_DECRET_91_786",
+        "sources": [
+          "CA09-5-D02"
+        ],
+        "note": "Ne prouve pas une survie administrative des directions."
+      }
+    },
+    "CA09-5-A04": {
+      "path": "recette/territoires/ca/ca09-5A-jalons-institutionnels-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D03",
+        "CA09-5-D04"
+      ],
+      "record": {
+        "id": "CA09-5-A04",
+        "type": "DENOMINATION_ET_ORGANISATION_SRA",
+        "scope": "NATIONAL",
+        "date_acte": "1991-10-07",
+        "date_effet": null,
+        "sources": [
+          "CA09-5-D03",
+          "CA09-5-D04"
+        ],
+        "note": "Ne pas propager cette date comme date de fusion effective de chaque région."
+      }
+    },
+    "CA09-5-A05": {
+      "path": "recette/territoires/ca/ca09-5B-cadre-1978-1987-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D09"
+      ],
+      "record": {
+        "id": "CA09-5-A05",
+        "source": "CA09-5-D09",
+        "locator": "art. 1",
+        "type": "INSTITUTION_INSTANCE_COLLECTIVE",
+        "scope": "NATIONAL",
+        "entity_candidate": "Conférence des directeurs des antiquités",
+        "members": [
+          "directeurs des antiquités préhistoriques en exercice",
+          "directeurs des antiquités historiques en exercice"
+        ],
+        "note": "Aucune fusion P/H; aucune succession juridique du syndicat déduite."
+      }
+    },
+    "CA09-5-A06": {
+      "path": "recette/territoires/ca/ca09-5B-cadre-1978-1987-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D09"
+      ],
+      "record": {
+        "id": "CA09-5-A06",
+        "source": "CA09-5-D09",
+        "locator": "art. 2, 4",
+        "type": "PLACEMENT_AUPRES",
+        "from": "Conférence des directeurs des antiquités",
+        "to": "chef du service des fouilles et antiquités",
+        "note": "Placement auprès d'une fonction; ne pas assimiler sans preuve à une relation de tutelle juridique. Le chef est chargé de l'exécution de l'arrêté."
+      }
+    },
+    "CA09-5-A07": {
+      "path": "recette/territoires/ca/ca09-5B-cadre-1978-1987-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D09"
+      ],
+      "record": {
+        "id": "CA09-5-A07",
+        "source": "CA09-5-D09",
+        "locator": "art. 2-3",
+        "type": "COMPETENCES_INSTANCE",
+        "modalites": [
+          "coordination des directives scientifiques sur demande, au plan régional et interrégional",
+          "propositions de plans ou programmes interrégionaux au ministre pour soumission au CSRA",
+          "enquêtes sur demande du service ou du CSRA",
+          "proposition des listes de directeurs élus et de personnalités pour le CSRA"
+        ],
+        "note": "Compétences conditionnelles ou de proposition, non pouvoir de nomination."
+      }
+    },
+    "CA09-5-A08": {
+      "path": "recette/territoires/ca/ca09-5B-cadre-1978-1987-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D10"
+      ],
+      "record": {
+        "id": "CA09-5-A08",
+        "source": "CA09-5-D10",
+        "locator": "I.1, I.3, I.4, III.1-2, annexe",
+        "type": "CADRE_HIERARCHIQUE_DRAC",
+        "scope": "MODELE_NATIONAL",
+        "note": "DRAC sous autorité des préfets compétents; organisation interne des services soumise à l'approbation du DRAC; circuits de courrier et de notation. Pas de date d'intégration effective région par région."
+      }
+    },
+    "CA09-5-A09": {
+      "path": "recette/territoires/ca/ca09-5B-cadre-1978-1987-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D10"
+      ],
+      "record": {
+        "id": "CA09-5-A09",
+        "source": "CA09-5-D10",
+        "locator": "p.3012, annexe",
+        "type": "PLURALITE_ORGANISATIONNELLE_ADMISE",
+        "scope": "MODELE_NATIONAL",
+        "note": "Circonscription(s) et Directeur(s) attestés. Fonctions de conservateur P et H distinctes dans l'organigramme. Compatible avec fusion locale PACA janvier 1986; ne prouve ni effectifs ni double poste effectivement pourvu dans chaque région."
+      }
+    },
+    "CA09-5-A10": {
+      "path": "recette/territoires/ca/ca09-5B-cadre-1978-1987-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D10"
+      ],
+      "record": {
+        "id": "CA09-5-A10",
+        "source": "CA09-5-D10",
+        "locator": "p.3011, dernier paragraphe avant les instructions finales",
+        "type": "SUBSTITUTION_CIRCULAIRE",
+        "from": "CA09-5-D10",
+        "to": "CA09-5-D11"
+      }
+    },
+    "CA09-5-A11": {
+      "path": "recette/territoires/ca/ca09-5BC-statut-1990-lorraine-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D06"
+      ],
+      "record": {
+        "id": "CA09-5-A11",
+        "type": "REFORME_STATUTAIRE",
+        "source": "CA09-5-D06",
+        "locator": "art. 1, 3, 5, 43",
+        "note": "Corps interministériel de catégorie A, spécialité Archéologie, vocation aux fonctions de direction; effet explicite au 1er janvier 1990."
+      }
+    },
+    "CA09-5-A12": {
+      "path": "recette/territoires/ca/ca09-5BC-statut-1990-lorraine-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D06"
+      ],
+      "record": {
+        "id": "CA09-5-A12",
+        "type": "INTEGRATION_STATUTAIRE",
+        "source": "CA09-5-D06",
+        "locator": "art. 28, 30, 31, 42",
+        "note": "Intégration des conservateurs de l’inventaire général et des fouilles archéologiques suivant leur classe; abrogation du décret 76-840. Tableaux de reclassement non reproduits dans la version HTML."
+      }
+    },
+    "CA09-5-A13": {
+      "path": "recette/territoires/ca/ca09-5BC-statut-1990-lorraine-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D06"
+      ],
+      "record": {
+        "id": "CA09-5-A13",
+        "type": "INTEGRATION_INDIVIDUELLE_FACULTATIVE",
+        "source": "CA09-5-D06",
+        "locator": "art. 33-36",
+        "note": "Directeurs de circonscription: demande dans les trois mois de la publication, avis de commission spéciale, décision ministérielle; reclassement distinct fonctionnaires et non titulaires. Aucun mandat CRA inféré."
+      }
+    },
+    "CA09-5-A14": {
+      "path": "recette/territoires/ca/ca09-5BC-statut-1990-lorraine-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D12"
+      ],
+      "record": {
+        "id": "CA09-5-A14",
+        "type": "REUNION_EFFECTIVE_P_H_RAPPORTEE",
+        "region": "CA09-REG-14",
+        "source": "CA09-5-D12",
+        "locator": "p.189 et 194",
+        "date_text": "fin de l’année 1983",
+        "year": 1983,
+        "month": null,
+        "day": null,
+        "qualification": "ETUDE_RETROSPECTIVE_SOURCE_PRIMAIRE_A_COLLATIONNER",
+        "note": "Michel Colardelle arrive en novembre 1983; ne pas assimiler arrivée et date exacte de fusion. Jean-Luc Massy lui succède en janvier 1985. Aucun alignement personne ni autorité créé."
+      }
+    },
+    "CA09-5-A15": {
+      "path": "recette/territoires/ca/ca09-5BC-statut-1990-lorraine-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D12"
+      ],
+      "record": {
+        "id": "CA09-5-A15",
+        "type": "EFFECTIF_AGREGE_REORGANISATIONS_RAPPORTE",
+        "source": "CA09-5-D12",
+        "locator": "p.189 n.504",
+        "reported_count": 10,
+        "period_start_year": 1983,
+        "period_end_year": 1988,
+        "qualification": "CHIFFRE_SECONDAIRE_A_VERIFIER_D14",
+        "note": "Pas de liste des dix régions ni de dates individuelles. Ne pas extrapoler aux autres régions."
+      }
+    },
+    "CA09-5-A16": {
+      "path": "recette/territoires/ca/ca09-5BC-statut-1990-lorraine-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D15"
+      ],
+      "record": {
+        "id": "CA09-5-A16",
+        "type": "CORPS_CONSERVATEURS_GENERAUX",
+        "source": "CA09-5-D15",
+        "locator": "art.1-3",
+        "note": "Corps distinct, vocation aux fonctions de direction; aucune nomination CRA ou intégration directe des directeurs de circonscription déduite."
+      }
+    },
+    "CA09-5-A30": {
+      "path": "recette/territoires/ca/ca09-5C-alsace-normandie-franchecomte-languedoc-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D28"
+      ],
+      "record": {
+        "id": "CA09-5-A30",
+        "region": "CA09-REG-15",
+        "type": "FUSION_POSTES_RAPPORTEE",
+        "year": 1985,
+        "source": "CA09-5-D28",
+        "qualification": "TEMOIGNAGE_DIRECT_RETROSPECTIF",
+        "note": "François Pétry décrit la fusion de son poste H avec le poste P au départ d’André Thévenin; portée organique non démontrée, acte constitutif non acquis.",
+        "corroborations": [
+          "CA09-5-A18",
+          "CA09-5-A19"
+        ],
+        "fusion_effective_exact": null
+      }
+    },
+    "CA09-5-A31": {
+      "path": "recette/territoires/ca/ca09-5C-alsace-normandie-franchecomte-languedoc-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D29"
+      ],
+      "record": {
+        "id": "CA09-5-A31",
+        "region": "CA09-REG-06",
+        "type": "DIRECTION_COMMUNE_RAPPORTEE",
+        "start_year": 1985,
+        "end_year": 1989,
+        "source": "CA09-5-D29",
+        "note": "Guy Verron dirige auparavant les Antiquités préhistoriques de Haute et Basse-Normandie 1971-1985. Chronologie fonctionnelle, pas fusion juridique déduite.",
+        "fusion_effective_exact": null
+      }
+    },
+    "CA09-5-A32": {
+      "path": "recette/territoires/ca/ca09-5C-alsace-normandie-franchecomte-languedoc-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D30"
+      ],
+      "record": {
+        "id": "CA09-5-A32",
+        "region": "CA09-REG-16",
+        "type": "PRISE_FONCTION_H_RAPPORTEE",
+        "year": 1981,
+        "source": "CA09-5-D30",
+        "person_name": "Jean-Paul Jacob",
+        "fusion_effective_exact": null
+      }
+    },
+    "CA09-5-A33": {
+      "path": "recette/territoires/ca/ca09-5C-alsace-normandie-franchecomte-languedoc-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D31"
+      ],
+      "record": {
+        "id": "CA09-5-A33",
+        "region": "CA09-REG-16",
+        "type": "DENOMINATION_COMMUNE_RETROSPECTIVE",
+        "year": 1986,
+        "source": "CA09-5-D31",
+        "qualification": "EXTRAIT_INDEXE",
+        "note": "Direction des Antiquités de Franche-Comté au singulier dans un récit publié en 1999. Ne date pas une fusion."
+      }
+    },
+    "CA09-5-A34": {
+      "path": "recette/territoires/ca/ca09-5C-alsace-normandie-franchecomte-languedoc-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D32"
+      ],
+      "record": {
+        "id": "CA09-5-A34",
+        "region": "CA09-REG-20",
+        "type": "DIRECTION_COMMUNE_ATTESTEE",
+        "observation_date": "1990-03-20",
+        "source": "CA09-5-D32",
+        "person_name": "André Nickels",
+        "note": "Titre attribué dans l’annonce de son décès; ne date ni nomination ni fusion."
+      }
+    },
+    "CA09-5-A45": {
+      "path": "recette/territoires/ca/ca09-5C-auvergne-rhonealpes-midipyrenees-limousin-poitou-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D41"
+      ],
+      "record": {
+        "id": "CA09-5-A45",
+        "region": "CA09-REG-09",
+        "source": "CA09-5-D41",
+        "type": "ACTIVITE_SERVICE_REGIONAL_RAPPORTEE",
+        "date": "1991-11",
+        "note": "Le bilan évoque la participation de l'équipe du service régional aux journées de réflexion. Dénomination rétrospective possible; ne prouve pas une date d'effet.",
+        "region_label": "Poitou-Charentes",
+        "fusion_effective_date": null,
+        "authority_id": null
+      }
+    },
+    "CA09-5-A46": {
+      "path": "recette/territoires/ca/ca09-5C-auvergne-rhonealpes-midipyrenees-limousin-poitou-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D42"
+      ],
+      "record": {
+        "id": "CA09-5-A46",
+        "region": "CA09-REG-09",
+        "source": "CA09-5-D42",
+        "type": "DENOMINATION_COMMUNE_ATTESTEE",
+        "year": 1989,
+        "locator": "p.2",
+        "label": "Direction des Antiquités préhistoriques et historiques de Poitou-Charentes",
+        "note": "Organisateur des journées d'octobre 1989.",
+        "region_label": "Poitou-Charentes",
+        "fusion_effective_date": null,
+        "authority_id": null
+      }
+    },
+    "CA09-5-A47": {
+      "path": "recette/territoires/ca/ca09-5C-auvergne-rhonealpes-midipyrenees-limousin-poitou-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D42"
+      ],
+      "record": {
+        "id": "CA09-5-A47",
+        "region": "CA09-REG-09",
+        "source": "CA09-5-D42",
+        "type": "DENOMINATION_SPECIALISEE_ET_FONCTION_ATTESTEES",
+        "year": 1989,
+        "locator": "p.7",
+        "label": "Direction des Antiquités historiques de Poitou-Charentes",
+        "person_name": "Jean-Claude Papinot",
+        "note": "Coexistence avec A46 dans le même bulletin. Pas de succession chronologique entre les deux formes ni fusion déduite.",
+        "region_label": "Poitou-Charentes",
+        "fusion_effective_date": null,
+        "authority_id": null
+      }
+    },
+    "CA09-5-A48": {
+      "path": "recette/territoires/ca/ca09-5C-auvergne-rhonealpes-midipyrenees-limousin-poitou-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D43"
+      ],
+      "record": {
+        "id": "CA09-5-A48",
+        "region": "CA09-REG-18",
+        "source": "CA09-5-D43",
+        "type": "DENOMINATION_COMMUNE_CATALOGUE",
+        "year": 1990,
+        "note": "Notice bibliographique institutionnelle, page de titre originale à vérifier.",
+        "region_label": "Auvergne",
+        "fusion_effective_date": null,
+        "authority_id": null
+      }
+    },
+    "CA09-5-A49": {
+      "path": "recette/territoires/ca/ca09-5C-auvergne-rhonealpes-midipyrenees-limousin-poitou-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D44"
+      ],
+      "record": {
+        "id": "CA09-5-A49",
+        "region": "CA09-REG-19",
+        "source": "CA09-5-D44",
+        "type": "PISTE_FUSION_NON_VALIDEE",
+        "reported_year": 1989,
+        "qualification": "PISTE_SECONDAIRE_NON_VALIDEE",
+        "note": "Aucun ajout à la chronologie de fusion validée.",
+        "region_label": "Rhône-Alpes",
+        "fusion_effective_date": null,
+        "authority_id": null
+      }
+    },
+    "CA09-5-A50": {
+      "path": "recette/territoires/ca/ca09-5C-auvergne-rhonealpes-midipyrenees-limousin-poitou-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D46"
+      ],
+      "record": {
+        "id": "CA09-5-A50",
+        "region": "CA09-REG-12",
+        "source": "CA09-5-D46",
+        "type": "REFORME_NATIONALE_RAPPELEE_DANS_BSR_REGIONAL",
+        "reported_period": "vers 1991",
+        "note": "Rappel général, pas date de fusion locale.",
+        "region_label": "Midi-Pyrénées",
+        "fusion_effective_date": null,
+        "authority_id": null
+      }
+    },
+    "CA09-5-A51": {
+      "path": "recette/territoires/ca/ca09-5C-auvergne-rhonealpes-midipyrenees-limousin-poitou-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D47"
+      ],
+      "record": {
+        "id": "CA09-5-A51",
+        "region": "CA09-REG-10",
+        "source": "CA09-5-D47",
+        "type": "FONCTION_P_ATTESTEE_EN_PUBLICATION",
+        "bibliographic_year": 1989,
+        "person_name": "Dominique Vuaillat",
+        "note": "Affiliation imprimée; date exacte de référence non connue.",
+        "region_label": "Limousin",
+        "fusion_effective_date": null,
+        "authority_id": null
+      }
+    },
+    "CA09-5-A27": {
+      "path": "recette/territoires/ca/ca09-5C-bretagne-1983-querrien-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D23"
+      ],
+      "record": {
+        "id": "CA09-5-A27",
+        "type": "REUNION_EFFECTIVE_P_H_RAPPORTEE",
+        "region": "CA09-REG-07",
+        "source": "CA09-5-D23",
+        "locator": "p. 421, n. 8",
+        "year": 1983,
+        "month": null,
+        "day": null,
+        "qualification": "SOURCE_RETROSPECTIVE_EXPLICITE",
+        "note": "Réorganisation après le départ de René Sanquer; service unifié dirigé par Charles-Tanguy Le Roux assisté de Michel Clément. Pas de date exacte, acte constitutif ni alignement d'autorité déduit.",
+        "corroborations": [
+          "CA09-5-A17",
+          "CA09-5-A28"
+        ]
+      }
+    },
+    "CA09-5-A28": {
+      "path": "recette/territoires/ca/ca09-5C-bretagne-1983-querrien-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D24"
+      ],
+      "record": {
+        "id": "CA09-5-A28",
+        "type": "DENOMINATION_COMMUNE_ATTESTEE_DANS_AFFILIATION",
+        "region": "CA09-REG-07",
+        "source": "CA09-5-D24",
+        "bibliographic_year": 1988,
+        "reference_date": null,
+        "label": "Direction des Antiquités historiques et préhistoriques",
+        "qualification": "TEXTE_INDEXE_PARTIEL",
+        "note": "Corroboration de la dénomination commune; ne date pas la fusion."
+      }
+    },
+    "CA09-5-A29": {
+      "path": "recette/territoires/ca/ca09-5C-bretagne-1983-querrien-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D25"
+      ],
+      "record": {
+        "id": "CA09-5-A29",
+        "type": "PROPOSITION_FUSION_NATIONALE",
+        "scope": "NATIONAL",
+        "source": "CA09-5-D25",
+        "locator": "p. 52, point 5",
+        "year": 1982,
+        "qualification": "COMPTE_RENDU_CONTEMPORAIN",
+        "note": "Proposition du rapport Max Querrien, non acte constitutif. Ne pas inférer de causalité directe avec les réorganisations de 1983."
+      }
+    },
+    "CA09-5-A52": {
+      "path": "recette/territoires/ca/ca09-5C-dernieres-regions-outremer-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D51"
+      ],
+      "record": {
+        "id": "CA09-5-A52",
+        "region": "CA09-REG-25",
+        "region_label": "Guyane",
+        "source": "CA09-5-D51",
+        "type": "CREATION_DIRECTION_RAPPORTEE",
+        "year": 1972,
+        "note": "Direction confiée à des indemnitaires avant rattachement; acte constitutif à acquérir.",
+        "authority_id": null
+      }
+    },
+    "CA09-5-A53": {
+      "path": "recette/territoires/ca/ca09-5C-dernieres-regions-outremer-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D60"
+      ],
+      "record": {
+        "id": "CA09-5-A53",
+        "region": "CA09-REG-23",
+        "region_label": "Martinique",
+        "source": "CA09-5-D60",
+        "type": "CREATION_DIRECTION_RAPPORTEE",
+        "year": 1972,
+        "authority_id": null
+      }
+    },
+    "CA09-5-A54": {
+      "path": "recette/territoires/ca/ca09-5C-dernieres-regions-outremer-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D51"
+      ],
+      "record": {
+        "id": "CA09-5-A54",
+        "region": "CA09-REG-25",
+        "region_label": "Guyane",
+        "source": "CA09-5-D51",
+        "type": "RATTACHEMENT_INTERREGIONAL_RAPPORTE",
+        "start_year": 1986,
+        "end_year": 1991,
+        "related_region": "CA09-REG-23",
+        "exact_start": null,
+        "exact_end": null,
+        "qualification": "ARTICLE_CONTEMPORAIN",
+        "note": "Date initiale à arbitrer avec A55.",
+        "authority_id": null
+      }
+    },
+    "CA09-5-A55": {
+      "path": "recette/territoires/ca/ca09-5C-dernieres-regions-outremer-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D52"
+      ],
+      "record": {
+        "id": "CA09-5-A55",
+        "region": "CA09-REG-25",
+        "region_label": "Guyane",
+        "source": "CA09-5-D52",
+        "type": "GESTION_DEPUIS_MARTINIQUE_RAPPORTEE",
+        "start_year": 1987,
+        "related_region": "CA09-REG-23",
+        "qualification": "TEMOIGNAGE_RETROSPECTIF",
+        "note": "Ne pas présumer que le début de la gestion et le rattachement administratif sont le même événement.",
+        "authority_id": null
+      }
+    },
+    "CA09-5-A56": {
+      "path": "recette/territoires/ca/ca09-5C-dernieres-regions-outremer-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D50"
+      ],
+      "record": {
+        "id": "CA09-5-A56",
+        "region": "CA09-REG-25",
+        "region_label": "Guyane",
+        "source": "CA09-5-D50",
+        "type": "DIRECTION_UNIQUE_INTERREGIONALE_ATTESTEE",
+        "through_year": 1991,
+        "related_region": "CA09-REG-23",
+        "note": "BSR commun; deux circonscriptions expressément mentionnées. Pas d'union géométrique.",
+        "authority_id": null
+      }
+    },
+    "CA09-5-A57": {
+      "path": "recette/territoires/ca/ca09-5C-dernieres-regions-outremer-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D50"
+      ],
+      "record": {
+        "id": "CA09-5-A57",
+        "region": "CA09-REG-25",
+        "region_label": "Guyane",
+        "source": "CA09-5-D50",
+        "type": "CHANGEMENT_TITULAIRE_CRA_ATTESTE",
+        "date": "1992-01-01",
+        "previous_name": "François Rodriguez-Loubet",
+        "new_name": "Guy Mazière",
+        "note": "Date de remplacement explicitement imprimée; pas date juridique de création.",
+        "authority_id": null
+      }
+    },
+    "CA09-5-A58": {
+      "path": "recette/territoires/ca/ca09-5C-dernieres-regions-outremer-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D51"
+      ],
+      "record": {
+        "id": "CA09-5-A58",
+        "region": "CA09-REG-25",
+        "region_label": "Guyane",
+        "source": "CA09-5-D51",
+        "type": "INSTALLATION_SERVICE_PROPRE_RAPPORTEE",
+        "year": 1992,
+        "exact_date": null,
+        "note": "Dénomination littérale du texte : Service Régional des Antiquités. Rapprocher du BSR, sans normaliser silencieusement.",
+        "authority_id": null
+      }
+    },
+    "CA09-5-A59": {
+      "path": "recette/territoires/ca/ca09-5C-dernieres-regions-outremer-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D50"
+      ],
+      "record": {
+        "id": "CA09-5-A59",
+        "region": "CA09-REG-23",
+        "region_label": "Martinique",
+        "source": "CA09-5-D50",
+        "type": "DENOMINATION_SRA_ET_TITULAIRE_ATTESTES",
+        "reference_year": 1991,
+        "publication_year": 1992,
+        "person_name": "François Rodriguez-Loubet",
+        "note": "BSR commun. Date locale de création non déterminée.",
+        "authority_id": null
+      }
+    },
+    "CA09-5-A60": {
+      "path": "recette/territoires/ca/ca09-5C-dernieres-regions-outremer-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D53"
+      ],
+      "record": {
+        "id": "CA09-5-A60",
+        "region": "CA09-REG-22",
+        "region_label": "Guadeloupe",
+        "source": "CA09-5-D53",
+        "type": "CREATION_SRA_RAPPORTEE",
+        "year": 1992,
+        "exact_date": null,
+        "qualification": "BILAN_ADMINISTRATIF_RETROSPECTIF",
+        "note": "1997 moins cinq ans, mention de l’ancienne Direction des Antiquités et de ses locaux au Moule.",
+        "authority_id": null
+      }
+    },
+    "CA09-5-A61": {
+      "path": "recette/territoires/ca/ca09-5C-dernieres-regions-outremer-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D54"
+      ],
+      "record": {
+        "id": "CA09-5-A61",
+        "region": "CA09-REG-24",
+        "region_label": "Réunion",
+        "source": "CA09-5-D54",
+        "type": "CREATION_DIRECTION_RAPPORTEE",
+        "year": 1973,
+        "exact_date": null,
+        "note": "Rapport budgétaire contemporain; fonctionnement et acte de création non établis.",
+        "authority_id": null
+      }
+    },
+    "CA09-5-A62": {
+      "path": "recette/territoires/ca/ca09-5C-dernieres-regions-outremer-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D55"
+      ],
+      "record": {
+        "id": "CA09-5-A62",
+        "region": "CA09-REG-24",
+        "region_label": "Réunion",
+        "source": "CA09-5-D55",
+        "type": "CREATION_SRA_RAPPORTEE",
+        "year": 2010,
+        "exact_date": null,
+        "corroborating_sources": [
+          "CA09-5-D52"
+        ],
+        "note": "Ne pas présumer une continuité organique depuis 1973.",
+        "authority_id": null
+      }
+    },
+    "CA09-5-A63": {
+      "path": "recette/territoires/ca/ca09-5C-dernieres-regions-outremer-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D56"
+      ],
+      "record": {
+        "id": "CA09-5-A63",
+        "region": "CA09-REG-05",
+        "region_label": "Haute-Normandie",
+        "source": "CA09-5-D56",
+        "type": "COLOCALISATION_P_H_RAPPORTEE",
+        "year": 1984,
+        "precision": "SUMMER",
+        "note": "Travaux achevés en août 1983, installation été suivant; services distincts par étage.",
+        "authority_id": null
+      }
+    },
+    "CA09-5-A64": {
+      "path": "recette/territoires/ca/ca09-5C-dernieres-regions-outremer-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D56"
+      ],
+      "record": {
+        "id": "CA09-5-A64",
+        "region": "CA09-REG-05",
+        "region_label": "Haute-Normandie",
+        "source": "CA09-5-D56",
+        "type": "REUNION_EFFECTIVE_P_H_RAPPORTEE",
+        "year": 1992,
+        "exact_date": null,
+        "qualification": "RECIT_ADMINISTRATIF_RETROSPECTIF_TEXTE_PDF",
+        "note": "La répartition par étage prend fin avec la réunion en SRA.",
+        "authority_id": null
+      }
+    },
+    "CA09-5-A65": {
+      "path": "recette/territoires/ca/ca09-5C-dernieres-regions-outremer-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D57"
+      ],
+      "record": {
+        "id": "CA09-5-A65",
+        "region": "CA09-REG-13",
+        "region_label": "Champagne",
+        "source": "CA09-5-D57",
+        "type": "PRISE_FONCTION_P_RAPPORTEE",
+        "year": 1986,
+        "person_name": "Guy Mazière",
+        "note": "Remerciements évoquant aussi Robert Neiss H et Bernard Chertier P; ne pas déduire leur période exacte.",
+        "authority_id": null
+      }
+    },
+    "CA09-5-A66": {
+      "path": "recette/territoires/ca/ca09-5C-dernieres-regions-outremer-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D58"
+      ],
+      "record": {
+        "id": "CA09-5-A66",
+        "region": "CA09-REG-26",
+        "region_label": "Corse",
+        "source": "CA09-5-D58",
+        "type": "MANDAT_P_RAPPORTE",
+        "start_year": 1980,
+        "end_year": 1992,
+        "person_name": "Eugène Bonifay",
+        "note": "Hommage scientifique; aucune date de fusion déduite.",
+        "authority_id": null
+      }
+    },
+    "CA09-5-A67": {
+      "path": "recette/territoires/ca/ca09-5C-dernieres-regions-outremer-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D59"
+      ],
+      "record": {
+        "id": "CA09-5-A67",
+        "region": "CA09-REG-03",
+        "region_label": "Région parisienne",
+        "source": "CA09-5-D59",
+        "type": "DENOMINATION_H_ATTESTEE_NOTICE",
+        "event_start": "1990-05-18",
+        "event_end": "1990-05-19",
+        "note": "Journées organisées par la Direction des Antiquités historiques d’Ile-de-France selon notice indexée; original non consulté.",
+        "authority_id": null
+      }
+    },
+    "CA09-5-A17": {
+      "path": "recette/territoires/ca/ca09-5C-listes-directeurs-1985-1986-CANDIDAT.json",
+      "field": "observations",
+      "source_ids": [
+        "CA09-5-D16"
+      ],
+      "record": {
+        "id": "CA09-5-A17",
+        "region": "CA09-REG-07",
+        "source": "CA09-5-D16",
+        "page": 423,
+        "bibliographic_year": 1985,
+        "reference_date": null,
+        "name_P": "Charles-Tanguy Le Roux",
+        "name_H": "Charles-Tanguy Le Roux",
+        "qualification": "MEME_NOM_MENTIONNE_ADJOINT_A_COLLATIONNER",
+        "adjoint_name_candidate": "Michel Clément",
+        "person_authority_ids": null,
+        "institutional_authority_id": null,
+        "fusion_effective_date": null
+      }
+    },
+    "CA09-5-A18": {
+      "path": "recette/territoires/ca/ca09-5C-listes-directeurs-1985-1986-CANDIDAT.json",
+      "field": "observations",
+      "source_ids": [
+        "CA09-5-D16"
+      ],
+      "record": {
+        "id": "CA09-5-A18",
+        "region": "CA09-REG-15",
+        "source": "CA09-5-D16",
+        "page": 423,
+        "bibliographic_year": 1985,
+        "reference_date": null,
+        "name_P": "André Thévenin",
+        "name_H": "François Pétry",
+        "qualification": "NOMS_DISTINCTS",
+        "adjoint_name_candidate": null,
+        "person_authority_ids": null,
+        "institutional_authority_id": null,
+        "fusion_effective_date": null
+      }
+    },
+    "CA09-5-A19": {
+      "path": "recette/territoires/ca/ca09-5C-listes-directeurs-1985-1986-CANDIDAT.json",
+      "field": "observations",
+      "source_ids": [
+        "CA09-5-D17"
+      ],
+      "record": {
+        "id": "CA09-5-A19",
+        "region": "CA09-REG-15",
+        "source": "CA09-5-D17",
+        "page": 497,
+        "bibliographic_year": 1986,
+        "reference_date": null,
+        "name_P": "François Pétry",
+        "name_H": "François Pétry",
+        "qualification": "MEME_NOM_MENTIONNE",
+        "adjoint_name_candidate": null,
+        "person_authority_ids": null,
+        "institutional_authority_id": null,
+        "fusion_effective_date": null
+      }
+    },
+    "CA09-5-A20": {
+      "path": "recette/territoires/ca/ca09-5C-listes-directeurs-1985-1986-CANDIDAT.json",
+      "field": "observations",
+      "source_ids": [
+        "CA09-5-D17"
+      ],
+      "record": {
+        "id": "CA09-5-A20",
+        "region": "CA09-REG-16",
+        "source": "CA09-5-D17",
+        "page": 498,
+        "bibliographic_year": 1986,
+        "reference_date": null,
+        "name_P": "Jean-Paul Jacob",
+        "name_H": "Jean-Paul Jacob",
+        "qualification": "MEME_NOM_MENTIONNE",
+        "adjoint_name_candidate": null,
+        "person_authority_ids": null,
+        "institutional_authority_id": null,
+        "fusion_effective_date": null
+      }
+    },
+    "CA09-5-A21": {
+      "path": "recette/territoires/ca/ca09-5C-listes-directeurs-1985-1986-CANDIDAT.json",
+      "field": "observations",
+      "source_ids": [
+        "CA09-5-D17"
+      ],
+      "record": {
+        "id": "CA09-5-A21",
+        "region": "CA09-REG-20",
+        "source": "CA09-5-D17",
+        "page": 498,
+        "bibliographic_year": 1986,
+        "reference_date": null,
+        "name_P": "André Nickels",
+        "name_H": "André Nickels",
+        "qualification": "MEME_NOM_MENTIONNE_ADJOINT_A_COLLATIONNER",
+        "adjoint_name_candidate": "Xavier Gutherz",
+        "person_authority_ids": null,
+        "institutional_authority_id": null,
+        "fusion_effective_date": null
+      }
+    },
+    "CA09-5-A22": {
+      "path": "recette/territoires/ca/ca09-5C-listes-directeurs-1985-1986-CANDIDAT.json",
+      "field": "observations",
+      "source_ids": [
+        "CA09-5-D17"
+      ],
+      "record": {
+        "id": "CA09-5-A22",
+        "region": "CA09-REG-14",
+        "source": "CA09-5-D17",
+        "page": 498,
+        "bibliographic_year": 1986,
+        "reference_date": null,
+        "name_P": "Jean-Luc Massy",
+        "name_H": "Jean-Luc Massy",
+        "qualification": "MEME_NOM_MENTIONNE",
+        "adjoint_name_candidate": null,
+        "person_authority_ids": null,
+        "institutional_authority_id": null,
+        "fusion_effective_date": null
+      }
+    },
+    "CA09-5-A23": {
+      "path": "recette/territoires/ca/ca09-5C-listes-directeurs-1985-1986-CANDIDAT.json",
+      "field": "observations",
+      "source_ids": [
+        "CA09-5-D17"
+      ],
+      "record": {
+        "id": "CA09-5-A23",
+        "region": "CA09-REG-01",
+        "source": "CA09-5-D17",
+        "page": 498,
+        "bibliographic_year": 1986,
+        "reference_date": null,
+        "name_P": "Pierre Léman",
+        "name_H": "Pierre Léman",
+        "qualification": "MEME_NOM_MENTIONNE",
+        "adjoint_name_candidate": null,
+        "person_authority_ids": null,
+        "institutional_authority_id": null,
+        "fusion_effective_date": null
+      }
+    },
+    "CA09-5-A24": {
+      "path": "recette/territoires/ca/ca09-5C-listes-directeurs-1985-1986-CANDIDAT.json",
+      "field": "observations",
+      "source_ids": [
+        "CA09-5-D17"
+      ],
+      "record": {
+        "id": "CA09-5-A24",
+        "region": "CA09-REG-06",
+        "source": "CA09-5-D17",
+        "page": 498,
+        "bibliographic_year": 1986,
+        "reference_date": null,
+        "name_P": "Guy Verron",
+        "name_H": "Guy Verron",
+        "qualification": "MEME_NOM_MENTIONNE",
+        "adjoint_name_candidate": null,
+        "person_authority_ids": null,
+        "institutional_authority_id": null,
+        "fusion_effective_date": null
+      }
+    },
+    "CA09-5-A25": {
+      "path": "recette/territoires/ca/ca09-5C-listes-directeurs-1985-1986-CANDIDAT.json",
+      "field": "observations",
+      "source_ids": [
+        "CA09-5-D18"
+      ],
+      "record": {
+        "id": "CA09-5-A25",
+        "region": "CA09-REG-01",
+        "source": "CA09-5-D18",
+        "page": 475,
+        "bibliographic_year": 1978,
+        "reference_date": null,
+        "name_P": "Pierre Léman",
+        "name_H": "Pierre Léman",
+        "qualification": "INTERIM_P_EXPLICITE",
+        "adjoint_name_candidate": null,
+        "person_authority_ids": null,
+        "institutional_authority_id": null,
+        "fusion_effective_date": null
+      }
+    },
+    "CA09-5-A26": {
+      "path": "recette/territoires/ca/ca09-5C-listes-directeurs-1985-1986-CANDIDAT.json",
+      "field": "observations",
+      "source_ids": [
+        "CA09-5-D19"
+      ],
+      "record": {
+        "id": "CA09-5-A26",
+        "region": "CA09-REG-01",
+        "source": "CA09-5-D19",
+        "page": 539,
+        "bibliographic_year": 1980,
+        "reference_date": null,
+        "name_P": "Pierre Léman",
+        "name_H": "Pierre Léman",
+        "qualification": "INTERIM_P_EXPLICITE",
+        "adjoint_name_candidate": null,
+        "person_authority_ids": null,
+        "institutional_authority_id": null,
+        "fusion_effective_date": null
+      }
+    },
+    "CA09-5-A35": {
+      "path": "recette/territoires/ca/ca09-5C-picardie-bourgogne-aquitaine-centre-paysloire-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D34"
+      ],
+      "record": {
+        "id": "CA09-5-A35",
+        "region": "CA09-REG-02",
+        "type": "REGROUPEMENT_MATERIEL_PROGRESSIF",
+        "source": "CA09-5-D34",
+        "start_year": 1978,
+        "exact_date": null,
+        "note": "Regroupement progressif des deux directions dans les locaux d'Amiens; ni fusion ni date d'intégration administrative déduites."
+      }
+    },
+    "CA09-5-A36": {
+      "path": "recette/territoires/ca/ca09-5C-picardie-bourgogne-aquitaine-centre-paysloire-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D34"
+      ],
+      "record": {
+        "id": "CA09-5-A36",
+        "region": "CA09-REG-02",
+        "type": "REUNION_EFFECTIVE_P_H_ATTESTEE",
+        "source": "CA09-5-D34",
+        "date": "1984-10",
+        "date_precision": "MONTH",
+        "exact_day": null,
+        "qualification": "TEMOIGNAGE_CONTEMPORAIN_TEXTE_INDEXE",
+        "note": "Fusion opérée par Jean-Luc Massy après le départ de Roger Agache; antérieure au décret de novembre 1984, pas de causalité déduite."
+      }
+    },
+    "CA09-5-A37": {
+      "path": "recette/territoires/ca/ca09-5C-picardie-bourgogne-aquitaine-centre-paysloire-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D34"
+      ],
+      "record": {
+        "id": "CA09-5-A37",
+        "region": "CA09-REG-02",
+        "type": "PRISE_FONCTION_DIRECTION_UNIQUE",
+        "source": "CA09-5-D34",
+        "date": "1985-01-01",
+        "person_name": "Jean-Claude Blanchet",
+        "note": "Date rapportée par le titulaire, non arrêté de nomination."
+      }
+    },
+    "CA09-5-A38": {
+      "path": "recette/territoires/ca/ca09-5C-picardie-bourgogne-aquitaine-centre-paysloire-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D35"
+      ],
+      "record": {
+        "id": "CA09-5-A38",
+        "region": "CA09-REG-17",
+        "type": "REUNION_EFFECTIVE_P_H_ATTESTEE",
+        "year": 1991,
+        "source": "CA09-5-D35",
+        "corroborating_sources": [
+          "CA09-5-D36"
+        ],
+        "qualification": "BILAN_CONTEMPORAIN_TRANSCRIT_ET_TEMOIGNAGE_RETROSPECTIF",
+        "exact_date": null
+      }
+    },
+    "CA09-5-A39": {
+      "path": "recette/territoires/ca/ca09-5C-picardie-bourgogne-aquitaine-centre-paysloire-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D37"
+      ],
+      "record": {
+        "id": "CA09-5-A39",
+        "region": "CA09-REG-11",
+        "type": "SERVICE_UNIFIE_ATTESTE_AU_PLUS_TARD",
+        "terminus_ante_quem_year": 1992,
+        "source": "CA09-5-D37",
+        "fusion_effective_exact": null,
+        "note": "Le bilan décrit la réorganisation et les effets de la fusion; année de décision non déduite."
+      }
+    },
+    "CA09-5-A40": {
+      "path": "recette/territoires/ca/ca09-5C-picardie-bourgogne-aquitaine-centre-paysloire-CANDIDAT.json",
+      "field": "assertions",
+      "source_ids": [
+        "CA09-5-D38"
+      ],
+      "record": {
+        "id": "CA09-5-A40",
+        "region": "CA09-REG-08",
+        "type": "FIN_FONCTION_P_RAPPORTEE",
+        "year": 1989,
+        "person_name": "Jean L'Helgouac'h",
+        "source": "CA09-5-D38",
+        "note": "Fin de fonction, aucune fusion déduite."
+      }
+    },
+    "CA09-5-A41": {
+      "path": "recette/territoires/ca/ca09-5C-picardie-bourgogne-aquitaine-centre-paysloire-CANDIDAT.json",
+      "field": "director_observations",
+      "source_ids": [
+        "CA09-5-D17"
+      ],
+      "record": {
+        "id": "CA09-5-A41",
+        "region": "CA09-REG-11",
+        "type": "NOMS_DISTINCTS",
+        "source": "CA09-5-D17",
+        "bibliographic_year": 1986,
+        "reference_date": null,
+        "page": 497,
+        "name_P": "Jean-Philippe Rigaud",
+        "name_H": "Pierre Garmy",
+        "qualification": "EXTRAIT_INDEXE_FACSIMILE_NON_COLLATIONNE",
+        "fusion_effective_date": null
+      }
+    },
+    "CA09-5-A42": {
+      "path": "recette/territoires/ca/ca09-5C-picardie-bourgogne-aquitaine-centre-paysloire-CANDIDAT.json",
+      "field": "director_observations",
+      "source_ids": [
+        "CA09-5-D17"
+      ],
+      "record": {
+        "id": "CA09-5-A42",
+        "region": "CA09-REG-17",
+        "type": "NOMS_DISTINCTS",
+        "source": "CA09-5-D17",
+        "bibliographic_year": 1986,
+        "reference_date": null,
+        "page": 497,
+        "name_P": "Jean-Paul Thevenot",
+        "name_H": "Henri Gaillard de Sémainville",
+        "qualification": "EXTRAIT_INDEXE_FACSIMILE_NON_COLLATIONNE",
+        "fusion_effective_date": null
+      }
+    },
+    "CA09-5-A43": {
+      "path": "recette/territoires/ca/ca09-5C-picardie-bourgogne-aquitaine-centre-paysloire-CANDIDAT.json",
+      "field": "director_observations",
+      "source_ids": [
+        "CA09-5-D17"
+      ],
+      "record": {
+        "id": "CA09-5-A43",
+        "region": "CA09-REG-04",
+        "type": "NOMS_DISTINCTS",
+        "source": "CA09-5-D17",
+        "bibliographic_year": 1986,
+        "reference_date": null,
+        "page": null,
+        "name_P": "Jackie Despriée",
+        "name_H": "Alain Ferdière",
+        "qualification": "EXTRAIT_INDEXE_FACSIMILE_NON_COLLATIONNE",
+        "fusion_effective_date": null
+      }
+    },
+    "CA09-5-A44": {
+      "path": "recette/territoires/ca/ca09-5C-picardie-bourgogne-aquitaine-centre-paysloire-CANDIDAT.json",
+      "field": "director_observations",
+      "source_ids": [
+        "CA09-5-D17"
+      ],
+      "record": {
+        "id": "CA09-5-A44",
+        "region": "CA09-REG-08",
+        "type": "NOMS_DISTINCTS",
+        "source": "CA09-5-D17",
+        "bibliographic_year": 1986,
+        "reference_date": null,
+        "page": 498,
+        "name_P": "Jean L'Helgouach",
+        "name_H": "Gérard Aubin",
+        "qualification": "EXTRAIT_INDEXE_FACSIMILE_NON_COLLATIONNE",
+        "fusion_effective_date": null
+      }
+    }
+  },
+  "regions": [
+    {
+      "region": "CA09-REG-01",
+      "label": "Nord-Pas-de-Calais",
+      "perimetre": "METROPOLE",
+      "profile": "INTERIM_ET_DIRECTION_COMMUNE_MENTIONNEE",
+      "key_assertions": [
+        "CA09-5-A23",
+        "CA09-5-A25",
+        "CA09-5-A26"
+      ],
+      "direct_assertions": [
+        "CA09-5-A23",
+        "CA09-5-A25",
+        "CA09-5-A26"
+      ],
+      "related_assertions": [],
+      "legal_effective_fusion_date": null,
+      "legal_sra_creation_date": null,
+      "authority_id": null
+    },
+    {
+      "region": "CA09-REG-02",
+      "label": "Picardie",
+      "perimetre": "METROPOLE",
+      "profile": "REUNION_SERVICES_DATEE",
+      "key_assertions": [
+        "CA09-5-A36"
+      ],
+      "direct_assertions": [
+        "CA09-5-A35",
+        "CA09-5-A36",
+        "CA09-5-A37"
+      ],
+      "related_assertions": [],
+      "legal_effective_fusion_date": null,
+      "legal_sra_creation_date": null,
+      "authority_id": null
+    },
+    {
+      "region": "CA09-REG-03",
+      "label": "Région parisienne",
+      "perimetre": "METROPOLE",
+      "profile": "DENOMINATION_H_NOTICE",
+      "key_assertions": [
+        "CA09-5-A67"
+      ],
+      "direct_assertions": [
+        "CA09-5-A67"
+      ],
+      "related_assertions": [],
+      "legal_effective_fusion_date": null,
+      "legal_sra_creation_date": null,
+      "authority_id": null
+    },
+    {
+      "region": "CA09-REG-04",
+      "label": "Centre",
+      "perimetre": "METROPOLE",
+      "profile": "TITULAIRES_DISTINCTS",
+      "key_assertions": [
+        "CA09-5-A43"
+      ],
+      "direct_assertions": [
+        "CA09-5-A43"
+      ],
+      "related_assertions": [],
+      "legal_effective_fusion_date": null,
+      "legal_sra_creation_date": null,
+      "authority_id": null
+    },
+    {
+      "region": "CA09-REG-05",
+      "label": "Haute-Normandie",
+      "perimetre": "METROPOLE",
+      "profile": "REUNION_SERVICES_DATEE",
+      "key_assertions": [
+        "CA09-5-A64"
+      ],
+      "direct_assertions": [
+        "CA09-5-A63",
+        "CA09-5-A64"
+      ],
+      "related_assertions": [],
+      "legal_effective_fusion_date": null,
+      "legal_sra_creation_date": null,
+      "authority_id": null
+    },
+    {
+      "region": "CA09-REG-06",
+      "label": "Basse-Normandie",
+      "perimetre": "METROPOLE",
+      "profile": "DIRECTION_COMMUNE_DATEE",
+      "key_assertions": [
+        "CA09-5-A31"
+      ],
+      "direct_assertions": [
+        "CA09-5-A24",
+        "CA09-5-A31"
+      ],
+      "related_assertions": [],
+      "legal_effective_fusion_date": null,
+      "legal_sra_creation_date": null,
+      "authority_id": null
+    },
+    {
+      "region": "CA09-REG-07",
+      "label": "Bretagne",
+      "perimetre": "METROPOLE",
+      "profile": "REUNION_SERVICES_DATEE",
+      "key_assertions": [
+        "CA09-5-A27"
+      ],
+      "direct_assertions": [
+        "CA09-5-A17",
+        "CA09-5-A27",
+        "CA09-5-A28"
+      ],
+      "related_assertions": [],
+      "legal_effective_fusion_date": null,
+      "legal_sra_creation_date": null,
+      "authority_id": null
+    },
+    {
+      "region": "CA09-REG-08",
+      "label": "Pays de la Loire",
+      "perimetre": "METROPOLE",
+      "profile": "TITULAIRES_DISTINCTS_ET_FIN_FONCTION",
+      "key_assertions": [
+        "CA09-5-A40",
+        "CA09-5-A44"
+      ],
+      "direct_assertions": [
+        "CA09-5-A40",
+        "CA09-5-A44"
+      ],
+      "related_assertions": [],
+      "legal_effective_fusion_date": null,
+      "legal_sra_creation_date": null,
+      "authority_id": null
+    },
+    {
+      "region": "CA09-REG-09",
+      "label": "Poitou-Charentes",
+      "perimetre": "METROPOLE",
+      "profile": "DENOMINATIONS_COEXISTANTES",
+      "key_assertions": [
+        "CA09-5-A46",
+        "CA09-5-A47"
+      ],
+      "direct_assertions": [
+        "CA09-5-A45",
+        "CA09-5-A46",
+        "CA09-5-A47"
+      ],
+      "related_assertions": [],
+      "legal_effective_fusion_date": null,
+      "legal_sra_creation_date": null,
+      "authority_id": null
+    },
+    {
+      "region": "CA09-REG-10",
+      "label": "Limousin",
+      "perimetre": "METROPOLE",
+      "profile": "FONCTION_P_ATTESTEE",
+      "key_assertions": [
+        "CA09-5-A51"
+      ],
+      "direct_assertions": [
+        "CA09-5-A51"
+      ],
+      "related_assertions": [],
+      "legal_effective_fusion_date": null,
+      "legal_sra_creation_date": null,
+      "authority_id": null
+    },
+    {
+      "region": "CA09-REG-11",
+      "label": "Aquitaine",
+      "perimetre": "METROPOLE",
+      "profile": "SERVICE_UNIFIE_TERMINUS_ANTE_QUEM",
+      "key_assertions": [
+        "CA09-5-A39"
+      ],
+      "direct_assertions": [
+        "CA09-5-A39",
+        "CA09-5-A41"
+      ],
+      "related_assertions": [],
+      "legal_effective_fusion_date": null,
+      "legal_sra_creation_date": null,
+      "authority_id": null
+    },
+    {
+      "region": "CA09-REG-12",
+      "label": "Midi-Pyrénées",
+      "perimetre": "METROPOLE",
+      "profile": "RAPPEL_REFORME_NATIONALE_SEULEMENT",
+      "key_assertions": [
+        "CA09-5-A50"
+      ],
+      "direct_assertions": [
+        "CA09-5-A50"
+      ],
+      "related_assertions": [],
+      "legal_effective_fusion_date": null,
+      "legal_sra_creation_date": null,
+      "authority_id": null
+    },
+    {
+      "region": "CA09-REG-13",
+      "label": "Champagne",
+      "perimetre": "METROPOLE",
+      "profile": "PRISE_FONCTION_P",
+      "key_assertions": [
+        "CA09-5-A65"
+      ],
+      "direct_assertions": [
+        "CA09-5-A65"
+      ],
+      "related_assertions": [],
+      "legal_effective_fusion_date": null,
+      "legal_sra_creation_date": null,
+      "authority_id": null
+    },
+    {
+      "region": "CA09-REG-14",
+      "label": "Lorraine",
+      "perimetre": "METROPOLE",
+      "profile": "REUNION_SERVICES_DATEE",
+      "key_assertions": [
+        "CA09-5-A14"
+      ],
+      "direct_assertions": [
+        "CA09-5-A14",
+        "CA09-5-A22"
+      ],
+      "related_assertions": [],
+      "legal_effective_fusion_date": null,
+      "legal_sra_creation_date": null,
+      "authority_id": null
+    },
+    {
+      "region": "CA09-REG-15",
+      "label": "Alsace",
+      "perimetre": "METROPOLE",
+      "profile": "FUSION_POSTES_DATEE",
+      "key_assertions": [
+        "CA09-5-A30"
+      ],
+      "direct_assertions": [
+        "CA09-5-A18",
+        "CA09-5-A19",
+        "CA09-5-A30"
+      ],
+      "related_assertions": [],
+      "legal_effective_fusion_date": null,
+      "legal_sra_creation_date": null,
+      "authority_id": null
+    },
+    {
+      "region": "CA09-REG-16",
+      "label": "Franche-Comté",
+      "perimetre": "METROPOLE",
+      "profile": "DIRECTION_COMMUNE_MENTIONNEE",
+      "key_assertions": [
+        "CA09-5-A20",
+        "CA09-5-A33"
+      ],
+      "direct_assertions": [
+        "CA09-5-A20",
+        "CA09-5-A32",
+        "CA09-5-A33"
+      ],
+      "related_assertions": [],
+      "legal_effective_fusion_date": null,
+      "legal_sra_creation_date": null,
+      "authority_id": null
+    },
+    {
+      "region": "CA09-REG-17",
+      "label": "Bourgogne",
+      "perimetre": "METROPOLE",
+      "profile": "REUNION_SERVICES_DATEE",
+      "key_assertions": [
+        "CA09-5-A38"
+      ],
+      "direct_assertions": [
+        "CA09-5-A38",
+        "CA09-5-A42"
+      ],
+      "related_assertions": [],
+      "legal_effective_fusion_date": null,
+      "legal_sra_creation_date": null,
+      "authority_id": null
+    },
+    {
+      "region": "CA09-REG-18",
+      "label": "Auvergne",
+      "perimetre": "METROPOLE",
+      "profile": "DENOMINATION_COMMUNE_CATALOGUE",
+      "key_assertions": [
+        "CA09-5-A48"
+      ],
+      "direct_assertions": [
+        "CA09-5-A48"
+      ],
+      "related_assertions": [],
+      "legal_effective_fusion_date": null,
+      "legal_sra_creation_date": null,
+      "authority_id": null
+    },
+    {
+      "region": "CA09-REG-19",
+      "label": "Rhône-Alpes",
+      "perimetre": "METROPOLE",
+      "profile": "PISTE_NON_VALIDEE",
+      "key_assertions": [
+        "CA09-5-A49"
+      ],
+      "direct_assertions": [
+        "CA09-5-A49"
+      ],
+      "related_assertions": [],
+      "legal_effective_fusion_date": null,
+      "legal_sra_creation_date": null,
+      "authority_id": null
+    },
+    {
+      "region": "CA09-REG-20",
+      "label": "Languedoc-Roussillon",
+      "perimetre": "METROPOLE",
+      "profile": "DIRECTION_COMMUNE_MENTIONNEE",
+      "key_assertions": [
+        "CA09-5-A21",
+        "CA09-5-A34"
+      ],
+      "direct_assertions": [
+        "CA09-5-A21",
+        "CA09-5-A34"
+      ],
+      "related_assertions": [],
+      "legal_effective_fusion_date": null,
+      "legal_sra_creation_date": null,
+      "authority_id": null
+    },
+    {
+      "region": "CA09-REG-21",
+      "label": "Provence-Alpes-Côte d'Azur",
+      "perimetre": "METROPOLE",
+      "profile": "REUNION_SERVICES_DATEE",
+      "key_assertions": [
+        "CA09-5-A01"
+      ],
+      "direct_assertions": [
+        "CA09-5-A01"
+      ],
+      "related_assertions": [],
+      "legal_effective_fusion_date": null,
+      "legal_sra_creation_date": null,
+      "authority_id": null
+    },
+    {
+      "region": "CA09-REG-22",
+      "label": "Guadeloupe",
+      "perimetre": "DROM",
+      "profile": "CREATION_SRA_RAPPORTEE",
+      "key_assertions": [
+        "CA09-5-A60"
+      ],
+      "direct_assertions": [
+        "CA09-5-A60"
+      ],
+      "related_assertions": [],
+      "legal_effective_fusion_date": null,
+      "legal_sra_creation_date": null,
+      "authority_id": null
+    },
+    {
+      "region": "CA09-REG-23",
+      "label": "Martinique",
+      "perimetre": "DROM",
+      "profile": "DIRECTION_INTERREGIONALE_ET_SRA_ATTESTE",
+      "key_assertions": [
+        "CA09-5-A56",
+        "CA09-5-A59"
+      ],
+      "direct_assertions": [
+        "CA09-5-A53",
+        "CA09-5-A59"
+      ],
+      "related_assertions": [
+        "CA09-5-A54",
+        "CA09-5-A55",
+        "CA09-5-A56"
+      ],
+      "legal_effective_fusion_date": null,
+      "legal_sra_creation_date": null,
+      "authority_id": null
+    },
+    {
+      "region": "CA09-REG-24",
+      "label": "Réunion",
+      "perimetre": "DROM",
+      "profile": "CREATIONS_DISTINCTES_RAPPORTEES",
+      "key_assertions": [
+        "CA09-5-A61",
+        "CA09-5-A62"
+      ],
+      "direct_assertions": [
+        "CA09-5-A61",
+        "CA09-5-A62"
+      ],
+      "related_assertions": [],
+      "legal_effective_fusion_date": null,
+      "legal_sra_creation_date": null,
+      "authority_id": null
+    },
+    {
+      "region": "CA09-REG-25",
+      "label": "Guyane",
+      "perimetre": "DROM",
+      "profile": "DIRECTION_INTERREGIONALE_ET_SERVICE_PROPRE",
+      "key_assertions": [
+        "CA09-5-A54",
+        "CA09-5-A55",
+        "CA09-5-A56",
+        "CA09-5-A57",
+        "CA09-5-A58"
+      ],
+      "direct_assertions": [
+        "CA09-5-A52",
+        "CA09-5-A54",
+        "CA09-5-A55",
+        "CA09-5-A56",
+        "CA09-5-A57",
+        "CA09-5-A58"
+      ],
+      "related_assertions": [],
+      "legal_effective_fusion_date": null,
+      "legal_sra_creation_date": null,
+      "authority_id": null
+    },
+    {
+      "region": "CA09-REG-26",
+      "label": "Corse",
+      "perimetre": "METROPOLE",
+      "profile": "MANDAT_P_RAPPORTE",
+      "key_assertions": [
+        "CA09-5-A66"
+      ],
+      "direct_assertions": [
+        "CA09-5-A66"
+      ],
+      "related_assertions": [],
+      "legal_effective_fusion_date": null,
+      "legal_sra_creation_date": null,
+      "authority_id": null
+    }
+  ],
+  "lacunes": [
+    {
+      "path": "recette/territoires/ca/ca09-5BC-statut-1990-lorraine-CANDIDAT.json",
+      "index": 0,
+      "record": {
+        "id": "CA09-5-L01",
+        "document": "Décret 86-538 du 14 mars 1986",
+        "status": "VERSION_INITIALE_NON_COLLATIONNEE",
+        "blocking": false
+      }
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5BC-statut-1990-lorraine-CANDIDAT.json",
+      "index": 1,
+      "record": {
+        "id": "CA09-5-L02",
+        "document": "Circulaire du 14 mars 1986",
+        "status": "NON_ACQUISE",
+        "blocking": false
+      }
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5BC-statut-1990-lorraine-CANDIDAT.json",
+      "index": 2,
+      "record": {
+        "id": "CA09-5-L03",
+        "document": "Circulaire du 7 octobre 1991 originale et organigramme",
+        "status": "TRANSCRIPTION_DISPONIBLE_ANNEXE_NON_ACQUISE",
+        "blocking": false
+      }
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5BC-statut-1990-lorraine-CANDIDAT.json",
+      "index": 3,
+      "record": {
+        "id": "CA09-5-L04",
+        "document": "Delestre dir., Les Services régionaux de l’archéologie 1991-2021",
+        "status": "OUVRAGE_NON_ACCES",
+        "blocking": false
+      }
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5BC-statut-1990-lorraine-CANDIDAT.json",
+      "index": 4,
+      "record": {
+        "id": "CA09-5-L05",
+        "document": "Décret 90-404, tableaux de reclassement JORF 17 mai 1990",
+        "status": "FACSIMILE_NON_COLLATIONNE",
+        "blocking": false
+      }
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5BC-statut-1990-lorraine-CANDIDAT.json",
+      "index": 5,
+      "record": {
+        "id": "CA09-5-L06",
+        "document": "Massy 1987, p.26 et Gauthier 1989, p.463",
+        "status": "REFERENCES_A_COLLATIONNER",
+        "blocking": false
+      }
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5C-alsace-normandie-franchecomte-languedoc-CANDIDAT.json",
+      "index": 0,
+      "record": {
+        "source": "CA09-5-D33",
+        "document": "Christian Llinas, André Nickels (1947-1990), RAN 22, 1989, p.7-8 (en particulier p.8)",
+        "status": "PAGE_8_NON_ACCESSIBLE",
+        "blocking": false
+      }
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5C-auvergne-rhonealpes-midipyrenees-limousin-poitou-CANDIDAT.json",
+      "index": 0,
+      "record": {
+        "source": "CA09-5-D43",
+        "document": "30 ans d'archéologie en Auvergne (1990), couverture, page de titre, éventuel avant-propos",
+        "blocking": false
+      }
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5C-auvergne-rhonealpes-midipyrenees-limousin-poitou-CANDIDAT.json",
+      "index": 1,
+      "record": {
+        "source": "CA09-5-D49",
+        "document": "BSR Midi-Pyrénées 1991, avant-propos, bilan général et organigramme",
+        "blocking": false
+      }
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5C-auvergne-rhonealpes-midipyrenees-limousin-poitou-CANDIDAT.json",
+      "index": 2,
+      "record": {
+        "source": "CA09-5-D48",
+        "document": "Daugas 2005, p.21-31",
+        "blocking": false
+      }
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5C-auvergne-rhonealpes-midipyrenees-limousin-poitou-CANDIDAT.json",
+      "index": 3,
+      "record": {
+        "document": "BSR Rhône-Alpes 1991, avant-propos et bilan général",
+        "catalogue": "https://www.culture.gouv.fr/regions/drac-auvergne-rhone-alpes/Documentation/publications-de-la-drac-auvergne-rhone-alpes/archeologie-bilans-scientifiques-en-auvergne-rhone-alpes",
+        "blocking": false
+      }
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5C-auvergne-rhonealpes-midipyrenees-limousin-poitou-CANDIDAT.json",
+      "index": 4,
+      "record": {
+        "document": "BSR Limousin 1991, avant-propos et bilan général",
+        "catalogue": "https://www.culture.gouv.fr/regions/drac-nouvelle-aquitaine/patrimoines-et-architecture-a-la-drac-nouvelle-aquitaine/l-archeologie-a-la-drac-nouvelle-aquitaine/les-bilans-scientifiques-regionaux-de-l-archeologie-en-nouvelle-aquitaine/bilans-scientifiques-regionaux-limousin-2005-2015",
+        "blocking": false
+      }
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5C-bretagne-1983-querrien-CANDIDAT.json",
+      "index": 0,
+      "record": {
+        "document": "Marc Gauthier, Organisation et réglementation de la recherche archéologique en France, 1989, p. 462-463",
+        "source": "CA09-5-D22",
+        "status": "NON_ACQUIS_UTILISATEUR_SANS_ACCES_ACTUEL",
+        "blocking": false
+      }
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5C-bretagne-1983-querrien-CANDIDAT.json",
+      "index": 1,
+      "record": {
+        "document": "Max Querrien, Pour une nouvelle politique du patrimoine, 1982, chapitre archéologie",
+        "source": "CA09-5-D26",
+        "status": "ORIGINAL_NON_CONSULTE",
+        "blocking": false
+      }
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5C-dernieres-regions-outremer-CANDIDAT.json",
+      "index": 0,
+      "record": {
+        "document": "Arrêté du 25 mai 1972, JORF du 10 juin 1972, directions des circonscriptions archéologiques des DOM américains",
+        "status": "REFERENCE_REPEREE_A_VERIFIER",
+        "blocking": false
+      }
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5C-dernieres-regions-outremer-CANDIDAT.json",
+      "index": 1,
+      "record": {
+        "document": "Acte de création de la direction des Antiquités de La Réunion en 1973 et modalités d’exercice",
+        "blocking": false
+      }
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5C-dernieres-regions-outremer-CANDIDAT.json",
+      "index": 2,
+      "record": {
+        "document": "Acte ou correspondance administrative sur rattachement Guyane à Martinique en 1986/1987",
+        "blocking": false
+      }
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5C-dernieres-regions-outremer-CANDIDAT.json",
+      "index": 3,
+      "record": {
+        "source": "CA09-5-D56",
+        "document": "BSR Haute-Normandie 2012, passage sur la Chartreuse, p.8",
+        "status": "CAPTURE_ECHOUEE",
+        "blocking": false
+      }
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5C-dernieres-regions-outremer-CANDIDAT.json",
+      "index": 4,
+      "record": {
+        "source": "CA09-5-D58",
+        "document": "Hommage à Eugène Bonifay, Paleo 30-1, p.15",
+        "status": "CAPTURE_ECHOUEE",
+        "blocking": false
+      }
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5C-dernieres-regions-outremer-CANDIDAT.json",
+      "index": 5,
+      "record": {
+        "document": "BSR Île-de-France, Champagne-Ardenne et Corse, 1991-1992, introductions et organigrammes",
+        "blocking": false
+      }
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5C-picardie-bourgogne-aquitaine-centre-paysloire-CANDIDAT.json",
+      "index": 0,
+      "record": {
+        "source": "CA09-5-D34",
+        "document": "Blanchet, 1988, p.31 (et fig.1 pour effectifs)",
+        "status": "TEXTE_INDEXE_DISPONIBLE_FACSIMILE_NON_COLLATIONNE",
+        "blocking": false
+      }
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5C-picardie-bourgogne-aquitaine-centre-paysloire-CANDIDAT.json",
+      "index": 1,
+      "record": {
+        "source": "CA09-5-D35",
+        "document": "BSR Bourgogne 1991, p.7-16",
+        "status": "TRANSCRIPTION_DISPONIBLE_ORIGINAL_A_ACQUERIR",
+        "blocking": false
+      }
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5C-picardie-bourgogne-aquitaine-centre-paysloire-CANDIDAT.json",
+      "index": 2,
+      "record": {
+        "source": "CA09-5-D37",
+        "document": "BSR Aquitaine 1992, p.10",
+        "status": "PDF_TEXTE_DISPONIBLE_COLLATION_VISUELLE_ECHOUEE",
+        "blocking": false
+      }
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5C-picardie-bourgogne-aquitaine-centre-paysloire-CANDIDAT.json",
+      "index": 3,
+      "record": {
+        "source": "CA09-5-D39",
+        "document": "BSR Centre 1991, introduction et bilan général",
+        "status": "NON_ACQUIS",
+        "blocking": false
+      }
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5C-picardie-bourgogne-aquitaine-centre-paysloire-CANDIDAT.json",
+      "index": 4,
+      "record": {
+        "source": "CA09-5-D40",
+        "document": "BSR Pays de la Loire 1991, introduction et bilan général",
+        "status": "NON_ACQUIS",
+        "blocking": false
+      }
+    }
+  ],
+  "additional_acquisitions": [
+    {
+      "source": "CA09-5-D20",
+      "document": "Gallia Préhistoire 1984, liste des directeurs p.414-417",
+      "blocking": false
+    },
+    {
+      "source": "CA09-5-D16",
+      "document": "Gallia Préhistoire 1985, liste des directeurs p.423-425",
+      "blocking": false
+    },
+    {
+      "source": "CA09-5-D17",
+      "document": "Gallia Préhistoire 1986, liste des directeurs p.497-499",
+      "blocking": false
+    },
+    {
+      "source": "CA09-5-D21",
+      "document": "Gallia 1986, liste des directeurs p.484-487",
+      "blocking": false
+    }
+  ],
+  "limits": [
+    "Consolidation structurelle des registres, non nouvelle collation de leurs sources externes.",
+    "Profils éditoriaux non exclusifs des autres assertions; sélection de jalons, pas états juridiques.",
+    "Aucune date d'effet juridique de fusion ou création SRA établie par cette consolidation.",
+    "Ne pas inférer un nombre de fusions à partir des fonctions ou des dénominations.",
+    "Lacunes reprises sans dédoublonnage sémantique; préserver leur provenance.",
+    "Les qualifications de consultation et empreintes des registres sources sont reprises telles quelles, non vérifiées ici sur les fac-similés."
+  ]
+}

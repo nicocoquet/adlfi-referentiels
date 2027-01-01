@@ -1,0 +1,1598 @@
+{
+  "base_commit": "d502d45fdb2e6f3b7e3ce45059889945e1220c26",
+  "organismes_commit": "a3d732cb5605555e94ac95b7cd682623b0e0d041",
+  "organismes_effectif": 951,
+  "statut": "propositions_non_appliquees",
+  "designations": [
+    {
+      "id": "CA-I-001",
+      "libelle_source": "État français",
+      "nature_proposee": "régime politique",
+      "cible_candidat": null,
+      "org_ser_propose": null,
+      "relation_proposee": null,
+      "preuves_ca": [
+        "CA-S32"
+      ],
+      "premiere_attestation": "1942-01-21",
+      "derniere_attestation": "1942-01-21",
+      "uri_externe": null,
+      "commentaire": "Conserver distinct du GPRF ; aucune assimilation à un ministère.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-I-002",
+      "libelle_source": "Secrétariat d'État à l'Éducation nationale et à la Jeunesse",
+      "nature_proposee": "portefeuille historique",
+      "cible_candidat": "CA-INS-CAND-001",
+      "org_ser_propose": null,
+      "relation_proposee": "renvoie_au_domaine_ou_a_l_institution",
+      "preuves_ca": [
+        "CA-S32",
+        "CA-S33",
+        "CA-S34",
+        "CA-S35",
+        "CA-S36"
+      ],
+      "premiere_attestation": "1942-01-21",
+      "derniere_attestation": "1942-03-27",
+      "uri_externe": "https://rdf.archives-nationales.culture.gouv.fr/agent/000016",
+      "commentaire": "Rattachement thématique à l'administration éducative ; pas équivalence juridique automatique.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-I-003",
+      "libelle_source": "Ministère / secrétariat d'État à l'Économie nationale et aux Finances",
+      "nature_proposee": "portefeuille historique",
+      "cible_candidat": null,
+      "org_ser_propose": null,
+      "relation_proposee": null,
+      "preuves_ca": [
+        "CA-S32"
+      ],
+      "premiere_attestation": "1942-01-21",
+      "derniere_attestation": "1942-01-21",
+      "uri_externe": null,
+      "commentaire": "Libellé composite ; qualifier les occurrences, périmètre périphérique.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-I-004",
+      "libelle_source": "Ministère / secrétariat d'État à l'Intérieur",
+      "nature_proposee": "portefeuille historique",
+      "cible_candidat": null,
+      "org_ser_propose": null,
+      "relation_proposee": null,
+      "preuves_ca": [
+        "CA-S32"
+      ],
+      "premiere_attestation": "1942-01-21",
+      "derniere_attestation": "1942-01-21",
+      "uri_externe": null,
+      "commentaire": "Libellé composite ; qualifier les occurrences, périmètre périphérique.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-I-005",
+      "libelle_source": "Gouvernement provisoire de la République française",
+      "nature_proposee": "autorité gouvernementale",
+      "cible_candidat": null,
+      "org_ser_propose": null,
+      "relation_proposee": null,
+      "preuves_ca": [
+        "CA-S16"
+      ],
+      "premiere_attestation": "1945-09-13",
+      "derniere_attestation": "1945-09-13",
+      "uri_externe": null,
+      "commentaire": "Conserver comme autorité du GPRF ; pas de rapprochement à un ministère.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-I-006",
+      "libelle_source": "Ministère de l'Éducation nationale",
+      "nature_proposee": "ministère",
+      "cible_candidat": "CA-INS-CAND-001",
+      "org_ser_propose": null,
+      "relation_proposee": "renvoie_au_domaine_ou_a_l_institution",
+      "preuves_ca": [
+        "CA-S16",
+        "CA-S19",
+        "CA-S20",
+        "CA-S21",
+        "CA-S22"
+      ],
+      "premiere_attestation": "1945-09-13",
+      "derniere_attestation": "1946-11-19",
+      "uri_externe": "https://rdf.archives-nationales.culture.gouv.fr/agent/000016",
+      "commentaire": "Désignation de l'administration éducative ; alignement archivistique.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-I-007",
+      "libelle_source": "Cabinet du ministre de l'Éducation nationale",
+      "nature_proposee": "cabinet ministériel",
+      "cible_candidat": null,
+      "org_ser_propose": null,
+      "relation_proposee": null,
+      "preuves_ca": [
+        "CA-S21"
+      ],
+      "premiere_attestation": "1946-01-08",
+      "derniere_attestation": "1946-01-08",
+      "uri_externe": null,
+      "commentaire": "Conserver comme service spécifique ; ne pas assimiler au cabinet de la Culture.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-I-008",
+      "libelle_source": "Présidence de la République",
+      "nature_proposee": "institution politique",
+      "cible_candidat": null,
+      "org_ser_propose": null,
+      "relation_proposee": null,
+      "preuves_ca": [
+        "CA-S15"
+      ],
+      "premiere_attestation": "1965-01-11",
+      "derniere_attestation": "1965-01-11",
+      "uri_externe": null,
+      "commentaire": "Présidence distincte de la fonction de président ; pas de fusion.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-I-009",
+      "libelle_source": "Premier ministre",
+      "nature_proposee": "fonction / autorité",
+      "cible_candidat": null,
+      "org_ser_propose": null,
+      "relation_proposee": null,
+      "preuves_ca": [
+        "CA-S15",
+        "CA-S38"
+      ],
+      "premiere_attestation": "1965-01-11",
+      "derniere_attestation": "1984-11-20",
+      "uri_externe": null,
+      "commentaire": "Fonction de Premier ministre ; pas de création ORG.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-I-010",
+      "libelle_source": "Ministre d'État chargé des Affaires culturelles",
+      "nature_proposee": "portefeuille culturel",
+      "cible_candidat": "CA-INS-CAND-002",
+      "org_ser_propose": "ORG-0023",
+      "relation_proposee": "renvoie_au_domaine_ou_a_l_institution",
+      "preuves_ca": [
+        "CA-S15"
+      ],
+      "premiere_attestation": "1965-01-11",
+      "derniere_attestation": "1965-01-11",
+      "uri_externe": "https://rdf.archives-nationales.culture.gouv.fr/agent/000005",
+      "commentaire": "Lien fonctionnel avec ministère ; pas exactMatch du titre de ministre.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-I-011",
+      "libelle_source": "Ministre d'État chargé de la Réforme administrative",
+      "nature_proposee": "portefeuille historique",
+      "cible_candidat": null,
+      "org_ser_propose": null,
+      "relation_proposee": null,
+      "preuves_ca": [
+        "CA-S15"
+      ],
+      "premiere_attestation": "1965-01-11",
+      "derniere_attestation": "1965-01-11",
+      "uri_externe": null,
+      "commentaire": "Réforme administrative ; conserver la qualité, hors noyau archéologique.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-I-012",
+      "libelle_source": "Ministre des Affaires culturelles",
+      "nature_proposee": "portefeuille culturel",
+      "cible_candidat": "CA-INS-CAND-002",
+      "org_ser_propose": "ORG-0023",
+      "relation_proposee": "renvoie_au_domaine_ou_a_l_institution",
+      "preuves_ca": [
+        "CA-S37"
+      ],
+      "premiere_attestation": "1965-02-11",
+      "derniere_attestation": "1965-02-11",
+      "uri_externe": "https://rdf.archives-nationales.culture.gouv.fr/agent/000005",
+      "commentaire": "Lien fonctionnel avec ministère ; contrôler forme selon acte.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-I-013",
+      "libelle_source": "Ministère de la Culture",
+      "nature_proposee": "rubrique JO",
+      "cible_candidat": "CA-INS-CAND-002",
+      "org_ser_propose": "ORG-0023",
+      "relation_proposee": "renvoie_au_domaine_ou_a_l_institution",
+      "preuves_ca": [
+        "CA-S38"
+      ],
+      "premiere_attestation": "1984-11-20",
+      "derniere_attestation": "1984-11-20",
+      "uri_externe": "https://rdf.archives-nationales.culture.gouv.fr/agent/000005",
+      "commentaire": "Rubrique renvoyant au ministère, non autorité de signature.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-I-014",
+      "libelle_source": "Ministre délégué à la Culture",
+      "nature_proposee": "portefeuille culturel",
+      "cible_candidat": "CA-INS-CAND-002",
+      "org_ser_propose": "ORG-0023",
+      "relation_proposee": "renvoie_au_domaine_ou_a_l_institution",
+      "preuves_ca": [
+        "CA-S38"
+      ],
+      "premiere_attestation": "1984-11-20",
+      "derniere_attestation": "1984-11-20",
+      "uri_externe": "https://rdf.archives-nationales.culture.gouv.fr/agent/000005",
+      "commentaire": "Portefeuille délégué, non institution autonome.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-I-015",
+      "libelle_source": "Lois",
+      "nature_proposee": "rubrique éditoriale",
+      "cible_candidat": null,
+      "org_ser_propose": null,
+      "relation_proposee": null,
+      "preuves_ca": [
+        "CA-S39"
+      ],
+      "premiere_attestation": "1941-09-27",
+      "derniere_attestation": "1941-09-27",
+      "uri_externe": null,
+      "commentaire": "Lois : classification du JO, aucune autorité institutionnelle.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-I-016",
+      "libelle_source": "Ministère de la Culture et de la Communication",
+      "nature_proposee": "rubrique JO",
+      "cible_candidat": "CA-INS-CAND-002",
+      "org_ser_propose": "ORG-0023",
+      "relation_proposee": "renvoie_au_domaine_ou_a_l_institution",
+      "preuves_ca": [
+        "CA-S41",
+        "CA-S44",
+        "CA-S60"
+      ],
+      "premiere_attestation": "1978-11-07",
+      "derniere_attestation": "1991-08-14",
+      "uri_externe": "https://rdf.archives-nationales.culture.gouv.fr/agent/000005",
+      "commentaire": "Intitulé culturel et communication ; compétences variables selon période.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-I-017",
+      "libelle_source": "Ministère de l’Éducation nationale",
+      "nature_proposee": "rubrique JO",
+      "cible_candidat": "CA-INS-CAND-001",
+      "org_ser_propose": null,
+      "relation_proposee": "renvoie_au_domaine_ou_a_l_institution",
+      "preuves_ca": [
+        "CA-S22",
+        "CA-S42",
+        "CA-S43"
+      ],
+      "premiere_attestation": "1946-11-19",
+      "derniere_attestation": "1961-12-12",
+      "uri_externe": "https://rdf.archives-nationales.culture.gouv.fr/agent/000016",
+      "commentaire": "Rubrique renvoyant au ministère éducatif, non autorité de signature.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-I-018",
+      "libelle_source": "Ministère d'État chargé des Affaires culturelles",
+      "nature_proposee": "rubrique JO",
+      "cible_candidat": "CA-INS-CAND-002",
+      "org_ser_propose": "ORG-0023",
+      "relation_proposee": "renvoie_au_domaine_ou_a_l_institution",
+      "preuves_ca": [
+        "CA-S46",
+        "CA-S47",
+        "CA-S48",
+        "CA-S49",
+        "CA-S50",
+        "CA-S56",
+        "CA-S57",
+        "CA-S61"
+      ],
+      "premiere_attestation": "1962-03-06",
+      "derniere_attestation": "1964-05-30",
+      "uri_externe": "https://rdf.archives-nationales.culture.gouv.fr/agent/000005",
+      "commentaire": "Intitulé historique ; conserver graphie source.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-I-019",
+      "libelle_source": "Président de la République",
+      "nature_proposee": "fonction / autorité",
+      "cible_candidat": null,
+      "org_ser_propose": null,
+      "relation_proposee": null,
+      "preuves_ca": [
+        "CA-S46",
+        "CA-S55",
+        "CA-S57",
+        "CA-S58",
+        "CA-S59",
+        "CA-S60",
+        "CA-S61"
+      ],
+      "premiere_attestation": "1962-03-06",
+      "derniere_attestation": "1979-05-07",
+      "uri_externe": null,
+      "commentaire": "Président de la République : fonction, non identique à Présidence.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-I-020",
+      "libelle_source": "Ministre d'État chargé des affaires culturelles",
+      "nature_proposee": "autorité émettrice / portefeuille",
+      "cible_candidat": "CA-INS-CAND-002",
+      "org_ser_propose": "ORG-0023",
+      "relation_proposee": "renvoie_au_domaine_ou_a_l_institution",
+      "preuves_ca": [
+        "CA-S47",
+        "CA-S48",
+        "CA-S56"
+      ],
+      "premiere_attestation": "1964-01-29",
+      "derniere_attestation": "1964-01-29",
+      "uri_externe": "https://rdf.archives-nationales.culture.gouv.fr/agent/000005",
+      "commentaire": "Autorité agissant dans le domaine culturel ; distinguer rôle et rubrique.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-I-021",
+      "libelle_source": "Premier ministre",
+      "nature_proposee": "fonction / autorité",
+      "cible_candidat": null,
+      "org_ser_propose": null,
+      "relation_proposee": null,
+      "preuves_ca": [
+        "CA-S49",
+        "CA-S50",
+        "CA-S51",
+        "CA-S52",
+        "CA-S53",
+        "CA-S54"
+      ],
+      "premiere_attestation": "1964-04-23",
+      "derniere_attestation": "1986-03-14",
+      "uri_externe": null,
+      "commentaire": "Même fonction de référence que CA-I-009, conserver les occurrences et les rôles.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-I-022",
+      "libelle_source": "Ministère de la Culture et de l'Environnement",
+      "nature_proposee": "rubrique JO",
+      "cible_candidat": "CA-INS-CAND-002",
+      "org_ser_propose": "ORG-0023",
+      "relation_proposee": "renvoie_au_domaine_ou_a_l_institution",
+      "preuves_ca": [
+        "CA-S51"
+      ],
+      "premiere_attestation": "1977-12-27",
+      "derniere_attestation": "1977-12-27",
+      "uri_externe": "https://rdf.archives-nationales.culture.gouv.fr/agent/000005",
+      "commentaire": "Intitulé de 1977, ne pas effacer l'environnement.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-I-023",
+      "libelle_source": "Secrétariat d’État à la Culture",
+      "nature_proposee": "rubrique JO",
+      "cible_candidat": "CA-INS-CAND-002",
+      "org_ser_propose": "ORG-0023",
+      "relation_proposee": "renvoie_au_domaine_ou_a_l_institution",
+      "preuves_ca": [
+        "CA-S53"
+      ],
+      "premiere_attestation": "1977-02-03",
+      "derniere_attestation": "1977-02-03",
+      "uri_externe": "https://rdf.archives-nationales.culture.gouv.fr/agent/000005",
+      "commentaire": "Secrétariat d'État à la Culture ; lien de continuité administrative, pas équivalence de rang.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-I-024",
+      "libelle_source": "Ministère de la Culture",
+      "nature_proposee": "rubrique JO",
+      "cible_candidat": "CA-INS-CAND-002",
+      "org_ser_propose": "ORG-0023",
+      "relation_proposee": "renvoie_au_domaine_ou_a_l_institution",
+      "preuves_ca": [
+        "CA-S54"
+      ],
+      "premiere_attestation": "1982-05-10",
+      "derniere_attestation": "1982-05-10",
+      "uri_externe": "https://rdf.archives-nationales.culture.gouv.fr/agent/000005",
+      "commentaire": "Même libellé que CA-I-013, préserver les clés et relations originales.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-I-025",
+      "libelle_source": "Ministère de l’Éducation nationale, de la Jeunesse et des Sports",
+      "nature_proposee": "rubrique JO",
+      "cible_candidat": "CA-INS-CAND-001",
+      "org_ser_propose": null,
+      "relation_proposee": "renvoie_au_domaine_ou_a_l_institution",
+      "preuves_ca": [
+        "CA-S08",
+        "CA-S09"
+      ],
+      "premiere_attestation": "1957-02-08",
+      "derniere_attestation": "1957-03-22",
+      "uri_externe": "https://rdf.archives-nationales.culture.gouv.fr/agent/000016",
+      "commentaire": "Rubrique de 1957 rapportée par l'éditeur ; conserver provenance.",
+      "statut": "proposition_a_valider"
+    }
+  ],
+  "qualites": [
+    {
+      "id": "CA-Q-001",
+      "label": "Maréchal de France, chef de l'État français",
+      "occurrences": 2,
+      "preuves_ca": [
+        "CA-S32",
+        "CA-S39"
+      ],
+      "premiere_attestation": "1941-09-27",
+      "derniere_attestation": "1942-01-21",
+      "designation_proposee": "CA-I-001",
+      "traitement": "rapprochement de désignation",
+      "commentaire": "Rapprochement sémantique ou fonctionnel ; ne remplace pas l'intitulé de signature.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-002",
+      "label": "Ministre secrétaire d'État à l'économie nationale et aux finances",
+      "occurrences": 1,
+      "preuves_ca": [
+        "CA-S32"
+      ],
+      "premiere_attestation": "1942-01-21",
+      "derniere_attestation": "1942-01-21",
+      "designation_proposee": "CA-I-003",
+      "traitement": "rapprochement de désignation",
+      "commentaire": "Rapprochement sémantique ou fonctionnel ; ne remplace pas l'intitulé de signature.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-003",
+      "label": "Ministre secrétaire d'État à l'intérieur",
+      "occurrences": 2,
+      "preuves_ca": [
+        "CA-S32",
+        "CA-S39"
+      ],
+      "premiere_attestation": "1941-09-27",
+      "derniere_attestation": "1942-01-21",
+      "designation_proposee": "CA-I-004",
+      "traitement": "rapprochement de désignation",
+      "commentaire": "Rapprochement sémantique ou fonctionnel ; ne remplace pas l'intitulé de signature.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-004",
+      "label": "Secrétaire d'État à l'éducation nationale et à la jeunesse",
+      "occurrences": 5,
+      "preuves_ca": [
+        "CA-S32",
+        "CA-S33",
+        "CA-S34",
+        "CA-S36",
+        "CA-S39"
+      ],
+      "premiere_attestation": "1941-09-27",
+      "derniere_attestation": "1942-03-27",
+      "designation_proposee": "CA-I-002",
+      "traitement": "rapprochement de désignation",
+      "commentaire": "Rapprochement sémantique ou fonctionnel ; ne remplace pas l'intitulé de signature.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-005",
+      "label": "Gouvernement provisoire de la République française",
+      "occurrences": 2,
+      "preuves_ca": [
+        "CA-S16",
+        "CA-S45"
+      ],
+      "premiere_attestation": "1945-09-13",
+      "derniere_attestation": "1945-09-13",
+      "designation_proposee": "CA-I-005",
+      "traitement": "rapprochement de désignation",
+      "commentaire": "Rapprochement sémantique ou fonctionnel ; ne remplace pas l'intitulé de signature.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-006",
+      "label": "Ministre de l'éducation nationale",
+      "occurrences": 8,
+      "preuves_ca": [
+        "CA-S16",
+        "CA-S19",
+        "CA-S20",
+        "CA-S22",
+        "CA-S42",
+        "CA-S43",
+        "CA-S45",
+        "CA-S49"
+      ],
+      "premiere_attestation": "1945-09-13",
+      "derniere_attestation": "1964-04-23",
+      "designation_proposee": "CA-I-006",
+      "traitement": "rapprochement de désignation",
+      "commentaire": "Rapprochement sémantique ou fonctionnel ; ne remplace pas l'intitulé de signature.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-007",
+      "label": "Directeur du cabinet, pour le ministre et par délégation",
+      "occurrences": 3,
+      "preuves_ca": [
+        "CA-S21",
+        "CA-S47",
+        "CA-S56"
+      ],
+      "premiere_attestation": "1946-01-08",
+      "derniere_attestation": "1964-01-29",
+      "designation_proposee": null,
+      "traitement": "délégation contextuelle",
+      "commentaire": "Marcel Durry (CA-S21) : Éducation nationale ; André Holleaux (CA-S47/56) : Affaires culturelles. Aucun rattachement global.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-008",
+      "label": "Président de la République",
+      "occurrences": 11,
+      "preuves_ca": [
+        "CA-S15",
+        "CA-S40",
+        "CA-S42",
+        "CA-S43",
+        "CA-S46",
+        "CA-S55",
+        "CA-S57",
+        "CA-S58",
+        "CA-S59",
+        "CA-S60",
+        "CA-S61"
+      ],
+      "premiere_attestation": "1960-06-02",
+      "derniere_attestation": "1979-05-07",
+      "designation_proposee": "CA-I-019",
+      "traitement": "rapprochement de désignation",
+      "commentaire": "Rapprochement sémantique ou fonctionnel ; ne remplace pas l'intitulé de signature.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-009",
+      "label": "Premier ministre",
+      "occurrences": 20,
+      "preuves_ca": [
+        "CA-S15",
+        "CA-S38",
+        "CA-S40",
+        "CA-S41",
+        "CA-S42",
+        "CA-S43",
+        "CA-S44",
+        "CA-S46",
+        "CA-S49",
+        "CA-S50",
+        "CA-S51",
+        "CA-S52",
+        "CA-S53",
+        "CA-S54",
+        "CA-S55",
+        "CA-S57",
+        "CA-S58",
+        "CA-S59",
+        "CA-S60",
+        "CA-S61"
+      ],
+      "premiere_attestation": "1960-06-02",
+      "derniere_attestation": "1991-08-14",
+      "designation_proposee": "CA-I-009",
+      "traitement": "rapprochement de désignation",
+      "commentaire": "Rapprochement sémantique ou fonctionnel ; ne remplace pas l'intitulé de signature.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-010",
+      "label": "Ministre d'État chargé des affaires culturelles",
+      "occurrences": 6,
+      "preuves_ca": [
+        "CA-S15",
+        "CA-S46",
+        "CA-S49",
+        "CA-S50",
+        "CA-S57",
+        "CA-S61"
+      ],
+      "premiere_attestation": "1962-03-06",
+      "derniere_attestation": "1965-01-11",
+      "designation_proposee": "CA-I-010",
+      "traitement": "rapprochement de désignation",
+      "commentaire": "Rapprochement sémantique ou fonctionnel ; ne remplace pas l'intitulé de signature.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-011",
+      "label": "Ministre d'État chargé de la réforme administrative",
+      "occurrences": 3,
+      "preuves_ca": [
+        "CA-S15",
+        "CA-S46",
+        "CA-S50"
+      ],
+      "premiere_attestation": "1964-01-29",
+      "derniere_attestation": "1965-01-11",
+      "designation_proposee": "CA-I-011",
+      "traitement": "rapprochement de désignation",
+      "commentaire": "Rapprochement sémantique ou fonctionnel ; ne remplace pas l'intitulé de signature.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-012",
+      "label": "Ministre délégué à la culture",
+      "occurrences": 1,
+      "preuves_ca": [
+        "CA-S38"
+      ],
+      "premiere_attestation": "1984-11-20",
+      "derniere_attestation": "1984-11-20",
+      "designation_proposee": "CA-I-014",
+      "traitement": "rapprochement de désignation",
+      "commentaire": "Rapprochement sémantique ou fonctionnel ; ne remplace pas l'intitulé de signature.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-013",
+      "label": "Garde des sceaux, ministre secrétaire d’État à la Justice",
+      "occurrences": 1,
+      "preuves_ca": [
+        "CA-S39"
+      ],
+      "premiere_attestation": "1941-09-27",
+      "derniere_attestation": "1941-09-27",
+      "designation_proposee": null,
+      "traitement": "portefeuille ou fonction périphérique",
+      "commentaire": "Conserver la qualité ; pas d'ORG automatique. Qualification approfondie différée.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-014",
+      "label": "Ministre de l’Intérieur",
+      "occurrences": 6,
+      "preuves_ca": [
+        "CA-S40",
+        "CA-S41",
+        "CA-S42",
+        "CA-S43",
+        "CA-S44",
+        "CA-S51"
+      ],
+      "premiere_attestation": "1960-06-02",
+      "derniere_attestation": "1991-08-14",
+      "designation_proposee": null,
+      "traitement": "portefeuille ou fonction périphérique",
+      "commentaire": "Conserver la qualité ; pas d'ORG automatique. Qualification approfondie différée.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-015",
+      "label": "Ministre des Finances et des Affaires économiques",
+      "occurrences": 6,
+      "preuves_ca": [
+        "CA-S40",
+        "CA-S42",
+        "CA-S43",
+        "CA-S46",
+        "CA-S57",
+        "CA-S61"
+      ],
+      "premiere_attestation": "1960-06-02",
+      "derniere_attestation": "1964-05-30",
+      "designation_proposee": null,
+      "traitement": "portefeuille ou fonction périphérique",
+      "commentaire": "Conserver la qualité ; pas d'ORG automatique. Qualification approfondie différée.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-016",
+      "label": "Ministre des Travaux publics et des Transports",
+      "occurrences": 1,
+      "preuves_ca": [
+        "CA-S40"
+      ],
+      "premiere_attestation": "1960-06-02",
+      "derniere_attestation": "1960-06-02",
+      "designation_proposee": null,
+      "traitement": "portefeuille ou fonction périphérique",
+      "commentaire": "Conserver la qualité ; pas d'ORG automatique. Qualification approfondie différée.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-017",
+      "label": "Ministre de l’Industrie",
+      "occurrences": 1,
+      "preuves_ca": [
+        "CA-S40"
+      ],
+      "premiere_attestation": "1960-06-02",
+      "derniere_attestation": "1960-06-02",
+      "designation_proposee": null,
+      "traitement": "portefeuille ou fonction périphérique",
+      "commentaire": "Conserver la qualité ; pas d'ORG automatique. Qualification approfondie différée.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-018",
+      "label": "Ministre de l’Agriculture",
+      "occurrences": 2,
+      "preuves_ca": [
+        "CA-S40",
+        "CA-S44"
+      ],
+      "premiere_attestation": "1960-06-02",
+      "derniere_attestation": "1978-11-07",
+      "designation_proposee": null,
+      "traitement": "portefeuille ou fonction périphérique",
+      "commentaire": "Conserver la qualité ; pas d'ORG automatique. Qualification approfondie différée.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-019",
+      "label": "Ministre du Travail",
+      "occurrences": 1,
+      "preuves_ca": [
+        "CA-S40"
+      ],
+      "premiere_attestation": "1960-06-02",
+      "derniere_attestation": "1960-06-02",
+      "designation_proposee": null,
+      "traitement": "portefeuille ou fonction périphérique",
+      "commentaire": "Conserver la qualité ; pas d'ORG automatique. Qualification approfondie différée.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-020",
+      "label": "Ministre de la Santé publique et de la Population",
+      "occurrences": 1,
+      "preuves_ca": [
+        "CA-S40"
+      ],
+      "premiere_attestation": "1960-06-02",
+      "derniere_attestation": "1960-06-02",
+      "designation_proposee": null,
+      "traitement": "portefeuille ou fonction périphérique",
+      "commentaire": "Conserver la qualité ; pas d'ORG automatique. Qualification approfondie différée.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-021",
+      "label": "Ministre de la Construction",
+      "occurrences": 3,
+      "preuves_ca": [
+        "CA-S40",
+        "CA-S42",
+        "CA-S43"
+      ],
+      "premiere_attestation": "1960-06-02",
+      "derniere_attestation": "1961-12-12",
+      "designation_proposee": null,
+      "traitement": "portefeuille ou fonction périphérique",
+      "commentaire": "Conserver la qualité ; pas d'ORG automatique. Qualification approfondie différée.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-022",
+      "label": "Ministre des Anciens combattants et Victimes de guerre",
+      "occurrences": 1,
+      "preuves_ca": [
+        "CA-S40"
+      ],
+      "premiere_attestation": "1960-06-02",
+      "derniere_attestation": "1960-06-02",
+      "designation_proposee": null,
+      "traitement": "portefeuille ou fonction périphérique",
+      "commentaire": "Conserver la qualité ; pas d'ORG automatique. Qualification approfondie différée.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-023",
+      "label": "Ministre des Postes et Télécommunications",
+      "occurrences": 1,
+      "preuves_ca": [
+        "CA-S40"
+      ],
+      "premiere_attestation": "1960-06-02",
+      "derniere_attestation": "1960-06-02",
+      "designation_proposee": null,
+      "traitement": "portefeuille ou fonction périphérique",
+      "commentaire": "Conserver la qualité ; pas d'ORG automatique. Qualification approfondie différée.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-024",
+      "label": "Secrétaire d’État au Commerce intérieur",
+      "occurrences": 1,
+      "preuves_ca": [
+        "CA-S40"
+      ],
+      "premiere_attestation": "1960-06-02",
+      "derniere_attestation": "1960-06-02",
+      "designation_proposee": null,
+      "traitement": "portefeuille ou fonction périphérique",
+      "commentaire": "Conserver la qualité ; pas d'ORG automatique. Qualification approfondie différée.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-025",
+      "label": "Ministre de la Culture et de la Communication, porte-parole du Gouvernement",
+      "occurrences": 1,
+      "preuves_ca": [
+        "CA-S41"
+      ],
+      "premiere_attestation": "1991-08-14",
+      "derniere_attestation": "1991-08-14",
+      "designation_proposee": "CA-I-016",
+      "traitement": "rapprochement de désignation",
+      "commentaire": "Rapprochement sémantique ou fonctionnel ; ne remplace pas l'intitulé de signature.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-026",
+      "label": "Ministre d’État, ministre de l’Économie, des Finances et du Budget",
+      "occurrences": 1,
+      "preuves_ca": [
+        "CA-S41"
+      ],
+      "premiere_attestation": "1991-08-14",
+      "derniere_attestation": "1991-08-14",
+      "designation_proposee": null,
+      "traitement": "portefeuille ou fonction périphérique",
+      "commentaire": "Conserver la qualité ; pas d'ORG automatique. Qualification approfondie différée.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-027",
+      "label": "Ministre délégué au Budget",
+      "occurrences": 1,
+      "preuves_ca": [
+        "CA-S41"
+      ],
+      "premiere_attestation": "1991-08-14",
+      "derniere_attestation": "1991-08-14",
+      "designation_proposee": null,
+      "traitement": "portefeuille ou fonction périphérique",
+      "commentaire": "Conserver la qualité ; pas d'ORG automatique. Qualification approfondie différée.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-028",
+      "label": "Secrétaire d’État aux Finances",
+      "occurrences": 2,
+      "preuves_ca": [
+        "CA-S42",
+        "CA-S43"
+      ],
+      "premiere_attestation": "1961-12-12",
+      "derniere_attestation": "1961-12-12",
+      "designation_proposee": null,
+      "traitement": "portefeuille ou fonction périphérique",
+      "commentaire": "Conserver la qualité ; pas d'ORG automatique. Qualification approfondie différée.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-029",
+      "label": "Ministre de la Culture et de la Communication",
+      "occurrences": 4,
+      "preuves_ca": [
+        "CA-S44",
+        "CA-S58",
+        "CA-S59",
+        "CA-S60"
+      ],
+      "premiere_attestation": "1978-10-13",
+      "derniere_attestation": "1979-05-07",
+      "designation_proposee": "CA-I-016",
+      "traitement": "rapprochement de désignation",
+      "commentaire": "Rapprochement sémantique ou fonctionnel ; ne remplace pas l'intitulé de signature.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-030",
+      "label": "Ministre des Affaires étrangères",
+      "occurrences": 1,
+      "preuves_ca": [
+        "CA-S44"
+      ],
+      "premiere_attestation": "1978-11-07",
+      "derniere_attestation": "1978-11-07",
+      "designation_proposee": null,
+      "traitement": "portefeuille ou fonction périphérique",
+      "commentaire": "Conserver la qualité ; pas d'ORG automatique. Qualification approfondie différée.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-031",
+      "label": "Ministre de l’Environnement et du Cadre de vie",
+      "occurrences": 1,
+      "preuves_ca": [
+        "CA-S44"
+      ],
+      "premiere_attestation": "1978-11-07",
+      "derniere_attestation": "1978-11-07",
+      "designation_proposee": null,
+      "traitement": "portefeuille ou fonction périphérique",
+      "commentaire": "Conserver la qualité ; pas d'ORG automatique. Qualification approfondie différée.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-032",
+      "label": "Ministre des Universités",
+      "occurrences": 1,
+      "preuves_ca": [
+        "CA-S44"
+      ],
+      "premiere_attestation": "1978-11-07",
+      "derniere_attestation": "1978-11-07",
+      "designation_proposee": null,
+      "traitement": "portefeuille ou fonction périphérique",
+      "commentaire": "Conserver la qualité ; pas d'ORG automatique. Qualification approfondie différée.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-033",
+      "label": "Secrétaire d’État auprès du ministère de l’Intérieur (Départements et territoires d’outre-mer)",
+      "occurrences": 1,
+      "preuves_ca": [
+        "CA-S44"
+      ],
+      "premiere_attestation": "1978-11-07",
+      "derniere_attestation": "1978-11-07",
+      "designation_proposee": null,
+      "traitement": "portefeuille ou fonction périphérique",
+      "commentaire": "Conserver la qualité ; pas d'ORG automatique. Qualification approfondie différée.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-034",
+      "label": "Secrétaire d'État au budget",
+      "occurrences": 2,
+      "preuves_ca": [
+        "CA-S46",
+        "CA-S57"
+      ],
+      "premiere_attestation": "1964-01-29",
+      "derniere_attestation": "1964-05-30",
+      "designation_proposee": null,
+      "traitement": "portefeuille ou fonction périphérique",
+      "commentaire": "Conserver la qualité ; pas d'ORG automatique. Qualification approfondie différée.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-035",
+      "label": "Ministre de la culture et de l'environnement",
+      "occurrences": 1,
+      "preuves_ca": [
+        "CA-S51"
+      ],
+      "premiere_attestation": "1977-12-27",
+      "derniere_attestation": "1977-12-27",
+      "designation_proposee": "CA-I-022",
+      "traitement": "rapprochement de désignation",
+      "commentaire": "Rapprochement sémantique ou fonctionnel ; ne remplace pas l'intitulé de signature.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-036",
+      "label": "Ministre délégué à l'économie et aux finances",
+      "occurrences": 1,
+      "preuves_ca": [
+        "CA-S51"
+      ],
+      "premiere_attestation": "1977-12-27",
+      "derniere_attestation": "1977-12-27",
+      "designation_proposee": null,
+      "traitement": "portefeuille ou fonction périphérique",
+      "commentaire": "Conserver la qualité ; pas d'ORG automatique. Qualification approfondie différée.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-037",
+      "label": "Secrétaire d'État auprès du Premier ministre (Fonction publique)",
+      "occurrences": 1,
+      "preuves_ca": [
+        "CA-S51"
+      ],
+      "premiere_attestation": "1977-12-27",
+      "derniere_attestation": "1977-12-27",
+      "designation_proposee": null,
+      "traitement": "portefeuille ou fonction périphérique",
+      "commentaire": "Conserver la qualité ; pas d'ORG automatique. Qualification approfondie différée.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-038",
+      "label": "Ministre de la culture",
+      "occurrences": 2,
+      "preuves_ca": [
+        "CA-S52",
+        "CA-S54"
+      ],
+      "premiere_attestation": "1982-05-10",
+      "derniere_attestation": "1986-03-14",
+      "designation_proposee": "CA-I-024",
+      "traitement": "rapprochement de désignation",
+      "commentaire": "Rapprochement sémantique ou fonctionnel ; ne remplace pas l'intitulé de signature.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-039",
+      "label": "Ministre de l'économie, des finances et du budget",
+      "occurrences": 1,
+      "preuves_ca": [
+        "CA-S52"
+      ],
+      "premiere_attestation": "1986-03-14",
+      "derniere_attestation": "1986-03-14",
+      "designation_proposee": null,
+      "traitement": "portefeuille ou fonction périphérique",
+      "commentaire": "Conserver la qualité ; pas d'ORG automatique. Qualification approfondie différée.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-040",
+      "label": "Ministre de l'intérieur et de la décentralisation",
+      "occurrences": 1,
+      "preuves_ca": [
+        "CA-S52"
+      ],
+      "premiere_attestation": "1986-03-14",
+      "derniere_attestation": "1986-03-14",
+      "designation_proposee": null,
+      "traitement": "portefeuille ou fonction périphérique",
+      "commentaire": "Conserver la qualité ; pas d'ORG automatique. Qualification approfondie différée.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-041",
+      "label": "Secrétaire d'État auprès du ministre de l'économie, des finances et du budget, chargé du budget et de la consommation",
+      "occurrences": 1,
+      "preuves_ca": [
+        "CA-S52"
+      ],
+      "premiere_attestation": "1986-03-14",
+      "derniere_attestation": "1986-03-14",
+      "designation_proposee": null,
+      "traitement": "portefeuille ou fonction périphérique",
+      "commentaire": "Conserver la qualité ; pas d'ORG automatique. Qualification approfondie différée.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-042",
+      "label": "Ministre d'État, ministre de l'intérieur",
+      "occurrences": 1,
+      "preuves_ca": [
+        "CA-S53"
+      ],
+      "premiere_attestation": "1977-02-03",
+      "derniere_attestation": "1977-02-03",
+      "designation_proposee": null,
+      "traitement": "portefeuille ou fonction périphérique",
+      "commentaire": "Conserver la qualité ; pas d'ORG automatique. Qualification approfondie différée.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-043",
+      "label": "Ministre délégué auprès du Premier ministre chargé de l'économie et des finances",
+      "occurrences": 1,
+      "preuves_ca": [
+        "CA-S53"
+      ],
+      "premiere_attestation": "1977-02-03",
+      "derniere_attestation": "1977-02-03",
+      "designation_proposee": null,
+      "traitement": "portefeuille ou fonction périphérique",
+      "commentaire": "Conserver la qualité ; pas d'ORG automatique. Qualification approfondie différée.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-044",
+      "label": "Secrétaire d'État à la culture",
+      "occurrences": 1,
+      "preuves_ca": [
+        "CA-S53"
+      ],
+      "premiere_attestation": "1977-02-03",
+      "derniere_attestation": "1977-02-03",
+      "designation_proposee": "CA-I-023",
+      "traitement": "rapprochement de désignation",
+      "commentaire": "Rapprochement sémantique ou fonctionnel ; ne remplace pas l'intitulé de signature.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-045",
+      "label": "Secrétaire d'État auprès du Premier ministre, chargé de la fonction publique",
+      "occurrences": 2,
+      "preuves_ca": [
+        "CA-S53",
+        "CA-S55"
+      ],
+      "premiere_attestation": "1971-03-31",
+      "derniere_attestation": "1977-02-03",
+      "designation_proposee": null,
+      "traitement": "portefeuille ou fonction périphérique",
+      "commentaire": "Conserver la qualité ; pas d'ORG automatique. Qualification approfondie différée.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-046",
+      "label": "Ministre des affaires culturelles",
+      "occurrences": 1,
+      "preuves_ca": [
+        "CA-S55"
+      ],
+      "premiere_attestation": "1971-03-31",
+      "derniere_attestation": "1971-03-31",
+      "designation_proposee": "CA-I-012",
+      "traitement": "rapprochement de désignation",
+      "commentaire": "Rapprochement sémantique ou fonctionnel ; ne remplace pas l'intitulé de signature.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-047",
+      "label": "Ministre de l'économie et des finances",
+      "occurrences": 1,
+      "preuves_ca": [
+        "CA-S55"
+      ],
+      "premiere_attestation": "1971-03-31",
+      "derniere_attestation": "1971-03-31",
+      "designation_proposee": null,
+      "traitement": "portefeuille ou fonction périphérique",
+      "commentaire": "Conserver la qualité ; pas d'ORG automatique. Qualification approfondie différée.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-048",
+      "label": "Secrétaire d'État auprès du ministre de l'économie et des finances, chargé du budget",
+      "occurrences": 1,
+      "preuves_ca": [
+        "CA-S55"
+      ],
+      "premiere_attestation": "1971-03-31",
+      "derniere_attestation": "1971-03-31",
+      "designation_proposee": null,
+      "traitement": "portefeuille ou fonction périphérique",
+      "commentaire": "Conserver la qualité ; pas d'ORG automatique. Qualification approfondie différée.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-049",
+      "label": "Ministre d'État chargé des départements et territoires d'outre-mer, ministre d'État chargé de la réforme administrative par intérim",
+      "occurrences": 1,
+      "preuves_ca": [
+        "CA-S57"
+      ],
+      "premiere_attestation": "1964-05-30",
+      "derniere_attestation": "1964-05-30",
+      "designation_proposee": null,
+      "traitement": "portefeuille composite / intérim",
+      "commentaire": "Deux fonctions ; ne pas réduire à une seule institution.",
+      "statut": "proposition_a_valider"
+    },
+    {
+      "id": "CA-Q-050",
+      "label": "Ministre délégué auprès du Premier ministre",
+      "occurrences": 1,
+      "preuves_ca": [
+        "CA-S61"
+      ],
+      "premiere_attestation": "1962-03-06",
+      "derniere_attestation": "1962-03-06",
+      "designation_proposee": null,
+      "traitement": "portefeuille ou fonction périphérique",
+      "commentaire": "Conserver la qualité ; pas d'ORG automatique. Qualification approfondie différée.",
+      "statut": "proposition_a_valider"
+    }
+  ],
+  "delegations_contextuelles": [
+    {
+      "signature_id": "CA-SIGN-012",
+      "source_id": "CA-S21",
+      "person_id": "CA-P-SIG-008",
+      "designation_proposee": "CA-I-007",
+      "commentaire": "Lien de délégation contextuel, pas identité de cabinet"
+    },
+    {
+      "signature_id": "CA-SIGN-072",
+      "source_id": "CA-S47",
+      "person_id": "CA-P-SIG-044",
+      "designation_proposee": "CA-I-010",
+      "commentaire": "Lien de délégation contextuel, pas identité de cabinet"
+    },
+    {
+      "signature_id": "CA-SIGN-102",
+      "source_id": "CA-S56",
+      "person_id": "CA-P-SIG-044",
+      "designation_proposee": "CA-I-010",
+      "commentaire": "Lien de délégation contextuel, pas identité de cabinet"
+    }
+  ],
+  "autorites_candidates": [
+    {
+      "id": "CA-INS-CAND-001",
+      "libelle": "Ministère de l’Éducation nationale",
+      "nature": "ministère",
+      "org_ser_propose": null,
+      "garance_uri": "https://rdf.archives-nationales.culture.gouv.fr/agent/000016",
+      "chronologie": "1941–1957 (actes archéologiques)",
+      "preuves": "CA-S32, CA-S16, CA-S08",
+      "commentaire": "Notice GARANCE consultée ; dates de portefeuilles distinctes de la durée d'existence.",
+      "statut": "candidat_a_valider",
+      "urls": [
+        "https://rdf.archives-nationales.culture.gouv.fr/agent/000016"
+      ]
+    },
+    {
+      "id": "CA-INS-CAND-002",
+      "libelle": "Ministère de la Culture",
+      "nature": "ministère",
+      "org_ser_propose": "ORG-0023",
+      "garance_uri": "https://rdf.archives-nationales.culture.gouv.fr/agent/000005",
+      "chronologie": "1959-02-03 (création selon ministère)",
+      "preuves": "CA-S46, CA-S51, CA-S58, CA-S54, CA-S41",
+      "commentaire": "Réutiliser ORG-0023 ; dénominations historiques à qualifier, pas de création par portefeuille.",
+      "statut": "candidat_a_valider",
+      "urls": [
+        "https://rdf.archives-nationales.culture.gouv.fr/agent/000005",
+        "https://www.culture.gouv.fr/nous-connaitre/decouvrir-le-ministere/histoire-du-ministere/l-histoire-du-ministere/creation-du-ministere"
+      ]
+    },
+    {
+      "id": "CA-INS-CAND-003",
+      "libelle": "Direction de l’architecture (avant transfert de 1959)",
+      "nature": "service central",
+      "org_ser_propose": null,
+      "garance_uri": "https://rdf.archives-nationales.culture.gouv.fr/agent/051182",
+      "chronologie": "1945–1959 (périmètre archivistique)",
+      "preuves": "CA-S45, CA-S46",
+      "commentaire": "Notice GARANCE : direction générale puis direction, parent Jeunesse Arts et Lettres en 1947 ; dates exactes de rattachement à instruire.",
+      "statut": "candidat_a_valider",
+      "urls": [
+        "https://rdf.archives-nationales.culture.gouv.fr/agent/051182"
+      ]
+    },
+    {
+      "id": "CA-INS-CAND-004",
+      "libelle": "Direction de l’architecture (Affaires culturelles)",
+      "nature": "service central",
+      "org_ser_propose": null,
+      "garance_uri": "https://rdf.archives-nationales.culture.gouv.fr/agent/000051",
+      "chronologie": "1959–1978 (périmètre archivistique)",
+      "preuves": "CA-S46, CA-S56, CA-S58",
+      "commentaire": "Succession archivistique, transfert de tutelle ; ne pas fixer fin de service sur 31/12/1978 par défaut.",
+      "statut": "candidat_a_valider",
+      "urls": [
+        "https://rdf.archives-nationales.culture.gouv.fr/agent/000051"
+      ]
+    },
+    {
+      "id": "CA-INS-CAND-005",
+      "libelle": "Bureau de la documentation générale, des fouilles et antiquités",
+      "nature": "bureau",
+      "org_ser_propose": null,
+      "garance_uri": null,
+      "chronologie": "suppression : 1964-01-29 (acte)",
+      "preuves": "CA-S56, CA-S46",
+      "commentaire": "Bureau antérieur distinct ; date de création non établie.",
+      "statut": "candidat_a_valider",
+      "urls": []
+    },
+    {
+      "id": "CA-INS-CAND-006",
+      "libelle": "Bureau de la documentation générale et des objets mobiliers",
+      "nature": "bureau",
+      "org_ser_propose": null,
+      "garance_uri": null,
+      "chronologie": "remplacement : 1964-01-29 (acte)",
+      "preuves": "CA-S56",
+      "commentaire": "Compétences résiduelles distinctes des fouilles ; intérêt connexe.",
+      "statut": "candidat_a_valider",
+      "urls": []
+    },
+    {
+      "id": "CA-INS-CAND-007",
+      "libelle": "Bureau des fouilles et antiquités",
+      "nature": "bureau",
+      "org_ser_propose": null,
+      "garance_uri": null,
+      "chronologie": "création : 1964-01-29 (acte)",
+      "preuves": "CA-S46, CA-S47, CA-S48",
+      "commentaire": "Autonomie centrale, transfert d'attributions ; date de transformation en service non établie.",
+      "statut": "candidat_a_valider",
+      "urls": []
+    },
+    {
+      "id": "CA-INS-CAND-008",
+      "libelle": "Service des fouilles et antiquités",
+      "nature": "service central",
+      "org_ser_propose": null,
+      "garance_uri": null,
+      "chronologie": "attesté par décret du 7 novembre 1978",
+      "preuves": "CA-S44",
+      "commentaire": "Continuité fonctionnelle avec le bureau attestée par GARANCE 000051 ; date et nature juridique de transformation à instruire.",
+      "statut": "candidat_a_valider",
+      "urls": [
+        "https://rdf.archives-nationales.culture.gouv.fr/agent/000051"
+      ]
+    },
+    {
+      "id": "CA-INS-CAND-009",
+      "libelle": "Direction du patrimoine",
+      "nature": "direction centrale",
+      "org_ser_propose": null,
+      "garance_uri": "https://rdf.archives-nationales.culture.gouv.fr/agent/005170",
+      "chronologie": "création : 1978-10-13 (acte) ; 1978–1998 notice référencée",
+      "preuves": "CA-S58, CA-S60, CA-S54",
+      "commentaire": "GARANCE 005170 référencée dans 000005 et 000051, notice directe inaccessible ; pas de fusion ORG homonyme.",
+      "statut": "candidat_a_valider",
+      "urls": [
+        "https://rdf.archives-nationales.culture.gouv.fr/agent/000005",
+        "https://rdf.archives-nationales.culture.gouv.fr/agent/000051"
+      ]
+    },
+    {
+      "id": "CA-INS-CAND-010",
+      "libelle": "Sous-direction des fouilles et antiquités / Sous-direction de l’archéologie",
+      "nature": "sous-direction",
+      "org_ser_propose": null,
+      "garance_uri": null,
+      "chronologie": "1979 (chronologie ministérielle à vérifier) ; changement de titre attesté en 1981",
+      "preuves": "CA-S58 (contexte)",
+      "commentaire": "Continuité de titre rapportée dans Les Nouvelles de l'archéologie 1981 ; arrêté du 2 février 1981 à acquérir ; existence et organisation 1990 confirmées sur Légifrance.",
+      "statut": "candidat_a_valider",
+      "urls": [
+        "https://www.persee.fr/doc/nda_0242-7702_1981_num_5_1_987",
+        "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000716065",
+        "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000350695"
+      ]
+    },
+    {
+      "id": "CA-INS-CAND-011",
+      "libelle": "Conseil supérieur de la recherche archéologique",
+      "nature": "instance consultative",
+      "org_ser_propose": "ORG-0770",
+      "garance_uri": null,
+      "chronologie": "création : 1964-04-23 (acte) ; réforme 1978",
+      "preuves": "CA-S49, CA-S44",
+      "commentaire": "Réutilisation ; fin existante du catalogue à contrôler ultérieurement, pas de recréation à chaque décret.",
+      "statut": "candidat_a_valider",
+      "urls": []
+    },
+    {
+      "id": "CA-INS-CAND-012",
+      "libelle": "Laboratoire de recherche des monuments historiques",
+      "nature": "service",
+      "org_ser_propose": "SER-0105",
+      "garance_uri": null,
+      "chronologie": "rattachement attesté : 1978-10-13 (acte)",
+      "preuves": "CA-S58",
+      "commentaire": "Le texte emploie « sur » ; variante à conserver. Création hors instruction actuelle.",
+      "statut": "candidat_a_valider",
+      "urls": []
+    },
+    {
+      "id": "CA-INS-CAND-013",
+      "libelle": "Centre national de préhistoire",
+      "nature": "service",
+      "org_ser_propose": "SER-0118",
+      "garance_uri": null,
+      "chronologie": "autorité de la sous-direction attestée en 1981",
+      "preuves": "source externe 1981",
+      "commentaire": "Réutilisation ; rapport contemporain, acte original à acquérir.",
+      "statut": "candidat_a_valider",
+      "urls": [
+        "https://www.persee.fr/doc/nda_0242-7702_1981_num_5_1_987"
+      ]
+    },
+    {
+      "id": "CA-INS-CAND-014",
+      "libelle": "Centre national de la recherche archéologique subaquatique",
+      "nature": "service",
+      "org_ser_propose": "SER-0152",
+      "garance_uri": null,
+      "chronologie": "autorité de la sous-direction attestée en 1981",
+      "preuves": "source externe 1981",
+      "commentaire": "Réutilisation ; préserver variante de libellé de la publication.",
+      "statut": "candidat_a_valider",
+      "urls": [
+        "https://www.persee.fr/doc/nda_0242-7702_1981_num_5_1_987"
+      ]
+    },
+    {
+      "id": "CA-INS-CAND-015",
+      "libelle": "Direction des recherches archéologiques sous-marines",
+      "nature": "service",
+      "org_ser_propose": null,
+      "garance_uri": null,
+      "chronologie": "attestée en 1981",
+      "preuves": "source externe 1981",
+      "commentaire": "Ne pas assimiler au Drassm SER-0083 créé en 1996 ; succession à instruire séparément.",
+      "statut": "candidat_a_valider",
+      "urls": [
+        "https://www.persee.fr/doc/nda_0242-7702_1981_num_5_1_987"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "CA-INS-REL-001",
+      "source": "CA-INS-CAND-003",
+      "cible": "CA-INS-CAND-004",
+      "type": "transfert de tutelle / succession archivistique",
+      "date_documentaire": "1959",
+      "preuve": "GARANCE 051182 et 000051 ; décret 59-212 repéré",
+      "url": "https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000000309377",
+      "statut": "candidat_a_valider"
+    },
+    {
+      "id": "CA-INS-REL-002",
+      "source": "CA-INS-CAND-005",
+      "cible": "CA-INS-CAND-006",
+      "type": "remplacement explicite",
+      "date_documentaire": "1964-01-29",
+      "preuve": "CA-S56 art.1",
+      "url": "",
+      "statut": "candidat_a_valider"
+    },
+    {
+      "id": "CA-INS-REL-003",
+      "source": "CA-INS-CAND-004",
+      "cible": "CA-INS-CAND-007",
+      "type": "transfert d’attributions archéologiques",
+      "date_documentaire": "1964-01-29",
+      "preuve": "CA-S46 art.2",
+      "url": "",
+      "statut": "candidat_a_valider"
+    },
+    {
+      "id": "CA-INS-REL-004",
+      "source": "CA-INS-CAND-007",
+      "cible": "CA-INS-CAND-008",
+      "type": "continuité fonctionnelle à qualifier",
+      "date_documentaire": "1964–1978",
+      "preuve": "GARANCE 000051 ; CA-S44",
+      "url": "https://rdf.archives-nationales.culture.gouv.fr/agent/000051",
+      "statut": "candidat_a_valider"
+    },
+    {
+      "id": "CA-INS-REL-005",
+      "source": "CA-INS-CAND-008",
+      "cible": "CA-INS-CAND-009",
+      "type": "regroupement administratif",
+      "date_documentaire": "1978",
+      "preuve": "GARANCE 000005 ; CA-S58 art.1 III",
+      "url": "https://rdf.archives-nationales.culture.gouv.fr/agent/000005",
+      "statut": "candidat_a_valider"
+    },
+    {
+      "id": "CA-INS-REL-006",
+      "source": "CA-INS-CAND-010",
+      "cible": "CA-INS-CAND-009",
+      "type": "subdivision",
+      "date_documentaire": "1981 / 1990",
+      "preuve": "Nouvelles de l'archéologie 1981 ; arrêté 11 juillet 1990 art.2",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000716065",
+      "statut": "candidat_a_valider"
+    },
+    {
+      "id": "CA-INS-REL-007",
+      "source": "CA-INS-CAND-012",
+      "cible": "CA-INS-CAND-009",
+      "type": "rattachement",
+      "date_documentaire": "1978-10-13",
+      "preuve": "CA-S58 art.1 I",
+      "url": "",
+      "statut": "candidat_a_valider"
+    },
+    {
+      "id": "CA-INS-REL-008",
+      "source": "CA-INS-CAND-013",
+      "cible": "CA-INS-CAND-010",
+      "type": "autorité",
+      "date_documentaire": "1981",
+      "preuve": "publication contemporaine",
+      "url": "https://www.persee.fr/doc/nda_0242-7702_1981_num_5_1_987",
+      "statut": "candidat_a_valider"
+    },
+    {
+      "id": "CA-INS-REL-009",
+      "source": "CA-INS-CAND-014",
+      "cible": "CA-INS-CAND-010",
+      "type": "autorité",
+      "date_documentaire": "1981",
+      "preuve": "publication contemporaine",
+      "url": "https://www.persee.fr/doc/nda_0242-7702_1981_num_5_1_987",
+      "statut": "candidat_a_valider"
+    },
+    {
+      "id": "CA-INS-REL-010",
+      "source": "CA-INS-CAND-015",
+      "cible": "CA-INS-CAND-010",
+      "type": "autorité",
+      "date_documentaire": "1981",
+      "preuve": "publication contemporaine",
+      "url": "https://www.persee.fr/doc/nda_0242-7702_1981_num_5_1_987",
+      "statut": "candidat_a_valider"
+    },
+    {
+      "id": "CA-INS-REL-011",
+      "source": "CA-INS-CAND-010",
+      "cible": "CA-INS-CAND-011",
+      "type": "secrétariat",
+      "date_documentaire": "1981",
+      "preuve": "publication contemporaine",
+      "url": "https://www.persee.fr/doc/nda_0242-7702_1981_num_5_1_987",
+      "statut": "candidat_a_valider"
+    }
+  ],
+  "recherches_differees": [
+    {
+      "texte": "Décret 59-212 du 3 février 1959",
+      "motif": "Transfert des attributions ; fac-similé à acquérir ultérieurement.",
+      "url": "https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000000309377"
+    },
+    {
+      "texte": "Arrêté du 23 octobre 1979 portant organisation de la direction du patrimoine",
+      "motif": "Organisation des sous-directions ; original non acquis.",
+      "url": "https://www.culture.gouv.fr/nous-connaitre/decouvrir-le-ministere/histoire-du-ministere/l-histoire-du-ministere/les-ministres-de-la-culture?page=2"
+    },
+    {
+      "texte": "Arrêté du 2 février 1981 portant organisation de la direction du patrimoine, JO du 11 mars 1981",
+      "motif": "Changement de titre de la sous-direction, rapport contemporain ; original non acquis.",
+      "url": "https://www.persee.fr/doc/nda_0242-7702_1981_num_5_1_987"
+    },
+    {
+      "texte": "Arrêtés du 11 juillet 1990 relatifs à la direction du patrimoine et à ses sous-directions, JO n°160 du 12 juillet",
+      "motif": "Textes initiaux numériques consultés ; intégration ultérieure, pas de fac-similé acquis.",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000716065 ; https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000350695"
+    },
+    {
+      "texte": "Rattachement de la direction générale de l’architecture à la Jeunesse, aux Arts et aux Lettres en 1947",
+      "motif": "GARANCE indique janvier à octobre ; actes et incidences sur la compétence archéologique à instruire.",
+      "url": "https://rdf.archives-nationales.culture.gouv.fr/agent/051182"
+    }
+  ],
+  "controle": {
+    "designations": true,
+    "qualites": true,
+    "occurrences": true,
+    "org_ids": true,
+    "refs": true,
+    "delegations": true
+  },
+  "limites": [
+    "Rapprochements de désignations et portefeuilles de travail, non exactMatch ; 25 et 50 lignes préservées.",
+    "Bornes d'attestation calculées sur dates des actes associés, pas durée d'existence des ministères.",
+    "Les 15 candidats sont des dossiers de qualification, dont 5 réemploient ORG/SER ; aucune autorité définitive créée.",
+    "Les sources externes numériques et notices archivistiques sont distinguées du JO déjà acquis ; l'arrêté de 1981 reste à collationner. Aucune modification du référentiel Organismes, des tables v0.3 ni du site."
+  ]
+}

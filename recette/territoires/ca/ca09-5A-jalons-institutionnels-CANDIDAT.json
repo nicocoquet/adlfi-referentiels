@@ -1,0 +1,363 @@
+{
+  "schema": "adlfi.ca.ca09.institutions.v1",
+  "status": "DOCUMENTATION_CANDIDATE_NON_PUBLIABLE",
+  "publication_authorized": false,
+  "source_geometry_commit": "b04541dd4fec0dccfa6553855efa34d853461f6e",
+  "sources": [
+    {
+      "id": "CA09-5-D01",
+      "title": "Direction des Antiquités de la région Provence-Alpes-Côte d'Azur, Notes d'information et de liaison 3, 1986",
+      "uri": "https://www.culture.gouv.fr/content/download/123799/file/NIL_1986.pdf#page=4",
+      "printed_page": 3,
+      "pdf_page": 4,
+      "qualification": "FACSIMILE_COLLATIONNE",
+      "note": "Réunion des deux circonscriptions en janvier 1986, directeur unique et poste de directeur adjoint."
+    },
+    {
+      "id": "CA09-5-D02",
+      "title": "Décret 91-786 du 14 août 1991",
+      "uri": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000538711",
+      "qualification": "VERSION_INITIALE_LEGIFRANCE_CONSULTEE",
+      "publication": "1991-08-20",
+      "articles": [
+        1,
+        2,
+        3
+      ],
+      "note": "Article 3 abroge décret 45-2098; article 2 maintien indemnitaire transitoire sous conditions durant un an à compter de publication."
+    },
+    {
+      "id": "CA09-5-D03",
+      "title": "Circulaire du 7 octobre 1991 relative à l'organisation des services de l'archéologie des DRAC",
+      "uri": "https://archeodroit.net/Textes/Orgadmin/071091.html",
+      "qualification": "TRANSCRIPTION_CONSULTEE_ORIGINAL_ET_ANNEXE_A_ACQUERIR",
+      "note": "Dénomination SRA, direction par CRA sous autorité du DRAC; complète circulaire du 2 décembre 1987."
+    },
+    {
+      "id": "CA09-5-D04",
+      "title": "JO Assemblée nationale, questions, 9 décembre 1991, p. 5963",
+      "uri": "https://archives.assemblee-nationale.fr/9/qst/9-qst-1991-12-09.pdf#page=85",
+      "qualification": "TEXTE_INDEXE_CONSULTE_FACSIMILE_NON_COLLATIONNE",
+      "note": "Réponse ministérielle contemporaine confirme circulaire et unicité du service. Accès image non abouti."
+    },
+    {
+      "id": "CA09-5-D05",
+      "title": "Décret 86-538 du 14 mars 1986 relatif aux attributions et à l'organisation des DRAC",
+      "uri": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000332499",
+      "qualification": "REFERENCE_ATTESTEE_PAR_VISAS_1991_VERSION_INITIALE_A_COLLATIONNER"
+    },
+    {
+      "id": "CA09-5-D06",
+      "title": "Décret 90-404 du 16 mai 1990 portant statut particulier du corps des conservateurs du patrimoine",
+      "uri": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000707994",
+      "qualification": "NOTICE_ET_EXTRAITS_REPERES_ANALYSE_COMPLETE_A_FAIRE"
+    },
+    {
+      "id": "CA09-5-D07",
+      "title": "Les Services régionaux de l'archéologie 1991-2021, sous la direction de Xavier Delestre",
+      "uri": "https://www.culture.gouv.fr/regions/drac-provence-alpes-cote-d-azur/actualites/Les-Services-regionaux-de-l-archeologie-1991-2021-Trente-ans-d-une-histoire-en-mouvement",
+      "qualification": "NOTICE_EDITORIALE_REPEREE_OUVRAGE_NON_CONSULTE"
+    }
+  ],
+  "assertions": [
+    {
+      "id": "CA09-5-A01",
+      "type": "REUNION_EFFECTIVE_P_H",
+      "region": "CA09-REG-21",
+      "date": "1986-01",
+      "date_precision": "MONTH",
+      "exact_day": null,
+      "sources": [
+        "CA09-5-D01"
+      ],
+      "institutional_authority_id": null,
+      "scope": "REGIONAL",
+      "qualification": "ATTESTATION_CONTEMPORAINE",
+      "note": "Pas de date journalière ni d'acte constitutif identifié; ne pas assimiler à l'appellation SRA."
+    },
+    {
+      "id": "CA09-5-A02",
+      "type": "ABROGATION_CADRE_1945",
+      "scope": "NATIONAL",
+      "date_acte": "1991-08-14",
+      "date_publication": "1991-08-20",
+      "date_effet": null,
+      "sources": [
+        "CA09-5-D02"
+      ]
+    },
+    {
+      "id": "CA09-5-A03",
+      "type": "REGIME_INDEMNITAIRE_TRANSITOIRE",
+      "scope": "NATIONAL",
+      "duration_years": 1,
+      "anchor": "PUBLICATION_DECRET_91_786",
+      "sources": [
+        "CA09-5-D02"
+      ],
+      "note": "Ne prouve pas une survie administrative des directions."
+    },
+    {
+      "id": "CA09-5-A04",
+      "type": "DENOMINATION_ET_ORGANISATION_SRA",
+      "scope": "NATIONAL",
+      "date_acte": "1991-10-07",
+      "date_effet": null,
+      "sources": [
+        "CA09-5-D03",
+        "CA09-5-D04"
+      ],
+      "note": "Ne pas propager cette date comme date de fusion effective de chaque région."
+    }
+  ],
+  "regional_matrix": [
+    {
+      "region": "CA09-REG-01",
+      "fusion_effective": null,
+      "fusion_precision": null,
+      "source_assertions": [],
+      "first_sra_attestation": null,
+      "authority_id": null,
+      "local_date_sra": null
+    },
+    {
+      "region": "CA09-REG-02",
+      "fusion_effective": null,
+      "fusion_precision": null,
+      "source_assertions": [],
+      "first_sra_attestation": null,
+      "authority_id": null,
+      "local_date_sra": null
+    },
+    {
+      "region": "CA09-REG-03",
+      "fusion_effective": null,
+      "fusion_precision": null,
+      "source_assertions": [],
+      "first_sra_attestation": null,
+      "authority_id": null,
+      "local_date_sra": null
+    },
+    {
+      "region": "CA09-REG-04",
+      "fusion_effective": null,
+      "fusion_precision": null,
+      "source_assertions": [],
+      "first_sra_attestation": null,
+      "authority_id": null,
+      "local_date_sra": null
+    },
+    {
+      "region": "CA09-REG-05",
+      "fusion_effective": null,
+      "fusion_precision": null,
+      "source_assertions": [],
+      "first_sra_attestation": null,
+      "authority_id": null,
+      "local_date_sra": null
+    },
+    {
+      "region": "CA09-REG-06",
+      "fusion_effective": null,
+      "fusion_precision": null,
+      "source_assertions": [],
+      "first_sra_attestation": null,
+      "authority_id": null,
+      "local_date_sra": null
+    },
+    {
+      "region": "CA09-REG-07",
+      "fusion_effective": null,
+      "fusion_precision": null,
+      "source_assertions": [],
+      "first_sra_attestation": null,
+      "authority_id": null,
+      "local_date_sra": null
+    },
+    {
+      "region": "CA09-REG-08",
+      "fusion_effective": null,
+      "fusion_precision": null,
+      "source_assertions": [],
+      "first_sra_attestation": null,
+      "authority_id": null,
+      "local_date_sra": null
+    },
+    {
+      "region": "CA09-REG-09",
+      "fusion_effective": null,
+      "fusion_precision": null,
+      "source_assertions": [],
+      "first_sra_attestation": null,
+      "authority_id": null,
+      "local_date_sra": null
+    },
+    {
+      "region": "CA09-REG-10",
+      "fusion_effective": null,
+      "fusion_precision": null,
+      "source_assertions": [],
+      "first_sra_attestation": null,
+      "authority_id": null,
+      "local_date_sra": null
+    },
+    {
+      "region": "CA09-REG-11",
+      "fusion_effective": null,
+      "fusion_precision": null,
+      "source_assertions": [],
+      "first_sra_attestation": null,
+      "authority_id": null,
+      "local_date_sra": null
+    },
+    {
+      "region": "CA09-REG-12",
+      "fusion_effective": null,
+      "fusion_precision": null,
+      "source_assertions": [],
+      "first_sra_attestation": null,
+      "authority_id": null,
+      "local_date_sra": null
+    },
+    {
+      "region": "CA09-REG-13",
+      "fusion_effective": null,
+      "fusion_precision": null,
+      "source_assertions": [],
+      "first_sra_attestation": null,
+      "authority_id": null,
+      "local_date_sra": null
+    },
+    {
+      "region": "CA09-REG-14",
+      "fusion_effective": null,
+      "fusion_precision": null,
+      "source_assertions": [],
+      "first_sra_attestation": null,
+      "authority_id": null,
+      "local_date_sra": null
+    },
+    {
+      "region": "CA09-REG-15",
+      "fusion_effective": null,
+      "fusion_precision": null,
+      "source_assertions": [],
+      "first_sra_attestation": null,
+      "authority_id": null,
+      "local_date_sra": null
+    },
+    {
+      "region": "CA09-REG-16",
+      "fusion_effective": null,
+      "fusion_precision": null,
+      "source_assertions": [],
+      "first_sra_attestation": null,
+      "authority_id": null,
+      "local_date_sra": null
+    },
+    {
+      "region": "CA09-REG-17",
+      "fusion_effective": null,
+      "fusion_precision": null,
+      "source_assertions": [],
+      "first_sra_attestation": null,
+      "authority_id": null,
+      "local_date_sra": null
+    },
+    {
+      "region": "CA09-REG-18",
+      "fusion_effective": null,
+      "fusion_precision": null,
+      "source_assertions": [],
+      "first_sra_attestation": null,
+      "authority_id": null,
+      "local_date_sra": null
+    },
+    {
+      "region": "CA09-REG-19",
+      "fusion_effective": null,
+      "fusion_precision": null,
+      "source_assertions": [],
+      "first_sra_attestation": null,
+      "authority_id": null,
+      "local_date_sra": null
+    },
+    {
+      "region": "CA09-REG-20",
+      "fusion_effective": null,
+      "fusion_precision": null,
+      "source_assertions": [],
+      "first_sra_attestation": null,
+      "authority_id": null,
+      "local_date_sra": null
+    },
+    {
+      "region": "CA09-REG-21",
+      "fusion_effective": "1986-01",
+      "fusion_precision": "MONTH",
+      "source_assertions": [
+        "CA09-5-A01"
+      ],
+      "first_sra_attestation": null,
+      "authority_id": null,
+      "local_date_sra": null
+    },
+    {
+      "region": "CA09-REG-22",
+      "fusion_effective": null,
+      "fusion_precision": null,
+      "source_assertions": [],
+      "first_sra_attestation": null,
+      "authority_id": null,
+      "local_date_sra": null
+    },
+    {
+      "region": "CA09-REG-23",
+      "fusion_effective": null,
+      "fusion_precision": null,
+      "source_assertions": [],
+      "first_sra_attestation": null,
+      "authority_id": null,
+      "local_date_sra": null
+    },
+    {
+      "region": "CA09-REG-24",
+      "fusion_effective": null,
+      "fusion_precision": null,
+      "source_assertions": [],
+      "first_sra_attestation": null,
+      "authority_id": null,
+      "local_date_sra": null
+    },
+    {
+      "region": "CA09-REG-25",
+      "fusion_effective": null,
+      "fusion_precision": null,
+      "source_assertions": [],
+      "first_sra_attestation": null,
+      "authority_id": null,
+      "local_date_sra": null
+    },
+    {
+      "region": "CA09-REG-26",
+      "fusion_effective": null,
+      "fusion_precision": null,
+      "source_assertions": [],
+      "first_sra_attestation": null,
+      "authority_id": null,
+      "local_date_sra": null
+    }
+  ],
+  "limits": [
+    "Aucune succession institutionnelle automatiquement inférée.",
+    "La matrice des 26 régions est un périmètre de recherche, non une liste attestée de 26 services.",
+    "La date du timbre SRA apposé sur un document ancien ne date pas la dénomination originale.",
+    "Ne pas inférer deux directions séparées partout avant la réforme."
+  ],
+  "next": [
+    "Collationner le décret 86-538 et la circulaire 1987.",
+    "Acquérir la circulaire 1991 originale et son organigramme.",
+    "Examiner les bilans scientifiques 1991 et les publications régionales antérieures.",
+    "Rapprocher ensuite les autorités SER existantes sans modifier leur chronologie sans preuve."
+  ]
+}

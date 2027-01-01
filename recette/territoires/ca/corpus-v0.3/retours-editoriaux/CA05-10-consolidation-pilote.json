@@ -1,0 +1,257 @@
+{
+  "statut": "pilote_non_publication",
+  "base_organismes": "a3d732cb5605555e94ac95b7cd682623b0e0d041",
+  "base_ca": "2d568eb666dbd18e6401f9808e7eb87cbd7da69a",
+  "candidates": [
+    {
+      "id": "CA-INS-CAND-001",
+      "libelle": "Ministère de l’Éducation nationale",
+      "org_ser_propose": null,
+      "statut": "autorite_distincte_a_instruire",
+      "reserve": "Notice GARANCE consultée ; dates de portefeuilles distinctes de la durée d'existence."
+    },
+    {
+      "id": "CA-INS-CAND-002",
+      "libelle": "Ministère de la Culture",
+      "org_ser_propose": "ORG-0023",
+      "statut": "rapprochement_documentaire_a_valider",
+      "reserve": "Réutiliser ORG-0023 ; dénominations historiques à qualifier, pas de création par portefeuille."
+    },
+    {
+      "id": "CA-INS-CAND-003",
+      "libelle": "Direction de l’architecture (avant transfert de 1959)",
+      "org_ser_propose": null,
+      "statut": "autorite_distincte_a_instruire",
+      "reserve": "Notice GARANCE : direction générale puis direction, parent Jeunesse Arts et Lettres en 1947 ; dates exactes de rattachement à instruire."
+    },
+    {
+      "id": "CA-INS-CAND-004",
+      "libelle": "Direction de l’architecture (Affaires culturelles)",
+      "org_ser_propose": null,
+      "statut": "autorite_distincte_a_instruire",
+      "reserve": "Succession archivistique, transfert de tutelle ; ne pas fixer fin de service sur 31/12/1978 par défaut."
+    },
+    {
+      "id": "CA-INS-CAND-005",
+      "libelle": "Bureau de la documentation générale, des fouilles et antiquités",
+      "org_ser_propose": null,
+      "statut": "autorite_distincte_a_instruire",
+      "reserve": "Bureau antérieur distinct ; date de création non établie."
+    },
+    {
+      "id": "CA-INS-CAND-006",
+      "libelle": "Bureau de la documentation générale et des objets mobiliers",
+      "org_ser_propose": null,
+      "statut": "autorite_distincte_a_instruire",
+      "reserve": "Compétences résiduelles distinctes des fouilles ; intérêt connexe."
+    },
+    {
+      "id": "CA-INS-CAND-007",
+      "libelle": "Bureau des fouilles et antiquités",
+      "org_ser_propose": null,
+      "statut": "autorite_distincte_a_instruire",
+      "reserve": "Autonomie centrale, transfert d'attributions ; date de transformation en service non établie."
+    },
+    {
+      "id": "CA-INS-CAND-008",
+      "libelle": "Service des fouilles et antiquités",
+      "org_ser_propose": null,
+      "statut": "autorite_distincte_a_instruire",
+      "reserve": "Continuité fonctionnelle avec le bureau attestée par GARANCE 000051 ; date et nature juridique de transformation à instruire."
+    },
+    {
+      "id": "CA-INS-CAND-009",
+      "libelle": "Direction du patrimoine",
+      "org_ser_propose": null,
+      "statut": "autorite_distincte_a_instruire",
+      "reserve": "GARANCE 005170 référencée dans 000005 et 000051, notice directe inaccessible ; pas de fusion ORG homonyme."
+    },
+    {
+      "id": "CA-INS-CAND-010",
+      "libelle": "Sous-direction des fouilles et antiquités / Sous-direction de l’archéologie",
+      "org_ser_propose": "SER-0037",
+      "statut": "rapprochement_propose_par_editeur_identite_historique_a_arbitrer",
+      "reserve": "Ne pas étendre automatiquement SER-0037 à 2004–2010."
+    },
+    {
+      "id": "CA-INS-CAND-011",
+      "libelle": "Conseil supérieur de la recherche archéologique",
+      "org_ser_propose": "ORG-0770",
+      "statut": "rapprochement_documentaire_a_valider",
+      "reserve": "Réutilisation ; fin existante du catalogue à contrôler ultérieurement, pas de recréation à chaque décret."
+    },
+    {
+      "id": "CA-INS-CAND-012",
+      "libelle": "Laboratoire de recherche des monuments historiques",
+      "org_ser_propose": "SER-0105",
+      "statut": "rapprochement_documentaire_a_valider",
+      "reserve": "Le texte emploie « sur » ; variante à conserver. Création hors instruction actuelle."
+    },
+    {
+      "id": "CA-INS-CAND-013",
+      "libelle": "Centre national de préhistoire",
+      "org_ser_propose": "SER-0118",
+      "statut": "rapprochement_documentaire_a_valider",
+      "reserve": "Réutilisation ; rapport contemporain, acte original à acquérir."
+    },
+    {
+      "id": "CA-INS-CAND-014",
+      "libelle": "Centre national de la recherche archéologique subaquatique",
+      "org_ser_propose": "SER-0152",
+      "statut": "rapprochement_documentaire_a_valider",
+      "reserve": "Réutilisation ; préserver variante de libellé de la publication."
+    },
+    {
+      "id": "CA-INS-CAND-015",
+      "libelle": "Direction des recherches archéologiques sous-marines",
+      "org_ser_propose": "SER-0151",
+      "statut": "rapprochement_documentaire_a_valider",
+      "reserve": "Ne pas assimiler au Drassm SER-0083 créé en 1996 ; succession à instruire séparément."
+    },
+    {
+      "id": "CA-INS-CAND-016",
+      "libelle": "Direction de l'architecture (créée en 1996)",
+      "org_ser_propose": null,
+      "statut": "autorite_distincte_a_instruire",
+      "reserve": "Décret 96-237 cité mais non collationné ; ne pas confondre avec la direction 1959–1978."
+    },
+    {
+      "id": "CA-INS-CAND-017",
+      "libelle": "Direction de l'architecture et du patrimoine (DAP)",
+      "org_ser_propose": null,
+      "statut": "autorite_distincte_a_instruire",
+      "reserve": "Nouveau périmètre issu du rapprochement des directions de l'architecture et du patrimoine."
+    },
+    {
+      "id": "CA-INS-CAND-018",
+      "libelle": "Direction générale des patrimoines et de l'architecture (DGPA)",
+      "org_ser_propose": null,
+      "statut": "autorite_distincte_a_instruire",
+      "reserve": "Une autorité candidate, deux dénominations successives ; substitution explicite en 2021."
+    },
+    {
+      "id": "CA-INS-CAND-019",
+      "libelle": "Service du patrimoine",
+      "org_ser_propose": null,
+      "statut": "autorite_distincte_a_instruire",
+      "reserve": "Échelon organique intermédiaire entre DGP/DGPA et SDA ; distinct de la Direction du patrimoine de 1978."
+    },
+    {
+      "id": "CA-INS-CAND-020",
+      "libelle": "Service de la connaissance, de la conservation et de la création",
+      "org_ser_propose": null,
+      "statut": "autorite_distincte_a_instruire",
+      "reserve": "Intermédiaire hiérarchique historique, dates d'effet exactes à contrôler."
+    },
+    {
+      "id": "CA-INS-CAND-021",
+      "libelle": "Sous-direction de l'archéologie, de l'ethnologie, de l'inventaire et du système d'information",
+      "org_ser_propose": null,
+      "statut": "autorite_distincte_a_instruire",
+      "reserve": "Périmètre élargi ; candidat distinct pour ne pas assimiler à une variante graphique de SDA. Identité/continuité à arbitrer."
+    }
+  ],
+  "preuves_actualisation": [
+    {
+      "titre": "Arrêté du 5 octobre 2026 modifiant l'arrêté du 25 août 2025",
+      "nor": "MICB2626360A",
+      "date_publication": "2026-10-31",
+      "date_effet": "2026-11-01",
+      "url": "https://www.legifrance.gouv.fr/eli/arrete/2026/10/5/MICB2626360A/jo/article_2",
+      "observation": "Modifie II de l'article 5 ; aucun changement du rattachement SDA au Service du patrimoine. Article 1 modifie le service de l'architecture."
+    },
+    {
+      "url": "https://www.legifrance.gouv.fr/loda/id/LEGIARTI000055044845/2026-11-01",
+      "observation": "Version indexée au 1er novembre 2026 ; accès direct non disponible ; modification contrôlée dans les articles initiaux de l'arrêté modificatif."
+    }
+  ],
+  "scenario": {
+    "description": "Simulation d'un instantané actuel, sans réécriture de l'histoire.",
+    "as_of": "2026-12-02",
+    "authorities": [
+      {
+        "id": "TMP-DGPA",
+        "kind": "SER",
+        "ca_id": "CA-INS-CAND-018",
+        "name": "Direction générale des patrimoines et de l’architecture",
+        "activity": {
+          "active": true,
+          "start": "2010-01-13",
+          "end": null
+        }
+      },
+      {
+        "id": "TMP-PATRIMOINE",
+        "kind": "SER",
+        "ca_id": "CA-INS-CAND-019",
+        "name": "Service du patrimoine",
+        "activity": {
+          "active": true,
+          "start": null,
+          "end": null
+        }
+      }
+    ],
+    "relation_removed_for_simulation": {
+      "id": "RSE-0053",
+      "source": "SER-0037",
+      "target": "ORG-0023",
+      "type": "rattachement_service",
+      "start": null,
+      "end": null,
+      "validation": "valide"
+    },
+    "relations_added": [
+      {
+        "id": "TMP-R1",
+        "source": "SER-0037",
+        "target": "TMP-PATRIMOINE",
+        "type": "rattachement_service",
+        "validation": "valide",
+        "start": "2026-11-01",
+        "end": null
+      },
+      {
+        "id": "TMP-R2",
+        "source": "TMP-PATRIMOINE",
+        "target": "TMP-DGPA",
+        "type": "rattachement_service",
+        "validation": "valide",
+        "start": "2026-11-01",
+        "end": null
+      },
+      {
+        "id": "TMP-R3",
+        "source": "TMP-DGPA",
+        "target": "ORG-0023",
+        "type": "rattachement_service",
+        "validation": "valide",
+        "start": "2026-11-01",
+        "end": null
+      }
+    ],
+    "limite_dates": "2026-11-01 borne conventionnelle du pilote, pas date initiale de rattachement. Ne pas importer dans le maître."
+  },
+  "controle": {
+    "candidates": true,
+    "no_root_change": true,
+    "new_roots": true,
+    "no_sra_sda": true,
+    "cnp_chain": true,
+    "unique_ids": true,
+    "authorities_base": 951,
+    "services_base": 200,
+    "relations_base": 601,
+    "authorities_simulees": 953,
+    "relations_simulees": 603,
+    "root_changes": [],
+    "sra_testes": 33,
+    "method": "parcours JS des racines ORG sur toutes les relations validées puis sur les liens actuels ; ne remplace pas l'exécution des scripts Python ni le contrôle des intervalles historiques."
+  },
+  "limites": [
+    "XLSX maître Organismes non disponible dans les fichiers accessibles ; aucun ajout au maître.",
+    "Le scénario ne traite que SDA et CNP, Drassm/LRMH/C2RMF et relations historiques différés.",
+    "Les identifiants TMP et dates du scénario ne sont pas publiables ; RSE-0053 conservée dans les données réelles.",
+    "L'héritage sectoriel et d'échelon réel doit être vérifié par les tests Python."
+  ]
+}

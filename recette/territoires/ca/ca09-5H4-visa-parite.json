@@ -1,0 +1,71 @@
+{
+  "schema": "adlfi.ca.ca09.institutions.organismes-lot1-visa-parity.v1",
+  "status": "VISA_EDITORIAL_ACQUIS_PARITE_A_EXECUTER_NON_PUBLIE",
+  "publication_authorized": false,
+  "input_commit": "258c35936c5f4287aba41c1992051cd24895c8de",
+  "previous_receipt": {
+    "path": "recette/territoires/ca/ca09-5H3-recette-xlsx-candidat.json",
+    "blob": "2cf7d3c9d2b9e4bc7ea94dd553ffc8c0dcbb81c4"
+  },
+  "editorial_visa": {
+    "date": "2026-12-05",
+    "scope": [
+      "ORG-0773",
+      "SER-0033"
+    ],
+    "candidate_sha256": "6a6bed97c278a19f531e4b87d0b4c67ad257be99957ef1b11e2c750101175451",
+    "source": "Validation explicite de l'éditeur dans la conversation.",
+    "qualification": "Visa du lot, non changement automatique du statut documentaire a_verifier ni autorisation de publication."
+  },
+  "recheck": {
+    "base_sha256": "cc8165f9cfafa0d4e9c6a53179cd471e0cf5c1dd05874648f892f2fea19df7b2",
+    "candidate_sha256": "6a6bed97c278a19f531e4b87d0b4c67ad257be99957ef1b11e2c750101175451",
+    "formula_expressions_preserved": 803,
+    "existing_cell_changes": [
+      "Services!Q141",
+      "Services!T141"
+    ],
+    "new_nonempty_cells": {
+      "Organismes": 10,
+      "Journal éditorial": 20
+    },
+    "unchanged_data_sheets": 15,
+    "removed_nonempty_cells": 0,
+    "ser_0209_preserved": true,
+    "zip_integrity": "OK"
+  },
+  "parity": {
+    "status": "NOT_EXECUTED",
+    "reason": "Environnement contenant les maîtres privés sans accès réseau GitHub; exporteur officiel et dépendances consultés par le connecteur mais non disponibles comme modules exécutables dans cet environnement.",
+    "runner": "recette_CA09_5H4_parite.py",
+    "runner_sha256": "864d171abfefc83c17127b15c2b802637c4a06c8b9317760d6e13ca19dc9edb8",
+    "module_git_blobs": {
+      "scripts/export_organismes.py": "f43152e4efc39e7509fb26398104f1c5a8b9aa54",
+      "scripts/sector_inheritance.py": "4776028310d553cb6e99f0fc7c416afbb4e7931f",
+      "scripts/level_inheritance.py": "fbfff250b063aabfda2ad4e9f5959dc130d5d174"
+    },
+    "expected": {
+      "base_authorities": 958,
+      "candidate_authorities": 959,
+      "added_authorities": [
+        "ORG-0773"
+      ],
+      "changed_existing_authorities": 0,
+      "catalog_included_delta": 0,
+      "catalog_excluded_delta": 1,
+      "relations_changed": 0,
+      "locations_changed": 0,
+      "aliases_changed": 0
+    },
+    "outputs": [
+      "organismes_BASE_167B1.json",
+      "organismes_CA09_5H4_CANDIDAT.json",
+      "rapport_parite_CA09_5H4.json"
+    ]
+  },
+  "limits": [
+    "Le script est transmis séparément et n'a pas exécuté les modules officiels sur les XLSX.",
+    "Base 1.67B1 exact vérifiée, caractère opérationnel le plus récent non établi au-delà des copies disponibles.",
+    "Aucune publication, aucune allocation définitive d'identifiant ni modification du maître original."
+  ]
+}

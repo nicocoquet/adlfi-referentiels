@@ -1,0 +1,133 @@
+{
+  "schema": "adlfi.recette.ca07.loire.variantes_documentaires.v1",
+  "status": "EXPERIMENTAL_NON_PUBLIABLE",
+  "historical_boundary_certified": false,
+  "source_runs": {
+    "acquisition_and_emprise": 47483270281,
+    "acquisition_artifact": 15917840103,
+    "emprise_artifact": 15917137854
+  },
+  "sources": {
+    "emprise_sha256": "b3ad12022e3fd0cee78d01c49832eb1b1e36a2484b24cf9590f68b4ab9327713",
+    "axe_diagnostic_sha256": "dc24ac39b7e0173d80005511ba004311a73801278970ce39e9ab12952dd3d204",
+    "rapport_sha256": "fa1e543136e4eeae3205fb7eda1a405d68ee091f79648290a4064f3fad908944",
+    "script_sha256": "f18d5769c4f2a23eb8206653df034bfed5ac1dfeb7c7c03ac0c41f5f67470609"
+  },
+  "documentary_references": [
+    {
+      "uri": "https://www.loire-estuaire.org/glossaire/",
+      "assertion": "PK 0 : ancien môle de Saint-Nazaire – Nez-de-Chien à Mindin."
+    },
+    {
+      "uri": "https://www.prefectures-regions.gouv.fr/pays-de-la-loire/content/download/90430/579862/file/RAA%20n%C2%B0106%20du%2030%20d%C3%A9cembre%202021_Hebdo_Partie%201.pdf#page=152",
+      "assertion": "Tableau LTM : ligne Mindin–Penhoët; référence indexée, fac-similé non collationné dans cette étape."
+    }
+  ],
+  "method": {
+    "upstream": "Dernière section intérieure de l'axe CA07.4C; raccord au sommet natif le plus proche, non arbitrage historique.",
+    "downstream": "Trois sommets de fermeture de l'emprise IGN; C est le sommet le plus proche de la fin de l'axe, N et S sont les sommets adjacents, tests extrêmes et non tracés historiques proposés.",
+    "islands": "Affectation expérimentale par distance minimale aux deux composantes continentales, en Lambert-93.",
+    "grid": null,
+    "repair": false,
+    "simplification": false
+  },
+  "upstream": {
+    "vertex": [
+      -1.3541992398083118,
+      47.30415376376177
+    ],
+    "snap_m": 0.0003760999945804092,
+    "excluded_sections": 18,
+    "excluded_length_m": 27546.885036097636,
+    "retained_length_m": 71553.44152957486,
+    "fragments": 18,
+    "area_m2": 7287342.709140104,
+    "north_intersection_m2": 7287342.709140008,
+    "south_intersection_m2": 0,
+    "interpretation": "Fragments du découpage brut, non emprises historiques attestées."
+  },
+  "estuary": {
+    "mouth": [
+      -2.1682977,
+      47.28298719
+    ],
+    "tangent_contact": [
+      -2.1778482026795944,
+      47.274044534800495
+    ],
+    "tangent_length_m": 1228.0028775513877,
+    "distance_central_to_tangent_m": 280.1983571900148,
+    "sensitivity_extremes_m2": 1103269.117515794,
+    "variants": {
+      "N": {
+        "vertex": [
+          -2.1870005450167187,
+          47.28070796002189
+        ],
+        "raccord_m": 1436.2396367029942,
+        "north_m2": 4711919662.589683,
+        "south_m2": 2222419218.6383867
+      },
+      "C": {
+        "vertex": [
+          -2.180393366015382,
+          47.275878218986314
+        ],
+        "raccord_m": 1208.1463214656105,
+        "north_m2": 4712362143.021235,
+        "south_m2": 2221976738.206834
+      },
+      "S": {
+        "vertex": [
+          -2.1704474379121015,
+          47.26871259200285
+        ],
+        "raccord_m": 1593.9349592532885,
+        "north_m2": 4713022931.707198,
+        "south_m2": 2221315949.5208707
+      }
+    }
+  },
+  "islands": {
+    "count": 5,
+    "area_m2": 169534.78500002404,
+    "experimental_assignment": "CA-S33-P-01",
+    "stable_for_all_three_variants": true,
+    "identification": "Plus grande composante compatible avec île Dumet, source https://iledumet.fr/geographie; quatre autres non nommées dans cette recette."
+  },
+  "checks": {
+    "all_three_variants": {
+      "valid": true,
+      "coverage_is_valid": true,
+      "exact_union": true,
+      "exact_outer_boundary": true,
+      "overlap_deg2": 0,
+      "after_serialization": true
+    },
+    "local_reproducibility": {
+      "runs": 2,
+      "identical_files": 10,
+      "shapely": "2.1.2"
+    }
+  },
+  "products_sha256": {
+    "Loire-C-partition-EXPERIMENTALE.geojson": "09b5e93ce623fcb65fd42ab44de1549de0baac2d91d9cb83a40edd20223d9a4e",
+    "Loire-C-separateur-EXPERIMENTAL.geojson": "f91399b1318b6487474be3ace91704df0e799b0285795f49f3177907c3fe8a8e",
+    "Loire-N-partition-EXPERIMENTALE.geojson": "a8882f24de45964968918933b3bc409132d67d4e6a9391fbac726ed972ca613c",
+    "Loire-N-separateur-EXPERIMENTAL.geojson": "9edcd4d64b95e66eb0c03d05b2c64357889a1fa1e66f9cc577c774e5870d98b2",
+    "Loire-S-partition-EXPERIMENTALE.geojson": "816e7e8e63565129a7d082c532166dbe05e7265620bfdc9cbb0238a65b0a6c1a",
+    "Loire-S-separateur-EXPERIMENTAL.geojson": "0537b6513ceebde6792c713bb4dfe49a84bc706e2cb5c910878b6111dcaece74",
+    "Loire-composantes-insulaires-DIAGNOSTIC.geojson": "8733f3edaff19971e67e571d4b694633b8456dcc3d23c9a5176577b3c29ceaa4",
+    "Loire-fragments-amont-DIAGNOSTIC.geojson": "51ee22183de8484a218705a6bcde761c15782e57f1c4324b0437e48f05878192",
+    "Loire-sensibilite-estuarienne-DIAGNOSTIC.geojson": "85efdb81d9ae0b0d9c3af0bfaa0b7f65645155d3e734cfae2c97606f20a2c0a8"
+  },
+  "local_archive": "CA07-4D-Loire-variantes-experimentales.zip",
+  "limits": [
+    "Conventions expérimentales, aucune préférence historique.",
+    "Les limites PK0 et LTM ne sont pas assimilées à la fermeture IGN.",
+    "Les bras nantais restent à arbitrer, les îles fluviales sont distinctes des composantes insulaires maritimes.",
+    "Les 18 fragments amont demeurent non arbitrés historiquement.",
+    "Le contour de 1942 n'est pas certifié. Aucun produit public modifié.",
+    "Automatisation GitHub à réaliser."
+  ]
+}

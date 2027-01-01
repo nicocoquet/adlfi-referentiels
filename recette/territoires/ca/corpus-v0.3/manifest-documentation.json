@@ -1,0 +1,28 @@
+{
+  "base": "51d6d4b04b334fe93fbea51beb8672d7bcc0c6a5",
+  "statut": "candidat non publiable",
+  "schema": "0.3-alpha.1",
+  "counts": {
+    "sources": 46,
+    "actes": 38,
+    "personnes_signataires": 58,
+    "signatures": 122,
+    "facsimiles": 40,
+    "liens_facsimiles": 52,
+    "corrections_editoriales": 12,
+    "recette_lacunes": 13
+  },
+  "checks": {
+    "sources": true,
+    "actes": true,
+    "signatures": true,
+    "facsimiles": true,
+    "sources_avec_preuve": true
+  },
+  "limites": [
+    "Transcription consolidée non recollationnée ligne à ligne. Les 43 formes de signature et 19 localisations non structurées demeurent vides.",
+    "Rubriques/qualités ne valent pas autorités institutionnelles validées. Les notices sans numéro d'édition ne sont pas complétées par conjecture.",
+    "Les corrections éditoriales non appliquées restent visibles. Les actes CA04.3–7 ne sont pas additionnés aux propositions vuNCv2.",
+    "Les empreintes reprises des couches restent à confronter à l'inventaire physique lors de l'export local."
+  ]
+}

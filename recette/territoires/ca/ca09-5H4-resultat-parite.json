@@ -1,0 +1,111 @@
+{
+  "schema": "adlfi.ca.ca09.institutions.organismes-lot1-parity-result.v1",
+  "status": "VISA_EDITORIAL_ET_PARITE_OK_PUBLICATION_DIFFEREE",
+  "publication_authorized": false,
+  "input_commit": "93f40a698d07cdda3f18c401b10cc0a5a336c7de",
+  "previous_receipt": {
+    "path": "recette/territoires/ca/ca09-5H4-visa-parite.json",
+    "blob": "06368bd099ad71cf0eeba139887b6dac956cdf8c"
+  },
+  "received_report": {
+    "filename": "rapport_parite_CA09_5H4.json",
+    "sha256": "927b171bb9974dea413c60728cc43c46a0a4325fbb1967bdd7c2e6b395b77ddb",
+    "status": "PARITE_OK_NON_PUBLIE",
+    "base_sha256": "cc8165f9cfafa0d4e9c6a53179cd471e0cf5c1dd05874648f892f2fea19df7b2",
+    "candidate_sha256": "6a6bed97c278a19f531e4b87d0b4c67ad257be99957ef1b11e2c750101175451",
+    "source_date_epoch": "1796428800",
+    "comparison": {
+      "authorities_preserved": 958,
+      "added_authorities": [
+        "ORG-0773"
+      ],
+      "changed_existing_authorities": 0,
+      "relations_changed": 0,
+      "locations_changed": 0,
+      "aliases_changed": 0,
+      "catalog_included_delta": 0,
+      "catalog_excluded_delta": 1
+    },
+    "base_json_sha256": "bb20290b16e95d9ff3ec37cc1a743b905925d68f5906db94b6c8ca4793834e69"
+  },
+  "received_candidate": {
+    "filename": "organismes_CA09_5H4_CANDIDAT.json",
+    "sha256": "57d2e8e2790cd04576223e37285ab691fc6e3050145c6e78aa686ced5ec3f260",
+    "sha256_recomputed_and_matches_report": true,
+    "totals": {
+      "authorities": 959,
+      "organismes": 752,
+      "services": 207,
+      "catalog_included": 705,
+      "catalog_excluded": 254
+    },
+    "relation_count": 619,
+    "location_count": 5,
+    "alias_count": 3,
+    "duplicate_authority_ids": 0,
+    "dangling_relations": 0,
+    "candidate_authority": {
+      "id": "ORG-0773",
+      "validation": "a_verifier",
+      "established": false,
+      "visible": false,
+      "active": null,
+      "start": "1978",
+      "end": null,
+      "relations": 0
+    },
+    "ser_0209_preserved": true
+  },
+  "dependency": {
+    "pr": 251,
+    "head": "1cd6ffef0c8683a6cf0994097a60045a88da06eb",
+    "draft": true,
+    "state": "open",
+    "projection_blob": "32320ccca92c0cf84167a8a0d698db1ec01a2ff3",
+    "master_sha256": "cc8165f9cfafa0d4e9c6a53179cd471e0cf5c1dd05874648f892f2fea19df7b2",
+    "base_totals": {
+      "authorities": 958,
+      "organismes": 751,
+      "services": 207,
+      "catalog_included": 705,
+      "catalog_excluded": 253,
+      "service_sector_resolution": {
+        "prive": 3,
+        "public": 204
+      },
+      "service_sector_unresolved_ids": [],
+      "service_level_resolution": {
+        "cantonal": 2,
+        "communal": 56,
+        "departemental": 43,
+        "intercommunal": 24,
+        "metropolitain": 1,
+        "national": 31,
+        "not_applicable": 8,
+        "provincial": 1,
+        "regional": 39,
+        "unresolved": 2
+      },
+      "service_level_unresolved_ids": [
+        "SER-0178",
+        "SER-0202"
+      ]
+    },
+    "base_relation_count": 619,
+    "ci_observed": {
+      "success": 35,
+      "failure": 1,
+      "failed_workflow": "Lieux — inspecter la nomenclature géographique ISPF Polynésie",
+      "failed_run": 47185247903
+    },
+    "main_projection_blob": "2e883971c37ab0e74cd627a76db3bba6081fe7d5",
+    "main_authorities": 957,
+    "reason": "La base exacte 1.67B1 est déjà candidate dans la PR Organismes #251, non fusionnée. Ne pas publier CA09.5H en parallèle ni écraser son manifeste. Attendre la fusion de #251 ou un arbitrage explicite de consolidation; contrôler alors les nouveaux identifiants, le manifeste et les tests."
+  },
+  "limits": [
+    "La comparaison complète base/candidat est rapportée par la recette exécutée par l'éditeur; le JSON de base n'a pas été transmis dans ce tour et n'a pas été comparé octet à octet ici.",
+    "Les valeurs, l'intégrité SHA-256 et les références du JSON candidat ont été contrôlées directement.",
+    "Aucun maître privé, JSON candidat ou fichier de publication n'est déposé par cette opération.",
+    "La recette générale de publication reste à effectuer après résolution de la dépendance."
+  ]
+}

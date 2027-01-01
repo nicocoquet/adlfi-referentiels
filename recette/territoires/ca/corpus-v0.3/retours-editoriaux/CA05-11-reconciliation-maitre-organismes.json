@@ -1,0 +1,130 @@
+{
+  "statut": "recette_non_publication",
+  "base_ca": "2250f55ffb7f74136153ca9157e78a698868b73e",
+  "base_organismes": "a3d732cb5605555e94ac95b7cd682623b0e0d041",
+  "source_transmise": {
+    "nom": "AdlFI_referentiel_1-64c_territoires_lot01_RECETTE(1).xlsx",
+    "sha256": "92cfb94983e90411d361b1357d93d216219f370ce7a2b1cc60e69221d6d4a3b6"
+  },
+  "source_retrouvee": {
+    "nom": "AdlFI_referentiel_1-65_territoires_lot01_CANDIDAT_NON_VALIDE.xlsx",
+    "sha256": "51fd60b9f0daaf4f93568007ac8c6a8da20b74e1b0e27820683c2238e02989bd",
+    "sha_conforme_provenance_json": true
+  },
+  "comparaison": {
+    "onglets": 18,
+    "organismes": 751,
+    "services": 200,
+    "relations_organismes": 343,
+    "relations_services": 258,
+    "cellules_organismes_modifiees": 46,
+    "statuts_modifies": 15,
+    "affichage_modifie": 15,
+    "commentaires_modifies": 16,
+    "journal_lignes_ajoutees": 17,
+    "vocabulaire_cellules_modifiees": 2,
+    "autres_onglets_identiques": true,
+    "lot_territoires": {
+      "cira": "ORG-0757–ORG-0763",
+      "ctra": "ORG-0764–ORG-0769",
+      "csra": "ORG-0770",
+      "cnra": "ORG-0771",
+      "commission_outre_mer": "ORG-0772",
+      "statut_1_65": "15 valide/oui ; ORG-0772 a_verifier/non",
+      "relation_csra_cnra": "REL-0345",
+      "date": "1995-03-14",
+      "reserve": "Le nom du fichier 1.65 porte CANDIDAT_NON_VALIDE ; projection main vérifiée, pas preuve indépendante du visa éditorial global ni du déploiement du site."
+    }
+  },
+  "rapprochements": {
+    "nouveaux_parmi_21_dossiers": 0,
+    "csra": "CA-INS-CAND-011 → ORG-0770",
+    "cnra": "Réutiliser ORG-0771 dans le futur corpus consultatif",
+    "cira_ctra": "Réutiliser ORG-0757–0769",
+    "commission_outre_mer": "ORG-0772 à qualifier, aucune duplication",
+    "sda": "Le commentaire du maître SER-0037 documente déjà la réforme de 2004 et la reprise du nom en 2010 ; ne pas le présenter comme découverte entièrement nouvelle."
+  },
+  "anomalies_tables": [
+    {
+      "table": "TabORG",
+      "plage": "A1:Z736",
+      "attendu": "A1:Z752",
+      "hors_table": 16
+    },
+    {
+      "table": "TabRelations",
+      "plage": "A1:I343",
+      "attendu": "A1:I344",
+      "hors_table": 1
+    },
+    {
+      "table": "TabHistorique",
+      "plage": "A1:J144",
+      "attendu": "A1:J145",
+      "hors_table": 1
+    }
+  ],
+  "pilote": {
+    "pr": 248,
+    "commit": "30ac6f4e99b90d511266a45ea35ddcae40a972b3",
+    "check": "verifier",
+    "conclusion": "success",
+    "limite": "La CI teste le scénario en mémoire, non le XLSX candidat."
+  },
+  "candidat": {
+    "nom": "AdlFI_referentiel_1-66_hierarchie_centrale_CANDIDAT.xlsx",
+    "sha256": "a8dde60761287f70226ec78f3fcb0791d59eb51bd5101b9ee83be21ec5e431c6",
+    "base": "1.65",
+    "services": [
+      {
+        "id": "SER-0203",
+        "ca_id": "CA-INS-CAND-018",
+        "nom": "Direction générale des patrimoines et de l’architecture"
+      },
+      {
+        "id": "SER-0204",
+        "ca_id": "CA-INS-CAND-019",
+        "nom": "Service du patrimoine"
+      }
+    ],
+    "relations": [
+      {
+        "id": "RSE-0261",
+        "source": "SER-0203",
+        "cible": "ORG-0023"
+      },
+      {
+        "id": "RSE-0262",
+        "source": "SER-0204",
+        "cible": "SER-0203"
+      },
+      {
+        "id": "RSE-0263",
+        "source": "SER-0037",
+        "cible": "SER-0204"
+      }
+    ],
+    "historiques": [
+      "HIS-SER-0097",
+      "HIS-SER-0098"
+    ],
+    "date_effet": "2010-01-13",
+    "sources": [
+      "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000021262661",
+      "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000021384630",
+      "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000042845513",
+      "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052138347",
+      "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000055037444/"
+    ],
+    "controle": {
+      "onglets_preserves": 18,
+      "cellules_non_vides_initiales": 62619,
+      "cellules_initiales_modifiees": 0,
+      "formules_initiales": 803,
+      "formules_preservees": 803,
+      "table_SER": "A1:T203",
+      "cellules_ajoutees": 101
+    },
+    "reserve": "Tous nouveaux enregistrements a_verifier, services hors catalogue. RSE-0053 inchangée. Anciennes plages TabORG, TabRelations, TabHistorique non corrigées. Contrôle valeurs/formules OOXML, non parité export JSON ni validation exhaustive des fonctionnalités Excel. Fichier privé remis au chat, non déposé au dépôt."
+  }
+}

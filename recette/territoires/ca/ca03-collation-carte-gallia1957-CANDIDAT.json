@@ -1,0 +1,697 @@
+{
+  "schema": "adlfi.ca.ca03.collation-carte1957.v1",
+  "status": "COLLATION_DOCUMENTAIRE_CANDIDATE_NON_PUBLIABLE",
+  "historical_boundary_certified": false,
+  "source": {
+    "original": "Gallia, 15-2, 1957, p.350, carte des circonscriptions des Antiquités nationales",
+    "source_id": "CA-S01",
+    "reproduction": "Xavier Delestre, 2023, p.64, fig.9",
+    "pdf_page": 66,
+    "hal": "hal-04081918v1",
+    "pdf_sha256": "c4329df372a0e9048e65fde36b8d16d97138a35f7362d386256f4e33d3c996e5",
+    "method": "Lecture visuelle de la reproduction, rendu 220 dpi; transcription manuelle des ensembles académiques, comparaison de listes par série.",
+    "qualification": "REPRODUCTION_COLLATIONNEE_ORIGINAL_NON_CONSULTE"
+  },
+  "comparison_reference": {
+    "commit": "42bc5c88bde0c9ded5ae659e1b188c7d166cfd7c",
+    "path": "recette/territoires/ca/corpus-v0.3/ressorts.json",
+    "blob": "da15072a3e5d08f12c78d984d10ca5efae4b409d",
+    "source_id": "CA-S08"
+  },
+  "normalization": [
+    {
+      "register": "Loire-Inférieure",
+      "map": "Loire-Atlantique",
+      "scope": "comparaison lexicale uniquement"
+    }
+  ],
+  "counts": {
+    "academies": 16,
+    "historical_departments": 90,
+    "source_rows": 35,
+    "series_P": 17,
+    "series_H": 18,
+    "comparisons": 32,
+    "matching": 32
+  },
+  "comparisons": [
+    {
+      "academy": "Lille",
+      "departments_cartographic_transcription": [
+        "Pas-de-Calais",
+        "Nord",
+        "Somme",
+        "Aisne",
+        "Ardennes"
+      ],
+      "series": [
+        {
+          "serie": "P",
+          "source_rows": [
+            {
+              "id": "CA-S08-P-01",
+              "label": "Lille",
+              "composition_source": "Aisne, Ardennes, Nord, Pas-de-Calais, Somme"
+            }
+          ],
+          "normalized_match": true,
+          "only_map": [],
+          "only_register": []
+        },
+        {
+          "serie": "H",
+          "source_rows": [
+            {
+              "id": "CA-S08-H-01",
+              "label": "Lille",
+              "composition_source": "Aisne, Ardennes, Nord, Pas-de-Calais, Somme"
+            }
+          ],
+          "normalized_match": true,
+          "only_map": [],
+          "only_register": []
+        }
+      ]
+    },
+    {
+      "academy": "Paris",
+      "departments_cartographic_transcription": [
+        "Oise",
+        "Marne",
+        "Seine",
+        "Seine-et-Oise",
+        "Seine-et-Marne",
+        "Eure-et-Loir",
+        "Loiret",
+        "Loir-et-Cher",
+        "Cher"
+      ],
+      "series": [
+        {
+          "serie": "P",
+          "source_rows": [
+            {
+              "id": "CA-S08-P-02",
+              "label": "Paris-Nord",
+              "composition_source": "Marne, Oise, Seine, Seine-et-Marne, Seine-et-Oise"
+            },
+            {
+              "id": "CA-S08-P-03",
+              "label": "Paris-Sud",
+              "composition_source": "Cher, Eure-et-Loir, Loiret, Loir-et-Cher"
+            }
+          ],
+          "normalized_match": true,
+          "only_map": [],
+          "only_register": []
+        },
+        {
+          "serie": "H",
+          "source_rows": [
+            {
+              "id": "CA-S08-H-02",
+              "label": "Paris-Nord",
+              "composition_source": "Marne, Oise, Seine, Seine-et-Marne, Seine-et-Oise"
+            },
+            {
+              "id": "CA-S08-H-03",
+              "label": "Paris-Sud",
+              "composition_source": "Cher, Eure-et-Loir, Loiret, Loir-et-Cher"
+            }
+          ],
+          "normalized_match": true,
+          "only_map": [],
+          "only_register": []
+        }
+      ]
+    },
+    {
+      "academy": "Caen",
+      "departments_cartographic_transcription": [
+        "Seine-Maritime",
+        "Eure",
+        "Calvados",
+        "Manche",
+        "Orne",
+        "Sarthe"
+      ],
+      "series": [
+        {
+          "serie": "P",
+          "source_rows": [
+            {
+              "id": "CA-S08-P-04",
+              "label": "Caen",
+              "composition_source": "Calvados, Eure, Manche, Orne, Sarthe, Seine-Maritime"
+            }
+          ],
+          "normalized_match": true,
+          "only_map": [],
+          "only_register": []
+        },
+        {
+          "serie": "H",
+          "source_rows": [
+            {
+              "id": "CA-S08-H-04",
+              "label": "Caen",
+              "composition_source": "Calvados, Eure, Manche, Orne, Sarthe, Seine-Maritime"
+            }
+          ],
+          "normalized_match": true,
+          "only_map": [],
+          "only_register": []
+        }
+      ]
+    },
+    {
+      "academy": "Rennes",
+      "departments_cartographic_transcription": [
+        "Finistère",
+        "Côtes-du-Nord",
+        "Ille-et-Vilaine",
+        "Morbihan",
+        "Mayenne",
+        "Loire-Atlantique",
+        "Maine-et-Loire"
+      ],
+      "series": [
+        {
+          "serie": "P",
+          "source_rows": [
+            {
+              "id": "CA-S08-P-05",
+              "label": "Rennes",
+              "composition_source": "Côtes-du-Nord, Finistère, Ille-et-Vilaine, Loire-Inférieure, Maine-et-Loire, Mayenne, Morbihan"
+            }
+          ],
+          "normalized_match": true,
+          "only_map": [],
+          "only_register": []
+        },
+        {
+          "serie": "H",
+          "source_rows": [
+            {
+              "id": "CA-S08-H-05",
+              "label": "Rennes",
+              "composition_source": "Côtes-du-Nord, Finistère, Ille-et-Vilaine, Loire-Inférieure, Maine-et-Loire, Mayenne, Morbihan"
+            }
+          ],
+          "normalized_match": true,
+          "only_map": [],
+          "only_register": []
+        }
+      ]
+    },
+    {
+      "academy": "Poitiers",
+      "departments_cartographic_transcription": [
+        "Vendée",
+        "Deux-Sèvres",
+        "Vienne",
+        "Indre-et-Loire",
+        "Indre",
+        "Haute-Vienne",
+        "Charente",
+        "Charente-Maritime"
+      ],
+      "series": [
+        {
+          "serie": "P",
+          "source_rows": [
+            {
+              "id": "CA-S08-P-06",
+              "label": "Poitiers",
+              "composition_source": "Charente, Charente-Maritime, Deux-Sèvres, Indre, Indre-et-Loire, Vendée, Vienne, Haute-Vienne"
+            }
+          ],
+          "normalized_match": true,
+          "only_map": [],
+          "only_register": []
+        },
+        {
+          "serie": "H",
+          "source_rows": [
+            {
+              "id": "CA-S08-H-06",
+              "label": "Poitiers",
+              "composition_source": "Charente, Charente-Maritime, Deux-Sèvres, Indre, Indre-et-Loire, Vendée, Vienne, Haute-Vienne"
+            }
+          ],
+          "normalized_match": true,
+          "only_map": [],
+          "only_register": []
+        }
+      ]
+    },
+    {
+      "academy": "Dijon",
+      "departments_cartographic_transcription": [
+        "Aube",
+        "Haute-Marne",
+        "Yonne",
+        "Côte-d'Or",
+        "Nièvre"
+      ],
+      "series": [
+        {
+          "serie": "P",
+          "source_rows": [
+            {
+              "id": "CA-S08-P-07",
+              "label": "Dijon",
+              "composition_source": "Aube, Côte-d'Or, Haute-Marne, Nièvre, Yonne"
+            }
+          ],
+          "normalized_match": true,
+          "only_map": [],
+          "only_register": []
+        },
+        {
+          "serie": "H",
+          "source_rows": [
+            {
+              "id": "CA-S08-H-07",
+              "label": "Dijon",
+              "composition_source": "Aube, Côte-d'Or, Haute-Marne, Nièvre, Yonne"
+            }
+          ],
+          "normalized_match": true,
+          "only_map": [],
+          "only_register": []
+        }
+      ]
+    },
+    {
+      "academy": "Nancy",
+      "departments_cartographic_transcription": [
+        "Meuse",
+        "Meurthe-et-Moselle",
+        "Vosges"
+      ],
+      "series": [
+        {
+          "serie": "P",
+          "source_rows": [
+            {
+              "id": "CA-S08-P-08",
+              "label": "Nancy",
+              "composition_source": "Meurthe-et-Moselle, Meuse, Vosges"
+            }
+          ],
+          "normalized_match": true,
+          "only_map": [],
+          "only_register": []
+        },
+        {
+          "serie": "H",
+          "source_rows": [
+            {
+              "id": "CA-S08-H-08",
+              "label": "Nancy",
+              "composition_source": "Meurthe-et-Moselle, Meuse, Vosges"
+            }
+          ],
+          "normalized_match": true,
+          "only_map": [],
+          "only_register": []
+        }
+      ]
+    },
+    {
+      "academy": "Strasbourg",
+      "departments_cartographic_transcription": [
+        "Moselle",
+        "Bas-Rhin",
+        "Haut-Rhin"
+      ],
+      "series": [
+        {
+          "serie": "P",
+          "source_rows": [
+            {
+              "id": "CA-S08-P-09",
+              "label": "Strasbourg",
+              "composition_source": "Moselle, Bas-Rhin, Haut-Rhin"
+            }
+          ],
+          "normalized_match": true,
+          "only_map": [],
+          "only_register": []
+        },
+        {
+          "serie": "H",
+          "source_rows": [
+            {
+              "id": "CA-S08-H-09",
+              "label": "Strasbourg",
+              "composition_source": "Moselle, Bas-Rhin, Haut-Rhin"
+            }
+          ],
+          "normalized_match": true,
+          "only_map": [],
+          "only_register": []
+        }
+      ]
+    },
+    {
+      "academy": "Besançon",
+      "departments_cartographic_transcription": [
+        "Haute-Saône",
+        "Territoire de Belfort",
+        "Doubs",
+        "Jura"
+      ],
+      "series": [
+        {
+          "serie": "P",
+          "source_rows": [
+            {
+              "id": "CA-S08-P-10",
+              "label": "Besançon",
+              "composition_source": "Doubs, Jura, Haute-Saône, Territoire de Belfort"
+            }
+          ],
+          "normalized_match": true,
+          "only_map": [],
+          "only_register": []
+        },
+        {
+          "serie": "H",
+          "source_rows": [
+            {
+              "id": "CA-S08-H-10",
+              "label": "Besançon",
+              "composition_source": "Doubs, Jura, Haute-Saône, Territoire de Belfort"
+            }
+          ],
+          "normalized_match": true,
+          "only_map": [],
+          "only_register": []
+        }
+      ]
+    },
+    {
+      "academy": "Lyon",
+      "departments_cartographic_transcription": [
+        "Saône-et-Loire",
+        "Rhône",
+        "Loire",
+        "Ain"
+      ],
+      "series": [
+        {
+          "serie": "P",
+          "source_rows": [
+            {
+              "id": "CA-S08-P-11",
+              "label": "Lyon",
+              "composition_source": "Ain, Loire, Rhône, Saône-et-Loire"
+            }
+          ],
+          "normalized_match": true,
+          "only_map": [],
+          "only_register": []
+        },
+        {
+          "serie": "H",
+          "source_rows": [
+            {
+              "id": "CA-S08-H-11",
+              "label": "Lyon",
+              "composition_source": "Ain, Loire, Rhône, Saône-et-Loire"
+            }
+          ],
+          "normalized_match": true,
+          "only_map": [],
+          "only_register": []
+        }
+      ]
+    },
+    {
+      "academy": "Clermont-Ferrand",
+      "departments_cartographic_transcription": [
+        "Allier",
+        "Creuse",
+        "Corrèze",
+        "Puy-de-Dôme",
+        "Cantal",
+        "Haute-Loire"
+      ],
+      "series": [
+        {
+          "serie": "P",
+          "source_rows": [
+            {
+              "id": "CA-S08-P-12",
+              "label": "Clermont-Ferrand",
+              "composition_source": "Allier, Cantal, Corrèze, Creuse, Haute-Loire, Puy-de-Dôme"
+            }
+          ],
+          "normalized_match": true,
+          "only_map": [],
+          "only_register": []
+        },
+        {
+          "serie": "H",
+          "source_rows": [
+            {
+              "id": "CA-S08-H-12",
+              "label": "Clermont-Ferrand",
+              "composition_source": "Allier, Cantal, Corrèze, Creuse, Haute-Loire, Puy-de-Dôme"
+            }
+          ],
+          "normalized_match": true,
+          "only_map": [],
+          "only_register": []
+        }
+      ]
+    },
+    {
+      "academy": "Bordeaux",
+      "departments_cartographic_transcription": [
+        "Dordogne",
+        "Gironde",
+        "Lot-et-Garonne",
+        "Landes",
+        "Basses-Pyrénées"
+      ],
+      "series": [
+        {
+          "serie": "P",
+          "source_rows": [
+            {
+              "id": "CA-S08-P-13",
+              "label": "Bordeaux",
+              "composition_source": "Dordogne, Gironde, Landes, Lot-et-Garonne, Basses-Pyrénées"
+            }
+          ],
+          "normalized_match": true,
+          "only_map": [],
+          "only_register": []
+        },
+        {
+          "serie": "H",
+          "source_rows": [
+            {
+              "id": "CA-S08-H-13",
+              "label": "Bordeaux",
+              "composition_source": "Dordogne, Gironde, Landes, Lot-et-Garonne, Basses-Pyrénées"
+            }
+          ],
+          "normalized_match": true,
+          "only_map": [],
+          "only_register": []
+        }
+      ]
+    },
+    {
+      "academy": "Toulouse",
+      "departments_cartographic_transcription": [
+        "Lot",
+        "Aveyron",
+        "Tarn-et-Garonne",
+        "Tarn",
+        "Gers",
+        "Haute-Garonne",
+        "Hautes-Pyrénées",
+        "Ariège"
+      ],
+      "series": [
+        {
+          "serie": "P",
+          "source_rows": [
+            {
+              "id": "CA-S08-P-14",
+              "label": "Toulouse",
+              "composition_source": "Ariège, Aveyron, Haute-Garonne, Gers, Lot, Hautes-Pyrénées, Tarn, Tarn-et-Garonne"
+            }
+          ],
+          "normalized_match": true,
+          "only_map": [],
+          "only_register": []
+        },
+        {
+          "serie": "H",
+          "source_rows": [
+            {
+              "id": "CA-S08-H-14",
+              "label": "Toulouse",
+              "composition_source": "Ariège, Aveyron, Haute-Garonne, Gers, Lot, Hautes-Pyrénées, Tarn, Tarn-et-Garonne"
+            }
+          ],
+          "normalized_match": true,
+          "only_map": [],
+          "only_register": []
+        }
+      ]
+    },
+    {
+      "academy": "Montpellier",
+      "departments_cartographic_transcription": [
+        "Lozère",
+        "Gard",
+        "Hérault",
+        "Aude",
+        "Pyrénées-Orientales"
+      ],
+      "series": [
+        {
+          "serie": "P",
+          "source_rows": [
+            {
+              "id": "CA-S08-P-15",
+              "label": "Montpellier",
+              "composition_source": "Aude, Gard, Hérault, Lozère, Pyrénées-Orientales"
+            }
+          ],
+          "normalized_match": true,
+          "only_map": [],
+          "only_register": []
+        },
+        {
+          "serie": "H",
+          "source_rows": [
+            {
+              "id": "CA-S08-H-15",
+              "label": "Montpellier",
+              "composition_source": "Aude, Gard, Hérault, Lozère, Pyrénées-Orientales"
+            }
+          ],
+          "normalized_match": true,
+          "only_map": [],
+          "only_register": []
+        }
+      ]
+    },
+    {
+      "academy": "Grenoble",
+      "departments_cartographic_transcription": [
+        "Haute-Savoie",
+        "Savoie",
+        "Isère",
+        "Ardèche",
+        "Drôme",
+        "Hautes-Alpes"
+      ],
+      "series": [
+        {
+          "serie": "P",
+          "source_rows": [
+            {
+              "id": "CA-S08-P-16",
+              "label": "Grenoble",
+              "composition_source": "Hautes-Alpes, Ardèche, Drôme, Isère, Savoie, Haute-Savoie"
+            }
+          ],
+          "normalized_match": true,
+          "only_map": [],
+          "only_register": []
+        },
+        {
+          "serie": "H",
+          "source_rows": [
+            {
+              "id": "CA-S08-H-16",
+              "label": "Grenoble",
+              "composition_source": "Hautes-Alpes, Ardèche, Drôme, Isère, Savoie, Haute-Savoie"
+            }
+          ],
+          "normalized_match": true,
+          "only_map": [],
+          "only_register": []
+        }
+      ]
+    },
+    {
+      "academy": "Aix",
+      "departments_cartographic_transcription": [
+        "Vaucluse",
+        "Basses-Alpes",
+        "Alpes-Maritimes",
+        "Bouches-du-Rhône",
+        "Var",
+        "Corse"
+      ],
+      "series": [
+        {
+          "serie": "P",
+          "source_rows": [
+            {
+              "id": "CA-S08-P-17",
+              "label": "Aix",
+              "composition_source": "Basses-Alpes, Alpes-Maritimes, Bouches-du-Rhône, Corse, Var, Vaucluse"
+            }
+          ],
+          "normalized_match": true,
+          "only_map": [],
+          "only_register": []
+        },
+        {
+          "serie": "H",
+          "source_rows": [
+            {
+              "id": "CA-S08-H-17",
+              "label": "Aix, partie Nord",
+              "composition_source": "Basses-Alpes, Vaucluse"
+            },
+            {
+              "id": "CA-S08-H-18",
+              "label": "Aix, partie Sud",
+              "composition_source": "Alpes-Maritimes, Bouches-du-Rhône, Corse, Var"
+            }
+          ],
+          "normalized_match": true,
+          "only_map": [],
+          "only_register": []
+        }
+      ]
+    }
+  ],
+  "internal_subdivisions": [
+    {
+      "academy": "Paris",
+      "series_P": 2,
+      "series_H": 2,
+      "visual_observation": "Trait discontinu visible à l'intérieur du ressort; le rapprochement des listes s'effectue à l'échelle académique, pas une certification de chaque subdivision."
+    },
+    {
+      "academy": "Aix",
+      "series_P": 1,
+      "series_H": 2,
+      "visual_observation": "Trait discontinu visible à l'intérieur du ressort; Corse en encart rattaché à Aix. Pas d'attribution P/H déduite du seul graphisme."
+    }
+  ],
+  "limits": [
+    "Concordance des compositions à l'échelle académique, pas contrôle métrique des limites ni de leur exactitude historique.",
+    "Carte et texte réglementaire peuvent dériver du même état administratif; pas deux témoignages entièrement indépendants.",
+    "La carte ne constitue pas un inventaire de directions, postes ou nominations effectivement occupés.",
+    "Les traits discontinus ne sont pas explicitement légendés dans la reproduction; leur interprétation repose sur confrontation avec les textes.",
+    "Aucune géométrie ni autorité modifiée; original Gallia et liste des directeurs p.351-352 à collationner."
+  ],
+  "next": [
+    "Confronter les subdivisions Paris/Aix au texte original et à la liste nominative.",
+    "Reprendre CA09.5B avec l'arrêté de 1978."
+  ]
+}

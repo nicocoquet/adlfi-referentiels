@@ -1,0 +1,52 @@
+name: CA02 F05B3A2 — comparaison du cadastre de Dommerville avec IGN 2020
+on:
+  pull_request:
+    paths:
+      - 'recette/territoires/ca/comparer_ca02_dommerville_ign.py'
+      - 'recette/territoires/ca/diagnostiquer_ca02_dommerville.py'
+      - 'recette/territoires/ca/inventorier_ca02_f05b1.py'
+      - 'recette/territoires/ca/projeter_ca02_f05a.py'
+      - '.github/workflows/territoires-ca02-f05b3a2.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  diagnostic:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Installer les outils géomatiques
+        run: python3 -m pip install 'py7zr==1.0.0' 'pyshp==2.3.1' 'shapely==2.1.2' 'pyproj==3.7.2'
+      - name: Réacquérir les sources institutionnelles épinglées
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/cadastre"
+          base=https://cadastre.data.gouv.fr/data/etalab-cadastre/2026-09-01/geojson/communes/91/91016
+          for layer in communes prefixes_sections sections; do
+            name="cadastre-91016-$layer.json.gz"
+            curl --fail --location --show-error --silent --retry 4 --retry-all-errors --connect-timeout 20 --max-time 120 "$base/$name" -o "$RUNNER_TEMP/cadastre/$name"
+            gzip -t "$RUNNER_TEMP/cadastre/$name"
+          done
+          paquet=ADMIN-EXPRESS-COG_2-1__SHP__FRA_2020-11-20
+          curl --fail --location --show-error --silent --retry 8 --retry-all-errors --retry-delay 4 --connect-timeout 30 --max-time 1200 "https://data.geopf.fr/telechargement/download/ADMIN-EXPRESS-COG/$paquet/$paquet.7z" -o "$RUNNER_TEMP/$paquet.7z"
+      - name: Mesurer les relations spatiales sans correction
+        run: |
+          set -euo pipefail
+          for n in 1 2; do
+            python3 recette/territoires/ca/comparer_ca02_dommerville_ign.py --archive "$RUNNER_TEMP/ADMIN-EXPRESS-COG_2-1__SHP__FRA_2020-11-20.7z" --sources "$RUNNER_TEMP/cadastre" --output "$RUNNER_TEMP/f05b3a2-$n"
+          done
+          diff -rq "$RUNNER_TEMP/f05b3a2-1" "$RUNNER_TEMP/f05b3a2-2"
+          git diff --exit-code -- docs/
+          test -z "$(git status --porcelain -- docs/)"
+      - name: Archiver le masque candidat et les mesures
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: CA02-F05B3A2-comparaison-cadastre-IGN-NON-VALIDE
+          path: ${{ runner.temp }}/f05b3a2-1/
+          retention-days: 30
+          if-no-files-found: warn

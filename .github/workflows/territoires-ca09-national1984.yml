@@ -1,0 +1,58 @@
+name: CA09.4D — consolidation nationale 1984
+on:
+  pull_request:
+    paths:
+      - 'recette/territoires/ca/**'
+      - '.github/workflows/territoires-ca09-national1984.yml'
+      - 'scripts/recuperer_cog_2026.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  consolidation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Installer les dépendances des recettes amont
+        run: python -m pip install py7zr==1.0.0 pyshp==2.3.1 pyproj==3.7.2 shapely==2.1.2 numpy==2.5.5
+      - name: Acquérir les sources officielles contrôlées
+        shell: bash
+        run: |
+          set -euo pipefail
+          paquet=ADMIN-EXPRESS-COG_2-1__SHP__FRA_2020-11-20
+          curl --fail --location --show-error --silent --retry 8 --retry-all-errors --retry-delay 4 --connect-timeout 30 --max-time 1200 "https://data.geopf.fr/telechargement/download/ADMIN-EXPRESS-COG/$paquet/$paquet.7z" -o "$RUNNER_TEMP/ign2020.7z"
+          printf '%s  %s\n' ff7a732872a069cbc31f426b613a751cf990e80f4a98e984ecd81d9adbf0fd08 "$RUNNER_TEMP/ign2020.7z" | sha256sum --check
+          git show c378b16e8ab4c608d2f5ea63ba6ad24cd4654f07:scripts/recuperer_cog_2026.py > "$RUNNER_TEMP/recuperer_cog_2026.py"
+          python "$RUNNER_TEMP/recuperer_cog_2026.py" --sortie "$RUNNER_TEMP/cog"
+          python recette/territoires/ca/inventorier_ca09_com2025.py --output "$RUNNER_TEMP/com2025"
+      - name: Rejouer les productions amont puis la consolidation
+        shell: bash
+        run: |
+          set -euo pipefail
+          export PROJ_NETWORK=OFF
+          python -m py_compile recette/territoires/ca/consolider_ca09_regional1984.py
+          for n in 1 2; do
+            python recette/territoires/ca/projeter_ca09_regional1984.py --archive "$RUNNER_TEMP/ign2020.7z" --mouvements "$RUNNER_TEMP/cog/v_mvt_commune_2026.csv" --output "$RUNNER_TEMP/ca09-metro-$n"
+            python recette/territoires/ca/projeter_ca09_outremer1984.py --archive "$RUNNER_TEMP/ign2020.7z" --com-dir "$RUNNER_TEMP/com2025" --output "$RUNNER_TEMP/ca09-om-$n"
+            printf '%s  %s\n' cd1ffe023d3d06ba76f8f2d9aa8e2ec3a85b2ef015b56fd627834c2bc55fc718 "$RUNNER_TEMP/ca09-metro-$n/CA09-3-1984-regions-METROPOLE-apres-CANDIDAT.geojson" | sha256sum --check
+            printf '%s  %s\n' e439e6c49afa34673e69c8443c4d92c3c722024949b82fd5243fcb63288c2ed6 "$RUNNER_TEMP/ca09-om-$n/CA09-4C-regions-CANDIDAT.geojson" | sha256sum --check
+            python recette/territoires/ca/consolider_ca09_regional1984.py --metro-dir "$RUNNER_TEMP/ca09-metro-$n" --drom-dir "$RUNNER_TEMP/ca09-om-$n" --output "$RUNNER_TEMP/ca09-national-$n"
+          done
+          diff -rq "$RUNNER_TEMP/ca09-national-1" "$RUNNER_TEMP/ca09-national-2"
+          git diff --exit-code -- docs/
+          test -z "$(git status --porcelain -- docs/)"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: CA09-4D-FRANCE-1984-NON-PUBLIABLE
+          path: |
+            ${{ runner.temp }}/ca09-national-1/
+            ${{ runner.temp }}/ca09-metro-1/rapport_CA09_3B.json
+            ${{ runner.temp }}/ca09-om-1/rapport_CA09_4C.json
+          retention-days: 90

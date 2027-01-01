@@ -1,0 +1,152 @@
+[
+  {
+    "id": "CA-A32",
+    "source_id": "CA-S32",
+    "type": "cadre",
+    "date_acte": "1942-01-21",
+    "date_publication": "1942-02-14",
+    "date_effet": null,
+    "duree_nomination_ans": null,
+    "signature_statut": "signature_lue"
+  },
+  {
+    "id": "CA-A33",
+    "source_id": "CA-S33",
+    "type": "delimitation",
+    "date_acte": "1942-02-12",
+    "date_publication": "1942-02-14",
+    "date_effet": null,
+    "duree_nomination_ans": null,
+    "signature_statut": "signature_lue"
+  },
+  {
+    "id": "CA-A34",
+    "source_id": "CA-S34",
+    "type": "modification",
+    "date_acte": "1942-03-27",
+    "date_publication": "1942-03-28",
+    "date_effet": null,
+    "duree_nomination_ans": null,
+    "signature_statut": "signature_lue"
+  },
+  {
+    "id": "CA-A35",
+    "source_id": "CA-S35",
+    "type": "delegation",
+    "date_acte": "1942-03-27",
+    "date_publication": "1942-03-28",
+    "date_effet": null,
+    "duree_nomination_ans": null,
+    "signature_statut": "notice_sans_signature_individuelle_relevee"
+  },
+  {
+    "id": "CA-A36",
+    "source_id": "CA-S36",
+    "type": "nomination",
+    "date_acte": "1942-03-27",
+    "date_publication": "1942-03-28",
+    "date_effet": null,
+    "duree_nomination_ans": null,
+    "signature_statut": "signature_lue"
+  },
+  {
+    "id": "CA-A16",
+    "source_id": "CA-S16",
+    "type": "cadre",
+    "date_acte": "1945-09-13",
+    "date_publication": "1945-09-14",
+    "date_effet": null,
+    "duree_nomination_ans": null,
+    "signature_statut": "signature_lue"
+  },
+  {
+    "id": "CA-A19",
+    "source_id": "CA-S19",
+    "type": "delimitation",
+    "date_acte": "1945-12-14",
+    "date_publication": "1946-02-01",
+    "date_effet": null,
+    "duree_nomination_ans": null,
+    "signature_statut": "signature_lue"
+  },
+  {
+    "id": "CA-A20",
+    "source_id": "CA-S20",
+    "type": "nomination",
+    "date_acte": "1945-12-14",
+    "date_publication": "1946-02-01",
+    "date_effet": null,
+    "duree_nomination_ans": null,
+    "signature_statut": "signature_lue"
+  },
+  {
+    "id": "CA-A21",
+    "source_id": "CA-S21",
+    "type": "nomination_et_delegation",
+    "date_acte": "1946-01-08",
+    "date_publication": "1946-02-01",
+    "date_effet": null,
+    "duree_nomination_ans": null,
+    "signature_statut": "signature_lue"
+  },
+  {
+    "id": "CA-A22",
+    "source_id": "CA-S22",
+    "type": "modification",
+    "date_acte": "1946-11-19",
+    "date_publication": "1946-12-07",
+    "date_effet": null,
+    "duree_nomination_ans": null,
+    "signature_statut": "signature_lue"
+  },
+  {
+    "id": "CA-A08",
+    "source_id": "CA-S08",
+    "type": "delimitation",
+    "date_acte": "1957-02-08",
+    "date_publication": "1957-03-05",
+    "date_effet": null,
+    "duree_nomination_ans": null,
+    "signature_statut": "hors_extrait"
+  },
+  {
+    "id": "CA-A09",
+    "source_id": "CA-S09",
+    "type": "nomination",
+    "date_acte": "1957-03-22",
+    "date_publication": "1957-04-02",
+    "date_effet": null,
+    "duree_nomination_ans": 4,
+    "signature_statut": "hors_extrait"
+  },
+  {
+    "id": "CA-A15",
+    "source_id": "CA-S15",
+    "type": "delimitation",
+    "date_acte": "1965-01-11",
+    "date_publication": "1965-01-21",
+    "date_effet": null,
+    "duree_nomination_ans": null,
+    "signature_statut": "signature_lue"
+  },
+  {
+    "id": "CA-A37",
+    "source_id": "CA-S37",
+    "type": "nomination",
+    "date_acte": "1965-02-11",
+    "date_publication": "1965-03-12",
+    "date_effet": "1965-01-01",
+    "duree_nomination_ans": 4,
+    "signature_statut": "notice_sans_signature_individuelle_relevee"
+  },
+  {
+    "id": "CA-A38",
+    "source_id": "CA-S38",
+    "type": "alignement_regional",
+    "date_acte": "1984-11-20",
+    "date_publication": "1984-11-24",
+    "date_effet": null,
+    "duree_nomination_ans": null,
+    "signature_statut": "signature_lue"
+  }
+]

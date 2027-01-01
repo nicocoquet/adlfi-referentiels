@@ -1,0 +1,122 @@
+[
+  {
+    "source_id": "CA-S08",
+    "champ": "rubrique",
+    "valeur": "Ministère de l’Éducation nationale, de la Jeunesse et des Sports",
+    "statut": "proposition_non_appliquee",
+    "id": "CA-COR-001",
+    "origine": "vuNCv2",
+    "decision": "proposition conservée à collationner",
+    "applique": false
+  },
+  {
+    "source_id": "CA-S09",
+    "champ": "rubrique",
+    "valeur": "Ministère de l’Éducation nationale, de la Jeunesse et des Sports",
+    "statut": "proposition_non_appliquee",
+    "id": "CA-COR-002",
+    "origine": "vuNCv2",
+    "decision": "proposition conservée à collationner",
+    "applique": false
+  },
+  {
+    "source_id": "CA-S08",
+    "champ": "signature_statut",
+    "valeur": "non_reproduite_selon_editeur",
+    "statut": "proposition_non_appliquee",
+    "id": "CA-COR-003",
+    "origine": "vuNCv2",
+    "decision": "confirmé CA04.3",
+    "applique": true
+  },
+  {
+    "source_id": "CA-S09",
+    "champ": "signature_statut",
+    "valeur": "non_reproduite_selon_editeur",
+    "statut": "proposition_non_appliquee",
+    "id": "CA-COR-004",
+    "origine": "vuNCv2",
+    "decision": "confirmé CA04.3",
+    "applique": true
+  },
+  {
+    "source_id": "CA-S22",
+    "champ": "rubrique",
+    "valeur": "Ministère de l’Éducation nationale",
+    "statut": "proposition_non_appliquee",
+    "id": "CA-COR-005",
+    "origine": "vuNCv2",
+    "decision": "proposition conservée à collationner",
+    "applique": false
+  },
+  {
+    "source_id": "CA-S32",
+    "champ": "numero_publication",
+    "valeur": "39",
+    "statut": "proposition_non_appliquee",
+    "id": "CA-COR-006",
+    "origine": "vuNCv2",
+    "decision": "retenu avec provenance éditoriale ; numéro non relu sur couverture",
+    "applique": true
+  },
+  {
+    "source_id": "CA-S33",
+    "champ": "numero_publication",
+    "valeur": "39",
+    "statut": "proposition_non_appliquee",
+    "id": "CA-COR-007",
+    "origine": "vuNCv2",
+    "decision": "retenu avec provenance éditoriale ; numéro non relu sur couverture",
+    "applique": true
+  },
+  {
+    "source_id": "CA-S34",
+    "champ": "numero_publication",
+    "valeur": "75",
+    "statut": "proposition_non_appliquee",
+    "id": "CA-COR-008",
+    "origine": "vuNCv2",
+    "decision": "retenu avec provenance éditoriale ; numéro non relu sur couverture",
+    "applique": true
+  },
+  {
+    "source_id": "CA-S35",
+    "champ": "numero_publication",
+    "valeur": "75",
+    "statut": "proposition_non_appliquee",
+    "id": "CA-COR-009",
+    "origine": "vuNCv2",
+    "decision": "retenu avec provenance éditoriale ; numéro non relu sur couverture",
+    "applique": true
+  },
+  {
+    "source_id": "CA-S36",
+    "champ": "numero_publication",
+    "valeur": "75",
+    "statut": "proposition_non_appliquee",
+    "id": "CA-COR-010",
+    "origine": "vuNCv2",
+    "decision": "retenu avec provenance éditoriale ; numéro non relu sur couverture",
+    "applique": true
+  },
+  {
+    "source_id": "CA-S37",
+    "champ": "numero_publication",
+    "valeur": "60",
+    "statut": "proposition_non_appliquee",
+    "id": "CA-COR-011",
+    "origine": "vuNCv2",
+    "decision": "retenu avec provenance éditoriale ; numéro non relu sur couverture",
+    "applique": true
+  },
+  {
+    "source_id": "CA-S38",
+    "champ": "numero_publication",
+    "valeur": "275",
+    "statut": "proposition_non_appliquee",
+    "id": "CA-COR-012",
+    "origine": "vuNCv2",
+    "decision": "retenu avec provenance éditoriale ; numéro non relu sur couverture",
+    "applique": true
+  }
+]

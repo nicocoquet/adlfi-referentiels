@@ -1,0 +1,37 @@
+name: CA09.4B — inventaire ultramarin IGN 2020
+on:
+  pull_request:
+    paths:
+      - 'recette/territoires/ca/inventorier_ca09_outremer1984.py'
+      - '.github/workflows/territoires-ca09-outremer1984.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -m pip install 'py7zr==1.0.0' 'pyshp==2.3.1' 'shapely==2.1.2' 'pyproj==3.7.2'
+      - name: Acquisition et inventaire reproductible
+        run: |
+          set -euo pipefail
+          paquet=ADMIN-EXPRESS-COG_2-1__SHP__FRA_2020-11-20
+          curl --fail --location --show-error --silent --retry 8 --retry-all-errors --retry-delay 4 --connect-timeout 30 --max-time 1200 "https://data.geopf.fr/telechargement/download/ADMIN-EXPRESS-COG/$paquet/$paquet.7z" -o "$RUNNER_TEMP/$paquet.7z"
+          for n in 1 2; do
+            python3 recette/territoires/ca/inventorier_ca09_outremer1984.py --archive "$RUNNER_TEMP/$paquet.7z" --output "$RUNNER_TEMP/ca09-outremer-$n"
+          done
+          diff -r "$RUNNER_TEMP/ca09-outremer-1" "$RUNNER_TEMP/ca09-outremer-2"
+          git diff --exit-code -- docs/
+          test -z "$(git status --porcelain -- docs/)"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: CA09-4B-inventaire-NON-PUBLIABLE
+          path: ${{ runner.temp }}/ca09-outremer-1/
+          if-no-files-found: warn
+          retention-days: 30

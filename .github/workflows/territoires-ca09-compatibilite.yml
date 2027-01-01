@@ -1,0 +1,42 @@
+name: CA09.4B.5 — compatibilité Guadeloupe 1984
+on:
+  pull_request:
+    paths:
+      - 'recette/territoires/ca/controler_ca09_compatibilite.py'
+      - 'recette/territoires/ca/inventorier_ca09_com2025.py'
+      - 'recette/territoires/ca/inventorier_ca09_outremer1984.py'
+      - '.github/workflows/territoires-ca09-compatibilite.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compatibilite:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install py7zr==1.0.0 pyshp==2.3.1 pyproj==3.7.2 shapely==2.1.2
+      - name: Acquérir les sources et rejouer le diagnostic
+        shell: bash
+        run: |
+          set -euo pipefail
+          export PROJ_NETWORK=OFF
+          paquet=ADMIN-EXPRESS-COG_2-1__SHP__FRA_2020-11-20
+          curl --fail --location --show-error --silent --retry 3 --connect-timeout 30 --max-time 600 "https://data.geopf.fr/telechargement/download/ADMIN-EXPRESS-COG/$paquet/$paquet.7z" -o "$RUNNER_TEMP/ign2020.7z"
+          printf '%s  %s\n' ff7a732872a069cbc31f426b613a751cf990e80f4a98e984ecd81d9adbf0fd08 "$RUNNER_TEMP/ign2020.7z" | sha256sum --check
+          python -m py_compile recette/territoires/ca/controler_ca09_compatibilite.py
+          python recette/territoires/ca/inventorier_ca09_com2025.py --output "$RUNNER_TEMP/com2025"
+          for n in 1 2; do
+            python recette/territoires/ca/controler_ca09_compatibilite.py --archive "$RUNNER_TEMP/ign2020.7z" --com-dir "$RUNNER_TEMP/com2025" --output "$RUNNER_TEMP/ca09-4b5-$n"
+          done
+          diff -rq "$RUNNER_TEMP/ca09-4b5-1" "$RUNNER_TEMP/ca09-4b5-2"
+          git diff --exit-code -- docs/
+          test -z "$(git status --porcelain -- docs/)"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: CA09-4B5-COMPATIBILITE-NON-PUBLIABLE
+          path: ${{ runner.temp }}/ca09-4b5-1/

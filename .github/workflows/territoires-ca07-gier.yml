@@ -1,0 +1,34 @@
+name: CA07.2A — acquisition hydrographique et historique du Gier
+on:
+  pull_request:
+    paths:
+      - 'recette/territoires/ca/acquerir_ca07_gier.py'
+      - 'recette/territoires/ca/acquerir_ca04_clavieres_reperes.py'
+      - '.github/workflows/territoires-ca07-gier.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  acquisition:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Dépendances
+        run: python3 -m pip install 'pyproj==3.7.2' 'Pillow==11.3.0'
+      - name: Acquisition de références IGN sans reconstruction
+        run: |
+          set -euo pipefail
+          python3 recette/territoires/ca/acquerir_ca07_gier.py --output "$RUNNER_TEMP/ca07-gier"
+          git diff --exit-code -- docs/
+          test -z "$(git status --porcelain -- docs/)"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: CA07-2A-Gier-sources-A-INSPECTER
+          path: ${{ runner.temp }}/ca07-gier/
+          if-no-files-found: warn
+          retention-days: 30

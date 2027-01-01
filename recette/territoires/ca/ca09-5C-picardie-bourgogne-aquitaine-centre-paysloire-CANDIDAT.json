@@ -1,0 +1,231 @@
+{
+  "schema": "adlfi.ca.ca09.institutions.regional-complement.v1",
+  "status": "DOCUMENTATION_CANDIDATE_NON_PUBLIABLE",
+  "publication_authorized": false,
+  "sources": [
+    {
+      "id": "CA09-5-D34",
+      "author": "Jean-Claude Blanchet",
+      "title": "Autopsie archéologique d'une région (2) : la Picardie",
+      "journal": "Les Nouvelles de l'archéologie",
+      "number": 30,
+      "year": 1988,
+      "pages": "31-48",
+      "locator": "p.31, I",
+      "doi": "10.3406/nda.1988.2197",
+      "uri": "https://www.persee.fr/doc/nda_0242-7702_1988_num_30_1_2197",
+      "qualification": "TEMOIGNAGE_CONTEMPORAIN_TEXTE_INDEXE_P31_CONSULTE_FACSIMILE_NON_COLLATIONNE",
+      "note": "Titre normalisé d'après texte de la page, notice Persée OCR fautive."
+    },
+    {
+      "id": "CA09-5-D35",
+      "title": "Bilan scientifique de la région Bourgogne : 1991",
+      "publisher": "DRAC Bourgogne, SRA",
+      "year": 1992,
+      "reference_year": 1991,
+      "locator": "p.7-16, transcription du bilan",
+      "isbn": "978-2-11-087041-4",
+      "catalogue": "https://pmb.culture.fr/opac/index.php?id=5316&lvl=notice_display",
+      "consulted_copy": "https://miroir.mrugala.net/Arisitum/sra/bourg91.htm",
+      "qualification": "TEXTE_ADMINISTRATIF_CONTEMPORAIN_TRANSCRIPTION_TIERS_FACSIMILE_NON_ACQUIS"
+    },
+    {
+      "id": "CA09-5-D36",
+      "title": "Interview de Jean-Paul Thevenot, premier directeur de l’unité",
+      "publication": "ARTEHIS, 30 ans d'histoireS",
+      "locator": "p.15",
+      "pdf_page": 15,
+      "uri": "https://artehis.u-bourgogne.fr/wp-content/uploads/2022/05/ARTEHIS-30ans-web.pdf",
+      "qualification": "TEMOIGNAGE_RETROSPECTIF_PDF_EDITEUR_PAGE_COLLATIONNEE",
+      "year": null
+    },
+    {
+      "id": "CA09-5-D37",
+      "title": "Bilan scientifique 1992, Aquitaine",
+      "publisher": "DRAC Aquitaine, SRA",
+      "reference_year": 1992,
+      "locator": "p.10, Bilan et orientation de la recherche archéologique",
+      "pdf_page": 12,
+      "uri": "https://www.culture.gouv.fr/content/download/179382/file/BSR_DRAC_AQ_1992.pdf?inLanguage=fre-FR",
+      "qualification": "TEXTE_PDF_OFFICIEL_CONSULTE_IMAGE_NON_ACCESSIBLE",
+      "note": "La fusion figure parmi les transformations évoquées dans le bilan 1992; ne date pas explicitement la décision."
+    },
+    {
+      "id": "CA09-5-D38",
+      "title": "Historique du LARA",
+      "publisher": "Nantes Université",
+      "uri": "https://lara.univ-nantes.fr/presentation/historique",
+      "qualification": "NOTICE_INSTITUTIONNELLE_RETROSPECTIVE_HTML_CONSULTEE"
+    },
+    {
+      "id": "CA09-5-D39",
+      "title": "Bilan scientifique de la région Centre : 1991",
+      "year": 1992,
+      "reference_year": 1991,
+      "isbn": "978-2-11-087043-8",
+      "uri": "https://pmb.culture.fr/opac/index.php?id=5303&lvl=notice_display",
+      "qualification": "NOTICE_CATALOGUE_SEULE"
+    },
+    {
+      "id": "CA09-5-D40",
+      "title": "Bilan scientifique de la région Pays de la Loire, série 1991-2011",
+      "issn": "1240-8581",
+      "uri": "https://catalogue.bnf.fr/ark:/12148/cb36595453t",
+      "qualification": "NOTICE_CATALOGUE_SERIE_SEULE"
+    }
+  ],
+  "assertions": [
+    {
+      "id": "CA09-5-A35",
+      "region": "CA09-REG-02",
+      "type": "REGROUPEMENT_MATERIEL_PROGRESSIF",
+      "source": "CA09-5-D34",
+      "start_year": 1978,
+      "exact_date": null,
+      "note": "Regroupement progressif des deux directions dans les locaux d'Amiens; ni fusion ni date d'intégration administrative déduites."
+    },
+    {
+      "id": "CA09-5-A36",
+      "region": "CA09-REG-02",
+      "type": "REUNION_EFFECTIVE_P_H_ATTESTEE",
+      "source": "CA09-5-D34",
+      "date": "1984-10",
+      "date_precision": "MONTH",
+      "exact_day": null,
+      "qualification": "TEMOIGNAGE_CONTEMPORAIN_TEXTE_INDEXE",
+      "note": "Fusion opérée par Jean-Luc Massy après le départ de Roger Agache; antérieure au décret de novembre 1984, pas de causalité déduite."
+    },
+    {
+      "id": "CA09-5-A37",
+      "region": "CA09-REG-02",
+      "type": "PRISE_FONCTION_DIRECTION_UNIQUE",
+      "source": "CA09-5-D34",
+      "date": "1985-01-01",
+      "person_name": "Jean-Claude Blanchet",
+      "note": "Date rapportée par le titulaire, non arrêté de nomination."
+    },
+    {
+      "id": "CA09-5-A38",
+      "region": "CA09-REG-17",
+      "type": "REUNION_EFFECTIVE_P_H_ATTESTEE",
+      "year": 1991,
+      "source": "CA09-5-D35",
+      "corroborating_sources": [
+        "CA09-5-D36"
+      ],
+      "qualification": "BILAN_CONTEMPORAIN_TRANSCRIT_ET_TEMOIGNAGE_RETROSPECTIF",
+      "exact_date": null
+    },
+    {
+      "id": "CA09-5-A39",
+      "region": "CA09-REG-11",
+      "type": "SERVICE_UNIFIE_ATTESTE_AU_PLUS_TARD",
+      "terminus_ante_quem_year": 1992,
+      "source": "CA09-5-D37",
+      "fusion_effective_exact": null,
+      "note": "Le bilan décrit la réorganisation et les effets de la fusion; année de décision non déduite."
+    },
+    {
+      "id": "CA09-5-A40",
+      "region": "CA09-REG-08",
+      "type": "FIN_FONCTION_P_RAPPORTEE",
+      "year": 1989,
+      "person_name": "Jean L'Helgouac'h",
+      "source": "CA09-5-D38",
+      "note": "Fin de fonction, aucune fusion déduite."
+    }
+  ],
+  "director_observations": [
+    {
+      "id": "CA09-5-A41",
+      "region": "CA09-REG-11",
+      "type": "NOMS_DISTINCTS",
+      "source": "CA09-5-D17",
+      "bibliographic_year": 1986,
+      "reference_date": null,
+      "page": 497,
+      "name_P": "Jean-Philippe Rigaud",
+      "name_H": "Pierre Garmy",
+      "qualification": "EXTRAIT_INDEXE_FACSIMILE_NON_COLLATIONNE",
+      "fusion_effective_date": null
+    },
+    {
+      "id": "CA09-5-A42",
+      "region": "CA09-REG-17",
+      "type": "NOMS_DISTINCTS",
+      "source": "CA09-5-D17",
+      "bibliographic_year": 1986,
+      "reference_date": null,
+      "page": 497,
+      "name_P": "Jean-Paul Thevenot",
+      "name_H": "Henri Gaillard de Sémainville",
+      "qualification": "EXTRAIT_INDEXE_FACSIMILE_NON_COLLATIONNE",
+      "fusion_effective_date": null
+    },
+    {
+      "id": "CA09-5-A43",
+      "region": "CA09-REG-04",
+      "type": "NOMS_DISTINCTS",
+      "source": "CA09-5-D17",
+      "bibliographic_year": 1986,
+      "reference_date": null,
+      "page": null,
+      "name_P": "Jackie Despriée",
+      "name_H": "Alain Ferdière",
+      "qualification": "EXTRAIT_INDEXE_FACSIMILE_NON_COLLATIONNE",
+      "fusion_effective_date": null
+    },
+    {
+      "id": "CA09-5-A44",
+      "region": "CA09-REG-08",
+      "type": "NOMS_DISTINCTS",
+      "source": "CA09-5-D17",
+      "bibliographic_year": 1986,
+      "reference_date": null,
+      "page": 498,
+      "name_P": "Jean L'Helgouach",
+      "name_H": "Gérard Aubin",
+      "qualification": "EXTRAIT_INDEXE_FACSIMILE_NON_COLLATIONNE",
+      "fusion_effective_date": null
+    }
+  ],
+  "lacunes": [
+    {
+      "source": "CA09-5-D34",
+      "document": "Blanchet, 1988, p.31 (et fig.1 pour effectifs)",
+      "status": "TEXTE_INDEXE_DISPONIBLE_FACSIMILE_NON_COLLATIONNE",
+      "blocking": false
+    },
+    {
+      "source": "CA09-5-D35",
+      "document": "BSR Bourgogne 1991, p.7-16",
+      "status": "TRANSCRIPTION_DISPONIBLE_ORIGINAL_A_ACQUERIR",
+      "blocking": false
+    },
+    {
+      "source": "CA09-5-D37",
+      "document": "BSR Aquitaine 1992, p.10",
+      "status": "PDF_TEXTE_DISPONIBLE_COLLATION_VISUELLE_ECHOUEE",
+      "blocking": false
+    },
+    {
+      "source": "CA09-5-D39",
+      "document": "BSR Centre 1991, introduction et bilan général",
+      "status": "NON_ACQUIS",
+      "blocking": false
+    },
+    {
+      "source": "CA09-5-D40",
+      "document": "BSR Pays de la Loire 1991, introduction et bilan général",
+      "status": "NON_ACQUIS",
+      "blocking": false
+    }
+  ],
+  "limits": [
+    "Pas de date d'effet déduite de l'année bibliographique.",
+    "Pas de fusion en 1992 inférée automatiquement pour Aquitaine.",
+    "Pas de date de fusion attribuée au Centre ni aux Pays de la Loire.",
+    "Sources déjà consignées et lacunes précédentes conservées.",
+    "Aucune modification de la matrice initiale, des autorités, des géométries ou des données publiques."
+  ]
+}

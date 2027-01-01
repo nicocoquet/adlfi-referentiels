@@ -1,0 +1,222 @@
+{
+  "schema": "adlfi.ca.ca09.institutions.regional-complement.v1",
+  "status": "DOCUMENTATION_CANDIDATE_NON_PUBLIABLE",
+  "publication_authorized": false,
+  "region_reference": {
+    "path": "recette/territoires/ca/ca09-regionalisation-1984-CANDIDAT.json",
+    "commit": "56313ee07c32b68fa41cfe4b9eef8fb4c05eb04f",
+    "blob": "9b42442f17cd604210b02f262d7216f5863edc1e"
+  },
+  "sources": [
+    {
+      "id": "CA09-5-D41",
+      "title": "Bilan scientifique 1991, Poitou-Charentes",
+      "uri": "https://www.culture.gouv.fr/content/download/133804/file/BSR%20Poitou-Charentes%201991.pdf",
+      "reference_year": 1991,
+      "locator": "p.11 (PDF p.11)",
+      "qualification": "FACSIMILE_PAGE_11_COLLATIONNE",
+      "note": "Rédaction postérieure à fin 1992, mention explicite des journées de novembre 1991."
+    },
+    {
+      "id": "CA09-5-D42",
+      "title": "Bulletin de liaison de l'Association française d'archéologie mérovingienne",
+      "number": 13,
+      "year": 1989,
+      "uri": "https://afamassociation.fr/wp-content/uploads/2021/08/BAFAM-1989-13.pdf",
+      "locator": "p.2 et 7 (PDF p.3 et 7)",
+      "qualification": "FACSIMILE_PAGES_2_ET_7_COLLATIONNE",
+      "note": "Programme des journées du 5 au 8 octobre 1989; préface de Patrick Périn."
+    },
+    {
+      "id": "CA09-5-D43",
+      "title": "30 ans d'archéologie en Auvergne : exposition, Villeneuve-Lembron",
+      "year": 1990,
+      "extent": "32 p.",
+      "uri": "https://pmb.culture.fr/opac/index.php?lvl=notice_display&id=4691",
+      "qualification": "NOTICE_CATALOGUE_DRAC_SEULE",
+      "note": "Collectivité auteur et éditeur portent une dénomination commune P/H; document original non acquis."
+    },
+    {
+      "id": "CA09-5-D44",
+      "title": "Jacques Lasfargues",
+      "publisher": "Wikipédia",
+      "uri": "https://fr.wikipedia.org/w/index.php?title=Jacques_Lasfargues&oldid=235179300",
+      "locator": "Carrière, note 9",
+      "qualification": "PISTE_SECONDAIRE_NON_VALIDEE",
+      "note": "Date 1989 attribuée à une source de presse non accessible."
+    },
+    {
+      "id": "CA09-5-D45",
+      "author": "Étienne Combier",
+      "title": "Jacques Lasfargues, l’un des pères de l’archéologie préventive, est décédé",
+      "publisher": "Tribune de Lyon",
+      "date_publication": "2022-12-28",
+      "uri": "https://tribunedelyon.fr/societe/jacques-lasfargues-lun-des-peres-de-larcheologie-preventive-est-decede/",
+      "qualification": "REFERENCE_CITEE_D44_ACCES_ECHOUE"
+    },
+    {
+      "id": "CA09-5-D46",
+      "title": "Bilan scientifique 2014, Midi-Pyrénées",
+      "author": "Michel Barrère (avant-propos)",
+      "reference_year": 2014,
+      "uri": "https://www.culture.gouv.fr/content/download/143773/file/BSR%20Midi-Pyr%C3%A9n%C3%A9es%202014%20BD.pdf",
+      "locator": "Avant-propos, p.10-11",
+      "qualification": "TEXTE_PDF_CONSULTE_CAPTURE_ECHOUEE",
+      "note": "Rédigé autour de la transition 2015-2016; rapprochement général de la fusion P/H avec le lancement des BSR, il y a environ 25 ans."
+    },
+    {
+      "id": "CA09-5-D47",
+      "authors": [
+        "Oscar Hernandez",
+        "Patrick Léger",
+        "Dominique Vuaillat"
+      ],
+      "title": "Le Limousin à l'âge du Bronze - Recensement synthétique des découvertes et première approche métallogénique",
+      "journal": "Revue archéologique du Centre de la France",
+      "volume": "28-1",
+      "year": 1989,
+      "pages": "55-76",
+      "locator": "p.55, affiliation ***",
+      "doi": "10.3406/racf.1989.2579",
+      "uri": "https://www.persee.fr/doc/racf_0220-6617_1989_num_28_1_2579",
+      "qualification": "TEXTE_PAGE_55_CONSULTE_IMAGE_NON_COLLATIONNEE"
+    },
+    {
+      "id": "CA09-5-D48",
+      "author": "Jean-Pierre Daugas",
+      "title": "La circonscription des antiquités de Lyon et l'émergence de l'archéologie préventive",
+      "journal": "Cahiers scientifiques du Muséum d'histoire naturelle de Lyon",
+      "volume": "hors-série 3",
+      "year": 2005,
+      "pages": "21-31",
+      "uri": "https://www.persee.fr/doc/mhnly_1762-8024_2005_act_3_1_1419",
+      "qualification": "PAGE_21_CONSULTEE_RESTE_NON_COLLATIONNE",
+      "note": "Ancien CRA Rhône-Alpes; article utile pour le contexte administratif."
+    },
+    {
+      "id": "CA09-5-D49",
+      "title": "Bilan scientifique 1991, Midi-Pyrénées",
+      "uri": "https://www.culture.gouv.fr/Media/Regions/Drac-Occitanie/Files/Doc-Ressources-documentaires/Doc-Publications/Doc-BSR/BSR-Midi-Pyrenees-1991",
+      "qualification": "LIEN_CATALOGUE_OFFICIEL_ACCES_ECHOUE"
+    }
+  ],
+  "assertions": [
+    {
+      "id": "CA09-5-A45",
+      "region": "CA09-REG-09",
+      "source": "CA09-5-D41",
+      "type": "ACTIVITE_SERVICE_REGIONAL_RAPPORTEE",
+      "date": "1991-11",
+      "note": "Le bilan évoque la participation de l'équipe du service régional aux journées de réflexion. Dénomination rétrospective possible; ne prouve pas une date d'effet.",
+      "region_label": "Poitou-Charentes",
+      "fusion_effective_date": null,
+      "authority_id": null
+    },
+    {
+      "id": "CA09-5-A46",
+      "region": "CA09-REG-09",
+      "source": "CA09-5-D42",
+      "type": "DENOMINATION_COMMUNE_ATTESTEE",
+      "year": 1989,
+      "locator": "p.2",
+      "label": "Direction des Antiquités préhistoriques et historiques de Poitou-Charentes",
+      "note": "Organisateur des journées d'octobre 1989.",
+      "region_label": "Poitou-Charentes",
+      "fusion_effective_date": null,
+      "authority_id": null
+    },
+    {
+      "id": "CA09-5-A47",
+      "region": "CA09-REG-09",
+      "source": "CA09-5-D42",
+      "type": "DENOMINATION_SPECIALISEE_ET_FONCTION_ATTESTEES",
+      "year": 1989,
+      "locator": "p.7",
+      "label": "Direction des Antiquités historiques de Poitou-Charentes",
+      "person_name": "Jean-Claude Papinot",
+      "note": "Coexistence avec A46 dans le même bulletin. Pas de succession chronologique entre les deux formes ni fusion déduite.",
+      "region_label": "Poitou-Charentes",
+      "fusion_effective_date": null,
+      "authority_id": null
+    },
+    {
+      "id": "CA09-5-A48",
+      "region": "CA09-REG-18",
+      "source": "CA09-5-D43",
+      "type": "DENOMINATION_COMMUNE_CATALOGUE",
+      "year": 1990,
+      "note": "Notice bibliographique institutionnelle, page de titre originale à vérifier.",
+      "region_label": "Auvergne",
+      "fusion_effective_date": null,
+      "authority_id": null
+    },
+    {
+      "id": "CA09-5-A49",
+      "region": "CA09-REG-19",
+      "source": "CA09-5-D44",
+      "type": "PISTE_FUSION_NON_VALIDEE",
+      "reported_year": 1989,
+      "qualification": "PISTE_SECONDAIRE_NON_VALIDEE",
+      "note": "Aucun ajout à la chronologie de fusion validée.",
+      "region_label": "Rhône-Alpes",
+      "fusion_effective_date": null,
+      "authority_id": null
+    },
+    {
+      "id": "CA09-5-A50",
+      "region": "CA09-REG-12",
+      "source": "CA09-5-D46",
+      "type": "REFORME_NATIONALE_RAPPELEE_DANS_BSR_REGIONAL",
+      "reported_period": "vers 1991",
+      "note": "Rappel général, pas date de fusion locale.",
+      "region_label": "Midi-Pyrénées",
+      "fusion_effective_date": null,
+      "authority_id": null
+    },
+    {
+      "id": "CA09-5-A51",
+      "region": "CA09-REG-10",
+      "source": "CA09-5-D47",
+      "type": "FONCTION_P_ATTESTEE_EN_PUBLICATION",
+      "bibliographic_year": 1989,
+      "person_name": "Dominique Vuaillat",
+      "note": "Affiliation imprimée; date exacte de référence non connue.",
+      "region_label": "Limousin",
+      "fusion_effective_date": null,
+      "authority_id": null
+    }
+  ],
+  "lacunes": [
+    {
+      "source": "CA09-5-D43",
+      "document": "30 ans d'archéologie en Auvergne (1990), couverture, page de titre, éventuel avant-propos",
+      "blocking": false
+    },
+    {
+      "source": "CA09-5-D49",
+      "document": "BSR Midi-Pyrénées 1991, avant-propos, bilan général et organigramme",
+      "blocking": false
+    },
+    {
+      "source": "CA09-5-D48",
+      "document": "Daugas 2005, p.21-31",
+      "blocking": false
+    },
+    {
+      "document": "BSR Rhône-Alpes 1991, avant-propos et bilan général",
+      "catalogue": "https://www.culture.gouv.fr/regions/drac-auvergne-rhone-alpes/Documentation/publications-de-la-drac-auvergne-rhone-alpes/archeologie-bilans-scientifiques-en-auvergne-rhone-alpes",
+      "blocking": false
+    },
+    {
+      "document": "BSR Limousin 1991, avant-propos et bilan général",
+      "catalogue": "https://www.culture.gouv.fr/regions/drac-nouvelle-aquitaine/patrimoines-et-architecture-a-la-drac-nouvelle-aquitaine/l-archeologie-a-la-drac-nouvelle-aquitaine/les-bilans-scientifiques-regionaux-de-l-archeologie-en-nouvelle-aquitaine/bilans-scientifiques-regionaux-limousin-2005-2015",
+      "blocking": false
+    }
+  ],
+  "limits": [
+    "Dates bibliographiques et fonctions attestées distinctes des dates effectives.",
+    "Aucune date de fusion ajoutée pour ces cinq régions.",
+    "Les pages non collationnées sont identifiées explicitement.",
+    "Aucune autorité ni géométrie modifiée."
+  ]
+}

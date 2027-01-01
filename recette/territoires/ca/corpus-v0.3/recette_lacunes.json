@@ -1,0 +1,80 @@
+[
+  {
+    "id": "GAP-01",
+    "statut": "complement_propose",
+    "source": "CA-S08",
+    "analyse": "Rubrique Ministère de l’Éducation nationale, de la Jeunesse et des Sports ; signature non reproduite selon le retour ; titre Délimitation, à collationner."
+  },
+  {
+    "id": "GAP-02",
+    "statut": "complement_propose",
+    "source": "CA-S09",
+    "analyse": "Notice sans titre autonome ; même rubrique ; signature non reproduite selon le retour."
+  },
+  {
+    "id": "GAP-03",
+    "statut": "non_retrouve",
+    "source": null,
+    "analyse": "Recherche Picard infructueuse conservée."
+  },
+  {
+    "id": "GAP-04",
+    "statut": "acte_distinct",
+    "source": "CA-S16",
+    "analyse": "Retour relatif au décret 45-2098 déjà enregistré, non à l’ordonnance 45-2092 ; piste JORF 14 septembre 1945 n°216 p.5750 (https://zenodo.org/records/6384649)."
+  },
+  {
+    "id": "GAP-05",
+    "statut": "nouvel_acte",
+    "source": "CA-S39",
+    "analyse": "Loi 1941, fac-similé à joindre."
+  },
+  {
+    "id": "GAP-06",
+    "statut": "nouvel_acte_recherche_ouverte",
+    "source": "CA-S40",
+    "analyse": "Décret 1960 ; annexes, rectificatif du 11 juin 1960 et modifications applicables en 1984 à qualifier."
+  },
+  {
+    "id": "GAP-07",
+    "statut": "recherche_ciblee",
+    "source": null,
+    "analyse": "Décrets 77-115 du 3 février 1977, 77-1515 du 27 décembre 1977, circulaire 9 mars 1978 ; divergence entre récits 1982 et 1991. Aucune fusion nationale en 1982 présumée."
+  },
+  {
+    "id": "GAP-08",
+    "statut": "texte_initial_numerique_verifie",
+    "source": "CA-S41",
+    "analyse": "Art.3 abrogation 45-2098 modifié ; art.2 maintien indemnitaire transitoire d’un an à compter de publication ; fac-similé encore à joindre."
+  },
+  {
+    "id": "GAP-09",
+    "statut": "complement_propose",
+    "source": "CA-S32 / 33 / 34 / 35 / 36 / 37 / 38",
+    "analyse": "N°39 (14 février 1942), 75 (28 mars 1942), 60 (12 mars 1965), 275 (24 novembre 1984)."
+  },
+  {
+    "id": "GAP-10",
+    "statut": "partiel",
+    "source": "CA-S22",
+    "analyse": "Rubrique Éducation nationale ; rectificatifs non apportés."
+  },
+  {
+    "id": "GAP-11",
+    "statut": "partiel",
+    "source": "CA-S34 / 35 / 36",
+    "analyse": "Titres et rubrique précisés ; divergence du visa 21 janvier / dispositif 12 février non levée."
+  },
+  {
+    "id": "GAP-12",
+    "statut": "deux_actes_proposes",
+    "source": "CA-S42 / CA-S43",
+    "analyse": "Dates d’effet rapportées 1er janvier 1962 ; pages et dispositif à collationner."
+  },
+  {
+    "id": "GAP-13",
+    "statut": "nouvel_acte",
+    "source": "CA-S44",
+    "analyse": "Décret CSRA 1978 ; fac-similé à joindre."
+  }
+]

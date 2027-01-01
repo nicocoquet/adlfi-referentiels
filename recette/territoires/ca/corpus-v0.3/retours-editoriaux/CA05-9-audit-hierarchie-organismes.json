@@ -1,0 +1,803 @@
+{
+  "statut": "audit_documentaire_et_technique_non_publication",
+  "base_ca": "0fff3635c3a8573fdb64a3b0b468ae239c6cb4fd",
+  "base_organismes": "a3d732cb5605555e94ac95b7cd682623b0e0d041",
+  "decision_editeur": "Pas de lien hiérarchique direct SDA–SRA aujourd'hui.",
+  "preuves": [
+    {
+      "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000031650350",
+      "localisation": "décret 2010-633, art.1",
+      "observation": "Autorité du préfet de région sur DRAC ; autorité fonctionnelle du préfet de département dans son champ."
+    },
+    {
+      "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000052139292",
+      "localisation": "arrêté 25 août 2025, art.5 I et III",
+      "observation": "Service du patrimoine coordonne et évalue services déconcentrés ; SDA contribue à la cohérence de la programmation et définit en lien avec services déconcentrés le contrôle scientifique et technique. Aucun rattachement organique des SRA à la SDA."
+    },
+    {
+      "url": "https://www.culture.gouv.fr/thematiques/archeologie/acteurs-formations/les-services-de-l-archeologie-au-ministere-de-la-culture",
+      "localisation": "mise à jour du 2 mars 2026",
+      "observation": "SRA sous autorité directeurs DRAC et préfets de région ; CNP bureau de SDA ; Drassm sous autorité du directeur général DGPA ; Inrap établissement public sous double tutelle."
+    }
+  ],
+  "audit": {
+    "authorites": 951,
+    "relations": 601,
+    "sra_libelle_explicite": 33,
+    "sra_actifs": 17,
+    "sra_historiques": 16,
+    "sra_rattachements": 34,
+    "relations_directes_sda_sra": [],
+    "chemins_valides_sra_vers_sda": [],
+    "perimetre": "libellés préférés commençant par Service régional de l'archéologie ; n'inclut pas les autres appellations de services archéologiques",
+    "parents": [
+      {
+        "id": "SER-0001",
+        "libelle": "Service régional de l’archéologie Provence-Alpes-Côte d’Azur",
+        "actif": true,
+        "parents": [
+          {
+            "relation": "RSE-0001",
+            "cible": "ORG-0007",
+            "libelle": "Direction régionale des Affaires culturelles Provence-Alpes-Côte d'Azur",
+            "debut": "1991",
+            "fin": null,
+            "validation": "valide"
+          }
+        ]
+      },
+      {
+        "id": "SER-0002",
+        "libelle": "Service régional de l’archéologie Corse",
+        "actif": true,
+        "parents": [
+          {
+            "relation": "RSE-0002",
+            "cible": "ORG-0032",
+            "libelle": "Direction régionale des Affaires culturelles Corse",
+            "debut": "1991",
+            "fin": null,
+            "validation": "valide"
+          }
+        ]
+      },
+      {
+        "id": "SER-0003",
+        "libelle": "Service régional de l’archéologie Occitanie",
+        "actif": true,
+        "parents": [
+          {
+            "relation": "RSE-0003",
+            "cible": "ORG-0033",
+            "libelle": "Direction régionale des Affaires culturelles Occitanie",
+            "debut": "2016-01-01",
+            "fin": null,
+            "validation": "valide"
+          }
+        ]
+      },
+      {
+        "id": "SER-0004",
+        "libelle": "Service régional de l’archéologie Nouvelle-Aquitaine",
+        "actif": true,
+        "parents": [
+          {
+            "relation": "RSE-0004",
+            "cible": "ORG-0034",
+            "libelle": "Direction régionale des Affaires culturelles Nouvelle-Aquitaine",
+            "debut": "2016-01-01",
+            "fin": null,
+            "validation": "valide"
+          }
+        ]
+      },
+      {
+        "id": "SER-0005",
+        "libelle": "Service régional de l’archéologie Pays de la Loire",
+        "actif": true,
+        "parents": [
+          {
+            "relation": "RSE-0005",
+            "cible": "ORG-0035",
+            "libelle": "Direction régionale des Affaires culturelles Pays de la Loire",
+            "debut": "1991",
+            "fin": null,
+            "validation": "valide"
+          }
+        ]
+      },
+      {
+        "id": "SER-0006",
+        "libelle": "Service régional de l’archéologie Bretagne",
+        "actif": true,
+        "parents": [
+          {
+            "relation": "RSE-0006",
+            "cible": "ORG-0036",
+            "libelle": "Direction régionale des Affaires culturelles Bretagne",
+            "debut": "1991",
+            "fin": null,
+            "validation": "valide"
+          }
+        ]
+      },
+      {
+        "id": "SER-0007",
+        "libelle": "Service régional de l’archéologie Île-de-France",
+        "actif": true,
+        "parents": [
+          {
+            "relation": "RSE-0007",
+            "cible": "ORG-0037",
+            "libelle": "Direction régionale des Affaires culturelles Île-de-France",
+            "debut": "1991",
+            "fin": null,
+            "validation": "valide"
+          }
+        ]
+      },
+      {
+        "id": "SER-0008",
+        "libelle": "Service régional de l’archéologie Grand Est",
+        "actif": true,
+        "parents": [
+          {
+            "relation": "RSE-0008",
+            "cible": "ORG-0038",
+            "libelle": "Direction régionale des Affaires culturelles Grand Est",
+            "debut": "2016-01-01",
+            "fin": null,
+            "validation": "valide"
+          }
+        ]
+      },
+      {
+        "id": "SER-0009",
+        "libelle": "Service régional de l’archéologie Normandie",
+        "actif": true,
+        "parents": [
+          {
+            "relation": "RSE-0009",
+            "cible": "ORG-0039",
+            "libelle": "Direction régionale des Affaires culturelles Normandie",
+            "debut": "2016-01-01",
+            "fin": null,
+            "validation": "valide"
+          }
+        ]
+      },
+      {
+        "id": "SER-0010",
+        "libelle": "Service régional de l’archéologie Hauts-de-France",
+        "actif": true,
+        "parents": [
+          {
+            "relation": "RSE-0010",
+            "cible": "ORG-0040",
+            "libelle": "Direction régionale des Affaires culturelles Hauts-de-France",
+            "debut": "2016-01-01",
+            "fin": null,
+            "validation": "valide"
+          }
+        ]
+      },
+      {
+        "id": "SER-0011",
+        "libelle": "Service régional de l’archéologie Centre-Val de Loire",
+        "actif": true,
+        "parents": [
+          {
+            "relation": "RSE-0011",
+            "cible": "ORG-0045",
+            "libelle": "Direction régionale des Affaires culturelles Centre-Val de Loire",
+            "debut": "1991",
+            "fin": null,
+            "validation": "valide"
+          }
+        ]
+      },
+      {
+        "id": "SER-0012",
+        "libelle": "Service régional de l’archéologie Bourgogne-Franche-Comté",
+        "actif": true,
+        "parents": [
+          {
+            "relation": "RSE-0012",
+            "cible": "ORG-0046",
+            "libelle": "Direction régionale des Affaires culturelles Bourgogne-Franche-Comté",
+            "debut": "2016-01-01",
+            "fin": null,
+            "validation": "valide"
+          }
+        ]
+      },
+      {
+        "id": "SER-0013",
+        "libelle": "Service régional de l’archéologie Auvergne-Rhône-Alpes",
+        "actif": true,
+        "parents": [
+          {
+            "relation": "RSE-0013",
+            "cible": "ORG-0047",
+            "libelle": "Direction régionale des Affaires culturelles Auvergne-Rhône-Alpes",
+            "debut": "2016-01-01",
+            "fin": null,
+            "validation": "valide"
+          }
+        ]
+      },
+      {
+        "id": "SER-0014",
+        "libelle": "Service régional de l’archéologie Languedoc-Roussillon",
+        "actif": false,
+        "parents": [
+          {
+            "relation": "RSE-0014",
+            "cible": "ORG-0052",
+            "libelle": "Direction régionale des Affaires culturelles Languedoc-Roussillon",
+            "debut": "1991",
+            "fin": "2015-12-31",
+            "validation": "valide"
+          }
+        ]
+      },
+      {
+        "id": "SER-0015",
+        "libelle": "Service régional de l’archéologie Midi-Pyrénées",
+        "actif": false,
+        "parents": [
+          {
+            "relation": "RSE-0015",
+            "cible": "ORG-0053",
+            "libelle": "Direction régionale des Affaires culturelles Midi-Pyrénées",
+            "debut": "1991",
+            "fin": "2015-12-31",
+            "validation": "valide"
+          }
+        ]
+      },
+      {
+        "id": "SER-0016",
+        "libelle": "Service régional de l’archéologie Aquitaine",
+        "actif": false,
+        "parents": [
+          {
+            "relation": "RSE-0016",
+            "cible": "ORG-0054",
+            "libelle": "Direction régionale des Affaires culturelles Aquitaine",
+            "debut": "1991",
+            "fin": "2015-12-31",
+            "validation": "valide"
+          }
+        ]
+      },
+      {
+        "id": "SER-0017",
+        "libelle": "Service régional de l’archéologie Limousin",
+        "actif": false,
+        "parents": [
+          {
+            "relation": "RSE-0017",
+            "cible": "ORG-0055",
+            "libelle": "Direction régionale des Affaires culturelles Limousin",
+            "debut": "1991",
+            "fin": "2015-12-31",
+            "validation": "valide"
+          }
+        ]
+      },
+      {
+        "id": "SER-0018",
+        "libelle": "Service régional de l’archéologie Poitou-Charentes",
+        "actif": false,
+        "parents": [
+          {
+            "relation": "RSE-0018",
+            "cible": "ORG-0056",
+            "libelle": "Direction régionale des Affaires culturelles Poitou-Charentes",
+            "debut": "1991",
+            "fin": "2015-12-31",
+            "validation": "valide"
+          }
+        ]
+      },
+      {
+        "id": "SER-0019",
+        "libelle": "Service régional de l’archéologie Alsace",
+        "actif": false,
+        "parents": [
+          {
+            "relation": "RSE-0019",
+            "cible": "ORG-0057",
+            "libelle": "Direction régionale des Affaires culturelles Alsace",
+            "debut": "1991",
+            "fin": "2015-12-31",
+            "validation": "valide"
+          }
+        ]
+      },
+      {
+        "id": "SER-0020",
+        "libelle": "Service régional de l’archéologie Champagne-Ardenne",
+        "actif": false,
+        "parents": [
+          {
+            "relation": "RSE-0020",
+            "cible": "ORG-0058",
+            "libelle": "Direction régionale des Affaires culturelles Champagne-Ardenne",
+            "debut": "1991",
+            "fin": "2015-12-31",
+            "validation": "valide"
+          }
+        ]
+      },
+      {
+        "id": "SER-0021",
+        "libelle": "Service régional de l’archéologie Lorraine",
+        "actif": false,
+        "parents": [
+          {
+            "relation": "RSE-0021",
+            "cible": "ORG-0059",
+            "libelle": "Direction régionale des Affaires culturelles Lorraine",
+            "debut": "1991",
+            "fin": "2015-12-31",
+            "validation": "valide"
+          }
+        ]
+      },
+      {
+        "id": "SER-0022",
+        "libelle": "Service régional de l’archéologie Basse-Normandie",
+        "actif": false,
+        "parents": [
+          {
+            "relation": "RSE-0022",
+            "cible": "ORG-0060",
+            "libelle": "Direction régionale des Affaires culturelles Basse-Normandie",
+            "debut": "1991",
+            "fin": "2015-12-31",
+            "validation": "valide"
+          }
+        ]
+      },
+      {
+        "id": "SER-0023",
+        "libelle": "Service régional de l’archéologie Haute-Normandie",
+        "actif": false,
+        "parents": [
+          {
+            "relation": "RSE-0023",
+            "cible": "ORG-0061",
+            "libelle": "Direction régionale des Affaires culturelles Haute-Normandie",
+            "debut": "1991",
+            "fin": "2015-12-31",
+            "validation": "valide"
+          }
+        ]
+      },
+      {
+        "id": "SER-0024",
+        "libelle": "Service régional de l’archéologie Picardie",
+        "actif": false,
+        "parents": [
+          {
+            "relation": "RSE-0024",
+            "cible": "ORG-0062",
+            "libelle": "Direction régionale des Affaires culturelles Picardie",
+            "debut": "1991",
+            "fin": "2015-12-31",
+            "validation": "valide"
+          }
+        ]
+      },
+      {
+        "id": "SER-0025",
+        "libelle": "Service régional de l’archéologie Nord-Pas-de-Calais",
+        "actif": false,
+        "parents": [
+          {
+            "relation": "RSE-0025",
+            "cible": "ORG-0063",
+            "libelle": "Direction régionale des Affaires culturelles Nord-Pas-de-Calais",
+            "debut": "1991",
+            "fin": "2015-12-31",
+            "validation": "valide"
+          }
+        ]
+      },
+      {
+        "id": "SER-0026",
+        "libelle": "Service régional de l’archéologie Bourgogne",
+        "actif": false,
+        "parents": [
+          {
+            "relation": "RSE-0026",
+            "cible": "ORG-0064",
+            "libelle": "Direction régionale des Affaires culturelles Bourgogne",
+            "debut": "1991",
+            "fin": "2015-12-31",
+            "validation": "valide"
+          }
+        ]
+      },
+      {
+        "id": "SER-0027",
+        "libelle": "Service régional de l’archéologie Franche-Comté",
+        "actif": false,
+        "parents": [
+          {
+            "relation": "RSE-0027",
+            "cible": "ORG-0065",
+            "libelle": "Direction régionale des Affaires culturelles Franche-Comté",
+            "debut": "1991",
+            "fin": "2015-12-31",
+            "validation": "valide"
+          }
+        ]
+      },
+      {
+        "id": "SER-0028",
+        "libelle": "Service régional de l’archéologie Auvergne",
+        "actif": false,
+        "parents": [
+          {
+            "relation": "RSE-0028",
+            "cible": "ORG-0066",
+            "libelle": "Direction régionale des Affaires culturelles Auvergne",
+            "debut": "1991",
+            "fin": "2015-12-31",
+            "validation": "valide"
+          }
+        ]
+      },
+      {
+        "id": "SER-0029",
+        "libelle": "Service régional de l’archéologie Rhône-Alpes",
+        "actif": false,
+        "parents": [
+          {
+            "relation": "RSE-0029",
+            "cible": "ORG-0067",
+            "libelle": "Direction régionale des Affaires culturelles Rhône-Alpes",
+            "debut": "1991",
+            "fin": "2015-12-31",
+            "validation": "valide"
+          }
+        ]
+      },
+      {
+        "id": "SER-0033",
+        "libelle": "Service régional de l’archéologie Guadeloupe",
+        "actif": true,
+        "parents": [
+          {
+            "relation": "RSE-0049",
+            "cible": "ORG-0044",
+            "libelle": "Direction des Affaires culturelles de Guadeloupe",
+            "debut": null,
+            "fin": null,
+            "validation": "valide"
+          }
+        ]
+      },
+      {
+        "id": "SER-0074",
+        "libelle": "Service régional de l’archéologie Guyane",
+        "actif": true,
+        "parents": [
+          {
+            "relation": "RSE-0095",
+            "cible": "ORG-0042",
+            "libelle": "Direction des Affaires culturelles de Guyane",
+            "debut": null,
+            "fin": "2019-12-31",
+            "validation": "valide"
+          },
+          {
+            "relation": "RSE-0214",
+            "cible": "ORG-0669",
+            "libelle": "Direction de la culture, de la jeunesse et des sports de Guyane",
+            "debut": "2020-01-01",
+            "fin": null,
+            "validation": "valide"
+          }
+        ]
+      },
+      {
+        "id": "SER-0087",
+        "libelle": "Service régional de l’archéologie de Martinique",
+        "actif": true,
+        "parents": [
+          {
+            "relation": "RSE-0109",
+            "cible": "ORG-0043",
+            "libelle": "Direction des Affaires culturelles de Martinique",
+            "debut": null,
+            "fin": null,
+            "validation": "valide"
+          }
+        ]
+      },
+      {
+        "id": "SER-0094",
+        "libelle": "Service régional de l’archéologie de La Réunion",
+        "actif": true,
+        "parents": [
+          {
+            "relation": "RSE-0118",
+            "cible": "ORG-0041",
+            "libelle": "Direction des Affaires culturelles de La Réunion",
+            "debut": "2010",
+            "fin": null,
+            "validation": "valide"
+          }
+        ]
+      }
+    ],
+    "services_MC_nationaux": [
+      {
+        "id": "SER-0118",
+        "nom": "Centre national de préhistoire",
+        "actif": true,
+        "type": "bureau_ministeriel",
+        "parents": [
+          {
+            "id": "RSE-0133",
+            "target": "SER-0037",
+            "nom": "Sous-direction de l’archéologie",
+            "start": null,
+            "end": null,
+            "validation": "valide"
+          }
+        ]
+      },
+      {
+        "id": "SER-0037",
+        "nom": "Sous-direction de l’archéologie",
+        "actif": true,
+        "type": "service_administration_centrale",
+        "parents": [
+          {
+            "id": "RSE-0053",
+            "target": "ORG-0023",
+            "nom": "Ministère de la Culture",
+            "start": null,
+            "end": null,
+            "validation": "valide"
+          }
+        ]
+      },
+      {
+        "id": "SER-0083",
+        "nom": "Département des recherches archéologiques subaquatiques et sous-marines",
+        "actif": true,
+        "type": "service_competence_nationale",
+        "parents": [
+          {
+            "id": "RSE-0105",
+            "target": "ORG-0023",
+            "nom": "Ministère de la Culture",
+            "start": null,
+            "end": null,
+            "validation": "valide"
+          }
+        ]
+      },
+      {
+        "id": "SER-0105",
+        "nom": "Laboratoire de recherche des monuments historiques",
+        "actif": true,
+        "type": "service_competence_nationale",
+        "parents": [
+          {
+            "id": "RSE-0129",
+            "target": "ORG-0023",
+            "nom": "Ministère de la Culture",
+            "start": null,
+            "end": null,
+            "validation": "valide"
+          }
+        ]
+      },
+      {
+        "id": "SER-0111",
+        "nom": "Centre de recherche et de restauration des musées de France",
+        "actif": true,
+        "type": "service_competence_nationale",
+        "parents": [
+          {
+            "id": "RSE-0132",
+            "target": "ORG-0023",
+            "nom": "Ministère de la Culture",
+            "start": "1999-01-01",
+            "end": null,
+            "validation": "valide"
+          }
+        ]
+      },
+      {
+        "id": "SER-0151",
+        "nom": "Direction des recherches archéologiques sous-marines",
+        "actif": false,
+        "type": "service_etat_historique",
+        "parents": [
+          {
+            "id": "RSE-0259",
+            "target": "ORG-0023",
+            "nom": "Ministère de la Culture",
+            "start": "1966",
+            "end": "1996",
+            "validation": "valide"
+          }
+        ]
+      },
+      {
+        "id": "SER-0152",
+        "nom": "Centre national de la recherche archéologique subaquatique",
+        "actif": false,
+        "type": "service_etat_historique",
+        "parents": [
+          {
+            "id": "RSE-0260",
+            "target": "ORG-0023",
+            "nom": "Ministère de la Culture",
+            "start": "1980",
+            "end": "1996",
+            "validation": "valide"
+          }
+        ]
+      }
+    ],
+    "relations_prioritaires": [
+      {
+        "id": "RSE-0053",
+        "source": "SER-0037",
+        "target": "ORG-0023",
+        "type": "rattachement_service",
+        "start": null,
+        "end": null,
+        "validation": "valide"
+      },
+      {
+        "id": "RSE-0105",
+        "source": "SER-0083",
+        "target": "ORG-0023",
+        "type": "rattachement_service",
+        "start": null,
+        "end": null,
+        "validation": "valide"
+      },
+      {
+        "id": "RSE-0129",
+        "source": "SER-0105",
+        "target": "ORG-0023",
+        "type": "rattachement_service",
+        "start": null,
+        "end": null,
+        "validation": "valide"
+      },
+      {
+        "id": "RSE-0133",
+        "source": "SER-0118",
+        "target": "SER-0037",
+        "type": "rattachement_service",
+        "start": null,
+        "end": null,
+        "validation": "valide"
+      },
+      {
+        "id": "RSE-0260",
+        "source": "SER-0152",
+        "target": "ORG-0023",
+        "type": "rattachement_service",
+        "start": "1980",
+        "end": "1996",
+        "validation": "valide"
+      }
+    ]
+  },
+  "technique": {
+    "fichiers": [
+      "scripts/sector_inheritance.py",
+      "scripts/level_inheritance.py",
+      "scripts/export_organismes.py"
+    ],
+    "constats": [
+      "Les deux algorithmes parcourent récursivement les rattachements_service validés SER→SER→ORG et détectent les cycles.",
+      "Le secteur est dérivé de l'ensemble des rattachements validés, sans datation du résultat ; l'échelon distingue chemin actuel et historique.",
+      "Pour les services historiques, l'algorithme d'échelon intersecte les périodes du lien et de l'autorité cible ; le mode actuel retient les liens sans fin et début compatible, sans vérifier explicitement l'activité du parent. Tester les parents historiques et relations finies avant modification.",
+      "La chaîne SDA–Service du patrimoine–DGPA peut donc utiliser le type existant rattachement_service ; il faut distinguer les liens fonctionnels et l'appartenance transitive pour ne pas les introduire dans l'héritage."
+    ],
+    "tests": [
+      {
+        "id": "HIER-01",
+        "objet": "Chaîne centrale actuelle",
+        "assertion": "SER-0037 → Service du patrimoine → DGPA → ORG-0023 ; rattachements directs, pas tutelle."
+      },
+      {
+        "id": "HIER-02",
+        "objet": "Absence de hiérarchie SDA/SRA",
+        "assertion": "Aucun rattachement_service direct ou transitif entre SDA et services régionaux ; relation fonctionnelle distincte."
+      },
+      {
+        "id": "HIER-03",
+        "objet": "Héritage secteur/échelon",
+        "assertion": "Les nouvelles chaînes de SER aboutissent à ORG-0023 sans cycle ; comparaison avant/après des classifications et provenances, y compris SER-0118."
+      },
+      {
+        "id": "HIER-04",
+        "objet": "Temporalité",
+        "assertion": "Ne pas faire hériter un service historique d'un parent créé postérieurement ; vérifier périodes simultanées, dates partielles, et fins non établies."
+      },
+      {
+        "id": "HIER-05",
+        "objet": "Rattachement ministériel",
+        "assertion": "Ne pas supprimer RSE-0053 avant validation de la chaîne et des usages UI ; distinguer raccourci historique/appartenance dérivée et parent organique."
+      },
+      {
+        "id": "HIER-06",
+        "objet": "Non-régression",
+        "assertion": "Identifiants, affiliations, liens et visibilité publics existants inchangés hors périmètre explicitement validé ; BSR MC conservé."
+      },
+      {
+        "id": "HIER-07",
+        "objet": "Régions",
+        "assertion": "Les SRA restent rattachés aux DRAC/DAC ou à la structure déconcentrée compétente ; pôles intermédiaires documentés région par région, aucune création systématique."
+      }
+    ],
+    "limites": "Inspection statique du code ; aucune exécution Python, CI, migration du XLSX maître ou simulation complète réalisée."
+  },
+  "propositions": [
+    {
+      "id": "CA-HIER-001",
+      "source": "SER-0037",
+      "cible": "CA-INS-CAND-019",
+      "type": "rattachement_service",
+      "preuve": "arrêté 25 août 2025 art.5",
+      "statut": "candidat"
+    },
+    {
+      "id": "CA-HIER-002",
+      "source": "CA-INS-CAND-019",
+      "cible": "CA-INS-CAND-018",
+      "type": "rattachement_service",
+      "preuve": "arrêté 25 août 2025 art.1 et 5",
+      "statut": "candidat"
+    },
+    {
+      "id": "CA-HIER-003",
+      "source": "CA-INS-CAND-018",
+      "cible": "ORG-0023",
+      "type": "rattachement_service",
+      "preuve": "décret 2009-1393 modifié",
+      "statut": "candidat"
+    },
+    {
+      "id": "CA-HIER-004",
+      "source": "SER-0083",
+      "cible": "CA-INS-CAND-018",
+      "type": "rattachement_service",
+      "preuve": "présentation ministérielle du 2 mars 2026 ; texte spécifique à collationner",
+      "statut": "candidat"
+    },
+    {
+      "id": "CA-HIER-005",
+      "source": "SER-0118",
+      "cible": "SER-0037",
+      "type": "rattachement_service",
+      "preuve": "présentation ministérielle du 2 mars 2026 ; RSE-0133 existante",
+      "statut": "confirme_relation_existante"
+    }
+  ],
+  "regles": [
+    "Les liens d'animation, de coordination, d'évaluation et de définition du contrôle scientifique et technique sont fonctionnels, non organiques.",
+    "Ne pas transposer l'organisation actuelle aux périodes antérieures.",
+    "RSE-0053 reste inchangée à ce stade ; aucun identifiant SER créé."
+  ],
+  "reserves": [
+    "Une éventuelle version modifiée de l'arrêté de 2025 à compter du 1er novembre 2026 est signalée par l'index Légifrance ; le lien de version datée n'a pas pu être ouvert directement. Ne pas prétendre avoir collationné la version consolidée intégrale.",
+    "Le périmètre régional est lexical, pas un recensement exhaustif de tous les services ultramarins.",
+    "Le maître Organismes n'a pas été modifié."
+  ]
+}

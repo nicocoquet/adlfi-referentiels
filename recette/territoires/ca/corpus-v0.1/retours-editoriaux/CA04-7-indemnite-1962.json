@@ -1,0 +1,201 @@
+{
+  "base_commit": "3947202344b604ba355361eee2265166cfe5ed70",
+  "date_collation": "2026-12-02",
+  "statut": "couche_documentaire_non_publication",
+  "assets": [
+    {
+      "filename": "Décret n° 62-254 du 6 mars 1962.pdf",
+      "sha256": "6976856a34573bfddcf7aff945b200e6ede425659196aa710d0e8f22a36dc523",
+      "bytes": 880326,
+      "pages": 2,
+      "source_ids": [
+        "CA-S61"
+      ]
+    }
+  ],
+  "sources_nouvelles": [
+    {
+      "id": "CA-S61",
+      "acte_id": "CA-A61",
+      "type": "decret",
+      "numero": "62-254",
+      "titre": "Décret n° 62-254 du 6 mars 1962 fixant le montant de l'indemnité allouée aux directeurs régionaux des antiquités",
+      "date_acte": "1962-03-06",
+      "date_publication": "1962-03-10",
+      "pagination": "2459–2460",
+      "numero_jo": null,
+      "rubrique_jo": "Ministère d'État chargé des Affaires culturelles",
+      "autorite_emettrice": "Président de la République",
+      "periodique": "Journal officiel de la République française",
+      "lieu": "Paris",
+      "localisation": "p.2459 colonne droite et p.2460 colonne gauche, art.1–4",
+      "date_effet": "1962-01-01",
+      "date_effet_statut": "explicite_art_4",
+      "assets": [
+        "6976856a34573bfddcf7aff945b200e6ede425659196aa710d0e8f22a36dc523"
+      ],
+      "statut": "fac_simile_acquis_collation_ciblee",
+      "signature_statut": "signature_lue"
+    }
+  ],
+  "acteurs_signataires_nouveaux": [
+    {
+      "id": "CA-P-SIG-058",
+      "nom_normalise_propose": "Pierre Guillaumat",
+      "idref_ppn": null,
+      "ark_bnf": null,
+      "wikidata": null,
+      "per_id": null,
+      "statut": "candidat_a_verifier"
+    }
+  ],
+  "signatures": [
+    {
+      "source_id": "CA-S61",
+      "person_id": "CA-P-SIG-005",
+      "nom_normalise_propose": "Charles de Gaulle",
+      "forme_imprimee": "C. DE GAULLE",
+      "role": "signature",
+      "qualite_source": "Président de la République",
+      "localisation": "p.2460",
+      "statut": "collation_sur_fac_simile"
+    },
+    {
+      "source_id": "CA-S61",
+      "person_id": "CA-P-SIG-026",
+      "nom_normalise_propose": "Michel Debré",
+      "forme_imprimee": "MICHEL DEBRÉ",
+      "role": "contresignature",
+      "qualite_source": "Premier ministre",
+      "localisation": "p.2460",
+      "statut": "collation_sur_fac_simile"
+    },
+    {
+      "source_id": "CA-S61",
+      "person_id": "CA-P-SIG-011",
+      "nom_normalise_propose": "André Malraux",
+      "forme_imprimee": "ANDRÉ MALRAUX",
+      "role": "contresignature",
+      "qualite_source": "Ministre d'État chargé des affaires culturelles",
+      "localisation": "p.2460",
+      "statut": "collation_sur_fac_simile"
+    },
+    {
+      "source_id": "CA-S61",
+      "person_id": "CA-P-SIG-058",
+      "nom_normalise_propose": "Pierre Guillaumat",
+      "forme_imprimee": "PIERRE GUILLAUMAT",
+      "role": "contresignature",
+      "qualite_source": "Ministre délégué auprès du Premier ministre",
+      "localisation": "p.2460",
+      "statut": "collation_sur_fac_simile"
+    },
+    {
+      "source_id": "CA-S61",
+      "person_id": "CA-P-SIG-040",
+      "nom_normalise_propose": "Valéry Giscard d’Estaing",
+      "forme_imprimee": "VALÉRY GISCARD D'ESTAING",
+      "role": "contresignature",
+      "qualite_source": "Ministre des finances et des affaires économiques",
+      "localisation": "p.2460",
+      "statut": "collation_sur_fac_simile"
+    }
+  ],
+  "evenements": [
+    {
+      "id": "CA-E-047-01",
+      "source_id": "CA-S61",
+      "localisation": "art.1 p.2460",
+      "type": "regime_indemnitaire",
+      "objet": "Directeurs régionaux des antiquités",
+      "cible": null,
+      "description": "Indemnité mensuelle de 140 NF payable semestriellement, dans la limite des crédits ouverts.",
+      "montant": 140,
+      "monnaie_source": "NF",
+      "periodicite_montant": "mensuelle",
+      "periodicite_versement": "semestrielle",
+      "date_effet": "1962-01-01",
+      "statut": "assertion_documentaire_ciblee"
+    },
+    {
+      "id": "CA-E-047-02",
+      "source_id": "CA-S61",
+      "localisation": "art.2 p.2460",
+      "type": "non_cumul",
+      "objet": "Indemnité des directeurs régionaux des antiquités",
+      "cible": null,
+      "description": "Exclusive de toute autre rémunération pour travaux supplémentaires au même titre.",
+      "date_effet": "1962-01-01",
+      "statut": "assertion_documentaire_ciblee"
+    }
+  ],
+  "relations_actes": [
+    {
+      "id": "CA-REL-047-01",
+      "source_id": "CA-S61",
+      "cible_id": "CA-S45",
+      "cible_texte": null,
+      "relation": "vise",
+      "preuve": "préambule p.2460",
+      "statut": "atteste"
+    },
+    {
+      "id": "CA-REL-047-02",
+      "source_id": "CA-S61",
+      "cible_id": null,
+      "cible_texte": "Décret n° 57-1262 du 11 décembre 1957 fixant le montant mensuel de l'indemnité allouée aux directeurs régionaux des antiquités historiques et préhistoriques",
+      "relation": "abroge",
+      "preuve": "art.3 p.2460",
+      "statut": "cible_a_acquerir"
+    },
+    {
+      "id": "CA-REL-047-03",
+      "source_id": "CA-S57",
+      "cible_id": "CA-S61",
+      "cible_texte": null,
+      "relation": "abroge",
+      "preuve": "art.3 p.4843, décret 64-501",
+      "statut": "atteste"
+    }
+  ],
+  "recherches_differees": [
+    {
+      "texte": "Décret n° 57-1262 du 11 décembre 1957",
+      "motif": "Antécédent indemnitaire visé et abrogé, original non acquis.",
+      "priorite": "differee"
+    }
+  ],
+  "divergences": [
+    {
+      "objet": "Titre du décret 62-254",
+      "assertions": [
+        {
+          "source_id": "CA-S57",
+          "localisation": "visa p.4843",
+          "valeur": "fixant le montant mensuel de l’indemnité allouée aux directeurs de circonscriptions de fouilles et antiquités"
+        },
+        {
+          "source_id": "CA-S61",
+          "localisation": "titre p.2459",
+          "valeur": "Décret n° 62-254 du 6 mars 1962 fixant le montant de l'indemnité allouée aux directeurs régionaux des antiquités"
+        }
+      ],
+      "statut": "titre_original_et_reference_dans_acte_ulterieur",
+      "decision": "Retenir titre original pour la notice, conserver variante citée sans corriger le visa."
+    }
+  ],
+  "controle": {
+    "sources_sans_collision": true,
+    "personnes_sans_collision": true,
+    "signatures_references_valides": true,
+    "relations_lot_valides": true,
+    "signatures_lot_uniques": true,
+    "sources_cumul": 46,
+    "acteurs_signataires_cumul": 58,
+    "signatures_cumul": 122
+  },
+  "limites": [
+    "Numéro d'édition non visible. Aucune date d'effet déduite : art.4 explicite.",
+    "Aucun alignement externe nouveau ; seul le rôle imprimé est enregistré."
+  ]
+}

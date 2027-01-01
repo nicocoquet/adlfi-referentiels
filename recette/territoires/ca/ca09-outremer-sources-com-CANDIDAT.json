@@ -1,0 +1,46 @@
+{
+  "schema": "adlfi.ca.ca09.sources-com.v1",
+  "status": "DOCUMENTATION_CANDIDATE_NON_PUBLIABLE",
+  "inventory": {
+    "commit": "105a503020e9849280e88f8f925f255676b6e37a",
+    "run": 47490952234,
+    "department_count": 4,
+    "commune_count": 112,
+    "valid_geometry_count": 116,
+    "missing": [
+      "977",
+      "978"
+    ],
+    "reproducible": true
+  },
+  "sources": [
+    {
+      "url": "https://cartes.gouv.fr/aide/fr/partenaires/ign/generalites-ign/actualites/2025-05-admin-express-v4/",
+      "producer": "IGN",
+      "assertion": "Ajout des COM 975, 977, 978 dans Admin Express v4 en mai 2025 ; auparavant disponibles dans BD TOPO.",
+      "status": "NOTICE_CONSULTEE"
+    },
+    {
+      "url": "https://www.data.gouv.fr/datasets/admin-express-cog-simplifiee-metropole-drom-saint-martin-saint-barthelemy-2020-2026",
+      "producer": "DRAAF Auvergne-Rhône-Alpes",
+      "assertion": "Contours COM issus de BD TOPO, simplification Visvalingam ; millésime propre des contours COM à vérifier.",
+      "status": "CONTROLE_SECONDAIRE_SEULEMENT"
+    }
+  ],
+  "priority": [
+    "BD TOPO IGN 2020 native",
+    "BD TOPO IGN millésime voisin natif",
+    "ADMIN EXPRESS IGN v4 natif 2025 ou 2026",
+    "Contours Etalab déjà acquis"
+  ],
+  "required_checks": [
+    "Identifier édition effective, licence, couche et URL de chaque archive",
+    "Calculer SHA-256 avant sélection",
+    "Vérifier codes 97701 et 97801 ou équivalents documentés",
+    "Contrôler partie française de Saint-Martin et îlots",
+    "Contrôler CRS, validité, surfaces et compatibilité avec 971",
+    "Documenter les mutations et écarts de millésime"
+  ],
+  "geometry_acquired": false,
+  "historical_boundary_certified": false
+}

@@ -1,0 +1,351 @@
+{
+  "schema": "adlfi.ca.ca09.institutions.personnes-pilot.v1",
+  "status": "DOCUMENTATION_CANDIDATE_NON_PUBLIABLE",
+  "publication_authorized": false,
+  "input_commit": "24c8d6a8e203372122139844a973df9d4b8bd2bb",
+  "inputs": [
+    {
+      "path": "recette/territoires/ca/ca09-5D-matrice-nationale-CANDIDAT.json",
+      "blob": "441ba3d5c052e5fd1275cced7b9e1b70f7a2edfa"
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5H-audit-integrabilite-CANDIDAT.json",
+      "blob": "b96655bd797460f0f0c2ee89b96d3a8a0bb2021d"
+    },
+    {
+      "path": "recette/territoires/ca/ca09-5E-rapprochement-organismes-CANDIDAT.json",
+      "blob": "9eeec51592bdcc4f9428d4d647434f6399be36a7"
+    }
+  ],
+  "personnes_snapshots": [
+    {
+      "ref": "main",
+      "path": "docs/data/personnes.json",
+      "blob": "3430d0640594279310a0e4455ac42759d0532416",
+      "totals": {
+        "authorities": 1522,
+        "contributions": 1980,
+        "notices": 1779
+      }
+    },
+    {
+      "ref": "main",
+      "path": "docs/data/personnes-articles.json",
+      "blob": "493816b7354ffa80509d3727a3a90275ed9f8f22",
+      "totals": {
+        "articles": 2318,
+        "contributions": 4024,
+        "authorities": 1513
+      }
+    }
+  ],
+  "identities": [
+    {
+      "authority": {
+        "id": "PER-000967",
+        "name": "Jean-Claude Blanchet",
+        "family_name": "Blanchet",
+        "name_idref": "",
+        "identifiers": {
+          "idref": "02673172X",
+          "wikidata": "Q123144521",
+          "persee": "57152",
+          "bnf": "cb11892285s"
+        },
+        "contributions_count": 0,
+        "name_variants": []
+      },
+      "adlfi_contributions": [],
+      "article_contributions": [
+        {
+          "relation": {
+            "article_id": "heurist:1519:73:41791",
+            "person_id": "PER-000967",
+            "role": "auteur",
+            "position_in_role": 1
+          },
+          "article": {
+            "id": "heurist:1519:73:41791",
+            "journal": "gallia_prehistoire",
+            "title": "Circonscription [préhistorique] de Picardie",
+            "year": 1986,
+            "volume": "Gallia Préhistoire, 29-2",
+            "first_page": "413",
+            "last_page": "441",
+            "url": "https://www.persee.fr/doc/galip_0016-4127_1986_num_29_2_2260",
+            "doi": null
+          }
+        }
+      ],
+      "identity_evidence": {
+        "persee_uri": "https://www.persee.fr/authority/57152",
+        "persee_id": "57152",
+        "linked_idref_uri": "https://www.idref.fr/02673172X",
+        "linked_idref_target_confirmed": true,
+        "idref_direct_access": "FAILED",
+        "status": "EXISTING_PERSEE_ALIGNMENT_RECONFIRMED",
+        "review_date": "2026-12-05",
+        "note": "La cible du lien Source IdRef sur la notice Persée concorde avec le PPN publié. Le contenu IdRef lui-même n'a pas été consulté."
+      },
+      "new_identifiers_to_apply": []
+    },
+    {
+      "authority": {
+        "id": "PER-000182",
+        "name": "Guy Mazière",
+        "name_idref": "",
+        "identifiers": {
+          "idref": "083794921"
+        },
+        "contributions_count": 3,
+        "name_variants": [],
+        "family_name": "Mazière"
+      },
+      "adlfi_contributions": [
+        {
+          "handle": "20.500.13089/90w3",
+          "roles": [
+            "aut",
+            "fld"
+          ]
+        },
+        {
+          "handle": "20.500.13089/90w4",
+          "roles": [
+            "aut",
+            "fld"
+          ]
+        },
+        {
+          "handle": "20.500.13089/97e4",
+          "roles": [
+            "aut",
+            "fld"
+          ]
+        }
+      ],
+      "article_contributions": [
+        {
+          "relation": {
+            "article_id": "heurist:1519:73:41581",
+            "person_id": "PER-000182",
+            "role": "auteur",
+            "position_in_role": 1
+          },
+          "article": {
+            "id": "heurist:1519:73:41581",
+            "journal": "gallia_prehistoire",
+            "title": "Circonscription [préhistorique] du Limousin",
+            "year": 1983,
+            "volume": "Gallia Préhistoire, 26-2",
+            "first_page": "441",
+            "last_page": "463",
+            "url": "https://www.persee.fr/doc/galip_0016-4127_1983_num_26_2_1728",
+            "doi": null
+          }
+        },
+        {
+          "relation": {
+            "article_id": "heurist:1519:73:41614",
+            "person_id": "PER-000182",
+            "role": "auteur",
+            "position_in_role": 1
+          },
+          "article": {
+            "id": "heurist:1519:73:41614",
+            "journal": "gallia_prehistoire",
+            "title": "Circonscription [préhistorique] du Limousin",
+            "year": 1980,
+            "volume": "Gallia Préhistoire, 23-2",
+            "first_page": "359",
+            "last_page": "389",
+            "url": "https://www.persee.fr/doc/galip_0016-4127_1980_num_23_2_1658",
+            "doi": null
+          }
+        },
+        {
+          "relation": {
+            "article_id": "heurist:1519:73:41594",
+            "person_id": "PER-000182",
+            "role": "auteur",
+            "position_in_role": 1
+          },
+          "article": {
+            "id": "heurist:1519:73:41594",
+            "journal": "gallia_prehistoire",
+            "title": "Circonscription [préhistorique] d'Auvergne",
+            "year": 1982,
+            "volume": "Gallia Préhistoire, 25-2",
+            "first_page": "357",
+            "last_page": "405",
+            "url": "https://www.persee.fr/doc/galip_0016-4127_1982_num_25_2_1702",
+            "doi": null
+          }
+        },
+        {
+          "relation": {
+            "article_id": "heurist:1519:73:41574",
+            "person_id": "PER-000182",
+            "role": "auteur",
+            "position_in_role": 1
+          },
+          "article": {
+            "id": "heurist:1519:73:41574",
+            "journal": "gallia_prehistoire",
+            "title": "Circonscription [préhistorique] d'Auvergne",
+            "year": 1984,
+            "volume": "Gallia Préhistoire, 27-2",
+            "first_page": "307",
+            "last_page": "348",
+            "url": "https://www.persee.fr/doc/galip_0016-4127_1984_num_27_2_2215",
+            "doi": null
+          }
+        },
+        {
+          "relation": {
+            "article_id": "heurist:1519:73:41784",
+            "person_id": "PER-000182",
+            "role": "auteur",
+            "position_in_role": 1
+          },
+          "article": {
+            "id": "heurist:1519:73:41784",
+            "journal": "gallia_prehistoire",
+            "title": "Circonscription [préhistorique] d'Auvergne",
+            "year": 1986,
+            "volume": "Gallia Préhistoire, 29-2",
+            "first_page": "259",
+            "last_page": "291",
+            "url": "https://www.persee.fr/doc/galip_0016-4127_1986_num_29_2_2253",
+            "doi": null
+          }
+        }
+      ],
+      "identity_evidence": {
+        "persee_uri": "https://www.persee.fr/authority/170235",
+        "persee_id": "170235",
+        "linked_idref_uri": "https://www.idref.fr/083794921",
+        "linked_idref_target_confirmed": true,
+        "idref_direct_access": "FAILED",
+        "status": "ADDITIONAL_PERSEE_ALIGNMENT_CANDIDATE",
+        "review_date": "2026-12-05",
+        "note": "La cible du lien Source IdRef sur la notice Persée concorde avec le PPN publié. Le contenu IdRef lui-même n'a pas été consulté."
+      },
+      "new_identifiers_to_apply": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "CA09-5I-O01",
+      "person_id": "PER-000967",
+      "assertion_id": "CA09-5-A37",
+      "region": "CA09-REG-02",
+      "analytical_participant": "PIC-U",
+      "function": "DIRECTEUR_ANTIQUITES_DIRECTION_UNIQUE",
+      "reported_start": "1985-01-01",
+      "precision": "DAY",
+      "legal_effective_date": null,
+      "end": null,
+      "institutional_authority_id": null,
+      "source_access": "TEXTE_INDEXE_RECONSULTE_ORIGINAL_NON_ACCESSIBLE",
+      "status": "CANDIDAT_MANDAT",
+      "note": "Direction unifiée des Antiquités de Picardie, pas de rétroprojection vers SER-0024. Date de prise de fonction rapportée par le titulaire, non arrêté de nomination."
+    },
+    {
+      "id": "CA09-5I-O02",
+      "person_id": "PER-000182",
+      "assertion_id": "CA09-5-A65",
+      "region": "CA09-REG-13",
+      "analytical_participant": "CHA-P",
+      "function": "DIRECTEUR_ANTIQUITES_PREHISTORIQUES",
+      "reported_start": "1986",
+      "precision": "YEAR",
+      "legal_effective_date": null,
+      "end": null,
+      "institutional_authority_id": null,
+      "source_access": "QUALIFICATION_D57_REPRISE_SANS_NOUVELLE_COLLATION",
+      "status": "CANDIDAT_MANDAT",
+      "note": "Année rapportée dans le registre ; fonction confirmée par notice Persée citant IdRef pour 1991, pas de continuité 1986–1991 déduite ni rattachement à SER-0020."
+    },
+    {
+      "id": "CA09-5I-O03",
+      "person_id": "PER-000182",
+      "assertion_id": "CA09-5-A57",
+      "region": "CA09-REG-25",
+      "analytical_participant": "MGY-G-SRA",
+      "function": "CONSERVATEUR_REGIONAL_ARCHEOLOGIE",
+      "reported_start": "1992-01-01",
+      "precision": "DAY",
+      "legal_effective_date": null,
+      "end": null,
+      "institutional_authority_id": "SER-0074",
+      "source_access": "FACSIMILE_D50_PDF_P4_RECOLLATIONNE",
+      "status": "CANDIDAT_MANDAT",
+      "note": "Le tableau Administration de Guyane indique le remplacement de François Rodriguez-Loubet à partir du 01/01/92. Correspondance avec l'autorité SRA Guyane à valider éditorialement, non création ou date juridique de service."
+    }
+  ],
+  "research_leads": [
+    {
+      "id": "CA09-5I-L01",
+      "person_id": "PER-000967",
+      "uri": "https://www.persee.fr/authority/57152",
+      "type": "NOTICE_AUTORITE",
+      "observation": "Titre de directeur des Antiquités préhistoriques et historiques de Picardie associé à 1992, repris d'IdRef.",
+      "note": "Ne pas utiliser comme date certaine de fin ou prolongement du mandat; la date peut qualifier une source bibliographique."
+    },
+    {
+      "id": "CA09-5I-L02",
+      "person_id": "PER-000182",
+      "uri": "https://www.persee.fr/authority/170235",
+      "type": "NOTICE_AUTORITE",
+      "observation": "Directeur de la circonscription des Antiquités préhistoriques de Champagne-Ardenne en 1991, repris d'IdRef.",
+      "note": "Observation datée dans une notice, pas intervalle continu ou date de fin."
+    },
+    {
+      "id": "CA09-5I-L03",
+      "person_id": "PER-000967",
+      "uri": "https://www.revue-archeologique-picardie.fr/bibliotheque/RAP%202005%203-4.pdf#page=164",
+      "type": "EXTRAIT_INDEXE_A_COLLATIONNER",
+      "observation": "Bilan archéologique picard, 2005, chronologie 1985–1991 et réunion 1984.",
+      "note": "Piste de borne de fin; PDF non collationné, date 1992 de notice à qualifier."
+    },
+    {
+      "id": "CA09-5I-L04",
+      "person_id": "PER-000967",
+      "uri": "https://www.persee.fr/doc/pica_1272-6117_2005_hos_22_1_2714",
+      "type": "EXTRAIT_INDEXE_A_COLLATIONNER",
+      "observation": "Préface de 2005 situe l'unification en 1985 à l'arrivée de Blanchet.",
+      "note": "Divergence avec A36 octobre 1984; ne pas modifier la date contemporaine rapportée par Blanchet sans collation et arbitrage."
+    },
+    {
+      "id": "CA09-5I-L05",
+      "person_id": "PER-000182",
+      "uri": "https://www.culture.gouv.fr/content/download/119957/file/BSR_guyane_1995-v2.pdf#page=62",
+      "type": "EXTRAIT_INDEXE_A_COLLATIONNER",
+      "observation": "Tableau de personnel 1995 mentionnant Guy Mazière comme CRA.",
+      "note": "Ouverture PDF échouée; observation potentielle, pas de prolongation de mandat ni fin déduite."
+    }
+  ],
+  "counts": {
+    "existing_person_references": 2,
+    "mandate_candidates": 3,
+    "regions": 3,
+    "reported_day_starts": 2,
+    "reported_year_starts": 1,
+    "legal_effective_dates": 0,
+    "ends": 0,
+    "existing_service_context": 1,
+    "new_persee_alignment_candidates": 1,
+    "person_authorities_created": 0,
+    "bibliographic_relations_added": 0,
+    "authorized_exports": 0
+  },
+  "limits": [
+    "Le périmètre Personnes publié est bibliographique : un mandat administratif doit rester une relation distincte, hors compteurs des contributions.",
+    "L'identité personnelle est corroborée par les notices Persée et leurs liens IdRef; contenu IdRef inaccessible lors de ce contrôle.",
+    "Le nouvel identifiant Persée de Guy Mazière est candidat, aucun ajout au catalogue.",
+    "Aucune date de fin ni succession personnelle continue inférée.",
+    "La divergence de 1984/1985 est un nouvel indice à collationner, pas une correction des registres antérieurs.",
+    "Aucune nouvelle autorité, modification de Personnes ou publication."
+  ]
+}

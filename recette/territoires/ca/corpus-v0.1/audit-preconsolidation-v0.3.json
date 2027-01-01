@@ -1,0 +1,32 @@
+{
+  "base_commit": "3947202344b604ba355361eee2265166cfe5ed70",
+  "lot_inclus": "CA04.7 (candidat)",
+  "nature": "audit partiel de préconsolidation des sources, signataires et signatures ; pas validation scientifique",
+  "counts": {
+    "sources": 46,
+    "actes": 38,
+    "acteurs_signataires": 58,
+    "signatures": 122
+  },
+  "checks": {
+    "sources_sans_collision": true,
+    "personnes_sans_collision": true,
+    "signatures_references_valides": true,
+    "relations_lot_valides": true,
+    "signatures_lot_uniques": true
+  },
+  "anomalies": {
+    "signatures_doublons": [],
+    "signatures_sans_forme_imprimee": 43,
+    "signatures_sans_localisation": 19,
+    "acteurs_sans_idref_direct": 54
+  },
+  "decisions": [
+    "La couche vuNCv2 reste provenance des propositions, ne pas l'additionner à CA04.3 : celle-ci en reprend les actes et signatures. Les propositions de correction de notices existantes restent à arbitrer séparément.",
+    "Normaliser les champs titre/title, numéro JO, type/kind, qualité source et rôle sans effacer les valeurs d'origine.",
+    "Les relations d'actes utilisent deux conventions (CA-A et CA-S), à harmoniser ; conserver relation et preuve. Résoudre les renvois devenus acquis sans effacer le libellé original.",
+    "Fonctions candidates et compléments : pas de dédoublonnage par nom/ressort seul ; distinguer occurrence directe, état reconstruit, suppléance et mandat.",
+    "Le registre institutionnel initial n'est pas exhaustif ; reconstruire les désignations à partir des qualités et rubriques, sans créer automatiquement de nouvelles autorités ORG/SER.",
+    "Le futur XLSX doit préserver les dates d'effet non établies et les identifiants locaux existants ; les champs à compléter sont distincts des transcriptions. Les numéros JO rapportés par l'éditeur doivent garder leur provenance."
+  ]
+}

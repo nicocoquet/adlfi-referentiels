@@ -1,0 +1,218 @@
+{
+  "schema": "adlfi.recette.ca06.parcelles.acquisition.v1",
+  "status": "DOCUMENTATION_CANDIDATE_NON_PUBLIABLE",
+  "historical_boundary_certified": false,
+  "source_cog": {
+    "millesime": 2018,
+    "archive_sha256": "d426e5bde5c57b869a91b36b50d72a2bc846d68fb6611b9f2169e67746c11b0d",
+    "dbf_sha256": "c97cc03bb369a679396877c01c0a85bd1e6d73af89204139cff2a34659465198",
+    "run": "https://github.com/nicocoquet/adlfi-referentiels/actions/runs/47431580552",
+    "previous_diagnostic": "https://github.com/nicocoquet/adlfi-referentiels/pull/247#issuecomment-7425222839"
+  },
+  "dossiers": [
+    {
+      "id": "PARC-2007-30-84",
+      "date_acte": "2007-05-14",
+      "date_publication": "2007-05-15",
+      "date_effet_cog": "2007-05-16",
+      "nor": "INTA0752760D",
+      "jorf": {
+        "numero": 112,
+        "texte": 54,
+        "page_imprimee": 8931
+      },
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000241638",
+      "facsimile": "https://www.legifrance.gouv.fr/download/pdf?id=dApW_CKZDQSBy1nJY14t5eu4gHB41QyV7UbHKEBzelQ%3D",
+      "facsimile_status": "DEUX_PAGES_CONTROLEES",
+      "pieces": [
+        {
+          "id": "PARC-05093-14833",
+          "donneur": "30011",
+          "receveur": "84007",
+          "surface_reglementaire_m2": 125406,
+          "composantes": [
+            {
+              "designation": "parcelle A1 8",
+              "couleur": "jaune",
+              "surface_m2": 70906,
+              "geometry": null
+            },
+            {
+              "designation": "partie fluviale",
+              "couleur": "bleue",
+              "surface_m2": 54500,
+              "geometry": null
+            }
+          ],
+          "incidences": [
+            "1945/P",
+            "1945/H",
+            "1946/P",
+            "1946/H",
+            "1957/P",
+            "1957/H",
+            "1965/P",
+            "1965/H"
+          ]
+        }
+      ],
+      "plan": {
+        "status": "NON_ACQUIS",
+        "reference": "note 1 du décret",
+        "conservation_origine": [
+          "Préfecture du Gard",
+          "Préfecture de Vaucluse"
+        ],
+        "cote": null
+      },
+      "enquete": {
+        "acte": "arrêté interpréfectoral",
+        "date": "2003-04-23"
+      },
+      "deliberations": [
+        {
+          "commune": "Les Angles",
+          "dates": [
+            "2001-12-21",
+            "2004-03-10"
+          ]
+        },
+        {
+          "commune": "Avignon",
+          "dates": [
+            "2001-07-24",
+            "2003-09-25"
+          ]
+        }
+      ],
+      "localisation_candidate": {
+        "secteur": "Extrémité occidentale de l'île Piot",
+        "sources": [
+          "https://france-cadastre.fr/plu/30011",
+          "https://www.echodumardi.com/dossier/leo-tout-le-monde-la-veut-mais-personne-ne-la-fait/"
+        ],
+        "qualification": "Localisation indicative; reproduction du PLU et presse locale, pas délimitation parcellaire."
+      }
+    },
+    {
+      "id": "PARC-2007-01-38",
+      "date_acte": "2007-11-22",
+      "date_publication": "2007-11-24",
+      "date_effet_cog": "2007-11-25",
+      "nor": "IOCA0765693D",
+      "jorf": {
+        "numero": 273,
+        "texte": 16
+      },
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000341507",
+      "facsimile": "https://www.legifrance.gouv.fr/download/pdf?id=IpD3TLx-ZcFjDjifQ_0bonmebwtg8KmPb-Q7vRTvruM%3D",
+      "facsimile_status": "PAGE_CONTROLEE",
+      "pieces": [
+        {
+          "id": "PARC-00028-05914",
+          "donneur": "01058",
+          "receveur": "38022",
+          "surface_reglementaire_m2": 406752,
+          "couleur": "jaune",
+          "article": 1,
+          "geometry": null,
+          "incidences": [
+            "1945/H",
+            "1946/H",
+            "1957/P",
+            "1957/H"
+          ]
+        },
+        {
+          "id": "PARC-05913-00029",
+          "donneur": "38022",
+          "receveur": "01058",
+          "surface_reglementaire_m2": 356435,
+          "couleur": "verte",
+          "article": 2,
+          "geometry": null,
+          "incidences": [
+            "1945/H",
+            "1946/H",
+            "1957/P",
+            "1957/H"
+          ]
+        }
+      ],
+      "plan": {
+        "status": "NON_ACQUIS",
+        "reference": "note 1 du décret",
+        "conservation_origine": [
+          "Préfecture de l'Ain",
+          "Préfecture de l'Isère"
+        ],
+        "cote": null
+      },
+      "enquete": {
+        "acte": "arrêté interpréfectoral",
+        "numero": "94-2701",
+        "date": "1994-05-20"
+      },
+      "deliberations": [
+        {
+          "commune": "Brégnier-Cordon",
+          "dates": [
+            "1993-04-22",
+            "2006-10-28"
+          ]
+        },
+        {
+          "commune": "Les Avenières",
+          "dates": [
+            "1989-09-29",
+            "2006-11-09"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PARC-2008-91-77",
+      "date_acte": "2008-11-05",
+      "date_publication": "2008-11-07",
+      "date_effet_cog": "2008-11-08",
+      "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000019732643",
+      "reproduction": "https://politique.pappers.fr/document/decret-5-novembre-2008-portant-modification-limites-territoriales-communes-cantons-darrondissements-departements-seine-et-marne-lessonne-JORFTEXT000019732643",
+      "facsimile_status": "NON_ACQUIS",
+      "pieces": [
+        {
+          "id": "PARC-15768-13980",
+          "donneur_cog": "91514",
+          "receveur_cog": "77122",
+          "surface_reglementaire_m2": null,
+          "geometry": null,
+          "qualification": "Sens selon COG; décret fixe une nouvelle limite, ne décrit pas explicitement un transfert unidirectionnel.",
+          "incidences": [
+            "1945/P"
+          ]
+        }
+      ],
+      "divergence": "LEG COG D07-11-2008, date de signature du décret 05-11-2008; conserver les deux.",
+      "plan": {
+        "status": "NON_ACQUIS",
+        "reference": "note (*) du décret",
+        "conservation_origine": [
+          "Préfecture de Seine-et-Marne",
+          "Préfecture de l'Essonne"
+        ],
+        "cote": null
+      },
+      "enquete": {
+        "acte": "arrêté préfectoral",
+        "date": "2006-04-27"
+      },
+      "description_limite": "Axe médian longitudinal de la rue du Colonel-Fabien, ligne bleue"
+    }
+  ],
+  "limites": [
+    "Plans annexés non acquis; aucune cote de versement ni conservation actuelle confirmée.",
+    "Les dates d'effet sont celles enregistrées dans le COG 2018.",
+    "Les références cadastrales ne sont pas assimilées à des parcelles contemporaines sans filiation.",
+    "Les superficies réglementaires ne suffisent pas à reconstituer des polygones.",
+    "Les quatre transferts et dix-sept incidences constituent un diagnostic candidat et non un inventaire exhaustif."
+  ]
+}

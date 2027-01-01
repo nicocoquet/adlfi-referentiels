@@ -1,0 +1,4554 @@
+{
+  "schema": "adlfi.ca.institution.audit.v1",
+  "status": "DIAGNOSTIC_NON_PUBLIABLE",
+  "sources": {
+    "organismes": {
+      "commit": "c378b16e8ab4c608d2f5ea63ba6ad24cd4654f07",
+      "path": "docs/data/organismes.json",
+      "blob": "2e883971c37ab0e74cd627a76db3bba6081fe7d5",
+      "provenance": {
+        "source_filename": "AdlFI_referentiel_1-67_hierarchie_historique_lotA_VALIDE_RECETTE.xlsx",
+        "source_sha256": "64a2feea2d8f25b46e0139ab34e5d11070313385c2f8eceb485da1e5063c7177",
+        "exported_at_utc": "2026-12-03T00:00:00+00:00",
+        "caution": "Villes déclarées non géocodées ; seules les relations validées sont présentées comme établies. Les statuts historiques non validés sont signalés comme provisoires. Le secteur des SER est déduit des rattachements validés, sauf attribution directe documentée dans le maître pour des services historiques, sans attribuer ce secteur à une date donnée. L’échelon institutionnel des SER est résolu par les rattachements validés applicables, indépendamment du périmètre de compétence."
+      },
+      "totals": {
+        "authorities": 957,
+        "organismes": 751,
+        "services": 206,
+        "catalog_included": 704,
+        "catalog_excluded": 253,
+        "service_sector_resolution": {
+          "prive": 3,
+          "public": 203
+        },
+        "service_sector_unresolved_ids": [],
+        "service_level_resolution": {
+          "cantonal": 2,
+          "communal": 56,
+          "departemental": 43,
+          "intercommunal": 24,
+          "metropolitain": 1,
+          "national": 30,
+          "not_applicable": 8,
+          "provincial": 1,
+          "regional": 39,
+          "unresolved": 2
+        },
+        "service_level_unresolved_ids": [
+          "SER-0178",
+          "SER-0202"
+        ]
+      }
+    },
+    "chronologie": {
+      "path": "recette/territoires/ca/ca08-chronologie-fondatrice-CANDIDAT.json",
+      "blob": "b08e42b96f103938930e31ee8f605b8e796fb3c4"
+    }
+  },
+  "lexical_audit": {
+    "method": "Recherche insensible aux accents dans tous les champs names; ni inférence de synonymie ni recherche dans le maître privé.",
+    "pattern": "circonscription|antiquites (prehistoriques|historiques)|direction des antiquites",
+    "hits": [],
+    "authorities_examined": 957
+  },
+  "observations": [
+    {
+      "observation_id": "CA-S33-P-01",
+      "serie": "P",
+      "label": "Paris et de l’Ouest",
+      "source_id": "CA-S33",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S33-P-02",
+      "serie": "P",
+      "label": "Centre",
+      "source_id": "CA-S33",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S33-P-03",
+      "serie": "P",
+      "label": "Sud-Ouest",
+      "source_id": "CA-S33",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S33-P-04",
+      "serie": "P",
+      "label": "Midi",
+      "source_id": "CA-S33",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S33-P-05",
+      "serie": "P",
+      "label": "Sud-Est",
+      "source_id": "CA-S33",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S33-P-06",
+      "serie": "P",
+      "label": "Est",
+      "source_id": "CA-S33",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S33-H-01",
+      "serie": "H",
+      "label": "1",
+      "source_id": "CA-S33",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S33-H-02",
+      "serie": "H",
+      "label": "2",
+      "source_id": "CA-S33",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S33-H-03",
+      "serie": "H",
+      "label": "3",
+      "source_id": "CA-S33",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S33-H-04",
+      "serie": "H",
+      "label": "4",
+      "source_id": "CA-S33",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S33-H-05",
+      "serie": "H",
+      "label": "5",
+      "source_id": "CA-S33",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S33-H-06",
+      "serie": "H",
+      "label": "6",
+      "source_id": "CA-S33",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S33-H-07",
+      "serie": "H",
+      "label": "7",
+      "source_id": "CA-S33",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S33-H-08",
+      "serie": "H",
+      "label": "8",
+      "source_id": "CA-S33",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S33-H-09",
+      "serie": "H",
+      "label": "9",
+      "source_id": "CA-S33",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S33-H-10",
+      "serie": "H",
+      "label": "10",
+      "source_id": "CA-S33",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S33-H-11",
+      "serie": "H",
+      "label": "11",
+      "source_id": "CA-S33",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S33-H-12",
+      "serie": "H",
+      "label": "12",
+      "source_id": "CA-S33",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S33-H-13",
+      "serie": "H",
+      "label": "13",
+      "source_id": "CA-S33",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S33-H-14",
+      "serie": "H",
+      "label": "14",
+      "source_id": "CA-S33",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S33-H-15",
+      "serie": "H",
+      "label": "15",
+      "source_id": "CA-S33",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S34-H-01",
+      "serie": "H",
+      "label": "1",
+      "source_id": "CA-S34",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S34-H-02",
+      "serie": "H",
+      "label": "4",
+      "source_id": "CA-S34",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S19-P-01",
+      "serie": "P",
+      "label": "1",
+      "source_id": "CA-S19",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S19-P-02",
+      "serie": "P",
+      "label": "2",
+      "source_id": "CA-S19",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S19-P-03",
+      "serie": "P",
+      "label": "3",
+      "source_id": "CA-S19",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S19-P-04",
+      "serie": "P",
+      "label": "4",
+      "source_id": "CA-S19",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S19-P-05",
+      "serie": "P",
+      "label": "5",
+      "source_id": "CA-S19",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S19-P-06",
+      "serie": "P",
+      "label": "6",
+      "source_id": "CA-S19",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S19-P-07",
+      "serie": "P",
+      "label": "7",
+      "source_id": "CA-S19",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S19-H-01",
+      "serie": "H",
+      "label": "1",
+      "source_id": "CA-S19",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S19-H-02",
+      "serie": "H",
+      "label": "2",
+      "source_id": "CA-S19",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S19-H-03",
+      "serie": "H",
+      "label": "3",
+      "source_id": "CA-S19",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S19-H-04",
+      "serie": "H",
+      "label": "4",
+      "source_id": "CA-S19",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S19-H-05",
+      "serie": "H",
+      "label": "5",
+      "source_id": "CA-S19",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S19-H-06",
+      "serie": "H",
+      "label": "6",
+      "source_id": "CA-S19",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S19-H-07",
+      "serie": "H",
+      "label": "7",
+      "source_id": "CA-S19",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S19-H-08",
+      "serie": "H",
+      "label": "8",
+      "source_id": "CA-S19",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S19-H-09",
+      "serie": "H",
+      "label": "9",
+      "source_id": "CA-S19",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S19-H-10",
+      "serie": "H",
+      "label": "10",
+      "source_id": "CA-S19",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S19-H-11",
+      "serie": "H",
+      "label": "11",
+      "source_id": "CA-S19",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S19-H-12",
+      "serie": "H",
+      "label": "12",
+      "source_id": "CA-S19",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S19-H-13",
+      "serie": "H",
+      "label": "13",
+      "source_id": "CA-S19",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S19-H-14",
+      "serie": "H",
+      "label": "14",
+      "source_id": "CA-S19",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S19-H-15",
+      "serie": "H",
+      "label": "15",
+      "source_id": "CA-S19",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S19-H-16",
+      "serie": "H",
+      "label": "16",
+      "source_id": "CA-S19",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S19-H-17",
+      "serie": "H",
+      "label": "17",
+      "source_id": "CA-S19",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S19-H-18",
+      "serie": "H",
+      "label": "18",
+      "source_id": "CA-S19",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S22-P-01",
+      "serie": "P",
+      "label": "1",
+      "source_id": "CA-S22",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S22-P-02",
+      "serie": "P",
+      "label": "2",
+      "source_id": "CA-S22",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S22-P-03",
+      "serie": "P",
+      "label": "3",
+      "source_id": "CA-S22",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S22-P-04",
+      "serie": "P",
+      "label": "4",
+      "source_id": "CA-S22",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S22-P-05",
+      "serie": "P",
+      "label": "5",
+      "source_id": "CA-S22",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S22-P-06",
+      "serie": "P",
+      "label": "6",
+      "source_id": "CA-S22",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S22-P-07",
+      "serie": "P",
+      "label": "7",
+      "source_id": "CA-S22",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S22-P-08",
+      "serie": "P",
+      "label": "8",
+      "source_id": "CA-S22",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S22-P-09",
+      "serie": "P",
+      "label": "9",
+      "source_id": "CA-S22",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S22-P-10",
+      "serie": "P",
+      "label": "10",
+      "source_id": "CA-S22",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S22-P-11",
+      "serie": "P",
+      "label": "11",
+      "source_id": "CA-S22",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S22-P-12",
+      "serie": "P",
+      "label": "12",
+      "source_id": "CA-S22",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S22-H-01",
+      "serie": "H",
+      "label": "1",
+      "source_id": "CA-S22",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S22-H-02",
+      "serie": "H",
+      "label": "2",
+      "source_id": "CA-S22",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S22-H-03",
+      "serie": "H",
+      "label": "3",
+      "source_id": "CA-S22",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S22-H-04",
+      "serie": "H",
+      "label": "4",
+      "source_id": "CA-S22",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S22-H-05",
+      "serie": "H",
+      "label": "5",
+      "source_id": "CA-S22",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S22-H-06",
+      "serie": "H",
+      "label": "6",
+      "source_id": "CA-S22",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S22-H-07",
+      "serie": "H",
+      "label": "7",
+      "source_id": "CA-S22",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S22-H-08",
+      "serie": "H",
+      "label": "8",
+      "source_id": "CA-S22",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S22-H-09",
+      "serie": "H",
+      "label": "9",
+      "source_id": "CA-S22",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S22-H-10",
+      "serie": "H",
+      "label": "10",
+      "source_id": "CA-S22",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S22-H-11",
+      "serie": "H",
+      "label": "11",
+      "source_id": "CA-S22",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S22-H-12",
+      "serie": "H",
+      "label": "12",
+      "source_id": "CA-S22",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S22-H-13",
+      "serie": "H",
+      "label": "13",
+      "source_id": "CA-S22",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S22-H-14",
+      "serie": "H",
+      "label": "14",
+      "source_id": "CA-S22",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S22-H-15",
+      "serie": "H",
+      "label": "15",
+      "source_id": "CA-S22",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S22-H-16",
+      "serie": "H",
+      "label": "16",
+      "source_id": "CA-S22",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S22-H-17",
+      "serie": "H",
+      "label": "17",
+      "source_id": "CA-S22",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S22-H-18",
+      "serie": "H",
+      "label": "18",
+      "source_id": "CA-S22",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S22-H-19",
+      "serie": "H",
+      "label": "19",
+      "source_id": "CA-S22",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S08-P-01",
+      "serie": "P",
+      "label": "Lille",
+      "source_id": "CA-S08",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S08-H-01",
+      "serie": "H",
+      "label": "Lille",
+      "source_id": "CA-S08",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S08-P-02",
+      "serie": "P",
+      "label": "Paris-Nord",
+      "source_id": "CA-S08",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S08-H-02",
+      "serie": "H",
+      "label": "Paris-Nord",
+      "source_id": "CA-S08",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S08-P-03",
+      "serie": "P",
+      "label": "Paris-Sud",
+      "source_id": "CA-S08",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S08-H-03",
+      "serie": "H",
+      "label": "Paris-Sud",
+      "source_id": "CA-S08",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S08-P-04",
+      "serie": "P",
+      "label": "Caen",
+      "source_id": "CA-S08",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S08-H-04",
+      "serie": "H",
+      "label": "Caen",
+      "source_id": "CA-S08",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S08-P-05",
+      "serie": "P",
+      "label": "Rennes",
+      "source_id": "CA-S08",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S08-H-05",
+      "serie": "H",
+      "label": "Rennes",
+      "source_id": "CA-S08",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S08-P-06",
+      "serie": "P",
+      "label": "Poitiers",
+      "source_id": "CA-S08",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S08-H-06",
+      "serie": "H",
+      "label": "Poitiers",
+      "source_id": "CA-S08",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S08-P-07",
+      "serie": "P",
+      "label": "Dijon",
+      "source_id": "CA-S08",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S08-H-07",
+      "serie": "H",
+      "label": "Dijon",
+      "source_id": "CA-S08",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S08-P-08",
+      "serie": "P",
+      "label": "Nancy",
+      "source_id": "CA-S08",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S08-H-08",
+      "serie": "H",
+      "label": "Nancy",
+      "source_id": "CA-S08",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S08-P-09",
+      "serie": "P",
+      "label": "Strasbourg",
+      "source_id": "CA-S08",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S08-H-09",
+      "serie": "H",
+      "label": "Strasbourg",
+      "source_id": "CA-S08",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S08-P-10",
+      "serie": "P",
+      "label": "Besançon",
+      "source_id": "CA-S08",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S08-H-10",
+      "serie": "H",
+      "label": "Besançon",
+      "source_id": "CA-S08",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S08-P-11",
+      "serie": "P",
+      "label": "Lyon",
+      "source_id": "CA-S08",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S08-H-11",
+      "serie": "H",
+      "label": "Lyon",
+      "source_id": "CA-S08",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S08-P-12",
+      "serie": "P",
+      "label": "Clermont-Ferrand",
+      "source_id": "CA-S08",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S08-H-12",
+      "serie": "H",
+      "label": "Clermont-Ferrand",
+      "source_id": "CA-S08",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S08-P-13",
+      "serie": "P",
+      "label": "Bordeaux",
+      "source_id": "CA-S08",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S08-H-13",
+      "serie": "H",
+      "label": "Bordeaux",
+      "source_id": "CA-S08",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S08-P-14",
+      "serie": "P",
+      "label": "Toulouse",
+      "source_id": "CA-S08",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S08-H-14",
+      "serie": "H",
+      "label": "Toulouse",
+      "source_id": "CA-S08",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S08-P-15",
+      "serie": "P",
+      "label": "Montpellier",
+      "source_id": "CA-S08",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S08-H-15",
+      "serie": "H",
+      "label": "Montpellier",
+      "source_id": "CA-S08",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S08-P-16",
+      "serie": "P",
+      "label": "Grenoble",
+      "source_id": "CA-S08",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S08-H-16",
+      "serie": "H",
+      "label": "Grenoble",
+      "source_id": "CA-S08",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S08-P-17",
+      "serie": "P",
+      "label": "Aix",
+      "source_id": "CA-S08",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S08-H-17",
+      "serie": "H",
+      "label": "Aix, partie Nord",
+      "source_id": "CA-S08",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S08-H-18",
+      "serie": "H",
+      "label": "Aix, partie Sud",
+      "source_id": "CA-S08",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S15-P-01",
+      "serie": "P",
+      "label": "Nord",
+      "source_id": "CA-S15",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S15-H-01",
+      "serie": "H",
+      "label": "Nord",
+      "source_id": "CA-S15",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S15-P-02",
+      "serie": "P",
+      "label": "Picardie",
+      "source_id": "CA-S15",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S15-H-02",
+      "serie": "H",
+      "label": "Picardie",
+      "source_id": "CA-S15",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S15-P-03",
+      "serie": "P",
+      "label": "Région parisienne",
+      "source_id": "CA-S15",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S15-H-03",
+      "serie": "H",
+      "label": "Région parisienne",
+      "source_id": "CA-S15",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S15-P-04",
+      "serie": "P",
+      "label": "Champagne-Ardennes",
+      "source_id": "CA-S15",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S15-H-04",
+      "serie": "H",
+      "label": "Champagne-Ardennes",
+      "source_id": "CA-S15",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S15-P-05",
+      "serie": "P",
+      "label": "Centre",
+      "source_id": "CA-S15",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S15-H-05",
+      "serie": "H",
+      "label": "Centre",
+      "source_id": "CA-S15",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S15-P-06",
+      "serie": "P",
+      "label": "Haute Normandie",
+      "source_id": "CA-S15",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S15-H-06",
+      "serie": "H",
+      "label": "Haute Normandie",
+      "source_id": "CA-S15",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S15-P-07",
+      "serie": "P",
+      "label": "Basse Normandie",
+      "source_id": "CA-S15",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S15-H-07",
+      "serie": "H",
+      "label": "Basse Normandie",
+      "source_id": "CA-S15",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S15-P-08",
+      "serie": "P",
+      "label": "Bretagne",
+      "source_id": "CA-S15",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S15-H-08",
+      "serie": "H",
+      "label": "Bretagne",
+      "source_id": "CA-S15",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S15-P-09",
+      "serie": "P",
+      "label": "Pays de la Loire",
+      "source_id": "CA-S15",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S15-H-09",
+      "serie": "H",
+      "label": "Pays de la Loire",
+      "source_id": "CA-S15",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S15-P-10",
+      "serie": "P",
+      "label": "Poitou-Charentes",
+      "source_id": "CA-S15",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S15-H-10",
+      "serie": "H",
+      "label": "Poitou-Charentes",
+      "source_id": "CA-S15",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S15-P-11",
+      "serie": "P",
+      "label": "Limousin",
+      "source_id": "CA-S15",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S15-H-11",
+      "serie": "H",
+      "label": "Limousin",
+      "source_id": "CA-S15",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S15-P-12",
+      "serie": "P",
+      "label": "Auvergne",
+      "source_id": "CA-S15",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S15-H-12",
+      "serie": "H",
+      "label": "Auvergne",
+      "source_id": "CA-S15",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S15-P-13",
+      "serie": "P",
+      "label": "Aquitaine",
+      "source_id": "CA-S15",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S15-H-13",
+      "serie": "H",
+      "label": "Aquitaine",
+      "source_id": "CA-S15",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S15-P-14",
+      "serie": "P",
+      "label": "Midi-Pyrénées",
+      "source_id": "CA-S15",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S15-H-14",
+      "serie": "H",
+      "label": "Midi-Pyrénées",
+      "source_id": "CA-S15",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S15-P-15",
+      "serie": "P",
+      "label": "Lorraine",
+      "source_id": "CA-S15",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S15-H-15",
+      "serie": "H",
+      "label": "Lorraine",
+      "source_id": "CA-S15",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S15-P-16",
+      "serie": "P",
+      "label": "Alsace",
+      "source_id": "CA-S15",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S15-H-16",
+      "serie": "H",
+      "label": "Alsace",
+      "source_id": "CA-S15",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S15-P-17",
+      "serie": "P",
+      "label": "Franche-Comté",
+      "source_id": "CA-S15",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S15-H-17",
+      "serie": "H",
+      "label": "Franche-Comté",
+      "source_id": "CA-S15",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S15-P-18",
+      "serie": "P",
+      "label": "Bourgogne",
+      "source_id": "CA-S15",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S15-H-18",
+      "serie": "H",
+      "label": "Bourgogne",
+      "source_id": "CA-S15",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S15-P-19",
+      "serie": "P",
+      "label": "Rhône-Alpes",
+      "source_id": "CA-S15",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S15-H-19",
+      "serie": "H",
+      "label": "Rhône-Alpes",
+      "source_id": "CA-S15",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S15-P-20",
+      "serie": "P",
+      "label": "Languedoc",
+      "source_id": "CA-S15",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S15-H-20",
+      "serie": "H",
+      "label": "Languedoc",
+      "source_id": "CA-S15",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S15-P-21",
+      "serie": "P",
+      "label": "Provence-Côte d’Azur-Corse",
+      "source_id": "CA-S15",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S15-H-21",
+      "serie": "H",
+      "label": "Provence-Côte d’Azur-Corse (moins Alpes-Maritimes, Bouches-du-Rhône, Corse, Var)",
+      "source_id": "CA-S15",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    },
+    {
+      "observation_id": "CA-S15-H-22",
+      "serie": "H",
+      "label": "Provence-Côte d’Azur-Corse (moins Basses-Alpes, Hautes-Alpes, Vaucluse)",
+      "source_id": "CA-S15",
+      "institutional_authority_id": null,
+      "decision": "A_INSTRUIRE_AUCUNE_AUTORITE_EXPLICITE_IDENTIFIEE"
+    }
+  ],
+  "later_sra_metro_1991": [
+    {
+      "id": "SER-0001",
+      "label": "Service régional de l’archéologie Provence-Alpes-Côte d’Azur",
+      "start": "1991",
+      "end": null,
+      "qualification": "POINT_ANCRAGE_ULTERIEUR_NON_ALIGNEMENT"
+    },
+    {
+      "id": "SER-0002",
+      "label": "Service régional de l’archéologie Corse",
+      "start": "1991",
+      "end": null,
+      "qualification": "POINT_ANCRAGE_ULTERIEUR_NON_ALIGNEMENT"
+    },
+    {
+      "id": "SER-0005",
+      "label": "Service régional de l’archéologie Pays de la Loire",
+      "start": "1991",
+      "end": null,
+      "qualification": "POINT_ANCRAGE_ULTERIEUR_NON_ALIGNEMENT"
+    },
+    {
+      "id": "SER-0006",
+      "label": "Service régional de l’archéologie Bretagne",
+      "start": "1991",
+      "end": null,
+      "qualification": "POINT_ANCRAGE_ULTERIEUR_NON_ALIGNEMENT"
+    },
+    {
+      "id": "SER-0007",
+      "label": "Service régional de l’archéologie Île-de-France",
+      "start": "1991",
+      "end": null,
+      "qualification": "POINT_ANCRAGE_ULTERIEUR_NON_ALIGNEMENT"
+    },
+    {
+      "id": "SER-0011",
+      "label": "Service régional de l’archéologie Centre-Val de Loire",
+      "start": "1991",
+      "end": null,
+      "qualification": "POINT_ANCRAGE_ULTERIEUR_NON_ALIGNEMENT"
+    },
+    {
+      "id": "SER-0014",
+      "label": "Service régional de l’archéologie Languedoc-Roussillon",
+      "start": "1991",
+      "end": "2015-12-31",
+      "qualification": "POINT_ANCRAGE_ULTERIEUR_NON_ALIGNEMENT"
+    },
+    {
+      "id": "SER-0015",
+      "label": "Service régional de l’archéologie Midi-Pyrénées",
+      "start": "1991",
+      "end": "2015-12-31",
+      "qualification": "POINT_ANCRAGE_ULTERIEUR_NON_ALIGNEMENT"
+    },
+    {
+      "id": "SER-0016",
+      "label": "Service régional de l’archéologie Aquitaine",
+      "start": "1991",
+      "end": "2015-12-31",
+      "qualification": "POINT_ANCRAGE_ULTERIEUR_NON_ALIGNEMENT"
+    },
+    {
+      "id": "SER-0017",
+      "label": "Service régional de l’archéologie Limousin",
+      "start": "1991",
+      "end": "2015-12-31",
+      "qualification": "POINT_ANCRAGE_ULTERIEUR_NON_ALIGNEMENT"
+    },
+    {
+      "id": "SER-0018",
+      "label": "Service régional de l’archéologie Poitou-Charentes",
+      "start": "1991",
+      "end": "2015-12-31",
+      "qualification": "POINT_ANCRAGE_ULTERIEUR_NON_ALIGNEMENT"
+    },
+    {
+      "id": "SER-0019",
+      "label": "Service régional de l’archéologie Alsace",
+      "start": "1991",
+      "end": "2015-12-31",
+      "qualification": "POINT_ANCRAGE_ULTERIEUR_NON_ALIGNEMENT"
+    },
+    {
+      "id": "SER-0020",
+      "label": "Service régional de l’archéologie Champagne-Ardenne",
+      "start": "1991",
+      "end": "2015-12-31",
+      "qualification": "POINT_ANCRAGE_ULTERIEUR_NON_ALIGNEMENT"
+    },
+    {
+      "id": "SER-0021",
+      "label": "Service régional de l’archéologie Lorraine",
+      "start": "1991",
+      "end": "2015-12-31",
+      "qualification": "POINT_ANCRAGE_ULTERIEUR_NON_ALIGNEMENT"
+    },
+    {
+      "id": "SER-0022",
+      "label": "Service régional de l’archéologie Basse-Normandie",
+      "start": "1991",
+      "end": "2015-12-31",
+      "qualification": "POINT_ANCRAGE_ULTERIEUR_NON_ALIGNEMENT"
+    },
+    {
+      "id": "SER-0023",
+      "label": "Service régional de l’archéologie Haute-Normandie",
+      "start": "1991",
+      "end": "2015-12-31",
+      "qualification": "POINT_ANCRAGE_ULTERIEUR_NON_ALIGNEMENT"
+    },
+    {
+      "id": "SER-0024",
+      "label": "Service régional de l’archéologie Picardie",
+      "start": "1991",
+      "end": "2015-12-31",
+      "qualification": "POINT_ANCRAGE_ULTERIEUR_NON_ALIGNEMENT"
+    },
+    {
+      "id": "SER-0025",
+      "label": "Service régional de l’archéologie Nord-Pas-de-Calais",
+      "start": "1991",
+      "end": "2015-12-31",
+      "qualification": "POINT_ANCRAGE_ULTERIEUR_NON_ALIGNEMENT"
+    },
+    {
+      "id": "SER-0026",
+      "label": "Service régional de l’archéologie Bourgogne",
+      "start": "1991",
+      "end": "2015-12-31",
+      "qualification": "POINT_ANCRAGE_ULTERIEUR_NON_ALIGNEMENT"
+    },
+    {
+      "id": "SER-0027",
+      "label": "Service régional de l’archéologie Franche-Comté",
+      "start": "1991",
+      "end": "2015-12-31",
+      "qualification": "POINT_ANCRAGE_ULTERIEUR_NON_ALIGNEMENT"
+    },
+    {
+      "id": "SER-0028",
+      "label": "Service régional de l’archéologie Auvergne",
+      "start": "1991",
+      "end": "2015-12-31",
+      "qualification": "POINT_ANCRAGE_ULTERIEUR_NON_ALIGNEMENT"
+    },
+    {
+      "id": "SER-0029",
+      "label": "Service régional de l’archéologie Rhône-Alpes",
+      "start": "1991",
+      "end": "2015-12-31",
+      "qualification": "POINT_ANCRAGE_ULTERIEUR_NON_ALIGNEMENT"
+    }
+  ],
+  "all_sra_classification": [
+    {
+      "id": "SER-0001",
+      "label": "Service régional de l’archéologie Provence-Alpes-Côte d’Azur",
+      "country": "FR",
+      "start": "1991",
+      "end": null
+    },
+    {
+      "id": "SER-0002",
+      "label": "Service régional de l’archéologie Corse",
+      "country": "FR",
+      "start": "1991",
+      "end": null
+    },
+    {
+      "id": "SER-0003",
+      "label": "Service régional de l’archéologie Occitanie",
+      "country": "FR",
+      "start": "2016-01-01",
+      "end": null
+    },
+    {
+      "id": "SER-0004",
+      "label": "Service régional de l’archéologie Nouvelle-Aquitaine",
+      "country": "FR",
+      "start": "2016-01-01",
+      "end": null
+    },
+    {
+      "id": "SER-0005",
+      "label": "Service régional de l’archéologie Pays de la Loire",
+      "country": "FR",
+      "start": "1991",
+      "end": null
+    },
+    {
+      "id": "SER-0006",
+      "label": "Service régional de l’archéologie Bretagne",
+      "country": "FR",
+      "start": "1991",
+      "end": null
+    },
+    {
+      "id": "SER-0007",
+      "label": "Service régional de l’archéologie Île-de-France",
+      "country": "FR",
+      "start": "1991",
+      "end": null
+    },
+    {
+      "id": "SER-0008",
+      "label": "Service régional de l’archéologie Grand Est",
+      "country": "FR",
+      "start": "2016-01-01",
+      "end": null
+    },
+    {
+      "id": "SER-0009",
+      "label": "Service régional de l’archéologie Normandie",
+      "country": "FR",
+      "start": "2016-01-01",
+      "end": null
+    },
+    {
+      "id": "SER-0010",
+      "label": "Service régional de l’archéologie Hauts-de-France",
+      "country": "FR",
+      "start": "2016-01-01",
+      "end": null
+    },
+    {
+      "id": "SER-0011",
+      "label": "Service régional de l’archéologie Centre-Val de Loire",
+      "country": "FR",
+      "start": "1991",
+      "end": null
+    },
+    {
+      "id": "SER-0012",
+      "label": "Service régional de l’archéologie Bourgogne-Franche-Comté",
+      "country": "FR",
+      "start": "2016-01-01",
+      "end": null
+    },
+    {
+      "id": "SER-0013",
+      "label": "Service régional de l’archéologie Auvergne-Rhône-Alpes",
+      "country": "FR",
+      "start": "2016-01-01",
+      "end": null
+    },
+    {
+      "id": "SER-0014",
+      "label": "Service régional de l’archéologie Languedoc-Roussillon",
+      "country": "FR",
+      "start": "1991",
+      "end": "2015-12-31"
+    },
+    {
+      "id": "SER-0015",
+      "label": "Service régional de l’archéologie Midi-Pyrénées",
+      "country": "FR",
+      "start": "1991",
+      "end": "2015-12-31"
+    },
+    {
+      "id": "SER-0016",
+      "label": "Service régional de l’archéologie Aquitaine",
+      "country": "FR",
+      "start": "1991",
+      "end": "2015-12-31"
+    },
+    {
+      "id": "SER-0017",
+      "label": "Service régional de l’archéologie Limousin",
+      "country": "FR",
+      "start": "1991",
+      "end": "2015-12-31"
+    },
+    {
+      "id": "SER-0018",
+      "label": "Service régional de l’archéologie Poitou-Charentes",
+      "country": "FR",
+      "start": "1991",
+      "end": "2015-12-31"
+    },
+    {
+      "id": "SER-0019",
+      "label": "Service régional de l’archéologie Alsace",
+      "country": "FR",
+      "start": "1991",
+      "end": "2015-12-31"
+    },
+    {
+      "id": "SER-0020",
+      "label": "Service régional de l’archéologie Champagne-Ardenne",
+      "country": "FR",
+      "start": "1991",
+      "end": "2015-12-31"
+    },
+    {
+      "id": "SER-0021",
+      "label": "Service régional de l’archéologie Lorraine",
+      "country": "FR",
+      "start": "1991",
+      "end": "2015-12-31"
+    },
+    {
+      "id": "SER-0022",
+      "label": "Service régional de l’archéologie Basse-Normandie",
+      "country": "FR",
+      "start": "1991",
+      "end": "2015-12-31"
+    },
+    {
+      "id": "SER-0023",
+      "label": "Service régional de l’archéologie Haute-Normandie",
+      "country": "FR",
+      "start": "1991",
+      "end": "2015-12-31"
+    },
+    {
+      "id": "SER-0024",
+      "label": "Service régional de l’archéologie Picardie",
+      "country": "FR",
+      "start": "1991",
+      "end": "2015-12-31"
+    },
+    {
+      "id": "SER-0025",
+      "label": "Service régional de l’archéologie Nord-Pas-de-Calais",
+      "country": "FR",
+      "start": "1991",
+      "end": "2015-12-31"
+    },
+    {
+      "id": "SER-0026",
+      "label": "Service régional de l’archéologie Bourgogne",
+      "country": "FR",
+      "start": "1991",
+      "end": "2015-12-31"
+    },
+    {
+      "id": "SER-0027",
+      "label": "Service régional de l’archéologie Franche-Comté",
+      "country": "FR",
+      "start": "1991",
+      "end": "2015-12-31"
+    },
+    {
+      "id": "SER-0028",
+      "label": "Service régional de l’archéologie Auvergne",
+      "country": "FR",
+      "start": "1991",
+      "end": "2015-12-31"
+    },
+    {
+      "id": "SER-0029",
+      "label": "Service régional de l’archéologie Rhône-Alpes",
+      "country": "FR",
+      "start": "1991",
+      "end": "2015-12-31"
+    },
+    {
+      "id": "SER-0033",
+      "label": "Service régional de l’archéologie Guadeloupe",
+      "country": "FR",
+      "start": "1992",
+      "end": null
+    },
+    {
+      "id": "SER-0074",
+      "label": "Service régional de l’archéologie Guyane",
+      "country": "FR",
+      "start": "1992",
+      "end": null
+    },
+    {
+      "id": "SER-0087",
+      "label": "Service régional de l’archéologie de Martinique",
+      "country": "FR",
+      "start": "1991",
+      "end": null
+    },
+    {
+      "id": "SER-0094",
+      "label": "Service régional de l’archéologie de La Réunion",
+      "country": "FR",
+      "start": "2010",
+      "end": null
+    },
+    {
+      "id": "SER-0186",
+      "label": "Service archéologique de l’État de Fribourg",
+      "country": "CH",
+      "start": null,
+      "end": null
+    }
+  ],
+  "transition_review_counts": {
+    "REEMPLOI_DOCUMENTAIRE": 19,
+    "RECOMPOSITION_A_INSTRUIRE": 184,
+    "IDENTITE_TERRITORIALE_A_INSTRUIRE": 27,
+    "IDENTITE_DEPENDANTE_HYPOTHESE": 3
+  },
+  "transition_review": [
+    {
+      "from_state": "CA-ETAT-1942-02-12",
+      "to_state": "CA-ETAT-1942-03-27",
+      "serie": "P",
+      "from": "CA-S33-P-01",
+      "to": "CA-S33-P-01",
+      "relation": "identique",
+      "same_observation": true,
+      "dependance_hypotheses": true,
+      "review": "REEMPLOI_DOCUMENTAIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-02-12",
+      "to_state": "CA-ETAT-1942-03-27",
+      "serie": "P",
+      "from": "CA-S33-P-02",
+      "to": "CA-S33-P-02",
+      "relation": "identique",
+      "same_observation": true,
+      "dependance_hypotheses": false,
+      "review": "REEMPLOI_DOCUMENTAIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-02-12",
+      "to_state": "CA-ETAT-1942-03-27",
+      "serie": "P",
+      "from": "CA-S33-P-03",
+      "to": "CA-S33-P-03",
+      "relation": "identique",
+      "same_observation": true,
+      "dependance_hypotheses": false,
+      "review": "REEMPLOI_DOCUMENTAIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-02-12",
+      "to_state": "CA-ETAT-1942-03-27",
+      "serie": "P",
+      "from": "CA-S33-P-04",
+      "to": "CA-S33-P-04",
+      "relation": "identique",
+      "same_observation": true,
+      "dependance_hypotheses": true,
+      "review": "REEMPLOI_DOCUMENTAIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-02-12",
+      "to_state": "CA-ETAT-1942-03-27",
+      "serie": "P",
+      "from": "CA-S33-P-05",
+      "to": "CA-S33-P-05",
+      "relation": "identique",
+      "same_observation": true,
+      "dependance_hypotheses": true,
+      "review": "REEMPLOI_DOCUMENTAIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-02-12",
+      "to_state": "CA-ETAT-1942-03-27",
+      "serie": "P",
+      "from": "CA-S33-P-06",
+      "to": "CA-S33-P-06",
+      "relation": "identique",
+      "same_observation": true,
+      "dependance_hypotheses": true,
+      "review": "REEMPLOI_DOCUMENTAIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-02-12",
+      "to_state": "CA-ETAT-1942-03-27",
+      "serie": "H",
+      "from": "CA-S33-H-01",
+      "to": "CA-S34-H-01",
+      "relation": "inclusion_origine",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-02-12",
+      "to_state": "CA-ETAT-1942-03-27",
+      "serie": "H",
+      "from": "CA-S33-H-02",
+      "to": "CA-S33-H-02",
+      "relation": "identique",
+      "same_observation": true,
+      "dependance_hypotheses": false,
+      "review": "REEMPLOI_DOCUMENTAIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-02-12",
+      "to_state": "CA-ETAT-1942-03-27",
+      "serie": "H",
+      "from": "CA-S33-H-03",
+      "to": "CA-S33-H-03",
+      "relation": "identique",
+      "same_observation": true,
+      "dependance_hypotheses": false,
+      "review": "REEMPLOI_DOCUMENTAIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-02-12",
+      "to_state": "CA-ETAT-1942-03-27",
+      "serie": "H",
+      "from": "CA-S33-H-04",
+      "to": "CA-S34-H-02",
+      "relation": "inclusion_origine",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-02-12",
+      "to_state": "CA-ETAT-1942-03-27",
+      "serie": "H",
+      "from": "CA-S33-H-05",
+      "to": "CA-S33-H-05",
+      "relation": "identique",
+      "same_observation": true,
+      "dependance_hypotheses": false,
+      "review": "REEMPLOI_DOCUMENTAIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-02-12",
+      "to_state": "CA-ETAT-1942-03-27",
+      "serie": "H",
+      "from": "CA-S33-H-06",
+      "to": "CA-S33-H-06",
+      "relation": "identique",
+      "same_observation": true,
+      "dependance_hypotheses": false,
+      "review": "REEMPLOI_DOCUMENTAIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-02-12",
+      "to_state": "CA-ETAT-1942-03-27",
+      "serie": "H",
+      "from": "CA-S33-H-07",
+      "to": "CA-S33-H-07",
+      "relation": "identique",
+      "same_observation": true,
+      "dependance_hypotheses": false,
+      "review": "REEMPLOI_DOCUMENTAIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-02-12",
+      "to_state": "CA-ETAT-1942-03-27",
+      "serie": "H",
+      "from": "CA-S33-H-08",
+      "to": "CA-S33-H-08",
+      "relation": "identique",
+      "same_observation": true,
+      "dependance_hypotheses": false,
+      "review": "REEMPLOI_DOCUMENTAIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-02-12",
+      "to_state": "CA-ETAT-1942-03-27",
+      "serie": "H",
+      "from": "CA-S33-H-09",
+      "to": "CA-S33-H-09",
+      "relation": "identique",
+      "same_observation": true,
+      "dependance_hypotheses": false,
+      "review": "REEMPLOI_DOCUMENTAIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-02-12",
+      "to_state": "CA-ETAT-1942-03-27",
+      "serie": "H",
+      "from": "CA-S33-H-10",
+      "to": "CA-S33-H-10",
+      "relation": "identique",
+      "same_observation": true,
+      "dependance_hypotheses": false,
+      "review": "REEMPLOI_DOCUMENTAIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-02-12",
+      "to_state": "CA-ETAT-1942-03-27",
+      "serie": "H",
+      "from": "CA-S33-H-11",
+      "to": "CA-S33-H-11",
+      "relation": "identique",
+      "same_observation": true,
+      "dependance_hypotheses": false,
+      "review": "REEMPLOI_DOCUMENTAIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-02-12",
+      "to_state": "CA-ETAT-1942-03-27",
+      "serie": "H",
+      "from": "CA-S33-H-12",
+      "to": "CA-S33-H-12",
+      "relation": "identique",
+      "same_observation": true,
+      "dependance_hypotheses": false,
+      "review": "REEMPLOI_DOCUMENTAIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-02-12",
+      "to_state": "CA-ETAT-1942-03-27",
+      "serie": "H",
+      "from": "CA-S33-H-13",
+      "to": "CA-S33-H-13",
+      "relation": "identique",
+      "same_observation": true,
+      "dependance_hypotheses": false,
+      "review": "REEMPLOI_DOCUMENTAIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-02-12",
+      "to_state": "CA-ETAT-1942-03-27",
+      "serie": "H",
+      "from": "CA-S33-H-14",
+      "to": "CA-S33-H-14",
+      "relation": "identique",
+      "same_observation": true,
+      "dependance_hypotheses": false,
+      "review": "REEMPLOI_DOCUMENTAIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-02-12",
+      "to_state": "CA-ETAT-1942-03-27",
+      "serie": "H",
+      "from": "CA-S33-H-15",
+      "to": "CA-S33-H-15",
+      "relation": "inclusion_destination",
+      "same_observation": true,
+      "dependance_hypotheses": false,
+      "review": "REEMPLOI_DOCUMENTAIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-02-12",
+      "to_state": "CA-ETAT-1942-03-27",
+      "serie": "H",
+      "from": "CA-S33-H-15",
+      "to": "CA-S34-H-01",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-02-12",
+      "to_state": "CA-ETAT-1942-03-27",
+      "serie": "H",
+      "from": "CA-S33-H-15",
+      "to": "CA-S34-H-02",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-03-27",
+      "to_state": "CA-ETAT-1945-12-14",
+      "serie": "P",
+      "from": "CA-S33-P-01",
+      "to": "CA-S19-P-01",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": true,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-03-27",
+      "to_state": "CA-ETAT-1945-12-14",
+      "serie": "P",
+      "from": "CA-S33-P-01",
+      "to": "CA-S19-P-07",
+      "relation": "inclusion_destination",
+      "same_observation": false,
+      "dependance_hypotheses": true,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-03-27",
+      "to_state": "CA-ETAT-1945-12-14",
+      "serie": "P",
+      "from": "CA-S33-P-02",
+      "to": "CA-S19-P-02",
+      "relation": "identique",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "IDENTITE_TERRITORIALE_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-03-27",
+      "to_state": "CA-ETAT-1945-12-14",
+      "serie": "P",
+      "from": "CA-S33-P-03",
+      "to": "CA-S19-P-01",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-03-27",
+      "to_state": "CA-ETAT-1945-12-14",
+      "serie": "P",
+      "from": "CA-S33-P-03",
+      "to": "CA-S19-P-03",
+      "relation": "inclusion_destination",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-03-27",
+      "to_state": "CA-ETAT-1945-12-14",
+      "serie": "P",
+      "from": "CA-S33-P-04",
+      "to": "CA-S19-P-04",
+      "relation": "identique",
+      "same_observation": false,
+      "dependance_hypotheses": true,
+      "review": "IDENTITE_DEPENDANTE_HYPOTHESE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-03-27",
+      "to_state": "CA-ETAT-1945-12-14",
+      "serie": "P",
+      "from": "CA-S33-P-05",
+      "to": "CA-S19-P-05",
+      "relation": "identique",
+      "same_observation": false,
+      "dependance_hypotheses": true,
+      "review": "IDENTITE_DEPENDANTE_HYPOTHESE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-03-27",
+      "to_state": "CA-ETAT-1945-12-14",
+      "serie": "P",
+      "from": "CA-S33-P-06",
+      "to": "CA-S19-P-06",
+      "relation": "identique",
+      "same_observation": false,
+      "dependance_hypotheses": true,
+      "review": "IDENTITE_DEPENDANTE_HYPOTHESE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-03-27",
+      "to_state": "CA-ETAT-1945-12-14",
+      "serie": "H",
+      "from": "CA-S33-H-02",
+      "to": "CA-S19-H-02",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-03-27",
+      "to_state": "CA-ETAT-1945-12-14",
+      "serie": "H",
+      "from": "CA-S33-H-02",
+      "to": "CA-S19-H-03",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-03-27",
+      "to_state": "CA-ETAT-1945-12-14",
+      "serie": "H",
+      "from": "CA-S33-H-02",
+      "to": "CA-S19-H-04",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-03-27",
+      "to_state": "CA-ETAT-1945-12-14",
+      "serie": "H",
+      "from": "CA-S33-H-03",
+      "to": "CA-S19-H-04",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-03-27",
+      "to_state": "CA-ETAT-1945-12-14",
+      "serie": "H",
+      "from": "CA-S33-H-03",
+      "to": "CA-S19-H-05",
+      "relation": "inclusion_destination",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-03-27",
+      "to_state": "CA-ETAT-1945-12-14",
+      "serie": "H",
+      "from": "CA-S33-H-05",
+      "to": "CA-S19-H-07",
+      "relation": "identique",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "IDENTITE_TERRITORIALE_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-03-27",
+      "to_state": "CA-ETAT-1945-12-14",
+      "serie": "H",
+      "from": "CA-S33-H-06",
+      "to": "CA-S19-H-08",
+      "relation": "inclusion_origine",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-03-27",
+      "to_state": "CA-ETAT-1945-12-14",
+      "serie": "H",
+      "from": "CA-S33-H-07",
+      "to": "CA-S19-H-08",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-03-27",
+      "to_state": "CA-ETAT-1945-12-14",
+      "serie": "H",
+      "from": "CA-S33-H-07",
+      "to": "CA-S19-H-09",
+      "relation": "inclusion_destination",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-03-27",
+      "to_state": "CA-ETAT-1945-12-14",
+      "serie": "H",
+      "from": "CA-S33-H-08",
+      "to": "CA-S19-H-10",
+      "relation": "identique",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "IDENTITE_TERRITORIALE_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-03-27",
+      "to_state": "CA-ETAT-1945-12-14",
+      "serie": "H",
+      "from": "CA-S33-H-09",
+      "to": "CA-S19-H-11",
+      "relation": "inclusion_destination",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-03-27",
+      "to_state": "CA-ETAT-1945-12-14",
+      "serie": "H",
+      "from": "CA-S33-H-09",
+      "to": "CA-S19-H-13",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-03-27",
+      "to_state": "CA-ETAT-1945-12-14",
+      "serie": "H",
+      "from": "CA-S33-H-10",
+      "to": "CA-S19-H-12",
+      "relation": "identique",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "IDENTITE_TERRITORIALE_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-03-27",
+      "to_state": "CA-ETAT-1945-12-14",
+      "serie": "H",
+      "from": "CA-S33-H-11",
+      "to": "CA-S19-H-13",
+      "relation": "inclusion_origine",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-03-27",
+      "to_state": "CA-ETAT-1945-12-14",
+      "serie": "H",
+      "from": "CA-S33-H-12",
+      "to": "CA-S19-H-14",
+      "relation": "inclusion_destination",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-03-27",
+      "to_state": "CA-ETAT-1945-12-14",
+      "serie": "H",
+      "from": "CA-S33-H-12",
+      "to": "CA-S19-H-15",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-03-27",
+      "to_state": "CA-ETAT-1945-12-14",
+      "serie": "H",
+      "from": "CA-S33-H-13",
+      "to": "CA-S19-H-15",
+      "relation": "inclusion_origine",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-03-27",
+      "to_state": "CA-ETAT-1945-12-14",
+      "serie": "H",
+      "from": "CA-S33-H-14",
+      "to": "CA-S19-H-16",
+      "relation": "inclusion_destination",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-03-27",
+      "to_state": "CA-ETAT-1945-12-14",
+      "serie": "H",
+      "from": "CA-S33-H-14",
+      "to": "CA-S19-H-17",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-03-27",
+      "to_state": "CA-ETAT-1945-12-14",
+      "serie": "H",
+      "from": "CA-S33-H-15",
+      "to": "CA-S19-H-17",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-03-27",
+      "to_state": "CA-ETAT-1945-12-14",
+      "serie": "H",
+      "from": "CA-S33-H-15",
+      "to": "CA-S19-H-18",
+      "relation": "inclusion_destination",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-03-27",
+      "to_state": "CA-ETAT-1945-12-14",
+      "serie": "H",
+      "from": "CA-S34-H-01",
+      "to": "CA-S19-H-01",
+      "relation": "inclusion_destination",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-03-27",
+      "to_state": "CA-ETAT-1945-12-14",
+      "serie": "H",
+      "from": "CA-S34-H-01",
+      "to": "CA-S19-H-02",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-03-27",
+      "to_state": "CA-ETAT-1945-12-14",
+      "serie": "H",
+      "from": "CA-S34-H-01",
+      "to": "CA-S19-H-03",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1942-03-27",
+      "to_state": "CA-ETAT-1945-12-14",
+      "serie": "H",
+      "from": "CA-S34-H-02",
+      "to": "CA-S19-H-06",
+      "relation": "identique",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "IDENTITE_TERRITORIALE_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "P",
+      "from": "CA-S19-P-01",
+      "to": "CA-S22-P-01",
+      "relation": "inclusion_destination",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "P",
+      "from": "CA-S19-P-01",
+      "to": "CA-S22-P-02",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "P",
+      "from": "CA-S19-P-01",
+      "to": "CA-S22-P-04",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "P",
+      "from": "CA-S19-P-01",
+      "to": "CA-S22-P-05",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "P",
+      "from": "CA-S19-P-02",
+      "to": "CA-S22-P-05",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "P",
+      "from": "CA-S19-P-02",
+      "to": "CA-S22-P-06",
+      "relation": "inclusion_destination",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "P",
+      "from": "CA-S19-P-02",
+      "to": "CA-S22-P-07",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "P",
+      "from": "CA-S19-P-02",
+      "to": "CA-S22-P-09",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "P",
+      "from": "CA-S19-P-03",
+      "to": "CA-S22-P-05",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "P",
+      "from": "CA-S19-P-03",
+      "to": "CA-S22-P-07",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "P",
+      "from": "CA-S19-P-03",
+      "to": "CA-S22-P-10",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "P",
+      "from": "CA-S19-P-04",
+      "to": "CA-S22-P-09",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "P",
+      "from": "CA-S19-P-04",
+      "to": "CA-S22-P-10",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "P",
+      "from": "CA-S19-P-04",
+      "to": "CA-S22-P-11",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "P",
+      "from": "CA-S19-P-05",
+      "to": "CA-S22-P-08",
+      "relation": "inclusion_destination",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "P",
+      "from": "CA-S19-P-05",
+      "to": "CA-S22-P-11",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "P",
+      "from": "CA-S19-P-05",
+      "to": "CA-S22-P-12",
+      "relation": "inclusion_destination",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "P",
+      "from": "CA-S19-P-06",
+      "to": "CA-S22-P-02",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "P",
+      "from": "CA-S19-P-06",
+      "to": "CA-S22-P-03",
+      "relation": "inclusion_destination",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "P",
+      "from": "CA-S19-P-06",
+      "to": "CA-S22-P-05",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "P",
+      "from": "CA-S19-P-07",
+      "to": "CA-S22-P-04",
+      "relation": "inclusion_origine",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "H",
+      "from": "CA-S19-H-01",
+      "to": "CA-S22-H-01",
+      "relation": "identique",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "IDENTITE_TERRITORIALE_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "H",
+      "from": "CA-S19-H-02",
+      "to": "CA-S22-H-02",
+      "relation": "identique",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "IDENTITE_TERRITORIALE_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "H",
+      "from": "CA-S19-H-03",
+      "to": "CA-S22-H-03",
+      "relation": "inclusion_destination",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "H",
+      "from": "CA-S19-H-03",
+      "to": "CA-S22-H-19",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "H",
+      "from": "CA-S19-H-04",
+      "to": "CA-S22-H-04",
+      "relation": "identique",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "IDENTITE_TERRITORIALE_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "H",
+      "from": "CA-S19-H-05",
+      "to": "CA-S22-H-05",
+      "relation": "identique",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "IDENTITE_TERRITORIALE_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "H",
+      "from": "CA-S19-H-06",
+      "to": "CA-S22-H-06",
+      "relation": "inclusion_destination",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "H",
+      "from": "CA-S19-H-06",
+      "to": "CA-S22-H-19",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "H",
+      "from": "CA-S19-H-07",
+      "to": "CA-S22-H-07",
+      "relation": "inclusion_destination",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "H",
+      "from": "CA-S19-H-07",
+      "to": "CA-S22-H-19",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "H",
+      "from": "CA-S19-H-08",
+      "to": "CA-S22-H-08",
+      "relation": "inclusion_destination",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "H",
+      "from": "CA-S19-H-08",
+      "to": "CA-S22-H-10",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "H",
+      "from": "CA-S19-H-08",
+      "to": "CA-S22-H-11",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "H",
+      "from": "CA-S19-H-09",
+      "to": "CA-S22-H-09",
+      "relation": "identique",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "IDENTITE_TERRITORIALE_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "H",
+      "from": "CA-S19-H-10",
+      "to": "CA-S22-H-10",
+      "relation": "inclusion_origine",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "H",
+      "from": "CA-S19-H-11",
+      "to": "CA-S22-H-11",
+      "relation": "inclusion_origine",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "H",
+      "from": "CA-S19-H-12",
+      "to": "CA-S22-H-12",
+      "relation": "identique",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "IDENTITE_TERRITORIALE_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "H",
+      "from": "CA-S19-H-13",
+      "to": "CA-S22-H-13",
+      "relation": "identique",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "IDENTITE_TERRITORIALE_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "H",
+      "from": "CA-S19-H-14",
+      "to": "CA-S22-H-14",
+      "relation": "identique",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "IDENTITE_TERRITORIALE_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "H",
+      "from": "CA-S19-H-15",
+      "to": "CA-S22-H-15",
+      "relation": "identique",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "IDENTITE_TERRITORIALE_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "H",
+      "from": "CA-S19-H-16",
+      "to": "CA-S22-H-16",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "H",
+      "from": "CA-S19-H-16",
+      "to": "CA-S22-H-19",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "H",
+      "from": "CA-S19-H-17",
+      "to": "CA-S22-H-17",
+      "relation": "identique",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "IDENTITE_TERRITORIALE_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "H",
+      "from": "CA-S19-H-18",
+      "to": "CA-S22-H-16",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1945-12-14",
+      "to_state": "CA-ETAT-1946-11-19",
+      "serie": "H",
+      "from": "CA-S19-H-18",
+      "to": "CA-S22-H-18",
+      "relation": "inclusion_destination",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "P",
+      "from": "CA-S22-P-01",
+      "to": "CA-S08-P-01",
+      "relation": "inclusion_origine",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "P",
+      "from": "CA-S22-P-02",
+      "to": "CA-S08-P-01",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "P",
+      "from": "CA-S22-P-02",
+      "to": "CA-S08-P-02",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "P",
+      "from": "CA-S22-P-02",
+      "to": "CA-S08-P-03",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "P",
+      "from": "CA-S22-P-02",
+      "to": "CA-S08-P-04",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "P",
+      "from": "CA-S22-P-02",
+      "to": "CA-S08-P-07",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "P",
+      "from": "CA-S22-P-03",
+      "to": "CA-S08-P-01",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "P",
+      "from": "CA-S22-P-03",
+      "to": "CA-S08-P-02",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "P",
+      "from": "CA-S22-P-03",
+      "to": "CA-S08-P-07",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "P",
+      "from": "CA-S22-P-03",
+      "to": "CA-S08-P-08",
+      "relation": "inclusion_destination",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "P",
+      "from": "CA-S22-P-03",
+      "to": "CA-S08-P-09",
+      "relation": "inclusion_destination",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "P",
+      "from": "CA-S22-P-03",
+      "to": "CA-S08-P-10",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "P",
+      "from": "CA-S22-P-04",
+      "to": "CA-S08-P-04",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "P",
+      "from": "CA-S22-P-04",
+      "to": "CA-S08-P-05",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "P",
+      "from": "CA-S22-P-05",
+      "to": "CA-S08-P-03",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "P",
+      "from": "CA-S22-P-05",
+      "to": "CA-S08-P-05",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "P",
+      "from": "CA-S22-P-05",
+      "to": "CA-S08-P-06",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "P",
+      "from": "CA-S22-P-05",
+      "to": "CA-S08-P-07",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "P",
+      "from": "CA-S22-P-06",
+      "to": "CA-S08-P-06",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "P",
+      "from": "CA-S22-P-06",
+      "to": "CA-S08-P-12",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "P",
+      "from": "CA-S22-P-07",
+      "to": "CA-S08-P-12",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "P",
+      "from": "CA-S22-P-07",
+      "to": "CA-S08-P-13",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "P",
+      "from": "CA-S22-P-07",
+      "to": "CA-S08-P-14",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "P",
+      "from": "CA-S22-P-08",
+      "to": "CA-S08-P-10",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "P",
+      "from": "CA-S22-P-08",
+      "to": "CA-S08-P-11",
+      "relation": "inclusion_destination",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "P",
+      "from": "CA-S22-P-08",
+      "to": "CA-S08-P-16",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "P",
+      "from": "CA-S22-P-09",
+      "to": "CA-S08-P-12",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "P",
+      "from": "CA-S22-P-09",
+      "to": "CA-S08-P-14",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "P",
+      "from": "CA-S22-P-09",
+      "to": "CA-S08-P-15",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "P",
+      "from": "CA-S22-P-10",
+      "to": "CA-S08-P-13",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "P",
+      "from": "CA-S22-P-10",
+      "to": "CA-S08-P-14",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "P",
+      "from": "CA-S22-P-11",
+      "to": "CA-S08-P-15",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "P",
+      "from": "CA-S22-P-11",
+      "to": "CA-S08-P-16",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "P",
+      "from": "CA-S22-P-12",
+      "to": "CA-S08-P-16",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "P",
+      "from": "CA-S22-P-12",
+      "to": "CA-S08-P-17",
+      "relation": "inclusion_destination",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "H",
+      "from": "CA-S22-H-01",
+      "to": "CA-S08-H-01",
+      "relation": "inclusion_origine",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "H",
+      "from": "CA-S22-H-02",
+      "to": "CA-S08-H-02",
+      "relation": "inclusion_origine",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "H",
+      "from": "CA-S22-H-03",
+      "to": "CA-S08-H-01",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "H",
+      "from": "CA-S22-H-03",
+      "to": "CA-S08-H-02",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "H",
+      "from": "CA-S22-H-03",
+      "to": "CA-S08-H-07",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "H",
+      "from": "CA-S22-H-04",
+      "to": "CA-S08-H-04",
+      "relation": "inclusion_origine",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "H",
+      "from": "CA-S22-H-05",
+      "to": "CA-S08-H-05",
+      "relation": "inclusion_origine",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "H",
+      "from": "CA-S22-H-06",
+      "to": "CA-S08-H-03",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "H",
+      "from": "CA-S22-H-06",
+      "to": "CA-S08-H-04",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "H",
+      "from": "CA-S22-H-06",
+      "to": "CA-S08-H-05",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "H",
+      "from": "CA-S22-H-06",
+      "to": "CA-S08-H-06",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "H",
+      "from": "CA-S22-H-07",
+      "to": "CA-S08-H-06",
+      "relation": "inclusion_origine",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "H",
+      "from": "CA-S22-H-08",
+      "to": "CA-S08-H-12",
+      "relation": "inclusion_destination",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "H",
+      "from": "CA-S22-H-08",
+      "to": "CA-S08-H-14",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "H",
+      "from": "CA-S22-H-09",
+      "to": "CA-S08-H-13",
+      "relation": "identique",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "IDENTITE_TERRITORIALE_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "H",
+      "from": "CA-S22-H-10",
+      "to": "CA-S08-H-14",
+      "relation": "inclusion_origine",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "H",
+      "from": "CA-S22-H-11",
+      "to": "CA-S08-H-15",
+      "relation": "identique",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "IDENTITE_TERRITORIALE_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "H",
+      "from": "CA-S22-H-12",
+      "to": "CA-S08-H-17",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "H",
+      "from": "CA-S22-H-12",
+      "to": "CA-S08-H-18",
+      "relation": "inclusion_destination",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "H",
+      "from": "CA-S22-H-13",
+      "to": "CA-S08-H-16",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "H",
+      "from": "CA-S22-H-13",
+      "to": "CA-S08-H-17",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "H",
+      "from": "CA-S22-H-14",
+      "to": "CA-S08-H-16",
+      "relation": "inclusion_origine",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "H",
+      "from": "CA-S22-H-15",
+      "to": "CA-S08-H-11",
+      "relation": "identique",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "IDENTITE_TERRITORIALE_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "H",
+      "from": "CA-S22-H-16",
+      "to": "CA-S08-H-07",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "H",
+      "from": "CA-S22-H-16",
+      "to": "CA-S08-H-10",
+      "relation": "inclusion_destination",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "H",
+      "from": "CA-S22-H-17",
+      "to": "CA-S08-H-07",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "H",
+      "from": "CA-S22-H-17",
+      "to": "CA-S08-H-08",
+      "relation": "inclusion_destination",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "H",
+      "from": "CA-S22-H-17",
+      "to": "CA-S08-H-09",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "H",
+      "from": "CA-S22-H-18",
+      "to": "CA-S08-H-09",
+      "relation": "inclusion_origine",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "H",
+      "from": "CA-S22-H-19",
+      "to": "CA-S08-H-03",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1946-11-19",
+      "to_state": "CA-ETAT-1957-02-08",
+      "serie": "H",
+      "from": "CA-S22-H-19",
+      "to": "CA-S08-H-07",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "P",
+      "from": "CA-S08-P-01",
+      "to": "CA-S15-P-01",
+      "relation": "inclusion_destination",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "P",
+      "from": "CA-S08-P-01",
+      "to": "CA-S15-P-02",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "P",
+      "from": "CA-S08-P-01",
+      "to": "CA-S15-P-04",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "P",
+      "from": "CA-S08-P-02",
+      "to": "CA-S15-P-02",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "P",
+      "from": "CA-S08-P-02",
+      "to": "CA-S15-P-03",
+      "relation": "inclusion_destination",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "P",
+      "from": "CA-S08-P-02",
+      "to": "CA-S15-P-04",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "P",
+      "from": "CA-S08-P-03",
+      "to": "CA-S15-P-05",
+      "relation": "inclusion_origine",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "P",
+      "from": "CA-S08-P-04",
+      "to": "CA-S15-P-06",
+      "relation": "inclusion_destination",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "P",
+      "from": "CA-S08-P-04",
+      "to": "CA-S15-P-07",
+      "relation": "inclusion_destination",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "P",
+      "from": "CA-S08-P-04",
+      "to": "CA-S15-P-09",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "P",
+      "from": "CA-S08-P-05",
+      "to": "CA-S15-P-08",
+      "relation": "inclusion_destination",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "P",
+      "from": "CA-S08-P-05",
+      "to": "CA-S15-P-09",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "P",
+      "from": "CA-S08-P-06",
+      "to": "CA-S15-P-05",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "P",
+      "from": "CA-S08-P-06",
+      "to": "CA-S15-P-09",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "P",
+      "from": "CA-S08-P-06",
+      "to": "CA-S15-P-10",
+      "relation": "inclusion_destination",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "P",
+      "from": "CA-S08-P-06",
+      "to": "CA-S15-P-11",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "P",
+      "from": "CA-S08-P-07",
+      "to": "CA-S15-P-04",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "P",
+      "from": "CA-S08-P-07",
+      "to": "CA-S15-P-18",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "P",
+      "from": "CA-S08-P-08",
+      "to": "CA-S15-P-15",
+      "relation": "inclusion_origine",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "P",
+      "from": "CA-S08-P-09",
+      "to": "CA-S15-P-15",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "P",
+      "from": "CA-S08-P-09",
+      "to": "CA-S15-P-16",
+      "relation": "inclusion_destination",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "P",
+      "from": "CA-S08-P-10",
+      "to": "CA-S15-P-17",
+      "relation": "identique",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "IDENTITE_TERRITORIALE_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "P",
+      "from": "CA-S08-P-11",
+      "to": "CA-S15-P-18",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "P",
+      "from": "CA-S08-P-11",
+      "to": "CA-S15-P-19",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "P",
+      "from": "CA-S08-P-12",
+      "to": "CA-S15-P-11",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "P",
+      "from": "CA-S08-P-12",
+      "to": "CA-S15-P-12",
+      "relation": "inclusion_destination",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "P",
+      "from": "CA-S08-P-13",
+      "to": "CA-S15-P-13",
+      "relation": "identique",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "IDENTITE_TERRITORIALE_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "P",
+      "from": "CA-S08-P-14",
+      "to": "CA-S15-P-14",
+      "relation": "identique",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "IDENTITE_TERRITORIALE_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "P",
+      "from": "CA-S08-P-15",
+      "to": "CA-S15-P-20",
+      "relation": "identique",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "IDENTITE_TERRITORIALE_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "P",
+      "from": "CA-S08-P-16",
+      "to": "CA-S15-P-19",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "P",
+      "from": "CA-S08-P-16",
+      "to": "CA-S15-P-21",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "P",
+      "from": "CA-S08-P-17",
+      "to": "CA-S15-P-21",
+      "relation": "inclusion_origine",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "H",
+      "from": "CA-S08-H-01",
+      "to": "CA-S15-H-01",
+      "relation": "inclusion_destination",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "H",
+      "from": "CA-S08-H-01",
+      "to": "CA-S15-H-02",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "H",
+      "from": "CA-S08-H-01",
+      "to": "CA-S15-H-04",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "H",
+      "from": "CA-S08-H-02",
+      "to": "CA-S15-H-02",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "H",
+      "from": "CA-S08-H-02",
+      "to": "CA-S15-H-03",
+      "relation": "inclusion_destination",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "H",
+      "from": "CA-S08-H-02",
+      "to": "CA-S15-H-04",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "H",
+      "from": "CA-S08-H-03",
+      "to": "CA-S15-H-05",
+      "relation": "inclusion_origine",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "H",
+      "from": "CA-S08-H-04",
+      "to": "CA-S15-H-06",
+      "relation": "inclusion_destination",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "H",
+      "from": "CA-S08-H-04",
+      "to": "CA-S15-H-07",
+      "relation": "inclusion_destination",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "H",
+      "from": "CA-S08-H-04",
+      "to": "CA-S15-H-09",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "H",
+      "from": "CA-S08-H-05",
+      "to": "CA-S15-H-08",
+      "relation": "inclusion_destination",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "H",
+      "from": "CA-S08-H-05",
+      "to": "CA-S15-H-09",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "H",
+      "from": "CA-S08-H-06",
+      "to": "CA-S15-H-05",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "H",
+      "from": "CA-S08-H-06",
+      "to": "CA-S15-H-09",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "H",
+      "from": "CA-S08-H-06",
+      "to": "CA-S15-H-10",
+      "relation": "inclusion_destination",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "H",
+      "from": "CA-S08-H-06",
+      "to": "CA-S15-H-11",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "H",
+      "from": "CA-S08-H-07",
+      "to": "CA-S15-H-04",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "H",
+      "from": "CA-S08-H-07",
+      "to": "CA-S15-H-18",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "H",
+      "from": "CA-S08-H-08",
+      "to": "CA-S15-H-15",
+      "relation": "inclusion_origine",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "H",
+      "from": "CA-S08-H-09",
+      "to": "CA-S15-H-15",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "H",
+      "from": "CA-S08-H-09",
+      "to": "CA-S15-H-16",
+      "relation": "inclusion_destination",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "H",
+      "from": "CA-S08-H-10",
+      "to": "CA-S15-H-17",
+      "relation": "identique",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "IDENTITE_TERRITORIALE_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "H",
+      "from": "CA-S08-H-11",
+      "to": "CA-S15-H-18",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "H",
+      "from": "CA-S08-H-11",
+      "to": "CA-S15-H-19",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "H",
+      "from": "CA-S08-H-12",
+      "to": "CA-S15-H-11",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "H",
+      "from": "CA-S08-H-12",
+      "to": "CA-S15-H-12",
+      "relation": "inclusion_destination",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "H",
+      "from": "CA-S08-H-13",
+      "to": "CA-S15-H-13",
+      "relation": "identique",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "IDENTITE_TERRITORIALE_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "H",
+      "from": "CA-S08-H-14",
+      "to": "CA-S15-H-14",
+      "relation": "identique",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "IDENTITE_TERRITORIALE_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "H",
+      "from": "CA-S08-H-15",
+      "to": "CA-S15-H-20",
+      "relation": "identique",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "IDENTITE_TERRITORIALE_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "H",
+      "from": "CA-S08-H-16",
+      "to": "CA-S15-H-19",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "H",
+      "from": "CA-S08-H-16",
+      "to": "CA-S15-H-21",
+      "relation": "recouvrement_partiel",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "H",
+      "from": "CA-S08-H-17",
+      "to": "CA-S15-H-21",
+      "relation": "inclusion_origine",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "RECOMPOSITION_A_INSTRUIRE",
+      "institutional_successor": null
+    },
+    {
+      "from_state": "CA-ETAT-1957-02-08",
+      "to_state": "CA-ETAT-1965-01-11",
+      "serie": "H",
+      "from": "CA-S08-H-18",
+      "to": "CA-S15-H-22",
+      "relation": "identique",
+      "same_observation": false,
+      "dependance_hypotheses": false,
+      "review": "IDENTITE_TERRITORIALE_A_INSTRUIRE",
+      "institutional_successor": null
+    }
+  ],
+  "legal_evidence": [
+    {
+      "date": "1945-09-13",
+      "number": "45-2098",
+      "uri": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000326553",
+      "scope": "Notice officielle retrouvée; fac-similé et articles à collationner. Ne pas inférer identité ou rupture de chaque service en 1945."
+    },
+    {
+      "date": "1964-04-23",
+      "number": "64-358",
+      "uri": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000707994",
+      "scope": "Modification du décret 45-2098 attestée par le visa du décret 90-404; original à acquérir."
+    },
+    {
+      "date": "1984-11-20",
+      "number": "84-1034",
+      "uri": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000538711/",
+      "scope": "Le visa du décret 91-786 atteste la modification du décret 60-516 et l'abrogation du décret 65-49. Texte original à collationner."
+    },
+    {
+      "date": "1991-08-14",
+      "number": "91-786",
+      "uri": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000538711/",
+      "scope": "Articles 1–3 lus: pouvoirs préfet de région, régime indemnitaire transitoire, abrogation du décret 45-2098. Ne définit pas une correspondance nominative des services."
+    },
+    {
+      "uri": "https://www.culture.gouv.fr/regions/dac-martinique/disciplines-et-secteurs/archeologie/l-archeologie-en-france/dates-cles",
+      "scope": "Chronologie ministérielle: fusion des deux séries en SRA en 1991."
+    },
+    {
+      "uri": "https://www.culture.gouv.fr/content/download/253883/file/60%20ANS%20DU%20MINISTERE%20150x210%20pag%20132.pdf",
+      "scope": "Extrait indexé de publication régionale: direction unique en 1982; contexte territorial et articulation avec 1991 à vérifier avant généralisation."
+    }
+  ],
+  "limits": [
+    "Pas de consultation du maître XLSX privé; audit sur export intégral JSON, y compris autorités exclues.",
+    "Aucune absence absolue d'une entité historique sous un nom inattendu ne peut être démontrée par recherche lexicale.",
+    "Aucun nouveau SER créé; aucune relation institutionnelle validée.",
+    "Les SRA de 1991 sont points d'ancrage ultérieurs; les réformes après 1965 restent à instruire.",
+    "Les dates des actes ne sont pas dates de création de chaque service."
+  ]
+}

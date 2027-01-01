@@ -1,0 +1,38 @@
+[
+  {
+    "source_id": "CA-S43",
+    "academie": "Reims",
+    "departement": "Aisne",
+    "date_effet": "1962-01-01",
+    "fin": null,
+    "statut": "rattachement_transitoire_explicite",
+    "preuve": "annexe II (section II de l'annexe), p.11438",
+    "id": "CA-RATT-TRANS-1",
+    "ressort_id": "CA-S43-AC-16",
+    "origine": "CA04.3"
+  },
+  {
+    "source_id": "CA-S43",
+    "academie": "Paris",
+    "departement": "Oise",
+    "date_effet": "1962-01-01",
+    "fin": null,
+    "statut": "rattachement_transitoire_explicite",
+    "preuve": "annexe II (section II de l'annexe), p.11438",
+    "id": "CA-RATT-TRANS-2",
+    "ressort_id": "CA-S43-AC-14",
+    "origine": "CA04.3"
+  },
+  {
+    "source_id": "CA-S43",
+    "academie": "Lille",
+    "departement": "Somme",
+    "date_effet": "1962-01-01",
+    "fin": null,
+    "statut": "rattachement_transitoire_explicite",
+    "preuve": "annexe II (section II de l'annexe), p.11438",
+    "id": "CA-RATT-TRANS-3",
+    "ressort_id": "CA-S43-AC-9",
+    "origine": "CA04.3"
+  }
+]
